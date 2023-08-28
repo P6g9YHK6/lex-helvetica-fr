@@ -4,7 +4,7 @@ nr: "K 1 65"
 title: "Loi sur les cimetières"
 short: "LCim"
 link: "https://www.lexfind.ch/fe/de/tol/31386"
-version_date: "2021-08-31"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "1999-03-20"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 2 Surveillance<sup>(9)</sup> <a id="art-2"></a>
 
-Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité, de la population et de la santé<sup>(15)</sup> (ci-après : département), pour tout ce qui concerne la police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département des institutions et du numérique<sup>(16)</sup> (ciaprès : département), pour tout ce qui concerne la police des inhumations.
 
 ## Art. 3 Sépultures extraordinaires<sup>(9)</sup> <a id="art-3"></a>
 
@@ -187,7 +187,7 @@ Les personnes concernées par la modification du 4 novembre 2016 ont un délai d
 | 1. n.t. : 8/2b Création du rs/GE | 15.11.1958 01.04.1959 |
 | 2. n.t. : dénomination du département (2) | 28.04.1994 25.06.1994 |
 | 3. n. : 4A; n.t. : 4; a. : 7 | 19.06.1997 23.08.1997 |
-| 4. n. : 3A-3C, 11 | 22.01.1999 20.03.1999 |
+| 4. n. : 3A, 3B, 3C, 11 | 22.01.1999 20.03.1999 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (2) | 28.02.2006 28.02.2006 |
 | 6. n. : 7, 8/2c, 8/3; n.t. : 1/3 | 25.05.2007 31.07.2007 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (2) | 18.05.2010 18.05.2010 |
@@ -199,3 +199,4 @@ Les personnes concernées par la modification du 4 novembre 2016 ont un délai d
 | 13. n.t. : rectification selon 7C/1, B 2 05 (2) | 04.09.2018 04.09.2018 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (2) | 14.05.2019 14.05.2019 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (2) | 31.08.2021 31.08.2021 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (2) | 29.08.2023 29.08.2023 |

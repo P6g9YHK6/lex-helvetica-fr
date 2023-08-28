@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2023-07-08"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -461,7 +461,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 (D ≥ H - 3). 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H - 3). (D ≥ 5
 
 <sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 (D ≥ H - 6).<sup>(41)</sup> 5
 
@@ -686,7 +686,7 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 
 ##### Art. 59 Rapport des surfaces <a id="art-59"></a>
 
-<sup>1</sup> La surface de la construction, exprimée en m<sup>2</sup> de plancher, ne doit pas excéder 25% de la surface de la parcelle. Cette surface peut être portée à 27,5% lorsque la construction est conforme à un standard de haute performance énergétique, respectivement à 30% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent. Ces pourcentages sont également applicables aux constructions rénovées ou agrandies qui respectent l’un de ces standards.<sup>(74)</sup>
+<sup>1</sup> La surface de la construction, exprimée en m2 de plancher, ne doit pas excéder 25% de la surface de la parcelle. Cette surface peut être portée à 27,5% lorsque la construction est conforme à un standard de haute performance énergétique, respectivement à 30% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent. Ces pourcentages sont également applicables aux constructions rénovées ou agrandies qui respectent l’un de ces standards.<sup>(74)</sup>
 
 <sup>2</sup> Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la surface brute de plancher de la totalité de la construction hors sol.<sup>(3)</sup>
 
@@ -1223,7 +1223,7 @@ Les dispositions du présent titre sont applicables à toutes les constructions,
 
 <sup>3</sup> Une construction, une installation et, d’une manière générale, toute chose doit être maintenue en tel état et utilisée de telle sorte que :
 
-- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1°  ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2°  ni être la cause d’inconvénients graves, 3°  ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
+- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1° ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2° ni être la cause d’inconvénients graves, 3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
 - b)  elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son exploitation, un danger ou une gêne pour la circulation.<sup>(21)</sup>
 
 #### Art. 122 Responsabilité des propriétaires <a id="art-122"></a>
@@ -1232,7 +1232,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 #### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la sécurité, de la population et de la santé<sup>(76)</sup>.
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la santé et des mobilités<sup>(79)</sup>.
 
 #### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -1556,8 +1556,12 @@ Modifications :
 | 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 18.05.2010 |
 | 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) | 18.05.2010 18.05.2010 |
 | 47. n.t. : 143 | 26.09.2010 01.01.2011 |
-| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) | 01.01.2011 01.01.2011 |
+| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, | 01.01.2011 01.01.2011 |
+
+145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
+
 | 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 | 28.01.2011 29.03.2011 |
+|---|---|
 | 50. a. : 144 | 27.05.2011 27.09.2011 |
 | 51. n. : 17/2 | 23.06.2011 30.08.2011 |
 | 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) | 03.09.2012 03.09.2012 |
@@ -1587,3 +1591,6 @@ Modifications :
 | 76. n.t. : rectification selon 7C/1, B 2 05 (123) | 31.08.2021 31.08.2021 |
 | 77. n. : 106/5; n.t. : 106/4 | 25.11.2022 28.01.2023 |
 | 78. n. : 2/5 | 12.05.2023 08.07.2023 |
+| 79. n.t. : rectification selon 7C/1, B 2 05 | 29.08.2023 29.08.2023 |
+
+(123)

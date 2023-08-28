@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2023-01-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -73,7 +73,7 @@ Demeure réservée la loi sur l’imposition à la source des personnes physique
 
 <sup>3</sup> L'étendue de l'assujettissement pour une entreprise, un établissement stable ou un immeuble est définie, dans les relations intercantonales et internationales, conformément aux règles du droit fédéral concernant l'interdiction de la double imposition.
 
-<sup>4</sup> Si une entreprise ayant son siège ou son administration effective dans le canton compense, sur la base du droit interne, les pertes subies à l'étranger par un établissement stable avec des revenus obtenus dans le canton et que cet établissement stable enregistre des bénéfices au cours des 7 années qui suivent, le département des finances et des ressources humaines<sup>(11)</sup> (ci-après : département) doit procéder à une révision de la taxation initiale, à concurrence du montant des bénéfices compensés auprès de l'établissement stable; dans ce cas, la perte subie par l'établissement stable à l'étranger ne devra être prise en considération, a posteriori, que pour déterminer le taux de l'impôt dans le canton. Dans toutes les autres hypothèses, les pertes subies à l'étranger ne doivent être prises en considération dans le canton que lors de la détermination du taux de l'impôt.
+<sup>4</sup> Si une entreprise ayant son siège ou son administration effective dans le canton compense, sur la base du droit interne, les pertes subies à l'étranger par un établissement stable avec des revenus obtenus dans le canton et que cet établissement stable enregistre des bénéfices au cours des 7 années qui suivent, le département des finances, des ressources humaines et des affaires extérieures<sup>(25)</sup> (ci-après : département) doit procéder à une révision de la taxation initiale, à concurrence du montant des bénéfices compensés auprès de l'établissement stable; dans ce cas, la perte subie par l'établissement stable à l'étranger ne devra être prise en considération, a posteriori, que pour déterminer le taux de l'impôt dans le canton. Dans toutes les autres hypothèses, les pertes subies à l'étranger ne doivent être prises en considération dans le canton que lors de la détermination du taux de l'impôt.
 
 #### Art. 6 Taux de l’impôt <a id="art-6"></a>
 
@@ -522,13 +522,13 @@ Déduction
 
 Revenu déterminant
 
-|  |  |  | simple (un époux rentier) | majorée (deux époux rentiers) |
-|---|---|---|---|---|
-| 0 fr. | à | 57 500 fr. | 10 000 fr. | 11 500 fr. |
-| 57 501 fr. | à | 65 200 fr. | 8 000 fr. | 9 200 fr. |
-| 65 201 fr. | à | 73 600 fr. | 6 000 fr. | 6 900 fr. |
-| 73 601 fr. | à | 82 200 fr. | 4 000 fr. | 4 600 fr. |
-| 82 201 fr. | à | 92 000 fr. | 2 000 fr. | 2 300 fr. |
+|  |  | simple (un époux rentier) | majorée (deux époux rentiers) |
+|---|---|---|---|
+| 0 fr. | à | 57 500 fr.      10 000 fr. | 11 500 fr. |
+| 57 501 fr. | à | 65 200 fr.        8 000 fr. | 9 200 fr. |
+| 65 201 fr. | à | 73 600 fr.        6 000 fr. | 6 900 fr. |
+| 73 601 fr. | à | 82 200 fr.        4 000 fr. | 4 600 fr. |
+| 82 201 fr. | à | 92 000 fr.        2 000 fr. | 2 300 fr. |
 
 <sup>2</sup> Peuvent faire valoir la même déduction d'un montant maximal de 10 000 francs, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de fait remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, et dont ils assurent pour l'essentiel l'entretien.
 
@@ -964,3 +964,4 @@ Modifications et commentaires :
 | 22. n. : 27/n | 12.11.2021 01.02.2022 |
 | 23. n. : (d. : 27/l-n >> 27/n-p) 27/l, 27/m, 72/16; n.t. : 27/f, 27/k, 27/n, 36A, 67/2, 72/8; a. : 26/e (d. : 26/f >> 26/e) | 02.09.2022 01.01.2023 |
 | 24. n. : 30/l; n.t. : 38 | 23.09.2022 01.01.2023 |
+| 25. n.t. : rectification selon 7C/1, B 2 05 (5/4) | 29.08.2023 29.08.2023 |

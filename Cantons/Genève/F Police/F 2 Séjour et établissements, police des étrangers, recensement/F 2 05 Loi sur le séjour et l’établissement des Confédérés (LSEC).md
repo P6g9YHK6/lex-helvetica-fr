@@ -4,7 +4,7 @@ nr: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 short: "LSEC"
 link: "https://www.lexfind.ch/fe/de/tol/30906"
-version_date: "2021-08-31"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -47,7 +47,7 @@ Sont dispensés de l'obligation de s'annoncer :
 
 ## Art. 4 Office cantonal de la population et des migrations<sup>(5)</sup> <a id="art-4"></a>
 
-<sup>1</sup> Le département de la sécurité, de la population et de la santé<sup>(9)</sup>, par l'office cantonal de la population et des migrations<sup>(5)</sup>, est l'autorité supérieure de surveillance.
+<sup>1</sup> Le département des institutions et du numérique<sup>(10)</sup>, par l'office cantonal de la population et des migrations<sup>(5)</sup>, est l'autorité supérieure de surveillance.
 
 <sup>2</sup> L'office agit par voie de directives et d'instructions particulières.
 
@@ -140,7 +140,7 @@ Les certificats de domicile, de séjour et professionnels sont personnels; un ce
 - d)  celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 - e)  celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
 
-<sup>2</sup> Le département de la sécurité, de la population et de la santé<sup>(9)</sup> prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+<sup>2</sup> Le département des institutions et du numérique<sup>(10)</sup> prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 
 <sup>3</sup> L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.<sup>(2)</sup>
 
@@ -173,4 +173,6 @@ Modifications :
 | 6. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 04.09.2018 04.09.2018 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 14.05.2019 14.05.2019 |
 | 8. n. : 11A | 13.03.2020 18.07.2020 |
-| 9. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 31.08.2021 31.08.2021 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (4/1, | 31.08.2021 31.08.2021 |
+
+12/2) 10. n.t. : rectification selon 7C/1, B 2 05 (4/1, 29.08.2023 29.08.2023 12/2)

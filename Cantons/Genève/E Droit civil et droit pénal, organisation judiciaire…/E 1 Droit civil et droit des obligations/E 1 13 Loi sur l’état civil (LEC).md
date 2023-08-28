@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2022-11-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -50,13 +50,13 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 
 ### Art. 5<sup>(3)</sup> Autorité de surveillance <a id="art-5"></a>
 
-Le département de la sécurité, de la population et de la santé<sup>(19)</sup> (ci-après : département) constitue l’autorité de surveillance de l’état civil.
+Le département des institutions et du numérique<sup>(21)</sup> (ci-après : département) constitue l’autorité de surveillance de l’état civil.
 
 ### Art. 6<sup>(14)</sup> Délégation de compétence <a id="art-6"></a>
 
 La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (autorisations pour la célébration du mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l'un des départements.
 
-### Art. 7<sup>(3)</sup> Attributions du département de la sécurité, de la population et de la santé<sup>(19)</sup> <a id="art-7"></a>
+### Art. 7<sup>(3)</sup> Attributions du département des institutions et du numérique<sup>(21)</sup> <a id="art-7"></a>
 
 Le département est l’autorité compétente dans les cas suivants :
 
@@ -72,7 +72,7 @@ Le département est l’autorité de police, au sens de l’ordonnance fédéral
 
 ### Art. 9<sup>(7)</sup> Conservation de documents <a id="art-9"></a>
 
-Le service état civil, naturalisations et légalisations<sup>(20)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
+Le service état civil et légalisations<sup>(21)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
 
 ### Art. 10 Règlement d’exécution <a id="art-10"></a>
 
@@ -135,3 +135,4 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1954 et abroge, dès
 | 18. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note), 9) | 14.05.2019 14.05.2019 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 31.08.2021 31.08.2021 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (9) | 01.11.2022 01.11.2022 |
+| 21. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note), 9) | 29.08.2023 29.08.2023 |

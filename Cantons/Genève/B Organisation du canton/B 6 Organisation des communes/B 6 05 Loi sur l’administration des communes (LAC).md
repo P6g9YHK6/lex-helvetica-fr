@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2021-11-06"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -595,7 +595,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la population et de la santé<sup>(63)</sup>.
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département des institutions et du numérique<sup>(65)</sup>.
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -1149,11 +1149,11 @@ Le budget et les comptes sont régis par les principes suivants :
 
 #### Art. 109<sup>(49)</sup> Informations des départements <a id="art-109"></a>
 
-Le département des finances et des ressources humaines<sup>(54)</sup>, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
+Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup>, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
 
-#### Art. 110<sup>(49)</sup> Comptes tenus par le département des finances et des ressources humaines<sup>(54)</sup> <a id="art-110"></a>
+#### Art. 110<sup>(49)</sup> Comptes tenus par le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup>  <a id="art-110"></a>
 
-<sup>1</sup> Le département des finances et des ressources humaines<sup>(54)</sup> tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
+<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
 
 <sup>2</sup> En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 
@@ -1207,9 +1207,9 @@ Le département des finances et des ressources humaines<sup>(54)</sup>, de même
 
 #### Art. 117<sup>(49)</sup> Informations aux communes <a id="art-117"></a>
 
-<sup>1</sup> Le département des finances et des ressources humaines<sup>(54)</sup> transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
+<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
 
-<sup>2</sup> Le département et le département des finances et des ressources humaines<sup>(54)</sup> coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+<sup>2</sup> Le département et le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 
 #### Art. 118<sup>(49)</sup> Evaluation des recettes fiscales <a id="art-118"></a>
 
@@ -1369,17 +1369,17 @@ Modifications :
 | 2. n.t. : 54/1 | 24.02.1989 22.04.1989 |
 | 3. n.t. : 30/1p, 30/1r | 07.06.1990 11.08.1990 |
 | 4. n.t. : 71 | 13.03.1992 21.07.1992 |
-| 5. n. : 30/1y, 36A-36G; n.t. : 29/2 | 01.04.1993 22.05.1993 |
-| 6. n. : (d. : 77/2 >> 77/4) 77/2-3; n.t. : 73/1 | 01.04.1993 22.05.1993 |
+| 5. n. : 30/1y, 36A, 36B, 36C, 36D, 36E, 36F, 36G; n.t. : 29/2 | 01.04.1993 22.05.1993 |
+| 6. n. : (d. : 77/2 >> 77/4) 77/2, 77/3; n.t. : 73/1 | 01.04.1993 22.05.1993 |
 | 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2 | 29.04.1993 26.06.1993 |
 | 8. n.t. : dénomination du département (48/d, 49/1) | 28.04.1994 25.06.1994 |
-| 9. n.t. : 30/1a, 30/1e-f, 30/1k, 30/1m, 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3-4, 75/1, 76, 77/1-2, 77/4 | 14.05.1998 11.07.1998 |
+| 9. n.t. : 30/1a, 30/1e, 30/1f, 30/1k, 30/1m, 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3, 74/4, 75/1, 76, 77/1, 77/2, 77/4 | 14.05.1998 11.07.1998 |
 | 10. n.t. : 30/1x | 14.05.1998 11.07.1998 |
 | 11. n. : 74/6 | 23.10.1998 19.12.1998 |
 | 12. n.t. : 48/f | 05.11.1998 01.06.1999 |
 | 13. n. : 30/1z, 30A/1f | 04.12.1998 06.02.1999 |
-| 14. n.t. : 28/1-2 | 20.05.1999 10.07.1999 |
-| 15. n. : 86A; n.t. : 85-86 | 11.06.1999 01.01.2000 |
+| 14. n.t. : 28/1, 28/2 | 20.05.1999 10.07.1999 |
+| 15. n. : 86A; n.t. : 85, 86 | 11.06.1999 01.01.2000 |
 | 16. n.t. : 30/1r, 48/w | 28.10.1999 01.01.2000 |
 | 17. n. : 65A; n.t. : 65 | 01.12.2000 01.09.2001 |
 | 18. n. : 30/2, (d. : 48/w >> 48/x) 48/w; n.t. : 48/v | 22.03.2001 19.05.2001 |
@@ -1430,3 +1430,4 @@ Modifications :
 | 62. n.t. : 131/1 | 29.01.2021 27.03.2021 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (49) | 31.08.2021 31.08.2021 |
 | 64. n. : 7; n.t. : 8/1 | 03.09.2021 06.11.2021 |
+| 65. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) | 29.08.2023 29.08.2023 |
