@@ -4,7 +4,7 @@ nr: "I 1 10"
 title: "Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires"
 short: "LCDIPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31390"
-version_date: "2019-05-14"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale co
 
 ### Art. 4 Autorité compétente <a id="art-4"></a>
 
-Le département de la sécurité, de l'emploi et de la santé<sup>(8)</sup> est l'autorité cantonale compétente pour :
+Le département chargé de la régulation du commerce<sup>(9)</sup> est l'autorité cantonale compétente pour :
 
 - a)  appliquer le droit fédéral régissant l'indication et la surveillance des prix;
 - b)  collaborer avec les autorités fédérales prévues par ce droit.<sup>(2)</sup>
@@ -45,7 +45,7 @@ Le département de la sécurité, de l'emploi et de la santé<sup>(8)</sup> est 
 
 ### Art. 14<sup>(2)</sup> Autorité compétente <a id="art-14"></a>
 
-<sup>1</sup> Le département de la sécurité, de l'emploi et de la santé<sup>(8)</sup> prononce l'amende prévue par :
+<sup>1</sup> Le département chargé de la sécurité<sup>(9)</sup> prononce l'amende prévue par :
 
 - a)  l'article 24 de la loi fédérale contre la concurrence déloyale;
 - b)  l'article 13 de la présente loi.
@@ -69,7 +69,7 @@ La loi sur la concurrence déloyale, les liquidations et les opérations analogu
 Modifications :
 
 - 1. n.t. : 4 (note); a. : 4/2 11.06.1999 01.01.2000
-- 2. n.t. : intitulé de la loi, 1°-3°cons., 1, 17.11.2006 27.01.2007 chap. II, 4/1, 13/2, 14;
+- 2. n.t. : intitulé de la loi, cons., 1, chap. II, 17.11.2006 27.01.2007 4/1, 13/2, 14;
 - a. : 5, 6, 7, 8, 9, 10, 11, 12
 - 3. n.t. : 14/3 27.08.2009 01.01.2011
 - 4. n.t. : rectification selon 7C/1, B 2 05 (4 18.05.2010 18.05.2010 phr. 1, 14/1 phr. 1)
@@ -77,3 +77,4 @@ Modifications :
 - 6. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (4 phr. 1, 14/1 phr. 1)
 - 7. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (4 phr. 1, 14/1 phr. 1)
 - 8. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (4 phr. 1, 14/1 phr. 1)
+- 9. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (4 phr. 1, 14/1 phr. 1)

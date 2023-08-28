@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2020-01-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -535,7 +535,7 @@ tout renseignement utile à leurs services, à condition qu’une disposition l�
 
 #### Art. 38 Attributions de l’administration de l’enregistrement<sup>(40)</sup> <a id="art-38"></a>
 
-Toutes les décisions et opérations incombant à l’administration de l’enregistrement<sup>(40)</sup> en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou de son remplaçant et sous l’autorité du conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(41)</sup>.
+Toutes les décisions et opérations incombant à l’administration de l’enregistrement<sup>(40)</sup> en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou de son remplaçant et sous l’autorité du conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup>.
 
 #### Art. 39<sup>(40)</sup> <a id="art-39"></a>
 
@@ -663,7 +663,7 @@ Lorsque la déclaration de succession a été remise ou que les délais impartis
 
 <sup>7</sup> <sup>(28)</sup>
 
-<sup>8</sup> Le département des finances et des ressources humaines<sup>(41)</sup> dénonce les faits au Ministère public, qui décide de la poursuite pénale.<sup>(34)</sup>
+<sup>8</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup> dénonce les faits au Ministère public, qui décide de la poursuite pénale.<sup>(34)</sup>
 
 <sup>9</sup> Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés.<sup>(32)</sup>
 
@@ -753,7 +753,7 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 <sup>1</sup> Si les droits, amendes, intérêts, pénalités, frais, débours et émoluments ne sont pas payés à l’expiration du délai de sommation, l’administration de l’enregistrement<sup>(40)</sup> procède à leur recouvrement, conformément à la loi fédérale sur la poursuite pour dettes et la faillite.
 
-<sup>2</sup> Les poursuites en matière de droits de succession sont faites à la requête du conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(41)</sup>, au nom de l’Etat.
+<sup>2</sup> Les poursuites en matière de droits de succession sont faites à la requête du conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup>, au nom de l’Etat.
 
 #### Art. 64 Obligations et responsabilités des notaires, exécuteurs testamentaires, liquidateurs et administrateurs  <a id="art-64"></a>
 
@@ -775,7 +775,7 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 ### Procédure
 
-<sup>3</sup> La réclamation motivée est adressée au département des finances et des ressources humaines<sup>(41)</sup>, par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
+<sup>3</sup> La réclamation motivée est adressée au département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup>, par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
 
 ### Paiement partiel
 
@@ -785,7 +785,7 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 ### Notification de la décision
 
-<sup>6</sup> La décision motivée du département des finances et des ressources humaines<sup>(41)</sup> est notifiée au débiteur par lettre recommandée.
+<sup>6</sup> La décision motivée du département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup> est notifiée au débiteur par lettre recommandée.
 
 <sup>7</sup> Elle doit rappeler que les modalités et le délai de recours figurent au verso du bordereau antérieurement notifié.
 
@@ -797,7 +797,7 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 #### Art. 67<sup>(5)</sup> Recours ordinaire au Tribunal administratif de première instance<sup>(36)</sup> <a id="art-67"></a>
 
-<sup>1</sup> Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances et des ressources humaines<sup>(41)</sup> auprès du Tribunal administratif de première instance<sup>(36)</sup>, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.<sup>(32)</sup>
+<sup>1</sup> Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup> auprès du Tribunal administratif de première instance<sup>(36)</sup>, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.<sup>(32)</sup>
 
 ### Paiement partiel
 
@@ -811,15 +811,15 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 #### Art. 69 Remise exceptionnelle <a id="art-69"></a>
 
-<sup>1</sup> Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances et des ressources humaines<sup>(41)</sup> au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.<sup>(31)</sup>
+<sup>1</sup> Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup> au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.<sup>(31)</sup>
 
 ### Procédure
 
 <sup>2</sup> La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où le bordereau est devenu définitif.
 
-<sup>3</sup> Elle est adressée au département des finances et des ressources humaines<sup>(41)</sup>, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.<sup>(31)</sup>
+<sup>3</sup> Elle est adressée au département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup>, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.<sup>(31)</sup>
 
-<sup>4</sup> Les décisions du département des finances et des ressources humaines<sup>(41)</sup> ouvrent les mêmes voies de droit que les décisions de taxation.<sup>(31)</sup>
+<sup>4</sup> Les décisions du département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup> ouvrent les mêmes voies de droit que les décisions de taxation.<sup>(31)</sup>
 
 #### Art. 70 Restitution des droits <a id="art-70"></a>
 
@@ -831,9 +831,9 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 ### Procédure
 
-<sup>2</sup> La demande motivée est adressée au département des finances et des ressources humaines<sup>(41)</sup>, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
+<sup>2</sup> La demande motivée est adressée au département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup>, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
 
-<sup>3</sup> La décision du département des finances et des ressources humaines<sup>(41)</sup> est susceptible des recours prévus aux articles 67 et 68.
+<sup>3</sup> La décision du département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup> est susceptible des recours prévus aux articles 67 et 68.
 
 ## Titre XI Computation des délais et prescription
 
@@ -855,7 +855,7 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 <sup>2</sup> <sup>(32)</sup>
 
-<sup>3</sup> Le conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(41)</sup> statue sur la prolongation du délai en matière de réclamation tardive.
+<sup>3</sup> Le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(44)</sup> statue sur la prolongation du délai en matière de réclamation tardive.
 
 <sup>4</sup> Le Tribunal administratif de première instance<sup>(38)</sup> statue sur la prolongation du délai en matière de recours tardif.<sup>(32)</sup>
 
@@ -920,4 +920,4 @@ Modifications et commentaire :
 
 - a. : 39
 
-41\. n.t. : rectification selon 7C/1, B 2 05 (38, 04.09.2018 04.09.2018 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 42. n.t. : rectification selon 7C/1, B 2 05 (8/2, 18.02.2019 18.02.2019 59 (note), 59/1, 59/2) 43. n.t. : 49 15.05.2019 01.01.2020
+41\. n.t. : rectification selon 7C/1, B 2 05 (38, 04.09.2018 04.09.2018 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 42. n.t. : rectification selon 7C/1, B 2 05 (8/2, 18.02.2019 18.02.2019 59 (note), 59/1, 59/2) 43. n.t. : 49 15.05.2019 01.01.2020 44. n.t. : rectification selon 7C/1, B 2 05 (38, 29.08.2023 29.08.2023 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3)

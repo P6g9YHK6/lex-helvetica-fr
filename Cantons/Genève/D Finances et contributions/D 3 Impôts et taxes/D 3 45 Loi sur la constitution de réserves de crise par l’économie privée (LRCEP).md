@@ -4,7 +4,7 @@ nr: "D 3 45"
 title: "Loi sur la constitution de réserves de crise par l’économie privée"
 short: "LRCEP"
 link: "https://www.lexfind.ch/fe/de/tol/31398"
-version_date: "2018-09-04"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -44,7 +44,7 @@ La présente loi est applicable aux entreprises inscrites au registre du commerc
 
 <sup>2</sup> Si l’entreprise est exploitée sous une raison individuelle, par une société de personnes ou par une autre communauté de personnes sans personnalité juridique, la ristourne correspond à la différence entre le montant des impôts cantonaux et communaux calculés, d’une part, sur le revenu commercial de l’entreprise pendant les années déterminantes et conformément au tarif applicable aux célibataires et, d’autre part, sur le revenu commercial diminué de la part affectée à la réserve de crise.
 
-<sup>3</sup> La ristourne visée aux alinéas 1 et 2 ci-dessus est déterminée par le département des finances et des ressources humaines<sup>(8)</sup>.
+<sup>3</sup> La ristourne visée aux alinéas 1 et 2 ci-dessus est déterminée par le département des finances, des ressources humaines et des affaires extérieures<sup>(9)</sup>.
 
 ## Art. 6 <a id="art-6"></a>
 
@@ -96,3 +96,4 @@ Modifications :
 - 6. n.t. : 8 18.09.2008 01.01.2009
 - 7. n.t. : rectification selon 7C/1, B 2 05 (8/2) 01.01.2011 01.01.2011
 - 8. n.t. : rectification selon 7C/1, B 2 05 (5/3) 04.09.2018 04.09.2018
+- 9. n.t. : rectification selon 7C/1, B 2 05 (5/3) 29.08.2023 29.08.2023
