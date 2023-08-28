@@ -4,15 +4,13 @@ nr: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 short: "LIASI"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2018-09-04"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
 ---
 
-# Dernières modifications 4 septembre 2018
-
-## Loi sur l’insertion et l'aide sociale individuelle<sup>(6)</sup> (LIASI) 
+# Loi sur l’insertion et l'aide sociale individuelle<sup>(6)</sup> (LIASI) 
 
 du 22 mars 2007
 
@@ -115,7 +113,7 @@ L'accompagnement social implique la collaboration active du bénéficiaire. Ce d
 
 <sup>3</sup> En cas de désaccord ou lorsque le débiteur refuse de s'acquitter de sa contribution, l'Hospice général est habilité à saisir les tribunaux.<sup>(3)</sup>
 
-<sup>4</sup> Le département des finances et des ressources humaines<sup>(15)</sup> est autorisé à communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions sociales, selon la législation genevoise sur l’imposition des personnes physiques.<sup>(3)</sup>
+<sup>4</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(16)</sup> est autorisé à communiquer au personnel de l'Hospice général chargé de l'application de la présente disposition les renseignements nécessaires pour évaluer les ressources des personnes visées par l'alinéa 2, soit en particulier leur revenu net retenu pour déterminer le taux d’imposition, ainsi que leur fortune nette avant déductions sociales, selon la législation genevoise sur l’imposition des personnes physiques.<sup>(3)</sup>
 
 #### Section 2 Bénéficiaires
 
@@ -726,3 +724,4 @@ Modifications :
 | 13. a. : 4/4 | 18.03.2016 01.01.2017 |
 | 14. n. : (d. : 22/3c >> 22/3d) 22/3c; n.t. : 22/3a | 27.01.2017 10.05.2017 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (3/1, 10/4) | 04.09.2018 04.09.2018 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (10/4) | 29.08.2023 29.08.2023 |

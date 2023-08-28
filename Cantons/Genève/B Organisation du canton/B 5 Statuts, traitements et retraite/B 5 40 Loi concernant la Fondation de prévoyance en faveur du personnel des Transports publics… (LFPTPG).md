@@ -4,7 +4,7 @@ nr: "B 5 40"
 title: "Loi concernant la Fondation de prévoyance en faveur du personnel des Transports publics genevois"
 short: "LFPTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31947"
-version_date: "2023-01-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2014-01-01"
 source_format: "pdf"
@@ -424,7 +424,7 @@ L’expert exécute les tâches qui lui sont dévolues par la loi. Il est notamm
 
 <sup>1</sup> Les membres du comité, des commissions et de l’administration, ainsi que l’organe de révision et l’expert en prévoyance professionnelle, sont soumis au secret de fonction.<sup>(4)</sup>
 
-<sup>2</sup> L’autorité supérieure habilitée à lever le secret de fonction est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département des finances et des ressources humaines. Demeurent réservés les articles 86 et suivants de la loi fédérale.<sup>(4)</sup>
+<sup>2</sup> L’autorité supérieure habilitée à lever le secret de fonction est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(5)</sup>. Demeurent réservés les articles 86 et suivants de la loi fédérale.<sup>(4)</sup>
 
 <sup>3</sup> Les membres du comité, les personnes chargées de la gestion et de l’administration, ainsi que l’organe de révision et l’expert en prévoyance professionnelle répondent du dommage qu’ils causent à la Fondation intentionnellement ou par négligence.
 
@@ -466,3 +466,4 @@ Modifications :
 |---|---|
 | 3. n.t. : 8/4, 9/1, 9/3, 10/3, 11, 14/2, 14/3, 14/4, 15/2, 16/1, 16/2, 17/1, 17/3, 24/2, 24/4, 25/3, 27/3, 29/2, 29/5, 30, 31/1, 36A/2, 41/1, 48/1 | 20.05.2022 20.08.2022 |
 | 4. n.t. : section 1 du chap. VII, 37, 38/a, 40, 42/2b, 49/1, 49/2 | 20.05.2022 01.01.2023 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (49/2) | 29.08.2023 29.08.2023 |

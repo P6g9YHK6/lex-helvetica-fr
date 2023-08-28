@@ -4,7 +4,7 @@ nr: "D 3 11"
 title: "Loi relative à la préparation de l'estimation des immeubles"
 short: "LPEI"
 link: "https://www.lexfind.ch/fe/de/tol/31698"
-version_date: "2019-01-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> La présente loi a pour but de préparer l'estimation des immeubles selon les principes prévus par la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
 
-<sup>2</sup> A cette fin, le département des finances et des ressources humaines<sup>(1)</sup> (ci-après : département) est autorisé à collecter auprès des propriétaires et usufruitiers d'immeubles les données nécessaires à leur estimation.
+<sup>2</sup> A cette fin, le département des finances, des ressources humaines et des affaires extérieures<sup>(3)</sup> (ci-après : département) est autorisé à collecter auprès des propriétaires et usufruitiers d'immeubles les données nécessaires à leur estimation.
 
 <sup>3</sup> La collecte de données visée à l'alinéa 2 concerne :
 
@@ -64,3 +64,11 @@ Les dispositions des titres IV et V de la 2<sup>e</sup> partie de la loi de proc
 ### Art. 6 Entrée en vigueur <a id="art-6"></a>
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur D 3 11 L relative à la préparation de 14.03.2014 01.06.2014 l’estimation des immeubles 
+
+Modifications :
+
+- 1. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018
+- 2. n.t. : 1/4 22.11.2018 01.01.2019
+- 3. n.t. : rectification selon 7C/1, B 2 05 (1/2) 29.08.2023 29.08.2023

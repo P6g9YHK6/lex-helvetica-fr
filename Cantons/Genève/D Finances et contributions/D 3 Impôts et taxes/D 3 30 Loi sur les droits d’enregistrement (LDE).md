@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2022-01-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -644,11 +644,11 @@ L'exemption prévue à l'article 42, alinéas 1 et 3, est applicable aux actes �
 
 <sup>1</sup> Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%.
 
-<sup>2</sup> Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(62)</sup>, 10 jours au moins avant le début de la vente.
+<sup>2</sup> Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>, 10 jours au moins avant le début de la vente.
 
 <sup>3</sup> Ces droits sont perçus sur le produit brut des ventes.
 
-<sup>4</sup> Le conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(62)</sup> a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus.
+<sup>4</sup> Le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus.
 
 <sup>5</sup> Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque année.<sup>(29)</sup>
 
@@ -1263,13 +1263,11 @@ Sont soumis obligatoirement à l’enregistrement en matière civile :
 - b)  10 francs sur toutes les pièces mentionnées à l’article 126, sous lettres a, b et e;
 - c)  20 francs sur tout arrêt, jugement ou décision statuant sur sentence arbitrale.
 
-<sup>2</sup> Il est perçu en outre un droit proportionnel de <sup>3</sup>/[^art_127-1]% sur toute condamnation au paiement de sommes ou à des prestations résultant d’un arrêt, d’un jugement ou d’une décision statuant sur sentence arbitrale, lorsque l’enregistrement en est obligatoire.
+<sup>2</sup> Il est perçu en outre un droit proportionnel de <sup>3</sup>/<sup>4</sup>% sur toute condamnation au paiement de sommes ou à des prestations résultant d’un arrêt, d’un jugement ou d’une décision statuant sur sentence arbitrale, lorsque l’enregistrement en est obligatoire.
 
 <sup>3</sup> Sont en outre exigibles les droits prévus par la présente loi sur tous les actes et opérations cités ou mentionnés dans la minute de l’arrêt, du jugement ou de la décision statuant en matière de sentence arbitrale, à moins que lesdits actes et opérations n’aient été préalablement enregistrés.
 
 <sup>4</sup> Les droits fixes et proportionnels sont perçus sur la minute.
-
-[^art_127-1]: (23)
 
 #### Art. 128 Actes exempts de l’enregistrement <a id="art-128"></a>
 
@@ -1442,7 +1440,7 @@ tout renseignement utile à leurs services, à condition qu’une disposition l�
 
 #### Art. 151 Attributions de l’administration de l’enregistrement<sup>(61)</sup> <a id="art-151"></a>
 
-Toutes les décisions et opérations incombant à l’administration de l’enregistrement<sup>(61)</sup> en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(62)</sup>.
+Toutes les décisions et opérations incombant à l’administration de l’enregistrement<sup>(61)</sup> en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>.
 
 #### Art. 152 Dispositions relatives au préposé à l’enregistrement <a id="art-152"></a>
 
@@ -1605,7 +1603,7 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 <sup>1</sup> Si les droits, intérêts, amendes, pénalités, frais et débours ne sont pas payés à l’expiration du délai imparti dans la sommation, l’administration de l’enregistrement<sup>(61)</sup> procède à leur recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
-<sup>2</sup> Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(62)</sup>, au nom de l’Etat.
+<sup>2</sup> Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>, au nom de l’Etat.
 
 #### Art. 170 Taxation d’office <a id="art-170"></a>
 
@@ -1700,7 +1698,7 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 <sup>7</sup> <sup>(47)</sup>
 
-<sup>8</sup> Le département des finances et des ressources humaines<sup>(62)</sup> dénonce les faits au Ministère public, qui décide de la poursuite pénale.<sup>(54)</sup>
+<sup>8</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> dénonce les faits au Ministère public, qui décide de la poursuite pénale.<sup>(54)</sup>
 
 <sup>9</sup> Lorsque la décision relative aux faits reprochés peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais de recours sont expirés.<sup>(52)</sup>
 
@@ -1718,7 +1716,7 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 ### Procédure
 
-<sup>3</sup> La réclamation motivée est adressée au département des finances et des ressources humaines<sup>(62)</sup>, par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
+<sup>3</sup> La réclamation motivée est adressée au département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>, par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
 
 ### Paiement partiel
 
@@ -1728,13 +1726,13 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 ### Notification de la décision
 
-<sup>6</sup> La décision motivée du département des finances et des ressources humaines<sup>(62)</sup> est notifiée au débiteur par lettre recommandée.
+<sup>6</sup> La décision motivée du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> est notifiée au débiteur par lettre recommandée.
 
 <sup>7</sup> Cette décision mentionne qu'elle peut être l'objet d'un recours dans les 30 jours et en application des dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral.<sup>(52)</sup>
 
 #### Art. 179 Recours ordinaire au Tribunal administratif de première instance<sup>(56)</sup> <a id="art-179"></a>
 
-<sup>1</sup> Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances et des ressources humaines<sup>(62)</sup> au Tribunal administratif de première instance<sup>(56)</sup>, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.<sup>(52)</sup>
+<sup>1</sup> Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> au Tribunal administratif de première instance<sup>(56)</sup>, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.<sup>(52)</sup>
 
 ### Procédure
 
@@ -1743,6 +1741,8 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 ### Paiement partiel
 
 <sup>3</sup> Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance<sup>(56)</sup> peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169.<sup>(52)</sup>
+
+<sup>4</sup> <sup>(23)</sup>
 
 ### Notification de la décision
 
@@ -1756,15 +1756,15 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 #### Art. 181 Remise exceptionnelle <a id="art-181"></a>
 
-<sup>1</sup> Dans des cas exceptionnels, une remise partielle des droits d'enregistrement peut être accordée par le département des finances et des ressources humaines<sup>(62)</sup> au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.<sup>(51)</sup>
+<sup>1</sup> Dans des cas exceptionnels, une remise partielle des droits d'enregistrement peut être accordée par le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.<sup>(51)</sup>
 
 ### Procédure
 
 <sup>2</sup> La demande de remise partielle des droits doit être présentée dans le délai de réclamation; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où la taxation est devenue définitive.
 
-<sup>3</sup> Elle est adressée au département des finances et des ressources humaines<sup>(62)</sup>, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.<sup>(51)</sup>
+<sup>3</sup> Elle est adressée au département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.<sup>(51)</sup>
 
-<sup>4</sup> Les décisions du département des finances et des ressources humaines<sup>(62)</sup> ouvrent les mêmes voies de droit que les décisions de taxation.<sup>(51)</sup>
+<sup>4</sup> Les décisions du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> ouvrent les mêmes voies de droit que les décisions de taxation.<sup>(51)</sup>
 
 #### Art. 182 Restitution des droits <a id="art-182"></a>
 
@@ -1773,9 +1773,9 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 - b)  qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement<sup>(61)</sup> concernant la taxation de l’acte ou de l’opération;
 - c)  que tout ou partie de la taxation constitue manifestement un déni de justice.
 
-<sup>2</sup> La demande motivée est adressée au département des finances et des ressources humaines<sup>(62)</sup>, par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
+<sup>2</sup> La demande motivée est adressée au département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>, par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu.
 
-<sup>3</sup> La décision du département des finances et des ressources humaines<sup>(62)</sup> est susceptible des recours prévus aux articles 179 et 180.
+<sup>3</sup> La décision du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> est susceptible des recours prévus aux articles 179 et 180.
 
 ## Titre XXV Computation des délais et prescription
 
@@ -1795,9 +1795,7 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 <sup>1</sup> La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
 
-<sup>2</sup> <sup>(52)</sup>
-
-<sup>3</sup> Le conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(62)</sup> statue sur la prolongation du délai en matière de réclamation tardive.
+<sup>3</sup> Le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> statue sur la prolongation du délai en matière de réclamation tardive.
 
 <sup>4</sup> Le Tribunal administratif de première instance<sup>(56)</sup> statue sur la prolongation de délai en matière de recours tardif.<sup>(52)</sup>
 
@@ -1879,8 +1877,12 @@ Modifications et commentaire :
 | 24. n. : 35A, 63A, 73A; n.t. : 35/1, 63 (note), 72 (note), 73; a. : 43, 63/2 | 29.04.1993 01.01.1994 |
 | 25. n.t. : 28/1i | 17.09.1993 13.11.1993 |
 | 26. n.t. : 52/3, 57 | 25.03.1994 01.07.1994 |
-| 27. n.t. : dénomination du département (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3-4, 182/2-3, 184/3) | 28.04.1994 25.06.1994 |
+| 27. n.t. : dénomination du département (54/2, 54/4, 151, 169/2, 177/8, 178/3, | 28.04.1994 25.06.1994 |
+
+178/6, 179/1, 181/1, 181/3-4, 182/2-3, 184/3)
+
 | 28. n. : 189 | 23.06.1994 01.01.1995 |
+|---|---|
 | 29. n.t. : 54/5, 48/2 dérogation temporaire (du 01.01.1995 au 31.12.1997) au taux de 48/1 | 16.12.1994 01.01.1995 |
 | 30. n.t. : 48/2 dérogation temporaire (du 01.01.1996 au 31.12.1997) au taux de 48/1 | 15.12.1995 01.01.1996 |
 | 31. n.t. : chap. II du titre XIX, 118/b, 134/1, 149/5b, 156/2c, 163/5 | 26.01.1996 23.03.1996 |
@@ -1918,3 +1920,4 @@ Modifications et commentaire :
 | 63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d) | 14.05.2019 14.05.2019 |
 | 64. n.t. : 160, 174 | 15.05.2019 01.01.2020 |
 | 65. n.t. : 91 | 07.10.2021 01.01.2022 |
+| 66. n.t. : rectification selon 7C/1, B 2 05 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) | 29.08.2023 29.08.2023 |

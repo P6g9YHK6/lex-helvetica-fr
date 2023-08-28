@@ -4,7 +4,7 @@ nr: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 short: "LIEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31236"
-version_date: "2019-09-03"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2001-09-15"
 source_format: "pdf"
@@ -32,10 +32,10 @@ La présente loi a pour but de favoriser des relations harmonieuses entre tous l
 
 Pour mettre en œuvre la politique d’intégration dont il détermine les lignes directrices, le Conseil d’Etat s’appuie sur les organes suivants :
 
-- a)  le bureau de l’intégration des étrangers<sup>(1)</sup> (ci-après : bureau), dirigé par le délégué à l’intégration (ci-après : délégué);
+- a)  le bureau de l’intégration et de la citoyenneté<sup>(7)</sup> (ci-après : bureau), dirigé par le délégué à l’intégration (ciaprès : délégué);
 - b)  le groupe interdépartemental de l’intégration (ci-après : groupe).
 
-## Chapitre II Bureau de l’intégration des étrangers<sup>(1)</sup> et délégué à l’intégration
+## Chapitre II Bureau de l’intégration et de la citoyenneté<sup>(7)</sup> et délégué à l’intégration
 
 ### Art. 3 Organisation et rattachement administratif <a id="art-3"></a>
 
@@ -154,3 +154,4 @@ Modifications :
 | 4. a. : 2/c, 6/6 (d. : 6/7-8 >> 6/6-7), chap. IV (d. : chap. V-VII >> chap. IV-VI), 10, 11, 12 (d. : 13-18 >> 10-15) | 15.10.2015 19.12.2015 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/2e) | 18.02.2019 18.02.2019 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (4/2e) | 03.09.2019 03.09.2019 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (2/a, chap. II) | 29.08.2023 29.08.2023 |
