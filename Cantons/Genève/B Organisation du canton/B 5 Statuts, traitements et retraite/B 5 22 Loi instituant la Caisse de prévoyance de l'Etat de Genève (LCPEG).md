@@ -4,7 +4,7 @@ nr: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 short: "LCPEG"
 link: "https://www.lexfind.ch/fe/de/tol/31923"
-version_date: "2022-01-15"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2013-03-23"
 source_format: "pdf"
@@ -487,7 +487,7 @@ Les représentants du groupe D à l’assemblée des délégués élisent les re
 - o)  définir les conditions applicables au rachat de prestations;
 - p)  fixer l’indemnité appropriée à verser à ses membres pour l’accomplissement de leur mandat;
 - q)  garantir la formation initiale et la formation continue de ses membres;
-- r)  désigner les personnes qui ont le pouvoir de représentation de la Caisse, avec signature collective à deux;
+- r)   désigner les personnes qui ont le pouvoir de représentation de la Caisse, avec signature collective à deux;
 - s)  procéder à l’inscription de la Caisse au registre du commerce;
 - t)   publier les rémunérations de ses organes dans son rapport annuel;
 - u)  intervenir dans les cas de détresse;
@@ -602,7 +602,7 @@ L'expert exécute les tâches qui lui sont dévolues par la loi. Il est notammen
 
 <sup>1</sup> Les membres du comité, des commissions et de l'administration, ainsi que l'organe de contrôle et l'expert en prévoyance professionnelle sont soumis au secret de fonction, sous réserve de devoirs de communication et d'information imposés par la présente loi ou la législation fédérale.
 
-<sup>2</sup> L'autorité supérieure habilitée à lever le secret de fonction est le Conseil d'Etat, soit pour lui le conseiller d'Etat chargé du département des finances et des ressources humaines<sup>(2)</sup>.
+<sup>2</sup> L'autorité supérieure habilitée à lever le secret de fonction est le Conseil d'Etat, soit pour lui le conseiller d'Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(7)</sup>.
 
 <sup>3</sup> Les membres du comité, les personnes chargées de la gestion et de l'administration, ainsi que l'organe de révision et l'expert en prévoyance professionnelle répondent du dommage qu'ils causent à la Caisse intentionnellement ou par négligence.
 
@@ -786,47 +786,129 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Annexe I (voir article 66A) : tableau de l'apport des institutions externes affiliées à la CIA
 
-Apport à
+### Apport à Institutions externes affiliées à la charge de Statut CIA l'institution externe 
 
-| Statut | Institutions externes affiliées à la CIA | charge de |
+Université de Genève 0
+
+### 1) Institutions de
+
+Hospice général 0
+
+### droit public
+
+Groupement intercommunal pour
+
+### subventionnées
+
+l’animation parascolaire 5 149 097
+
+### Statut CIA l'institution externe 
+
+| Fondation genevoise pour l’animation socioculturelle Fondation officielle de la jeunesse Maison de Vessy | 0 0 0 |
+|---|---|
+| Fondation des parkings | 1 500 622 |
+| EPI – Etablissements publics pour l'intégration (96 assurés CIA sur 660 collaborateurs) Fondation des services d’aide et soins à domicile (87 assurés CIA sur 1 918 collaborateurs) 1 | 0 0 |
+
+### TOTAL 1 : institutions de droit public subventionnées 6 649 719
+
+Aéroport international de Genève 20 789 616
+
+Office cantonal des assurances sociales 0
+
+CIA – Caisse de prévoyance 2 913 532
+
+Secrétariat des fondations
+
+| 2) Institutions | immobilières de droit public 2 | 692 953 |
 |---|---|---|
 
-l'institution externe
+### de droit public
 
-| EPI – Etablissements publics pour l'intégration (96 assurés CIA sur 660 collaborateurs) | 0 | | | |
-|---|---|---|---|---|
-| Fondation des services d’aide et soins à domicile (87 assurés CIA sur 1 918 collaborateurs) 1 | 0 |
-| TOTAL 1 : institutions de droit public subventionnées | 6 649 719 |
-| Aéroport international de Genève Office cantonal des assurances sociales | 20 789 616 | 0 |
-| CIA – Caisse de prévoyance | 2 913 532 |
-|  | Secrétariat des fondations immobilières de droit public |  |  |  |
-| 2) Institutions de droit public non subventionnées | 2 Fondation pour les terrains industriels de Genève Fondation pour la promotion du logement coopératif et de l’habitat bon marché 2 |  | 692 953 551 914 192 607 |  |
-|  | Caisse publique de prêts sur gages |  | 238 512 |  |
-|  | Caisse de prévoyance des fonctionnaires de police et de la prison |  | 159 679 |  |
-| TOTAL 2  : institutions | de droit public non subventionnées | 25 538 813 |  |  |
-| TOTAL 1 + 2 = institutions de droit public |  | 32 188 532 |  |  |
-|  | Fondation pour l’étude des relations internationales et du développement |  |  | 0 |
-|  | Fondation de la cité universitaire |  | 400 476 |  |
-|  | Centre général de consultation pour les victimes d’infractions |  |  | 0 |
-| 3) Associations, entreprises et autres institutions de | Fondation romande de détention LMC (Etablissement concordataire) Fédération genevoise de coopération |  | 299 650 249 645 |  |
-| Fondation genevoise de dépistage du cancer du sein | 88 470 |
+Fondation pour les terrains industriels
 
-droit privé subventionnées Association viol-secours <sup>2 114</sup> Atelier X <sup>8 002</sup> Fondation de l’université du 3<sup>e</sup><sup>âge</sup> <sup>72 217</sup> Office de promotion des produits agricoles de Genève <sup>17 146</sup> Fondation Neptune <sup>0</sup> TOTAL 3 : institutions de droit privé subventionnées <sup>1 137 720</sup>
+### non
 
-Fondation des immeubles pour les organisations internationales <sup>1 973 878</sup> Ports francs et entrepôts de Genève <sup>1 484 192</sup>
+de Genève 551 914
 
-- 4) Associations,
+### subventionnées
 
-| entreprises et autres institutions de droit privé non subventionnées | Fondation de la crèche La Cigogne Laboratoire d’horlogerie et de microtechnique de Genève Fondation Louis-Jeantet de médecine | 259 053 50 391 263 817 |
+Fondation pour la promotion du logement coopératif et de l’habitat bon marché 2 192 607
+
+Caisse publique de prêts sur gages 238 512
+
+Caisse de prévoyance des fonctionnaires de police et de la prison 159 679
+
+### TOTAL 2 : institutions de droit public non subventionnées 25 538 813 TOTAL 1 + 2 = institutions de droit public 32 188 532 
+
+Fondation pour l’étude des relations internationales et du développement 0
+
+Fondation de la cité universitaire 400 476
+
+Centre général de consultation pour les victimes d’infractions 0
+
+Fondation romande de détention LMC
+
+### 3) Associations,
+
+(Etablissement concordataire) 299 650
+
+### entreprises
+
+Fédération genevoise de coopération 249 645
+
+### et autres
+
+institutions de Fondation genevoise de dépistage du
+
+| droit privé | cancer du sein | 88 470 |
 |---|---|---|
-|  | SPG – Société pédagogique genevoise | 11 900 |
-|  | Union du corps enseignant secondaire genevois | 13 594 |
-| TOTAL 4 : Institutions de droit privé non subventionnées | 4 056 825 |
-| TOTAL 3 + 4 = Institutions de droit privé | 5 194 545 |
-| TOTAL 1 + 3 = Institutions subventionnées | 7 787 439 |
-| TOTAL 2 + 4 = Institutions non subventionnées | 29 595 638 |
 
-TOTAL GÉNÉRAL 1 + 2 + 3 + 4 37 383 077
+### subventionnées
+
+Association viol-secours 2 114
+
+Atelier X 8 002
+
+Fondation de l’université du 3<sup>e</sup> âge 72 217
+
+Office de promotion des produits agricoles de Genève 17 146
+
+Fondation Neptune 0
+
+### TOTAL 3 : institutions de droit privé subventionnées 1 137 720
+
+4\) Associations, Fondation des immeubles pour les
+
+| entreprises | organisations internationales | 1 973 878 |
+|---|---|---|
+
+### et autres
+
+Ports francs et entrepôts de Genève 1 484 192
+
+### Statut CIA l'institution externe institutions de 
+
+Fondation de la crèche La Cigogne 259 053
+
+### droit privé non
+
+Laboratoire d’horlogerie et de
+
+### subventionnées
+
+| microtechnique de Genève | 50 391 |
+|---|---|
+| Fondation Louis-Jeantet de médecine | 263 817 |
+| SPG – Société pédagogique genevoise | 11 900 |
+| Union du corps enseignant secondaire genevois | 13 594 |
+
+### TOTAL 4 : Institutions de droit privé non subventionnées 4 056 825 TOTAL 3 + 4 = Institutions de droit privé 5 194 545 
+
+### TOTAL 1 + 3 = Institutions subventionnées 7 787 439 TOTAL 2 + 4 = Institutions non subventionnées 29 595 638 
+
+TOTAL GÉNÉRAL 1 + 2 + 3 + 4
+
+#### 37 383 077
 
 ### Annexe II<sup>(3)</sup> (voir articles 70 et 71) : liste des employeurs affiliés à la Caisse qui s’acquittent d’un apport d’actifs en faveur de la CPEG 
 
@@ -842,7 +924,9 @@ Fondation de la crèche La Cigogne
 
 Fondation des immeubles pour les organisations internationales
 
-Fondation des parkings Fondation Health on the Net
+Fondation des parkings
+
+Fondation Health on the Net
 
 Fondation pour la promotion du logement bon marché et de l’habitat coopératif
 
@@ -864,16 +948,15 @@ TIMELAB – Fondation du laboratoire d’horlogerie et de microtechnique de Gen�
 
 Union du corps enseignant secondaire genevois
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+### Date Entrée en RSG Intitulé d'adoption vigueur B 5 22 L instituant la Caisse de 14.09.2012 23.03.2013 prévoyance de l'Etat de Genève 
 
-| B 5 22     L instituant la Caisse de prévoyance de l'Etat de Genève | 14.09.2012 23.03.2013 |
-|---|---|
-| Modifications : |  |
+Modifications :
+
 | 1. n. : (d. : 23/2-4 >> 23/3-5) 23/2 | 29.11.2013 01.02.2014 |
+|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (55/2) | 04.09.2018 04.09.2018 |
 | 3. n. : 25A, 30/4, 30/5, 30/6, 30/7, section 1 du chap. XIII, section 2 du chap. XIII, (d. : 70 >> 74) 70, 71, 72, 73, section 3 du chap. XIII, annexe II | 14.12.2018 01.01.2020 |
 | 4. n. : 44A; n.t. : 39/1, 42, 48/2, 49/1h; a. : 39/3 (d. : 39/4 >> 39/3) | 02.07.2021 25.09.2021 |
 | 5. n.t. : 11/3 | 02.07.2021 25.09.2021 |
 | 6. n. : 46A, (d. : section 3 du chap. XIII >> section 4 du chap. XIII) section 3 du chap. XIII, (d. : 74 >> 75) 74; n.t. : 48/6, 48/7 | 12.11.2021 15.01.2022 |
-
-<sup>0</sup> subventionnées Fondation officielle de la jeunesse Maison de Vessy Fondation des parkings 1 500 622 
+| 7. n.t. : rectification selon 7C/1, B 2 05 (55/2) | 29.08.2023 29.08.2023 |

@@ -4,7 +4,7 @@ nr: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 short: "LAIG"
 link: "https://www.lexfind.ch/fe/de/tol/31358"
-version_date: "2023-06-09"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "1999-07-31"
 source_format: "pdf"
@@ -245,7 +245,7 @@ La commission consultative peut donner un avis sur toute question concernant les
 <sup>2</sup> Les personnes suivantes assistent aux séances de la commission avec une voix consultative :
 
 - a)  le directeur général de l’établissement et le chef de service chargé des questions d’environnement;
-- b)  un représentant du département chargé des infrastructures;
+- b)  un représentant du département des finances, des ressources humaines et des affaires extérieures<sup>(19)</sup>;
 - c)  un représentant du département chargé de l’aménagement;
 - d)  un représentant du département chargé de l’environnement.
 
@@ -399,3 +399,4 @@ VII), 5, 7/2, 7/3, 7/4, 7/5, 8, 10, 10A, 10B, 11, 14, 18, 19, 37
 |---|---|
 | 17. n. : 5, 5A, 7/h, 18, 24A, 43; n.t. : 1/1, 2, chap. II, 7/f, chap. III, 22, 23, 24, 25; a. : 13/f (d. : 13/g-j >> 13/f-i) | 28.01.2022 01.07.2022 |
 | 18. n. : (d. : chap. VII >> chap. VIII) chap. VII, 40; n.t. : 31 | 13.10.2022 09.06.2023 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (25/2b) | 29.08.2023 29.08.2023 |
