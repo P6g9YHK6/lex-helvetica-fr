@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2023-05-20"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -632,7 +632,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 <sup>1</sup> La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
 
-<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de la population et de la santé<sup>(36)</sup>.
+<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département des institutions et du numérique<sup>(43)</sup>.
 
 <sup>3</sup> Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
@@ -787,7 +787,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 <sup>1</sup> Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a)  d’un représentant du département de la sécurité, de la population et de la santé<sup>(36)</sup>, désigné par le Conseil d’Etat;
+- a)  d’un représentant du département des institutions et du numérique<sup>(43)</sup>, désigné par le Conseil d’Etat;
 - b)  de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c)  de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -1205,8 +1205,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 <sup>4</sup> Il peut prendre seul les décisions finales :
 
-- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
-- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours; 12 septembre 1985.<sup>(35)</sup>
 
 <sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
 
@@ -1467,8 +1466,7 @@ La chambre des prud’hommes connaît :
 
 <sup>4</sup> Il peut prendre seul les décisions finales :
 
-- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
-- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours; 12 septembre 1985.<sup>(35)</sup>
 
 <sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
 
@@ -1685,14 +1683,8 @@ Modifications et commentaire :
 | 3.   n. : 123/2; n.t. : 5/3, 117/4 phr. 2 | 11.02.2010 01.01.2011 |
 | 4.   n.t. : 68/2 phr. 1; a. : 68/2 (d. : 68/3-4 >> 68/2-3), 68/5 (d. : 68/6 >> 68/4) | 02.07.2010 31.08.2010 |
 | 5.   n.t. : 144/4 | 02.07.2010 31.08.2010 |
-| 6.   n. : 1/b 3°, 83/4, section 3 du chap. II du titre II; | 28.11.2010 01.01.2011 |
-
-n.t. : 29/2, 83/1, 90/2;
-
-- a. : 1/j, 10/2a
-
+| 6.   n. : 1/b 3°, 83/4, section 3 du chap. II du titre II; n.t. : 29/2, 83/1, 90/2; a. : 1/j, 10/2a | 28.11.2010 01.01.2011 |
 | 7.   n. : 89/2; n.t. : 86/2 phr. 1, 86/2b, 86/2c, 110/2; a. : 88/2 | 28.11.2010 01.01.2011 |
-|---|---|
 | 8.   n.t. : 114/1, 117/1 | 16.12.2010 15.02.2011 |
 | 9.   a. : 134/3d | 11.02.2011 01.02.2012 |
 | 10.   n.t. : 134/3a | 11.02.2011 01.11.2012 |
@@ -1728,3 +1720,4 @@ n.t. : 29/2, 83/1, 90/2;
 | 40.   n. : 144/11, 144/12, 144/13 | 03.11.2022 14.01.2023 |
 | 41.   n.t. : 134/1a 7° | 24.11.2022 01.02.2023 |
 | 42.   n.t. : 5/5 | 24.03.2023 20.05.2023 |
+| 43.   n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) | 29.08.2023 29.08.2023 |

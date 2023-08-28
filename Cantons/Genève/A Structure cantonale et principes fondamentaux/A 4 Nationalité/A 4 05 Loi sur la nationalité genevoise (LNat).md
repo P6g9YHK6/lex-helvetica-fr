@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2022-11-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -398,7 +398,7 @@ Le conseil administratif ou le maire examine si le candidat remplit les conditio
 
 #### Art. 45 Communication <a id="art-45"></a>
 
-La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil, naturalisations et légalisations<sup>(17)</sup>.
+La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations<sup>(18)</sup>.
 
 #### Art. 46 Refus <a id="art-46"></a>
 
@@ -434,7 +434,7 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 #### Art. 52 Communication et effets <a id="art-52"></a>
 
-La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil, naturalisations et légalisations<sup>(17)</sup> et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations<sup>(18)</sup> et prend effet à cette date.
 
 ## Titre V Définitions<sup>(8)</sup>
 
@@ -490,10 +490,10 @@ Modifications :
 
 | 2. n.t. : 22/3 | 18.12.1997 07.02.1998 |
 |---|---|
-| 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 21, 22/1; a. : 16/4 | 23.01.1998 21.03.1998 |
+| 3. n.t. : 6/3, 6/4, 9/1, 15, 16/3, 18/1, 19, 20/1, 21, 22/1; a. : 16/4 | 23.01.1998 21.03.1998 |
 | 4. n. : (d. : 16/2-4 >> 16/3-5) 16/2; n.t. : 16/1, 16/3 | 14.05.1998 11.07.1998 |
 | 5. n. : 53A, chap. II du titre V >> titre VI; n.t. : titre V | 11.06.1999 01.01.2000 |
-| 6. n. : (d. : 8 >> 9) 8; n.t. : 5-7, 11/2, 22; a. : 9 | 31.08.2000 28.10.2000 |
+| 6. n. : (d. : 8 >> 9) 8; n.t. : 5, 6, 7, 11/2, 22; a. : 9 | 31.08.2000 28.10.2000 |
 | 7. n.t. : 5/1, 5/3, 6 (note), 6/1, 9 phr. 1, 24 phr. 1, 40/b, 41 (note), 41/1, 51/1, 53/1 | 24.01.2008 01.07.2008 |
 | 8. n.t. : 15, 18/1, 19, titre V; a. : 17, 20, 21, 46/2, chap. I du titre V, 53A | 18.09.2008 01.01.2009 |
 | 9. n.t. : 11/3 | 21.03.2013 18.05.2013 |
@@ -505,3 +505,4 @@ Modifications :
 | 15. n. : 58 | 12.05.2020 12.05.2020 |
 | 16. n.t. : 58/1 | 29.04.2021 26.06.2021 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (45, 52) | 01.11.2022 01.11.2022 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (45, 52) | 29.08.2023 29.08.2023 |

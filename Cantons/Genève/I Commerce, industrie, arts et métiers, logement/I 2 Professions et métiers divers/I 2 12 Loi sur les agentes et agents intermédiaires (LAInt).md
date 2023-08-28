@@ -4,7 +4,7 @@ nr: "I 2 12"
 title: "Loi sur les agentes et agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2022-11-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -27,7 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a)  agents en fonds de commerce;
 - b)  agents de renseignements (agents de renseignements commerciaux et détectives privés).
 
-<sup>2</sup> Le département de la sécurité, de la population et de la santé<sup>(18)</sup> (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.<sup>(10)</sup>
+<sup>2</sup> Le département des institutions et du numérique<sup>(20)</sup> (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.<sup>(10)</sup>
 
 ### Art. 2 Principe de l’autorisation <a id="art-2"></a>
 
@@ -210,3 +210,4 @@ Modifications :
 | 17. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 14.05.2019 14.05.2019 |
 | 18. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 31.08.2021 31.08.2021 |
 | 19. n. : 19; n.t. : intitulé de la loi, 6A, 10; a. : 9 | 19.05.2022 01.11.2022 |
+| 20. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 29.08.2023 29.08.2023 |
