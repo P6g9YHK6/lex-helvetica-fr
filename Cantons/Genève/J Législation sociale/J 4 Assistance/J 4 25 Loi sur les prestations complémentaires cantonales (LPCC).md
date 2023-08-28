@@ -4,7 +4,7 @@ nr: "J 4 25"
 title: "Loi sur les prestations complémentaires cantonales"
 short: "LPCC"
 link: "https://www.lexfind.ch/fe/de/tol/31908"
-version_date: "2020-08-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2012-11-01"
 source_format: "pdf"
@@ -39,7 +39,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b)  les dispositions de la loi fédérale auxquelles la présente loi renvoie expressément, ainsi que les dispositions d'exécution de la loi fédérale désignées par règlement du Conseil d'Etat;
 - c)  la LPGA et ses dispositions d'exécution.
 
-### Titre II<sup>(48)</sup> Prestations complémentaires AVS/AI Chapitre I<sup>(48)</sup> Bénéficiaires 
+### Titre II<sup>(48)</sup> Prestations complémentaires AVS/AI
+
+### Chapitre I<sup>(48)</sup> Bénéficiaires
 
 #### Art. 2 Conditions personnelles<sup>(48)</sup> <a id="art-2"></a>
 
@@ -182,7 +184,7 @@ La prestation annuelle se divise en 12 prestations mensuelles.
 
 #### Art. 17<sup>(41)</sup> Autres avantages sociaux <a id="art-17"></a>
 
-<sup>1</sup> Les bénéficiaires de prestations versées par le service<sup>(45)</sup> ont la possibilité de recevoir, moyennant participation financière au coût, un abonnement annuel UNIRESO des Transports publics genevois, valable sur le territoire du canton. Le Conseil d'Etat fixe le montant forfaitaire annuel de la participation et les modalités pour la remise de cet abonnement.
+<sup>1</sup> Les bénéficiaires de prestations versées par le service<sup>(45)</sup> ont la possibilité de recevoir, moyennant participation financière au coût, un abonnement annuel Unireso des Transports publics genevois, valable sur le territoire du canton. Le Conseil d'Etat fixe le montant forfaitaire annuel de la participation et les modalités pour la remise de cet abonnement.
 
 <sup>2</sup> La valeur de cet abonnement ne fait pas partie du revenu déterminant des bénéficiaires.
 
@@ -431,7 +433,7 @@ Conformément à l'article 32 LPGA, les autorités administratives et judiciaire
 
 #### Art. 39B<sup>(48)</sup> Contrôle périodique des dossiers <a id="art-39b"></a>
 
-Le département des finances et des ressources humaines<sup>(50)</sup> est autorisé à communiquer au personnel du service chargé du contrôle périodique des dossiers les renseignements nécessaires pour effectuer ce contrôle, soit en particulier les éléments composant le revenu soumis à l'impôt et la fortune imposable, selon la législation genevoise sur l'imposition des personnes physiques. Il peut être procédé par échange informatique de données.
+Le département des finances, des ressources humaines et des affaires extérieures<sup>(53)</sup> est autorisé à communiquer au personnel du service chargé du contrôle périodique des dossiers les renseignements nécessaires pour effectuer ce contrôle, soit en particulier les éléments composant le revenu soumis à l'impôt et la fortune imposable, selon la législation genevoise sur l'imposition des personnes physiques. Il peut être procédé par échange informatique de données.
 
 #### Art. 40 Secret <a id="art-40"></a>
 
@@ -519,39 +521,42 @@ Modifications et commentaires :
 - 1. n.t. : 78/1, 79/1 06.12.1968 01.03.1969
 - 2. n.t. : 79/1, 79 (note) 29.05.1970 21.06.1971
 - 3. n.t. : 76/3 20.11.1970 20.11.1970
-- 4. n. : 6/g, 8/3, (d. : 19/2 >> 19/3) 19/2, 22A; 27.11.1970 01.01.1971 a. : 2/3, 37/3, 48/3, 50/2, 61/3 (d. : 61/4 >> 61/3), 72/2 (d. : 72/3-4 >> 72/2-3), 79; n.t. : 2/2, 5/1b, 5/4, 5/6, 6/d-f, 7/4, 9/1-2, 13/3, 14/1, 14/3, 16/1-3, 19 (note), 35/1, 36, 37/1, 41/1, 42, 44, 46/a, 47, 48/1, 49/1, 59/1, 60/b, 61/3, 68/1, 69, 72/3, 78 (note), 78/1, 90/1, 90/3
-- 5. n. : 90A-90B 16.06.1972 01.09.1972
-- 6. n. : 11A, 90C; 10.11.1972 01.01.1973 n.t. : 2/1, 5/3, 6/e-f, 13/3, 36-37, 40/3, 42, 47, 60, 61/2;
-- a. : 3, 90A-90B
-- 7. n. : 90D-90E; 25.05.1973 01.07.1973 n.t. : 37, 61/2
+- 4. n. : 6/g, 8/3, (d. : 19/2 >> 19/3) 19/2, 22A; 27.11.1970 01.01.1971 n.t. : 2/2, 5/1b, 5/4, 5/6, 6/d, 6/e, 6/f, 7/4, 9/1, 9/2, 13/3, 14/1, 14/3, 16/1, 16/2, 16/3, 19 (note), 35/1, 36, 37/1, 41/1, 42, 44, 46/a, 47, 48/1, 49/1, 59/1, 60/b, 61/3, 68/1, 69, 72/3, 78 (note), 78/1, 90/1, 90/3;
+- a. : 2/3, 37/3, 48/3, 50/2, 61/3 (d. : 61/4 >> 61/3), 72/2 (d. : 72/3-4 >> 72/2-3), 79
+- 5. n. : 90A, 90B 16.06.1972 01.09.1972
+- 6. n. : 11A, 90C; 10.11.1972 01.01.1973 n.t. : 2/1, 5/3, 6/e, 6/f, 13/3, 36, 37, 40/3, 42, 47, 60, 61/2;
+- a. : 3, 90A, 90B
+- 7. n. : 90D, 90E; 25.05.1973 01.07.1973 n.t. : 37, 61/2
 - 8. n.t. : 13/3, 37/1 21.12.1973 01.01.1974
 - 9. n.t. : 7/2 25.10.1974 01.01.1975
 - 10. n.t. : 6/d, 6/f, 35/2, 37/1, 41/2, 49/2, 59/2, 14.11.1974 01.01.1975 60/1a, 60/2a;
-- a. : 90D-90E
+- a. : 90D, 90E
 - 11. n. : 23A 06.02.1976 27.03.1976
 - 12. n. : 73A 21.05.1976 03.07.1976
 - 13. n.t. : 6/f 1°, 13/3, 37/1 10.12.1976 01.01.1977
 - 14. n.t. : 13/3, 37/1 04.11.1977 01.01.1978
-- 15. n. : (d. : 5/5-7 >> 5/6-8) 5/5, 27A; 14.12.1978 01.01.1979 n.t. : 5/1g, 6/d-e, 19/2-3, 60/1, 61/3, 64/1a;
+- 15. n. : (d. : 5/5-7 >> 5/6-8) 5/5, 27A; 14.12.1978 01.01.1979 n.t. : 5/1g, 6/d, 6/e, 19/2, 19/3, 60/1, 61/3, 64/1a;
 - a. : 22/1, 90/1, 90/3, 91
 - 17. n.t. : 6/f, 13/3, 37/1 09.10.1981 01.01.1982
 - 18. a. : 80/b 18.03.1982 01.01.1982
-- 19. n. : 84/5; 24.06.1982 01.01.1983 n.t. : titre VI, chap. I-II du titre VI, 80-82
+- 19. n. : 84/5; 24.06.1982 01.01.1983 n.t. : titre VI, chap. I du titre VI, chap. II du titre VI, 80, 81, 82
 - 20. n.t. : 6/f, 13/3, 37/1 11.11.1983 01.01.1984
-- 21. n. : 78A; 13.04.1984 01.01.1985 n.t. : 18, 27A/1, 31/5, 44/2, 73, 76/1, 77-78, 80, 84;
-- a. : titre III, 73A, 74, 76/4, chap. I-III du titre VI, 81-83, 89/2
-- 22. n.t. : 77-78, 78A 09.11.1984 01.01.1985 23. n.t. : 36/2, 42/2b, 47/2b, 60/2b 2° 19.04.1985 15.06.1985 24. n.t. : 6/d 04.10.1985 30.11.1985 25. n.t. : 6 15.05.1986 12.07.1986 26. n. : 11/3, (d. : 27/3 >> 27/4) 27/3 05.06.1986 02.08.1986 27. n. : 11B, 37/3; 14.11.1986 01.01.1987 n.t. : 2/2, 5/1b, 5/1g, 5/2-3, 5/6, 6/1-2, 7/1d, 7/3, 11, 14/1, 16, 19/3, 22/2, 35-36, 37/1, 40/1a, 41-42, 44/1, 46/a, 47, 49, 59-60, 61/2, 64/1, 68/1, 76, 78A/1-2, 90;
+- 21. n. : 78A; 13.04.1984 01.01.1985 n.t. : 18, 27A/1, 31/5, 44/2, 73, 76/1, 77, 78, 80, 84;
+- a. : titre III, 73A, 74, 76/4, chap. I du titre VI, chap. II du titre VI, chap. III du titre VI, 81, 82, 83, 89/2
+
+22\. n.t. : 77, 78, 78A 09.11.1984 01.01.1985 23. n.t. : 36/2, 42/2b, 47/2b, 60/2b 2° 19.04.1985 15.06.1985 24. n.t. : 6/d 04.10.1985 30.11.1985 25. n.t. : 6 15.05.1986 12.07.1986 26. n. : 11/3, (d. : 27/3 >> 27/4) 27/3 05.06.1986 02.08.1986 27. n. : 11B, 37/3; 14.11.1986 01.01.1987 n.t. : 2/2, 5/1b, 5/1g, 5/2, 5/3, 5/6, 6/1, 6/2, 7/1d, 7/3, 11, 14/1, 16, 19/3, 22/2, 35, 36, 37/1, 40/1a, 41, 42, 44/1, 46/a, 47, 49, 59, 60, 61/2, 64/1, 68/1, 76, 78A/1, 78A/2, 90;
+
 - a. : 5/8f, 18, 21, 88/2, 90A
 
 28\. n.t. : 37/1, 90/2 13.11.1987 09.01.1988 29. a. : 24 15.04.1988 11.06.1988 30. n. : 90/3 05.05.1988 01.07.1988 31. n. : (d. : 5/1c-h >> 5/d-i) 5/c; 06.10.1989 01.01.1990 n.t. : 5/1b, 6/1e;
 
 - a. : 35/1, 41/1, 49/1, 59/1, 68/1
 
-32\. n. : 4A, 6/4, 10/4, 15/2, 20/3; 29.11.1991 01.01.1992 n.t. : 2/1, 5/1c, 11, 15/1 (note), 16, 20/2, 90/2 33. Refonte de la loi à l’occasion de 04.12.1992 01.01.1993 l’adoption d’un nouveau titre I et de modifications des titres II à IV 34. n.t. : 5/6b 26.04.1996 01.01.1996 35. n.t. : 2/1, 37/1 13.12.1996 01.01.1997 36. n. : 3/5, 15/3; 17.12.1998 01.01.1999 n.t. : 2/2-3, 3/1-2, 3/4, 6, 7/1a, 8, 12, 15/2, 28, 48;
+32\. n. : 4A, 6/4, 10/4, 15/2, 20/3; 29.11.1991 01.01.1992 n.t. : 2/1, 5/1c, 11, 15/1 (note), 16, 20/2, 90/2 33. Refonte de la loi à l’occasion de 04.12.1992 01.01.1993 l’adoption d’un nouveau titre I et de modifications des titres II à IV 34. n.t. : 5/6b 26.04.1996 01.01.1996 35. n.t. : 2/1, 37/1 13.12.1996 01.01.1997 36. n. : 3/5, 15/3; 17.12.1998 01.01.1999 n.t. : 2/2, 2/3, 3/1, 3/2, 3/4, 6, 7/1a, 8, 12, 15/2, 28, 48;
 
 - a. : 29
 
-37\. n.t. : 7/1-2 22.09.2000 01.01.2001 38. n.t. : 42-43 14.11.2002 01.08.2003 39. n.t. : 2/2 13.02.2004 15.04.2004 40. n. : 1A, 39A, (d. : 42/2 >> 42/4) 42/2-3, 24.06.2004 01.10.2004 43A-43C; n.t. : 2/1a, 5/6b, 12, 24, 28, 33-36, 37/1, 38/1, 39, 41, titre IV;
+37\. n.t. : 7/1, 7/2 22.09.2000 01.01.2001 38. n.t. : 42, 43 14.11.2002 01.08.2003 39. n.t. : 2/2 13.02.2004 15.04.2004 40. n. : 1A, 39A, (d. : 42/2 >> 42/4) 42/2, 24.06.2004 01.10.2004 42/3, 43A, 43B, 43C; n.t. : 2/1a, 5/6b, 12, 24, 28, 33, 34, 35, 36, 37/1, 38/1, 39, 41, titre IV;
 
 - a. : 31, 44
 
@@ -563,4 +568,4 @@ Modifications et commentaires :
 
 - a. : titre II
 
-b. changement de la référence de la loi 01.11.2012 01.11.2012 (anc. J 7 15) 49. n. : 37/4 05.06.2014 06.09.2014 50. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (39B) 51. n.t. : 36A/1d 13.03.2020 18.07.2020 52. n.t. : 36A/1b 12.05.2020 01.08.2020
+b. changement de la référence de la loi 01.11.2012 01.11.2012 (anc. J 7 15) 49. n. : 37/4 05.06.2014 06.09.2014 50. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (39B) 51. n.t. : 36A/1d 13.03.2020 18.07.2020 52. n.t. : 36A/1b 12.05.2020 01.08.2020 53. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (39B)
