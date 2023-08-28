@@ -4,7 +4,7 @@ nr: "A 2 70"
 title: "Loi relative à la politique de cohésion sociale en milieu urbain"
 short: "LCSMU"
 link: "https://www.lexfind.ch/fe/de/tol/31926"
-version_date: "2015-12-19"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2013-03-27"
 source_format: "pdf"
@@ -45,7 +45,7 @@ Le canton collabore en matière de politique de cohésion sociale en milieu urba
 
 ### Art. 4<sup>(1)</sup> Mise en œuvre <a id="art-4"></a>
 
-Le service cantonal du développement durable et le conseil du développement durable sont chargés de la mise en œuvre de la présente loi.
+La direction de la durabilité et du climat<sup>(2)</sup> et le conseil du développement durable sont chargés de la mise en œuvre de la présente loi.
 
 ### Art. 5 Centre d’analyse territoriale des inégalités <a id="art-5"></a>
 
@@ -84,3 +84,10 @@ Le Conseil d’Etat désigne le département chargé de l’application de la pr
 ### Art. 11<sup>(1)</sup> Entrée en vigueur <a id="art-11"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur A 2 70 L relative à la politique de 19.04.2012 27.03.2013 cohésion sociale en milieu urbain 
+
+Modifications :
+
+- 1. n.t. : 3, 4, 8, 9/2; 15.10.2015 19.12.2015 a. : 8 (d. : 9-12 >> 8-11)
+- 2. n.t. : rectification selon 7C/1, B 2 05 (4) 29.08.2023 29.08.2023

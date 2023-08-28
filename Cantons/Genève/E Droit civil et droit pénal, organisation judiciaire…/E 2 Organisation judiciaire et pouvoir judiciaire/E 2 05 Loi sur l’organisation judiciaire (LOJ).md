@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2023-05-20"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -632,7 +632,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 <sup>1</sup> La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
 
-<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de la population et de la santé<sup>(36)</sup>.
+<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département des institutions et du numérique<sup>(43)</sup>.
 
 <sup>3</sup> Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
@@ -787,7 +787,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 <sup>1</sup> Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a)  d’un représentant du département de la sécurité, de la population et de la santé<sup>(36)</sup>, désigné par le Conseil d’Etat;
+- a)  d’un représentant du département des institutions et du numérique<sup>(43)</sup>, désigné par le Conseil d’Etat;
 - b)  de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c)  de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -1205,8 +1205,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 <sup>4</sup> Il peut prendre seul les décisions finales :
 
-- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
-- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours; 12 septembre 1985.<sup>(35)</sup>
 
 <sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
 
@@ -1467,8 +1466,7 @@ La chambre des prud’hommes connaît :
 
 <sup>4</sup> Il peut prendre seul les décisions finales :
 
-- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
-- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours; 12 septembre 1985.<sup>(35)</sup>
 
 <sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
 
@@ -1683,8 +1681,9 @@ Modifications et commentaire :
 - 2.   n. : 145/4 11.02.2010 17.04.2010
 - 3.   n. : 123/2; n.t. : 5/3, 117/4 phr. 2 11.02.2010 01.01.2011
 - 4.   n.t. : 68/2 phr. 1; 02.07.2010 31.08.2010 a. : 68/2 (d. : 68/3-4 >> 68/2-3), 68/5 (d. : 68/6 >> 68/4)
-- 5.   n.t. : 144/4 02.07.2010 31.08.2010
-- 6.   n. : 1/b 3°, 83/4, section 3 du chap. II du 28.11.2010 01.01.2011 titre II; n.t. : 29/2, 83/1, 90/2;
+
+5\.   n.t. : 144/4 02.07.2010 31.08.2010 6.   n. : 1/b 3°, 83/4, section 3 du chap. II du 28.11.2010 01.01.2011 titre II; n.t. : 29/2, 83/1, 90/2;
+
 - a. : 1/j, 10/2a
 
 7\.   n. : 89/2; 28.11.2010 01.01.2011 n.t. : 86/2 phr. 1, 86/2b, 86/2c, 110/2;
@@ -1703,4 +1702,4 @@ Modifications et commentaire :
 
 - a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 
-28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37.   n. : 134/1a 11° 12.11.2021 01.02.2022 38.   n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 20.05.2022 20.08.2022 145/7 39.   n.t. : 91/1, 111/1, 117/1 20.05.2022 20.08.2022 40.   n. : 144/11, 144/12, 144/13 03.11.2022 14.01.2023 41.   n.t. : 134/1a 7° 24.11.2022 01.02.2023 42.   n.t. : 5/5 24.03.2023 20.05.2023
+28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37.   n. : 134/1a 11° 12.11.2021 01.02.2022 38.   n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 20.05.2022 20.08.2022 145/7 39.   n.t. : 91/1, 111/1, 117/1 20.05.2022 20.08.2022 40.   n. : 144/11, 144/12, 144/13 03.11.2022 14.01.2023 41.   n.t. : 134/1a 7° 24.11.2022 01.02.2023 42.   n.t. : 5/5 24.03.2023 20.05.2023 43.   n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a)

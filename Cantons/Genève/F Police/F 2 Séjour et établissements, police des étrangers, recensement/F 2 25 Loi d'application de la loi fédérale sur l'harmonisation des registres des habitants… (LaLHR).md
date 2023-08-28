@@ -4,7 +4,7 @@ nr: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 short: "LaLHR"
 link: "https://www.lexfind.ch/fe/de/tol/31827"
-version_date: "2021-08-31"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2009-11-03"
 source_format: "pdf"
@@ -123,7 +123,7 @@ Les départements et services chargés des registres au sens de l'article 2 sont
 - b)  celui qui, selon l’article 6, n’annonce pas à l’office<sup>(3)</sup> les personnes présentes depuis au moins 3 mois dans son établissement;
 - c)  celui qui, selon l’article 7, refuse de fournir à l’office<sup>(3)</sup> les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des renseignements inexacts ou erronés.
 
-<sup>2</sup> Le département de la sécurité, de la population et de la santé<sup>(8)</sup> prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
+<sup>2</sup> Le département des institutions et du numérique<sup>(9)</sup> prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
 
 <sup>3</sup> L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.<sup>(1)</sup>
 
@@ -151,3 +151,5 @@ Modifications :
 - 6. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (11/2)
 - 7. n. : 4A, 7A; n.t. : 7/3 13.03.2020 18.07.2020
 - 8. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (11/2)
+
+9\. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (11/2)

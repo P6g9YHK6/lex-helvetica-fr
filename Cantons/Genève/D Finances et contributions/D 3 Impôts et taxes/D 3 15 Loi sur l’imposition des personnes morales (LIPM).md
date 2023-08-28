@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2023-01-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -128,7 +128,7 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 
 <sup>2</sup> Les personnes morales mentionnées à l’alinéa 1, lettres d à g et i, sont toutefois soumises dans tous les cas à l’impôt sur les gains immobiliers. Les dispositions relatives aux biens acquis en remploi, aux amortissements, aux provisions et à la déduction des pertes s’appliquent par analogie.<sup>(12)</sup>
 
-<sup>3</sup> Le département des finances et des ressources humaines<sup>(13)</sup> statue sur l’exonération des personnes morales visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent alinéa peuvent être contestées immédiatement. Les titres IV à VI de la 2<sup>e</sup> partie de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.<sup>(12)</sup>
+<sup>3</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(19)</sup> statue sur l’exonération des personnes morales visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent alinéa peuvent être contestées immédiatement. Les titres IV à VI de la 2<sup>e</sup> partie de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.<sup>(12)</sup>
 
 ### Section 6 Allégements fiscaux
 
@@ -136,7 +136,7 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 
 <sup>1</sup> Le Conseil d’Etat peut, après consultation des communes concernées, accorder des allégements fiscaux à des personnes morales nouvellement créées ou en cours de restructuration, afin de faciliter leur installation et leur développement, si elles sont dans l’intérêt de l’économie du canton; ces allégements ne peuvent aller audelà de 10 ans.
 
-<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal. <sup>(8)</sup>
+<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal.<sup>(8)</sup>
 
 <sup>3</sup> Le Conseil d’Etat informe les communes concernées des allégements fiscaux accordés et présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur sa politique en matière d’allégements fiscaux.<sup>(3)</sup>
 
@@ -539,3 +539,4 @@ Modifications :
 - 16. n. : 3/1d; n.t. : 3/1 phr. 1, 3/2b, 13/1f 30.10.2020 19.12.2020
 - 17. n. : 18A 30.10.2020 01.01.2021
 - 18. n.t. : 13 23.09.2022 01.01.2023
+- 19. n.t. : rectification selon 7C/1, B 2 05 (9/3) 29.08.2023 29.08.2023
