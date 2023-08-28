@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2023-07-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 2 Subordination de la police <a id="art-2"></a>
 
-<sup>1</sup> La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité, de la population et de la santé<sup>(6)</sup> (ci-après : département).
+<sup>1</sup> La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département des institutions et du numérique<sup>(9)</sup> (ci-après : département).
 
 <sup>2</sup> Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de procédure pénale; CPP).
 
@@ -577,3 +577,4 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 | 6. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 31.08.2021 31.08.2021 |
 | 7. n. : (d. : 1/3 >> 1/4) 1/3, 20/3, 24/8, 67/5, 67/6; n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1, 19/2, 20 (note), 24/1, 31/1, 34, 37/1, 38/2; a. : 13, 14, 15, 22 | 03.11.2022 24.12.2022 |
 | 8. n.t. : 49/3 | 23.03.2023 01.07.2023 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 29.08.2023 29.08.2023 |
