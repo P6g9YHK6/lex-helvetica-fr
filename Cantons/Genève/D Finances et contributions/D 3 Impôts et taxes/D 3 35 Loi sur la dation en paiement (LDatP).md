@@ -4,7 +4,7 @@ nr: "D 3 35"
 title: "Loi sur la dation en paiement"
 short: "LDatP"
 link: "https://www.lexfind.ch/fe/de/tol/31340"
-version_date: "2018-09-04"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "1996-11-01"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 4 Demande de l’autorité <a id="art-4"></a>
 
-<sup>1</sup> Avec l’accord du chef du département des finances et des ressources humaines<sup>(3)</sup> (ci-après : département) ou sur demande de ce dernier, l’administration fiscale cantonale peut proposer d’office à l’assujetti de payer les droits de succession ou de donation au moyen de biens culturels ou immobiliers.<sup>(2)</sup>
+<sup>1</sup> Avec l’accord du chef du département des finances, des ressources humaines et des affaires extérieures<sup>(4)</sup> (ciaprès : département) ou sur demande de ce dernier, l’administration fiscale cantonale peut proposer d’office à l’assujetti de payer les droits de succession ou de donation au moyen de biens culturels ou immobiliers.<sup>(2)</sup>
 
 <sup>2</sup> L’administration fixe à l’assujetti un délai pour prendre position et, le cas échéant, indiquer la nature et la valeur de chacun des biens qu’il entend céder à l’Etat.<sup>(2)</sup>
 
@@ -133,3 +133,4 @@ Modifications :
 - 1. n.t. : 7/2 18.09.2008 01.01.2009
 - 2. n. : (d. : 13 >> 14) 13; 15.10.2015 19.12.2015 n.t. : 1/1, 2/2, 3/1, 3/3, 4/1, 4/2, 5, 6, 7, 9, 10, 11
 - 3. n.t. : rectification selon 7C/1, B 2 05 (4/1) 04.09.2018 04.09.2018
+- 4. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023
