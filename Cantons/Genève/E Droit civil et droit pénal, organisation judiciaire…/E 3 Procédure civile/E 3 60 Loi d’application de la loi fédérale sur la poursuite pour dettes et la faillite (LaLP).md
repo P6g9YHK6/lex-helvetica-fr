@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2022-11-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -136,9 +136,9 @@ En cas de renvoi de la vente, les nouvelles enchères doivent être précédées
 
 Les préposés sont tenus, pour les ventes effectuées sous leur autorité, de se conformer aux obligations imposées aux notaires, en ce qui concerne les inscriptions au registre foncier.
 
-### Art. 14 Département des finances et des ressources humaines<sup>(5)</sup> <a id="art-14"></a>
+### Art. 14 Département des finances, des ressources humaines et des affaires extérieures<sup>(8)</sup> <a id="art-14"></a>
 
-Le département des finances et des ressources humaines<sup>(5)</sup> est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale.
+Le département des finances, des ressources humaines et des affaires extérieures<sup>(8)</sup> est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale.
 
 ### Art. 14A<sup>(7)</sup> Assistance des communes et de la force publique cantonale En général  <a id="art-14a"></a>
 
@@ -174,7 +174,7 @@ La caisse de l'Etat remplit les fonctions de caisse des consignations. Un règle
 
 Le préposé ou l'administration de la masse dressent des procès-verbaux constatant les infractions prévues aux articles 145, 159, 163 à 171 bis, 323 à 325 du code pénal suisse, du 21 décembre 1937, et les transmettent au Ministère public.
 
-### Art. 18 Sanctions en cas de non comparution <a id="art-18"></a>
+### Art. 18 Sanctions en cas de non-comparution <a id="art-18"></a>
 
 <sup>1</sup> Les offices cantonaux<sup>(6)</sup> et l’autorité de surveillance peuvent contraindre le débiteur ou le failli à se présenter devant eux lorsqu'ils estiment sa présence nécessaire. Ils peuvent le menacer de la peine prévue à l'article 292 du code pénal suisse, du 21 décembre 1937.
 
@@ -208,3 +208,4 @@ Modifications :
 - 5. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (14 (note), 14)
 - 6. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (chap. I, 1/1, 1/2, 2 (note), 2/1, 2/2, 2/3, 2/4, 3/1, 3/2, 4/1, 5, 6/2, 7/2a, 7/3a, 8/1b, 8/1d, 8/1e, 8/1g, 8/1h, 8/2, 15, 18/1, 18/2)
 - 7. n. : 14A; n.t. : 2, 8/1d, 8/1g, 20 19.05.2022 01.11.2022
+- 8. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (14 (note), 14)

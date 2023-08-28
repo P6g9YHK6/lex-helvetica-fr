@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2023-07-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -59,9 +59,9 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 
 <sup>2</sup> Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application.
 
-<sup>3</sup> La commune peut solliciter un préavis du département de la sécurité, de la population et de la santé<sup>(17)</sup> pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation.
+<sup>3</sup> La commune peut solliciter un préavis du département des institutions et du numérique<sup>(19)</sup> pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation.
 
-<sup>4</sup> Dans tous les cas, la commune notifie sa décision au département de la sécurité, de la population et de la santé<sup>(17)</sup>, qui a qualité pour recourir.
+<sup>4</sup> Dans tous les cas, la commune notifie sa décision au département des institutions et du numérique<sup>(19)</sup>, qui a qualité pour recourir.
 
 ### Art. 7 Protection du patrimoine et des sites <a id="art-7"></a>
 
@@ -366,3 +366,4 @@ Modifications :
 - 16. n.t. : 9/2 17.01.2020 04.07.2020
 - 17. n.t. : rectification selon 7C/1, B 2 05 (6/3, 31.08.2021 31.08.2021 6/4)
 - 18. n. : 9/3; n.t. : 3/2 phr. 1 23.03.2023 01.07.2023
+- 19. n.t. : rectification selon 7C/1, B 2 05 (6/3, 29.08.2023 29.08.2023 6/4)

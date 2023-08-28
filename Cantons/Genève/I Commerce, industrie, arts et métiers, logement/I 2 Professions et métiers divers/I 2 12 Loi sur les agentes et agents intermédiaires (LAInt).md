@@ -4,7 +4,7 @@ nr: "I 2 12"
 title: "Loi sur les agentes et agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2022-11-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -27,7 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a)  agents en fonds de commerce;
 - b)  agents de renseignements (agents de renseignements commerciaux et détectives privés).
 
-<sup>2</sup> Le département de la sécurité, de la population et de la santé<sup>(18)</sup> (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.<sup>(10)</sup>
+<sup>2</sup> Le département des institutions et du numérique<sup>(20)</sup> (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.<sup>(10)</sup>
 
 ### Art. 2 Principe de l’autorisation <a id="art-2"></a>
 
@@ -198,4 +198,4 @@ Modifications :
 16A) 6. n.t. : 17/2; a. : 12A, 16A, 17/3 11.06.1999 01.01.2000 7. n.t. : rectification selon 7C/1, B 2 05 (1) 30.05.2006 30.05.2006 8. n.t. : 5/1 17.11.2006 27.01.2007 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) 18.05.2010 18.05.2010 10. n.t. : 1/2, 2/1, 4/1, 8/1, 9, 12/4, 16/4 02.07.2010 31.08.2010 11. n. : 6A; 02.07.2010 31.08.2010 n.t. : 10/3;
 
 - a. : 11/2 (d. : 11/3 >> 11/2) 12. n.t. : 15; a. : 11/2 26.09.2010 01.01.2011 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 01.01.2011 01.01.2011 10/1b, 17/2) 14. n.t. : rectification selon 7C/1, B 2 05 (1/2) 03.09.2012 03.09.2012 15. n.t. : rectification selon 7C/1, B 2 05 (1/2) 15.05.2014 15.05.2014 16. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018 17. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019 18. n.t. : rectification selon 7C/1, B 2 05 (1/2) 31.08.2021 31.08.2021 19. n. : 19; 19.05.2022 01.11.2022 n.t. : intitulé de la loi, 6A, 10;
-- a. : 9
+- a. : 9 20. n.t. : rectification selon 7C/1, B 2 05 (1/2) 29.08.2023 29.08.2023
