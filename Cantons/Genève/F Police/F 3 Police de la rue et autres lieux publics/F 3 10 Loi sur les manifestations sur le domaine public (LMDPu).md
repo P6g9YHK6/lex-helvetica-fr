@@ -4,7 +4,7 @@ nr: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 short: "LMDPu"
 link: "https://www.lexfind.ch/fe/de/tol/31796"
-version_date: "2021-08-31"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2008-11-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ On entend par manifestation au sens de la présente loi tout rassemblement, cort
 
 ## Art. 3 Principe de l'autorisation <a id="art-3"></a>
 
-L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département de la sécurité, de la population et de la santé<sup>(8)</sup> (ci-après : département).
+L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département des institutions et du numérique<sup>(9)</sup> (ci-après : département).
 
 ## Art. 4 Procédure d'autorisation <a id="art-4"></a>
 
@@ -98,8 +98,6 @@ L'organisation d'une manifestation sur le domaine public est soumise à une auto
 
 Celui qui a omis de requérir une autorisation de manifester, ne s’est pas conformé à sa teneur, a violé l’interdiction édictée à l’article 6, alinéa 1, ou ne s’est pas conformé aux injonctions de la police est puni de l’amende jusqu’à 100 000 francs.
 
-## Art. 10A<sup>(4)</sup> <a id="art-10a"></a>
-
 ## Art. 11 Règlement d’application <a id="art-11"></a>
 
 Le Conseil d’Etat édicte les dispositions relatives à l’application de la présente loi.
@@ -108,6 +106,8 @@ Le Conseil d’Etat édicte les dispositions relatives à l’application de la 
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-## Date Entrée en RSG Intitulé d'adoption vigueur F 3 10 L sur les manifestations sur le 26.06.2008 01.11.2008 domaine public 
+## Date Entrée en RSG Intitulé d'adoption vigueur 
 
-Modifications : 1. n.t. : rectification selon 7C/1, B 2 05 (3) 18.05.2010 18.05.2010 2. n. : 4/5, (d. : 5/4 >> 5/6) 5/4, 5/5, 09.06.2011 21.04.2012 (d. : 6/2-6 >> 6/3-7) 6/2, 8/2, 10A; n.t. : 5/3, 6/4, 10 3. n.t. : rectification selon 7C/1, B 2 05 (3) 03.09.2012 03.09.2012 4. a. : 10A (Arrêt TF 1C_225/2012) 10.07.2013 10.07.2013 5. n.t. : rectification selon 7C/1, B 2 05 (3) 15.05.2014 15.05.2014 6. n.t. : rectification selon 7C/1, B 2 05 (3) 04.09.2018 04.09.2018 7. n.t. : rectification selon 7C/1, B 2 05 (3) 14.05.2019 14.05.2019 8. n.t. : rectification selon 7C/1, B 2 05 (3) 31.08.2021 31.08.2021
+## F 3 10 L sur les manifestations sur le 26.06.2008 01.11.2008 domaine public 
+
+Modifications : 1. n.t. : rectification selon 7C/1, B 2 05 (3) 18.05.2010 18.05.2010 2. n. : 4/5, (d. : 5/4 >> 5/6) 5/4, 5/5, 09.06.2011 21.04.2012 (d. : 6/2-6 >> 6/3-7) 6/2, 8/2, 10A; n.t. : 5/3, 6/4, 10 3. n.t. : rectification selon 7C/1, B 2 05 (3) 03.09.2012 03.09.2012 4. a. : 10A (Arrêt TF 1C_225/2012) 10.07.2013 10.07.2013 5. n.t. : rectification selon 7C/1, B 2 05 (3) 15.05.2014 15.05.2014 6. n.t. : rectification selon 7C/1, B 2 05 (3) 04.09.2018 04.09.2018 7. n.t. : rectification selon 7C/1, B 2 05 (3) 14.05.2019 14.05.2019 8. n.t. : rectification selon 7C/1, B 2 05 (3) 31.08.2021 31.08.2021 9. n.t. : rectification selon 7C/1, B 2 05 (3) 29.08.2023 29.08.2023
