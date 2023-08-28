@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2021-08-31"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 <a id="art-1"></a>
 
-<sup>1</sup> Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au département des finances et des ressources humaines<sup>(17)</sup>. Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
+<sup>1</sup> Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au département des finances, des ressources humaines et des affaires extérieures<sup>(21)</sup>. Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
 
 <sup>2</sup> C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au registre du commerce dans les cas prévus par la loi.
 
@@ -378,12 +378,12 @@ Modifications :
 |---|---|
 | 2. n. : 15bis | 03.10.1936 12.11.1936 |
 | 3. n.t. : intitulé de la loi Création du rs/GE | 15.11.1958 01.04.1959 |
-| 4. n.t. : 13, 17, nouvelle numérotation des articles 18-40 | 18.02.1959 01.04.1959 |
+| 4. n.t. : 13, 17, nouvelle numérotation des articles 18 à 40 | 18.02.1959 01.04.1959 |
 | 5. n. : (d. : 32/2-3 >> 32/3-4) 32/2; n.t. : 32/1 | 23.06.1961 04.08.1961 |
 | 6. n.t. : 32; a. : 34 | 09.10.1969 01.01.1970 |
-| 7. n.t. : intitulé de la loi; a. : chap. V (31-37) | 24.06.1983 01.01.1984 |
+| 7. n.t. : intitulé de la loi; a. : chap. V, 31, 32, 33, 34, 35, 36, 37 | 24.06.1983 01.01.1984 |
 | 8. n.t. : 14/1b phr. 1 | 16.09.1983 01.01.1984 |
-| 9. n. : 14/1e phr. 2-3; n.t. : 27 | 22.06.1989 19.08.1989 |
+| 9. n. : 14/1e phr. 2, 14/1e phr. 3; n.t. : 27 | 22.06.1989 19.08.1989 |
 | 10. n.t. : dénomination du département (1/1, 4 phr. 1) | 28.04.1994 25.06.1994 |
 | 11. n.t. : 4 | 11.06.1999 01.01.2000 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 30.05.2006 |
@@ -395,3 +395,4 @@ Modifications :
 | 18. n.t. : rectification selon 7C/1, B 2 05 (4) | 14.05.2019 14.05.2019 |
 | 19. n. : 4/2; n.t. : 6/2b, 19 | 17.01.2020 04.07.2020 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 31.08.2021 31.08.2021 |
+| 21. n.t. : rectification selon 7C/1, B 2 05 (1/1) | 29.08.2023 29.08.2023 |
