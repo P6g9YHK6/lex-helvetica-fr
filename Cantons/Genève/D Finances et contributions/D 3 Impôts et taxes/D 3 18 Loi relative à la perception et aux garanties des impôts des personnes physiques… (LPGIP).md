@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2023-01-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ La présente loi est applicable à la perception des impôts, rappels d'impôt, 
 
 ### Art. 3 Autorité compétente <a id="art-3"></a>
 
-Le département des finances et des ressources humaines<sup>(8)</sup> (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
+Le département des finances, des ressources humaines et des affaires extérieures<sup>(11)</sup> (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
 
 ## Titre II Perception des impôts périodiques
 
@@ -345,9 +345,11 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>3</sup> En ce qui concerne les amendes et les frais résultant de la procédure pénale, en cas de réclamation et de recours, l'intérêt commence à courir à l'expiration du délai de 30 jours à compter de la notification d’un prononcé rectificatif ou de l'entrée en force de la décision ou du jugement.
 
-## Titre IV Dispositions générales relatives à la perception Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance 
+## Titre IV Dispositions générales relatives à la perception
 
-### Art. 28<sup>(7)</sup> Taux d’intérêt <a id="art-28"></a>
+### Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance
+
+#### Art. 28<sup>(7)</sup> Taux d’intérêt <a id="art-28"></a>
 
 <sup>1</sup> Pour chaque année civile, le Conseil d’Etat fixe, sur proposition du département, un taux d’intérêt différent pour les intérêts en faveur du contribuable et les intérêts en faveur de l’Etat, en tenant compte des taux habituellement pratiqués sur le marché.
 
@@ -357,7 +359,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>4</sup> En dérogation aux alinéas qui précèdent, le taux d’intérêt applicable en cas de poursuite pour dettes est de 5% l’an à compter de la réquisition de poursuite et jusqu’au terme de la procédure de recouvrement.
 
-### Art. 29 Montants de peu d'importance <a id="art-29"></a>
+#### Art. 29 Montants de peu d'importance <a id="art-29"></a>
 
 <sup>1</sup> Le Conseil d’Etat fixe une limite en francs au-dessous de laquelle les montants en faveur de l’Etat ou du contribuable ne sont ni remboursés, ni perçus.
 
@@ -545,3 +547,4 @@ Modifications :
 - 8. n.t. : rectification selon 7C/1, B 2 05 (3, 04.09.2018 04.09.2018 32/2)
 - 9. n.: (d. : 1/d >> 1/e) 1/d, chap. IV du 16.01.2020 01.01.2021 titre II, section 1 du chap. IV du titre II, 20A, 20B, section 2 du chap. IV du titre II, 20C, 20D, 20E, 20F, 20G, 32/7, 36/6, (d. : 37/2-7 >> 37/3-8) 37/2
 - 10. n.t. : 31/2 12.11.2021 01.01.2023
+- 11. n.t. : rectification selon 7C/1, B 2 05 (3) 29.08.2023 29.08.2023
