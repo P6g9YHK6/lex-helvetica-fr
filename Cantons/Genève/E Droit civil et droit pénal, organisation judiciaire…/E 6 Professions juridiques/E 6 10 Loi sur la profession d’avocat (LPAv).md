@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2021-08-31"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -192,7 +192,7 @@ En cas d’empêchement, de demande de récusation ou de récusation admise, les
 
 ### Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE <a id="art-23"></a>
 
-<sup>1</sup> Le département de la sécurité, de la population et de la santé<sup>(18)</sup> (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.<sup>(4)</sup> L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise.
+<sup>1</sup> Le département des institutions et du numérique<sup>(19)</sup> (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.<sup>(4)</sup> L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise.
 
 <sup>2</sup> L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
@@ -272,7 +272,7 @@ Avant de requérir son inscription au registre des avocats stagiaires, la person
 
 <sup>1</sup> La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève.
 
-<sup>2</sup> Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la formation et de la jeunesse<sup>(16)</sup>, du département de la sécurité, de la population et de la santé<sup>(18)</sup>, du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
+<sup>2</sup> Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la formation et de la jeunesse<sup>(16)</sup>, du département des institutions et du numérique<sup>(19)</sup>, du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 
 <sup>3</sup> La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 francs par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
 
@@ -554,3 +554,4 @@ Modifications :
 | 16. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 04.09.2018 04.09.2018 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 14.05.2019 14.05.2019 |
 | 18. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 31.08.2021 31.08.2021 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 29.08.2023 29.08.2023 |

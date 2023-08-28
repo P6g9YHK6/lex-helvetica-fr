@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2018-09-04"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -172,7 +172,7 @@ La classification des voies publiques peut être révisée en tout temps, mais d
 
 ##### Art. 13 Travaux <a id="art-13"></a>
 
-<sup>1</sup> Les propriétaires privés sont tenus de tolérer sur leurs fond les passages, dépôts et travaux qu’exigent l’entretien et la surveillance des ouvrages dépendant de la voie publique et des canalisations des services publics qui s’y trouvent, sous réserve de la réparation du préjudice causé.
+<sup>1</sup> Les propriétaires privés sont tenus de tolérer sur leurs fonds les passages, dépôts et travaux qu’exigent l’entretien et la surveillance des ouvrages dépendant de la voie publique et des canalisations des services publics qui s’y trouvent, sous réserve de la réparation du préjudice causé.
 
 <sup>2</sup> Les indemnités sont fixées, sur requête de la partie la plus diligente, par le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933<sup>(36)</sup>.
 
@@ -272,7 +272,7 @@ Le département contrôle l’emploi des sommes allouées aux communes à titre 
 
 <sup>2</sup> Les frais de signalisation des voies publiques communales sont à la charge de l'Etat, à l'exclusion des dépenses relatives :
 
-- a)  à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être confiées à des mandataires agréés par le département des infrastructures<sup>(48)</sup>; l'entretien et le remplacement de ces installations sont à la charge de la collectivité publique qui en a assumé les frais de fourniture et de pose;
+- a)  à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être confiées à des mandataires agréés par le département de la santé et des mobilités<sup>(49)</sup>; l'entretien et le remplacement de ces installations sont à la charge de la collectivité publique qui en a assumé les frais de fourniture et de pose;
 - b)  à l'entretien et à la consommation d'énergie des signaux éclairés et des bornes lumineuses;
 - c)  au marquage des chaussées;
 - d)  à l'établissement et à l'entretien des refuges.
@@ -787,15 +787,15 @@ Sont abrogés :
 | L 1 10      L sur les routes | 28.04.1967 24.06.1967 |
 |---|---|
 | Modifications et commentaires : |  |
-| 1. a. : 93-95 | 06.12.1968 01.03.1969 |
+| 1. a. : 93, 94, 95 | 06.12.1968 01.03.1969 |
 | 2. n.t. : 92 (note), 92 in fine | 29.05.1970 21.06.1971 |
 | 3. n. : 34/3 | 03.12.1971 15.01.1972 |
-| 4. n. : (d. : 22/2 >> 22/3) 22/2, 23/2-5; n.t. : 18, 20; a. : 2/2c, 19/3, 21/3-4, 60/2 | 27.06.1974 01.01.1975 |
+| 4. n. : (d. : 22/2 >> 22/3) 22/2, 23/2, 23/3, 23/4, 23/5; n.t. : 18, 20; a. : 2/2c, 19/3, 21/3, 21/4, 60/2 | 27.06.1974 01.01.1975 |
 | 5. n.t. : 39/1 | 13.09.1974 26.10.1974 |
 | 6. n.t. : 85/1 phr. 1 | 04.06.1976 01.01.1977 |
 | 7. n. : (d. : 96/2 >> 96/3) 96/2, 99/d; n.t. : 2/2, 3, 11/2, 15/2, 18/2, 21/1 | 24.06.1977 06.08.1977 |
 | b. ad 96/2 : pour consultation, s’adresser au département de l’aménagement, de l’équipement et du logement |  |
-| 8. n.t. : 20; a. : 22/2 (d. : 22/3 >> 22/2), 23/2-5 | 24.06.1977 06.08.1977 |
+| 8. n.t. : 20; a. : 22/2 (d. : 22/3 >> 22/2), 23/2, 23/3, 23/4, 23/5 | 24.06.1977 06.08.1977 |
 | 9. n. : 8A; n.t. : 7/2, 8 | 13.11.1980 25.12.1980 |
 | 10. n.t. : 97/1 | 07.05.1981 01.01.1982 |
 | 11. n.t. : 85/1 phr. 1 | 21.04.1983 18.06.1983 |
@@ -803,19 +803,19 @@ Sont abrogés :
 | 13. n.t. : 90/1; a. : 90/2 | 12.09.1985 01.01.1986 |
 | 14. n. : 35/4 | 05.06.1987 01.08.1987 |
 | 15. a. : 97/1 | 17.09.1987 15.03.1989 |
-| 16. n.t. : 1, 2/2b, 5, 7-8, 9/1, 11/1, 18/2, 56-57, 58/1, 59-61, 62/1, §2 de la section 2 du chap. IV, 70, 75, 78, 81/1, 89-90, 91/1, 96/3; a. : 8A | 17.06.1988 13.08.1988 |
+| 16. n.t. : 1, 2/2b, 5, 7, 8, 9/1, 11/1, 18/2, 56, 57, 58/1, 59, 60, 61, 62/1, paragraphe 2 de la section 2 du chap. IV, 70, 75, 78, 81/1, 89, 90, 91/1, 96/3; a. : 8A | 17.06.1988 13.08.1988 |
 | a. ad 2/2b : pour consultation, s’adresser au département de l’aménagement, de l’équipement et du logement |  |
 | 17. n.t. : dénomination du département (75) | 25.01.1990 24.03.1990 |
 | 18. n.t. : 7/3 | 01.04.1993 22.05.1993 |
 | 19. n.t. : dénomination du département (5/2, 75, 90/2) | 28.04.1994 25.06.1994 |
 | 20. n. : 93; n.t. : 92 | 02.10.1997 01.01.1998 |
 | 21. n. : 8A | 04.12.1998 06.02.1999 |
-| 22. n. : 94; n.t. : 92-93 | 11.06.1999 01.01.2000 |
+| 22. n. : 94; n.t. : 92, 93 | 11.06.1999 01.01.2000 |
 | 23. n.t. : 11 | 18.11.1999 15.01.2000 |
-| 24. n.t. : 56/2-3, 59/5, paragraphe 2 de la section 2 du chapitre IV | 09.06.2000 20.10.2000 |
+| 24. n.t. : 56/2, 56/3, 59/5, paragraphe 2 de la section 2 du chapitre IV | 09.06.2000 20.10.2000 |
 | 25. n.t. : 30 | 30.08.2001 27.10.2001 |
-| 26. n. : 7/5-8; n.t. : 7/2-3, 8; a. : 8A | 22.03.2002 18.05.2002 |
-| 27. n. : section 2A du chapitre I, 3A-3C, section 2B du chapitre I, (d.: 4 >> 4A) 4; n.t. : section 2 du chapitre I, 2, 3, 15/2 | 29.08.2003 25.10.2003 |
+| 26. n. : 7/5, 7/6, 7/7, 7/8; n.t. : 7/2, 7/3, 8; a. : 8A | 22.03.2002 18.05.2002 |
+| 27. n. : section 2A du chapitre I, 3A, 3B, 3C, section 2B du chapitre I, (d.: 4 >> 4A) 4; n.t. : section 2 du chapitre I, 2, 3, 15/2 | 29.08.2003 25.10.2003 |
 | 28. n.t. : rectification selon 7C/1, B 2 05 (5, 75, 90) | 30.05.2006 30.05.2006 |
 | 29. n.t. : 28 | 30.11.2007 01.01.2008 |
 | 30. n.t. : 4/2, 15, 96/2 | 25.01.2008 08.04.2008 |
@@ -838,3 +838,4 @@ Sont abrogés :
 | 46. n. : 8A | 12.05.2017 29.07.2017 |
 | 47. n. : (d. : 59/4-9 >> 59/5-10) 59/4, (d. : 59/7-10 >> 59/9-12) 59/7, 59/8; n.t. : 59/1, 59/6, 59/9 phr. 2 | 23.02.2018 21.04.2018 |
 | 48. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 59/9 phr. 1, 75) | 04.09.2018 04.09.2018 |
+| 49. n.t. : rectification selon 7C/1, B 2 05 (28/2a) | 29.08.2023 29.08.2023 |

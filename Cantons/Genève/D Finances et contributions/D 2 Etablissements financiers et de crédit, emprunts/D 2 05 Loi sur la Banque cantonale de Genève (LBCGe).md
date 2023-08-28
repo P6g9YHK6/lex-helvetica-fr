@@ -4,7 +4,7 @@ nr: "D 2 05"
 title: "Loi sur la Banque cantonale de Genève"
 short: "LBCGe"
 link: "https://www.lexfind.ch/fe/de/tol/31695"
-version_date: "2018-09-04"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2005-11-01"
 source_format: "pdf"
@@ -269,7 +269,7 @@ Le capital social initial est libéré par l’apport des actifs et passifs issu
 - a)  les engagements de 100 001 francs à 500 000 francs. Sont considérés comme des engagements les livrets, carnets de dépôt ou comptes de même nature dont on ne peut pas disposer à vue de façon illimitée;
 - b)  les avoirs de libre passage d'un adhérent et les dépôts des institutions de prévoyance, à concurrence de 1 500 000 francs.
 
-<sup>2</sup> La banque communique trimestriellement au département des finances et des ressources humaines<sup>(7)</sup> le total des engagements du canton pris en vertu de l'alinéa 1.
+<sup>2</sup> La banque communique trimestriellement au département des finances, des ressources humaines et des affaires extérieures<sup>(8)</sup> le total des engagements du canton pris en vertu de l'alinéa 1.
 
 #### Art. 26<sup>(4)</sup> Adaptation des statuts de la banque <a id="art-26"></a>
 
@@ -301,13 +301,14 @@ Année N + 5 0%
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-| D 2 05      L sur la Banque cantonale de Genève | 24.06.1993 01.01.1994 |
+| D 2 05     L sur la Banque cantonale de Genève | 24.06.1993 01.01.1994 |
 |---|---|
 | Modifications : |  |
 | 1. n. : 11/2g, 12/8; n.t. : 5 | 18.11.1994 14.01.1995 |
-| 2. n. : 5/4, 10/f, (d. : 12/2-8 >> 12/3-9) 12/2, 14/5-6, 14A, 16A, 16B, (d. : chap. VI >> chap. VII) chap. VI; n.t. : 11/2a, 11/2f, 12/1, 12/3b, 12/4, 12/9, 14/2, 16, 19-25 | 09.06.2000 01.08.2000 |
+| 2. n. : 5/4, 10/f, (d. : 12/2-8 >> 12/3-9) 12/2, 14/5, 14/6, 14A, 16A, 16B, (d. : chap. VI >> chap. VII) chap. VI; n.t. : 11/2a, 11/2f, 12/1, 12/3b, 12/4, 12/9, 14/2, 16, 19, 23; a. : 20, 24, 25 | 09.06.2000 01.08.2000 |
 | 3. n. : 12A; n.t. : 5/4, 10, 12, 14A, 15, 16, 16A, 16B; a. : 14 | 23.06.2005 01.11.2005 |
 | 4. n. : (d. : 25 >> 26) 25; n.t. : 6; a. : 4 | 10.06.2011 01.01.2013 |
 | 5. n.t. : cons. | 23.01.2015 21.03.2015 |
 | 6. n. : 12A/9, 13A, 14, 27; n.t. : 2/2, 5/1, 5/2, 6, 7, 11/2g, 12/5, 12A/3, 12A/8, 13, 16, 18/2, 18/3; a. : chap. VI, 19 | 29.01.2016 01.04.2016 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (25/2) | 04.09.2018 04.09.2018 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (25/2) | 29.08.2023 29.08.2023 |
