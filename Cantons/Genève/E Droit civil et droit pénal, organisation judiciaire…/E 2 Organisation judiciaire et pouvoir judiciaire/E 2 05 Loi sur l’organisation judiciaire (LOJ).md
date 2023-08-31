@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2023-08-29"
+version_date: "2023-09-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -27,15 +27,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Dans la République et canton de Genève, le pouvoir judiciaire est exercé par :
 
 - a)  le Ministère public;
-- b)  le Tribunal civil, comprenant : 1° le Tribunal de première instance, 2° le Tribunal des baux et loyers, 3° la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
-- c)  le Tribunal pénal, comprenant : 1° le Tribunal des mesures de contrainte, 2° le Tribunal de police, 3° le Tribunal correctionnel, 4° le Tribunal criminel, 5° le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
+- b)  le Tribunal civil, comprenant : 1°  le Tribunal de première instance, 2°  le Tribunal des baux et loyers, 3°  la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
+- c)  le Tribunal pénal, comprenant : 1°  le Tribunal des mesures de contrainte, 2°  le Tribunal de police, 3°  le Tribunal correctionnel, 4°  le Tribunal criminel, 5°  le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
 - d)  le Tribunal de protection de l’adulte et de l’enfant;<sup>(12)</sup>
 - e)  le Tribunal des prud’hommes;
 - f)   le Tribunal des mineurs;
 - g)  le Tribunal administratif de première instance;
-- h)  la Cour de justice, comprenant : 1° la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
+- h)  la Cour de justice, comprenant : 1°  la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
 
-2° la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3° la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
+2°  la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3°  la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
 
 - i)   la Cour d’appel du pouvoir judiciaire.
 
@@ -91,7 +91,7 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 
 <sup>4</sup> Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des prud’hommes.<sup>(28)</sup>
 
-<sup>5</sup> Les exigences posées à l’alinéa 1, lettres b à g, ne s’appliquent pas aux procureurs extraordinaires.<sup>(42)</sup>
+<sup>5</sup> Les exigences posées à l’alinéa 1, lettres b à g, ne s’appliquent pas aux procureurs extraordinaires.<sup>(43)</sup>
 
 <sup>6</sup> Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats.<sup>(38)</sup>
 
@@ -632,7 +632,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 <sup>1</sup> La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
 
-<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département des institutions et du numérique<sup>(43)</sup>.
+<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département des institutions et du numérique<sup>(44)</sup>.
 
 <sup>3</sup> Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
@@ -787,7 +787,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 <sup>1</sup> Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a)  d’un représentant du département des institutions et du numérique<sup>(43)</sup>, désigné par le Conseil d’Etat;
+- a)  d’un représentant du département des institutions et du numérique<sup>(44)</sup>, désigné par le Conseil d’Etat;
 - b)  de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c)  de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -1205,11 +1205,12 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 <sup>4</sup> Il peut prendre seul les décisions finales :
 
-- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours; 12 septembre 1985.<sup>(35)</sup>
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
+- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
 
 <sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
 
-<sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
+une décision qu’il a prise.<sup>(35)</sup>
 
 #### Art. 116 Compétence <a id="art-116"></a>
 
@@ -1269,10 +1270,11 @@ La chambre civile siège dans la composition de 3 juges.
 <sup>1</sup> La chambre civile exerce les compétences que :
 
 - a)  le CPC attribue à l’autorité d’appel, à l’autorité de recours, à la juridiction cantonale unique ou au tribunal supérieur en matière d’arbitrage, sauf si la loi désigne une autre autorité;<sup>(11)</sup>
-- b)  la législation fédérale attribue à l’autorité supérieure en matière de concordat;
-- c)  le code civil suisse attribue à l’autorité chargée de prononcer l’adoption.
+- b)  la législation fédérale attribue à l’autorité supérieure en matière de concordat.
 
 <sup>2</sup> La chambre civile connaît en outre des appels et des recours dirigés contre les décisions de la Justice de paix.
+
+<sup>3</sup> La chambre civile est par ailleurs l’autorité de recours contre les décisions du service état civil, naturalisations et légalisations en matière d’adoption.<sup>(42)</sup>
 
 ##### Section 2 Chambre des baux et loyers
 
@@ -1466,19 +1468,18 @@ La chambre des prud’hommes connaît :
 
 <sup>4</sup> Il peut prendre seul les décisions finales :
 
-- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours; 12 septembre 1985.<sup>(35)</sup>
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
+- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
 
-<sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
-
-<sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
+<sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup> une décision qu’il a prise.<sup>(35)</sup>
 
 ###### Art. 134 Compétence <a id="art-134"></a>
 
 <sup>1</sup> La chambre des assurances sociales connaît en instance cantonale unique :
 
-- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
+- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1°  la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2°  la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3°  la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
+4°  la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5°  la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6°  la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7°  la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8°  la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9°  la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1681,9 +1682,8 @@ Modifications et commentaire :
 - 2.   n. : 145/4 11.02.2010 17.04.2010
 - 3.   n. : 123/2; n.t. : 5/3, 117/4 phr. 2 11.02.2010 01.01.2011
 - 4.   n.t. : 68/2 phr. 1; 02.07.2010 31.08.2010 a. : 68/2 (d. : 68/3-4 >> 68/2-3), 68/5 (d. : 68/6 >> 68/4)
-
-5\.   n.t. : 144/4 02.07.2010 31.08.2010 6.   n. : 1/b 3°, 83/4, section 3 du chap. II du 28.11.2010 01.01.2011 titre II; n.t. : 29/2, 83/1, 90/2;
-
+- 5.   n.t. : 144/4 02.07.2010 31.08.2010
+- 6.   n. : 1/b 3°, 83/4, section 3 du chap. II du 28.11.2010 01.01.2011 titre II; n.t. : 29/2, 83/1, 90/2;
 - a. : 1/j, 10/2a
 
 7\.   n. : 89/2; 28.11.2010 01.01.2011 n.t. : 86/2 phr. 1, 86/2b, 86/2c, 110/2;
@@ -1702,4 +1702,4 @@ Modifications et commentaire :
 
 - a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 
-28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37.   n. : 134/1a 11° 12.11.2021 01.02.2022 38.   n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 20.05.2022 20.08.2022 145/7 39.   n.t. : 91/1, 111/1, 117/1 20.05.2022 20.08.2022 40.   n. : 144/11, 144/12, 144/13 03.11.2022 14.01.2023 41.   n.t. : 134/1a 7° 24.11.2022 01.02.2023 42.   n.t. : 5/5 24.03.2023 20.05.2023 43.   n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a)
+28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37.   n. : 134/1a 11° 12.11.2021 01.02.2022 38.   n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 20.05.2022 20.08.2022 145/7 39.   n.t. : 91/1, 111/1, 117/1 20.05.2022 20.08.2022 40.   n. : 144/11, 144/12, 144/13 03.11.2022 14.01.2023 41.   n.t. : 134/1a 7° 24.11.2022 01.02.2023 42.   n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43.   n.t. : 5/5 24.03.2023 20.05.2023 44.   n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a)
