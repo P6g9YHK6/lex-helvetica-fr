@@ -3,8 +3,8 @@ sr: "330"
 title: "Loi fédérale du 17 juin 2016 sur le casier judiciaire informatique VOSTRA (Loi sur le casier judiciaire, LCJ)"
 short: "LCJ"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20230123/fr"
-version_date: "2023-01-23"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20230901/fr"
+version_date: "2023-09-01"
 type: "Loi fédérale"
 adopted: "2016-06-17"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Loi sur le casier judiciaire, LCJ)
 
-du 17 juin 2016 (État le 23 janvier 2023)
+du 17 juin 2016 (État le 1<sup>er</sup> septembre 2023)
 
 [^preface-1]: <sup>*</sup> Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 
@@ -62,7 +62,7 @@ Au sens de la présente loi, on entend par:
 
 ### Art. 3 Office fédéral de la justice <a id="art-3"></a>
 
-<sup>1</sup> L’Office fédéral de la justice est responsable de VOSTRA en qualité de maître du fichier.
+<sup>1</sup> L’Office fédéral de la justice est l’organe fédéral responsable de VOSTRA.[^art_3-1]
 
 <sup>2</sup> Le service de l’Office fédéral de la justice qui gère le casier judiciaire (Service du casier judiciaire) a les tâches suivantes:
 
@@ -80,13 +80,14 @@ Au sens de la présente loi, on entend par:
   - 2. les données qui lui sont transmises par des autorités fédérales ou étrangères (art. 6, al. 2, et 7, al. 1);
 - j.
 - k. il mène des contrôles d’identité à la demande des autorités qui saisissent des données (art. 10, al. 3, let. b) et de celles ayant un droit de consultation (art. 10, al. 6);
-- l. il demande à la Centrale de compensation d’attribuer un numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_3-1] (numéro AVS) aux personnes inscrites au casier judiciaire (art. 10, al. 4); il enregistre dans VOSTRA ce numéro et les données d’identification qui y sont associées;
+- l. il demande à la Centrale de compensation d’attribuer un numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_3-2] (numéro AVS) aux personnes inscrites au casier judiciaire (art. 10, al. 4); il enregistre dans VOSTRA ce numéro et les données d’identification qui y sont associées;
 - m. il établit des extraits du casier judiciaire à l’intention des autorités fédérales non raccordées, des autorités étrangères et des particuliers;
 - n. il veille à ce que les données du casier judiciaire visées aux art. 58 à 64 soient communiquées automatiquement aux autorités compétentes;
 - o. il traite les demandes d’extraits d’un casier judiciaire étranger faites par les autorités suisses (art. 26 et 49);
 - p. il communique les avis de récidive et de contrôle émis par le système aux autorités compétentes.
 
-[^art_3-1]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_3-1]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 25 septembre 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_3-2]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
 
 ### Art. 4 Services de coordination cantonaux <a id="art-4"></a>
 
@@ -183,9 +184,11 @@ Les autorités qui saisissent ou transmettent des données et celles ayant un dr
 
 <sup>1</sup> Les autorités habilitées à consulter VOSTRA ne peuvent le faire que dans la mesure où l’accomplissement de leurs tâches légales l’exige.
 
-<sup>2</sup> Les données pénales de VOSTRA ne peuvent pas être conservées dans un autre fichier, à moins que cela ne soit nécessaire pour motiver une décision prise, une ordonnance rendue ou une étape de procédure engagée.
+<sup>2</sup> Les données pénales de VOSTRA ne peuvent pas être conservées dans une autre banque de données, à moins que cela ne soit nécessaire pour motiver une décision prise, une ordonnance rendue ou une étape de procédure engagée.[^art_12-1]
 
 <sup>3</sup> Les autorités ne peuvent communiquer les données de VOSTRA à des tiers que si une loi formelle les y autorise expressément et que le but de la communication des données est le même que celui de la consultation.
+
+[^art_12-1]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 25 septembre 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Art. 13 Utilisation systématique du numéro AVS <a id="art-13"></a>
 
@@ -396,13 +399,15 @@ Les jugements étrangers qui portent sur une infraction commise par un ressortis
 
 #### Art. 25 Journalisation des consultations effectuées par les autorités <a id="art-25"></a>
 
-<sup>1</sup> Lorsqu’une autorité consulte en ligne les données pénales du casier judiciaire, sont automatiquement enregistrés dans un fichier journal de VOSTRA le nom de cette autorité, la date et l’heure de la consultation, son but, les données pénales consultées et les personnes auxquelles elles se rapportent.
+<sup>1</sup> Lorsqu’une autorité consulte en ligne les données pénales du casier judiciaire, le nom de cette autorité, la date et l’heure de la consultation, son but, les données pénales consultées et les personnes auxquelles elles se rapportent sont automatiquement journalisés dans VOSTRA.[^art_25-1]
 
 <sup>2</sup> Les consultations effectuées par les autorités qui gèrent VOSTRA ne sont journalisées que lorsqu’elles servent à la saisie initiale des données pénales ou à l’établissement d’un extrait sur demande écrite d’une autorité.
 
 <sup>3</sup> Le Conseil fédéral définit la nature et la forme des données qui doivent être enregistrées.
 
 <sup>4</sup> Les données journalisées ne peuvent être utilisées que dans l’exercice du droit d’accès de la personne concernée (art. 57) ou en vue des contrôles effectués par le Service du casier judiciaire (art. 3, al. 2, let. g).
+
+[^art_25-1]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 25 septembre 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 #### Art. 26 Données concernant les demandes en ligne d’extraits d’un casier judiciaire étranger <a id="art-26"></a>
 
@@ -948,12 +953,13 @@ Les autorités de recours statuant sur les décisions des autorités ayant un dr
 
 <sup>4</sup> Les renseignements demandés sont donnés oralement, dans les locaux du Service du casier judiciaire. Le requérant n’est pas autorisé à consulter VOSTRA à l’écran. S’il est inscrit dans le système, il peut prendre connaissance sur place de toutes les données le concernant. Les documents sur lesquels figurent ces données ne lui sont pas remis.
 
-<sup>5</sup> Si le requérant constate que les données le concernant sont inexactes, il peut faire valoir les droits visés à l’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_57-4].
+<sup>5</sup> Si le requérant constate que les données le concernant sont inexactes, il peut faire valoir les droits visés à l’art. 41 de la loi fédérale du 25 septembre 2020 sur la protection des données[^art_57-4].[^art_57-5]
 
 [^art_57-1]: [RS **312.1**](https://fedlex.data.admin.ch/eli/cc/2010/226)
 [^art_57-2]: Teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 [^art_57-3]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
 [^art_57-4]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_57-5]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 25 septembre 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Chapitre 4 Communication automatique de données du casier judiciaire à des autorités
 
