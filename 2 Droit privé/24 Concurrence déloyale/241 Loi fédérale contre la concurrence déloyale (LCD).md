@@ -3,8 +3,8 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20221201/fr"
-version_date: "2022-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20230901/fr"
+version_date: "2023-09-01"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LCD)
 
-du 19 décembre 1986 (État le 1<sup>er</sup> décembre 2022)
+du 19 décembre 1986 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -312,12 +312,13 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 - c. les modalités financières de l’opération;
 - d. la fermeture de cases postales.
 
-<sup>2</sup> Elles peuvent communiquer les données si les destinataires garantissent qu’ils accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. L’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_22-2] est réservé.
+<sup>2</sup> Elles peuvent communiquer les données si les destinataires garantissent qu’ils accordent la réciprocité et ne traiteront les données que pour lutter contre les pratiques commerciales déloyales. Les art. 16 et 17 de la loi fédérale du 25 septembre 2020 sur la protection des données[^art_22-2] s’appliquent pour le surplus.[^art_22-3]
 
 <sup>3</sup> Lorsque le destinataire des données est une organisation ou un organisme international, les données peuvent lui être communiquées même s’il n’accorde pas la réciprocité.
 
 [^art_22-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1<sup>er</sup> avr. 2012 ([RO **2011** 4909](https://fedlex.data.admin.ch/eli/oc/2011/703); [FF **2009** 5539](https://fedlex.data.admin.ch/eli/fga/2009/1106)).
 [^art_22-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_22-3]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 23 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ## Chapitre 4 Dispositions pénales
 
