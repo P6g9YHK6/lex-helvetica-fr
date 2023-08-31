@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.61](641.61%20Loi%20sur%20l%27imposition%20des%20huiles%20min%C3%A9rales%20%28Limpmin%29.md) | Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin) | Limpmin | 1997-01-01 | 2023-07-01 ([RO 2023 254](https://fedlex.data.admin.ch/eli/oc/2023/254)) |
+| [641.61](641.61%20Loi%20sur%20l%27imposition%20des%20huiles%20min%C3%A9rales%20%28Limpmin%29.md) | Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin) | Limpmin | 1997-01-01 | 2023-09-01 ([RO 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [641.611](641.611%20Ordonnance%20sur%20l%27imposition%20des%20huiles%20min%C3%A9rales%20%28Oimpmin%29.md) | Ordonnance du 20 novembre 1996 sur l'imposition des huiles minérales (Oimpmin) | Oimpmin | 1997-01-01 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [641.611.21](641.611.21%20Ordonnance%20du%20DETEC%20relative%20%C3%A0%20la%20preuve%20de%20conformit%C3%A9%20des%20biocarburants%20aux%20exigences%E2%80%A6%20%28OBioc%29.md) | Ordonnance du DETEC relative à la preuve de conformité des biocarburants aux exigences écologiques (OBioc) | OBioc | 2016-08-01 | 2016-08-01 ([RO 2016 2679](https://fedlex.data.admin.ch/eli/oc/2016/427)) |
 | [641.612](641.612%20Ordonnance%20du%20DFF%20sur%20les%20all%C3%A9gements%20fiscaux%20pour%20l%27imp%C3%B4t%20sur%20les%20huiles%20min%C3%A9rales.md) | Ordonnance du DFF du 22 novembre 2013 sur les allégements fiscaux pour l'impôt sur les huiles minérales |  | 2014-01-01 | 2021-01-01 ([RO 2020 3361](https://fedlex.data.admin.ch/eli/oc/2020/575)) |
