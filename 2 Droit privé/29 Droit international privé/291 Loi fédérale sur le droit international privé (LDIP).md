@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20220701/fr"
-version_date: "2022-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20230901/fr"
+version_date: "2023-09-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 1<sup>er</sup> juillet 2022)
+du 18 décembre 1987 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -766,7 +766,7 @@ Le divorce et la séparation de corps sont régis par le droit suisse.
 
 [^art_65-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
-## Chapitre 3*a***[^chapitre_3a_partenariat_enregistré-1]** Partenariat enregistré
+## Chapitre 3*a*[^chapitre_3a_partenariat_enregistré-1] Partenariat enregistré
 
 [^chapitre_3a_partenariat_enregistré-1]: Introduit par l’annexe ch. 17 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
@@ -965,7 +965,7 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 <sup>2</sup> Les dispositions de la présente loi relatives au nom (art. 39), à la protection des mineurs (art. 85) et aux successions (art. 96) sont réservées.
 
-## Chapitre 5 Tutelle, protection de l’adulte et autres mesures protectrices**[^chapitre_5_tutelle_protection_de_l_adult-1]**
+## Chapitre 5 Tutelle, protection de l’adulte et autres mesures protectrices[^chapitre_5_tutelle_protection_de_l_adult-1]
 
 [^chapitre_5_tutelle_protection_de_l_adult-1]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
@@ -1210,7 +1210,7 @@ Sont réservées celles des dispositions d’autres lois qui sont relatives aux 
 
 [^art_108-1]: Abrogée par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Conv. de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, avec effet au 1<sup>er</sup> janv. 2010 ([RO **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8817](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
-## Chapitre 7*a***[^chapitre_7a_titres_intermédiés-1]** Titres intermédiés
+## Chapitre 7*a*[^chapitre_7a_titres_intermédiés-1] Titres intermédiés
 
 [^chapitre_7a_titres_intermédiés-1]: Introduit par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Conv. de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8817](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
@@ -1496,20 +1496,21 @@ Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la réside
 
 <sup>1</sup> La compétence pour connaître des actions relatives à des accidents nucléaires est régie par la Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire amendée par le protocole additionnel du 28 janvier 1964, par le protocole du 16 novembre 1982 et par le protocole du 12 février 2004 (Convention de Paris)[^art_130-2].
 
-<sup>2</sup> Si les tribunaux suisses sont compétents aux termes de cette convention, l’action doit être intentée dans le canton sur le territoire duquel l’accident est survenu ou, si le lieu de l’accident se trouve en dehors du territoire des Etats parties à la convention ou ne peut être déterminé avec certitude, dans le canton sur le territoire duquel se trouve l’installation nucléaire de l’exploitant responsable. S’il existe plusieurs fors selon les règles qui précèdent, l’action doit être intentée dans le canton le plus étroitement lié à l’accident et le plus affecté par ses conséquences au sens de l’art. 13, par. (f), ch. (ii), de la Convention de Paris.
+<sup>2</sup> Si les tribunaux suisses sont compétents aux termes de cette convention, l’action doit être intentée dans le canton sur le territoire duquel l’accident est survenu ou, si le lieu de l’accident se trouve en dehors du territoire des États parties à la convention ou ne peut être déterminé avec certitude, dans le canton sur le territoire duquel se trouve l’installation nucléaire de l’exploitant responsable. S’il existe plusieurs fors selon les règles qui précèdent, l’action doit être intentée dans le canton le plus étroitement lié à l’accident et le plus affecté par ses conséquences au sens de l’art. 13, par. (f), ch. (ii), de la Convention de Paris.
 
-<sup>3</sup> Les règles de compétence prévues à l’al. 2 s’appliquent par analogie aux actions qui ne relèvent pas de la Convention de Paris. Dans un tel cas, si ni le lieu de l’accident ni l’installation nucléaire ne se situent en Suisse, l’action peut également être intentée dans le canton sur le territoire duquel le dommage est survenu. Si des dommages se sont produits dans différents cantons, le plus affecté par les conséquences de l’accident est compétent.
+<sup>3</sup> Les règles de compétence prévues à l’al. 2 s’appliquent par analogie aux actions qui ne relèvent pas de la Convention de Paris. Dans un tel cas, si ni le lieu de l’accident ni l’installation nucléaire ne se situent en Suisse, l’action peut également être intentée dans le canton sur le territoire duquel le dommage est survenu. Si des dommages se sont produits dans différents cantons, le plus affecté par les conséquences de l’accident est compétent.[^art_130-3]
 
 [^art_130-1]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1<sup>er </sup>janv. 2022, publiée le 27 janv. 2022 ([RO **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 5125](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 [^art_130-2]: [RS **0.732.44**](https://fedlex.data.admin.ch/eli/cc/2022/44)
+[^art_130-3]: Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
-###### b. Droit d’accès à un fichier de données
+###### b. Droit d’accès ou de consultation par rapport à un traitement de données personnelles
 
 ###### Art. 130*a*[^art_130a-1] <a id="art-130a"></a>
 
-Les actions en exécution du droit d’accès dirigées contre le maître du fichier peuvent être intentées devant les tribunaux mentionnés à l’art. 129 ou devant les tribunaux suisses du lieu où le fichier est géré ou utilisé.
+Les actions en exécution du droit d’accès ou de consultation par rapport à un traitement de données personnelles peuvent être intentées devant les tribunaux mentionnés à l’art. 129.
 
-[^art_130a-1]: Introduit par l’annexe ch. II 3 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1<sup>er </sup>janv. 2022, publiée le 27 janv. 2022 ([RO **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 5125](https://fedlex.data.admin.ch/eli/fga/2007/761)).
+[^art_130a-1]: Introduit par l’annexe ch. II 3 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire ([RO **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 5125](https://fedlex.data.admin.ch/eli/fga/2007/761)). Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ##### 3. Action directe contre l’assureur
 
@@ -1588,12 +1589,12 @@ Les prétentions résultant des immissions dommageables provenant d’un immeubl
 
 <sup>1</sup> Les droits découlant d’un accident nucléaire relèvent du droit suisse.
 
-<sup>2</sup> Lorsque l’installation nucléaire de l’exploitant responsable se trouve dans un Etat membre de la Convention de Paris[^art_138a-2], le droit de cet Etat détermine:
+<sup>2</sup> Lorsque l’installation nucléaire de l’exploitant responsable se trouve dans un État membre de la Convention de Paris[^art_138a-2], le droit de cet État détermine:
 
 - a. si le devoir de réparation des dommages nucléaires imposé à l’exploitant a un champ d’application plus large qu’indiqué à l’art. 2, par. (b), de la convention;
 - b. si et dans quelle mesure un dommage nucléaire fait l’objet d’une indemnité dans les cas visés à l’art. 9 de la convention.
 
-<sup>3</sup> L’al. 2 s’applique par analogie à l’exploitant d’une installation nucléaire se trouvant dans un Etat non membre de la Convention de Paris si cet Etat prévoit une réglementation au moins équivalente à l’égard de la Suisse.
+<sup>3</sup> L’al. 2 s’applique par analogie à l’exploitant d’une installation nucléaire se trouvant dans un État non membre de la Convention de Paris si cet État prévoit une réglementation au moins équivalente à l’égard de la Suisse.
 
 [^art_138a-1]: Introduit par l’annexe ch. II 3 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1<sup>er</sup> janv. 2022, publiée le 27 janv. 2022 ([RO **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 5125](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 [^art_138a-2]: [RS **0.732.44**](https://fedlex.data.admin.ch/eli/cc/2022/44)
@@ -1729,7 +1730,7 @@ Lorsque le créancier peut faire valoir sa créance contre plusieurs débiteurs,
 [^art_149-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 [^art_149-2]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1<sup>er </sup>janv. 2022, publiée le 27 janv. 2022 ([RO **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 5125](https://fedlex.data.admin.ch/eli/fga/2007/761)).
 
-## Chapitre 9*a***[^chapitre_9a_trusts-1]** Trusts
+## Chapitre 9*a*[^chapitre_9a_trusts-1] Trusts
 
 [^chapitre_9a_trusts-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la Conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1<sup>er</sup> juil. 2007 ([RO **2007** 2849](https://fedlex.data.admin.ch/eli/oc/2007/374); [FF **2006** 561](https://fedlex.data.admin.ch/eli/fga/2006/54)).
 
