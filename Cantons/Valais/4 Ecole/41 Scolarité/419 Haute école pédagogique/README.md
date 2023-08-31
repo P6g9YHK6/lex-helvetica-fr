@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [419.200](419.200%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20du%20Valais%20%28OSP-HEP-VS%29.md) | Ordonnance concernant le statut du personnel de la Haute école pédagogique du Valais | OSP-HEP-VS | 2021-01-01 | 2022-12-30 ([VS RO/AGS 2023-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2032/pdf_file)) |
 | [419.202](419.202%20Ordonnance%20concernant%20le%20traitement%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20du%20Valais%20%28OTP-HEP-VS%29.md) | Ordonnance concernant le traitement du personnel de la Haute école pédagogique du Valais | OTP-HEP-VS | 2021-01-01 | 2022-12-30 ([VS RO/AGS 2023-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2032/pdf_file)) |
 | [419.204](419.204%20Ordonnance%20concernant%20la%20gestion%20et%20le%20contr%C3%B4le%20financiers%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%E2%80%A6%20%28OGCF-HEP-VS%29.md) | Ordonnance concernant la gestion et le contrôle financiers de la Haute école pédagogique du Valais | OGCF-HEP-VS | 2021-01-01 | 2022-12-30 ([VS RO/AGS 2023-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2032/pdf_file)) |
+| [419.206](419.206%20R%C3%A8glement%20sur%20la%20composition%2C%20l%E2%80%99organisation%20et%20les%20attributions%20du%20conseil%20strat%C3%A9gique%E2%80%A6%20%28Rcost-HEP-VS%29.md) | Règlement sur la composition, l’organisation et les attributions du conseil stratégique de la Haute école pédagogique du Valais | Rcost-HEP-VS | 2023-09-01 | 2023-09-01 ([VS RO/AGS 2023-064](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2130/pdf_file)) |
