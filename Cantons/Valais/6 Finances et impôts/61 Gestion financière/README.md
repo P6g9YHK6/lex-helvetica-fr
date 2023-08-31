@@ -26,4 +26,4 @@
 | [613.104](613.104%20Arr%C3%AAt%C3%A9%20fixant%20les%20montants%20de%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%202027.md) | Arrêté fixant les montants de la péréquation financière intercommunale 2027 |  | 2019-06-28 | 2023-06-07 ([VS RO/AGS 2023-069](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2144/pdf_file)) |
 | [614.100](614.100%20R%C3%A8glement%20concernant%20l%27Inspection%20cantonale%20des%20finances%20%28RICF%29.md) | Règlement concernant l'Inspection cantonale des finances | RICF | 1995-09-29 | 2023-09-01 ([VS RO/AGS 2023-090](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2196/pdf_file)) |
 | [616.1](616.1%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1996-05-01 | 2011-01-01 |
-| [616.100](616.100%20Ordonnance%20sur%20les%20subventions.md) | Ordonnance sur les subventions |  | 1996-05-01 | 2015-10-09 |
+| [616.100](616.100%20Ordonnance%20sur%20les%20subventions.md) | Ordonnance sur les subventions |  | 1996-05-01 | 2023-09-01 ([VS RO/AGS 2023-133](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2286/pdf_file)) |
