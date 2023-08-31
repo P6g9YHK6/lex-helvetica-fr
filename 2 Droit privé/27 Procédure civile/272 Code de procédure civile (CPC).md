@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230101/fr"
-version_date: "2023-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20230901/fr"
+version_date: "2023-09-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (CPC)
 
-du 19 décembre 2008 (État le 1<sup>er</sup> janvier 2023)
+du 19 décembre 2008 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -202,9 +202,10 @@ Le tribunal du domicile ou du siège de l’une des parties est compétent pour 
 - a. les actions fondées sur une atteinte à la personnalité;
 - b. les requêtes en exécution du droit de réponse;
 - c. les actions en protection du nom et en contestation d’un changement de nom;
-- d. les actions et requêtes fondées sur l’art. 15 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_20-1].
+- d.[^art_20-1] les actions et requêtes fondées sur la loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^art_20-2].
 
-[^art_20-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_20-1]: Nouvelle teneur selon l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_20-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ###### Art. 21 Déclaration de décès et d’absence <a id="art-21"></a>
 
@@ -823,7 +824,11 @@ Le tribunal peut exiger du demandeur une avance à concurrence de la totalité d
 
 - a. dans la procédure simplifiée, à l’exception des affaires patrimoniales visées à l’art. 243, al. 1;
 - b. dans la procédure de divorce;
-- c. dans la procédure sommaire, à l’exception de la procédure applicable dans les cas clairs (art. 257).
+- c. dans la procédure sommaire, à l’exception de la procédure applicable dans les cas clairs (art. 257);
+- d.[^art_99-1] dans la procédure relative à un litige relevant de la LPD[^art_99-2].
+
+[^art_99-1]: Introduite par l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_99-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 100 Nature et montant des sûretés <a id="art-100"></a>
 
@@ -940,13 +945,16 @@ La décision sur les frais ne peut être attaquée séparément que par un recou
 - c. les litiges portant sur des baux à loyer ou à ferme d’habitations ou de locaux commerciaux ou des baux à ferme agricoles;
 - d. les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^art_113-3], lorsque la valeur litigieuse n’excède pas 30 000 francs;
 - e. les litiges relevant de la loi du 17 décembre 1993 sur la participation[^art_113-4];
-- f. les litiges portant sur des assurances complémentaires à l’assurance-maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^art_113-5].
+- f. les litiges portant sur des assurances complémentaires à l’assurance-maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^art_113-5];
+- g.[^art_113-6] les litiges relevant de la LPD[^art_113-7].
 
 [^art_113-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_113-2]: [RS **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
 [^art_113-3]: [RS **823.11**](https://fedlex.data.admin.ch/eli/cc/1991/392_392_392)
 [^art_113-4]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
 [^art_113-5]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_113-6]: Introduite par l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_113-7]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 114 Procédure au fond <a id="art-114"></a>
 
@@ -957,7 +965,8 @@ Il n’est pas perçu de frais judiciaires dans la procédure au fond pour:
 - c. les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^art_114-3], lorsque la valeur litigieuse n’excède pas 30 000 francs;
 - d. les litiges relevant de la loi du 17 décembre 1993 sur la participation[^art_114-4];
 - e. les litiges portant sur des assurances complémentaires à l’assurance-maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^art_114-5];
-- f.[^art_114-6] les litiges portant sur de la violence, des menaces ou du harcèlement au sens de l’art. 28*b* CC[^art_114-7] ou les décisions d’ordonner une surveillance électronique au sens de l’art. 28*c* CC.
+- f.[^art_114-6] les litiges portant sur de la violence, des menaces ou du harcèlement au sens de l’art. 28*b* CC[^art_114-7] ou les décisions d’ordonner une surveillance électronique au sens de l’art. 28*c* CC;
+- g.[^art_114-8] les litiges relevant de la LPD[^art_114-9].
 
 [^art_114-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_114-2]: [RS **151.3**](https://fedlex.data.admin.ch/eli/cc/2003/667)
@@ -966,6 +975,8 @@ Il n’est pas perçu de frais judiciaires dans la procédure au fond pour:
 [^art_114-5]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 [^art_114-6]: Introduite par le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6913](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_114-7]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_114-8]: Introduite par l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_114-9]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ##### Art. 115 Obligation de supporter les frais <a id="art-115"></a>
 
@@ -1718,7 +1729,7 @@ La procédure de conciliation n’a pas lieu:
 
 <sup>1</sup> L’autorité de conciliation tente de trouver un accord entre les parties de manière informelle. Une transaction peut porter sur des questions litigieuses qui ne sont pas comprises dans l’objet du litige dans la mesure où cela contribue à sa résolution.
 
-<sup>2</sup> Les autorités paritaires de conciliation donnent également des conseils juridiques aux parties dans les domaines mentionnées à l’art. 200.
+<sup>2</sup> Les autorités paritaires de conciliation donnent également des conseils juridiques aux parties dans les domaines mentionnés à l’art. 200.
 
 #### Chapitre 2 Procédure de conciliation
 
@@ -2105,18 +2116,19 @@ Si la procédure prend fin pour d’autres raisons sans avoir fait l’objet d�
 - a. aux litiges relevant de la loi du 24 mars 1995 sur l’égalité[^art_243-1];
 - b.[^art_243-2] aux litiges portant sur de la violence, des menaces ou du harcèlement au sens de l’art. 28*b* CC[^art_243-3] ou aux décisions d’ordonner une surveillance électronique au sens de l’art. 28*c* CC;
 - c. aux litiges portant sur des baux à loyer ou à ferme d’habitations et de locaux commerciaux et sur des baux à ferme agricoles en ce qui concerne la consignation du loyer ou du fermage, la protection contre les loyers ou les fermages abusifs, la protection contre les congés ou la prolongation du bail à loyer ou à ferme;
-- d. aux litiges portant sur le droit d’accès aux données prévu par la loi fédérale du 19 juin 1992 sur la protection des données[^art_243-4];
-- e. aux litiges relevant de la loi du 17 décembre 1993 sur la participation[^art_243-5];
-- f. aux litiges portant sur des assurances complémentaires à l’assurance-maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^art_243-6].
+- d.[^art_243-4] aux litiges portant sur le droit d’accès selon l’art. 25 LPD[^art_243-5];
+- e. aux litiges relevant de la loi du 17 décembre 1993 sur la participation[^art_243-6];
+- f. aux litiges portant sur des assurances complémentaires à l’assurance-maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^art_243-7].
 
 <sup>3</sup> La procédure simplifiée ne s’applique pas aux litiges pour lesquels sont compétents une instance cantonale unique au sens des art. 5 et 8 ou le tribunal de commerce au sens de l’art. 6.
 
 [^art_243-1]: [RS **151.1**](https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498)
 [^art_243-2]: Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2018 sur l’amélioration de la protection des victimes de violence, en vigueur depuis le 1<sup>er</sup> juil. 2020 ([RO **2019** 2273](https://fedlex.data.admin.ch/eli/oc/2019/432); [FF **2017** 6913](https://fedlex.data.admin.ch/eli/fga/2017/2095)).
 [^art_243-3]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
-[^art_243-4]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
-[^art_243-5]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
-[^art_243-6]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
+[^art_243-4]: Nouvelle teneur selon l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+[^art_243-5]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_243-6]: [RS **822.14**](https://fedlex.data.admin.ch/eli/cc/1994/1037_1037_1037)
+[^art_243-7]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
 
 #### Art. 244 Demande simplifiée <a id="art-244"></a>
 
@@ -3798,6 +3810,14 @@ Les actes des procédures en cours accomplis après l’entrée en vigueur de la
 
 Les procédures pendantes sont soumises au nouveau droit dès l’entrée en vigueur de la modification du 14 décembre 2018.
 
+#### Chapitre 6[^chapitre_6_disposition_transitoire_de_la-1] Disposition transitoire de la modification du 25 septembre 2020
+
+[^chapitre_6_disposition_transitoire_de_la-1]: Introduit par l’annexe 1 ch. II 24 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
+
+##### Art. 407*e* <a id="art-407e"></a>
+
+Le nouveau droit est applicable aux procédures pendantes lors de l’entrée en vigueur de la modification du 25 septembre 2020.
+
 ### Titre 4 Référendum et entrée en vigueur
 
 #### Art. 408 <a id="art-408"></a>
@@ -3820,7 +3840,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011[^art_408-1]
 
 La loi du 24 mars 2000 sur les fors[^i_abrogation_du_droit_en_vigueur-1] est abrogée.
 
-[^i_abrogation_du_droit_en_vigueur-1]: [[RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374), [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)annexe ch. 3, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)annexe ch. 14, [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)annexe ch. II 2]
+[^i_abrogation_du_droit_en_vigueur-1]: [[RO **2000** 2355](https://fedlex.data.admin.ch/eli/oc/2000/374); [**2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320)annexe ch. 3; [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)annexe ch. 14; [**2006** 5379](https://fedlex.data.admin.ch/eli/oc/2006/822)annexe ch. II 2]
 
 #### II. Modification du droit en vigueur
 
