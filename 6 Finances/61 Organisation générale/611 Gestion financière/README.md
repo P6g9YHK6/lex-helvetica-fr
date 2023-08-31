@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [611.0](611.0%20Loi%20sur%20les%20finances%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28Loi%20sur%20les%20finances%2C%20LFC%29.md) | Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC) | LFC | 2006-05-01 | 2023-02-01 ([RO 2023 29](https://fedlex.data.admin.ch/eli/oc/2023/29)) |
+| [611.0](611.0%20Loi%20sur%20les%20finances%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28Loi%20sur%20les%20finances%2C%20LFC%29.md) | Loi du 7 octobre 2005 sur les finances de la Confédération (Loi sur les finances, LFC) | LFC | 2006-05-01 | 2023-09-01 ([RO 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
 | [611.01](611.01%20Ordonnance%20sur%20les%20finances%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OFC%29.md) | Ordonnance du 5 avril 2006 sur les finances de la Confédération (OFC) | OFC | 2006-05-01 | 2022-01-01 ([RO 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [611.010](611.010%20Loi%20f%C3%A9d%C3%A9rale%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20am%C3%A9liorer%20les%20finances%20f%C3%A9d%C3%A9rales.md) | Loi fédérale du 4 octobre 1974 instituant des mesures destinées à améliorer les finances fédérales |  | 1975-01-01 | 2018-01-01 ([RO 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
 | [611.015.3](611.015.3%20Ordonnance%20du%20DFF%20sur%20la%20Caisse%20d%27%C3%A9pargne%20du%20personnel%20f%C3%A9d%C3%A9ral%20%28Ordonnance%20sur%20la%20CEPF%29.md) | Ordonnance du DFF du 18 décembre 2015 sur la Caisse d'épargne du personnel fédéral (Ordonnance sur la CEPF) |  | 2016-04-01 | 2016-04-01 ([RO 2016 27](https://fedlex.data.admin.ch/eli/oc/2016/4)) |
