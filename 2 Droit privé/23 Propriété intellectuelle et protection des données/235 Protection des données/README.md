@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [235.13](235.13%20Ordonnance%20sur%20les%20certifications%20en%20mati%C3%A8re%20de%20protection%20des%20donn%C3%A9es%20%28OCPD%29.md) | Ordonnance du 28 septembre 2007 sur les certifications en matière de protection des données (OCPD) | OCPD | 2008-01-01 | 2016-11-01 ([RO 2016 3447](https://fedlex.data.admin.ch/eli/oc/2016/582)) |
+| [235.13](235.13%20Ordonnance%20sur%20les%20certifications%20en%20mati%C3%A8re%20de%20protection%20des%20donn%C3%A9es%20%28OCPD%29.md) | Ordonnance du 31 août 2022 sur les certifications en matière de protection des données (OCPD) | OCPD | 2023-09-01 | 2023-09-01 ([RO 2022 569](https://fedlex.data.admin.ch/eli/oc/2022/569)) |
 | [235.2](235.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20traitement%20des%20donn%C3%A9es%20personnelles%20par%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%E2%80%A6.md) | Loi fédérale du 18 décembre 2020 sur le traitement des données personnelles par le Département fédéral des affaires étrangères |  | 2021-12-01 | 2022-01-01 ([RO 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [235.21](235.21%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20Ordipro%20%28Ordonnance%20Ordipro%29.md) | Ordonnance du 22 mars 2019 sur le système d'information Ordipro (Ordonnance Ordipro) |  | 2019-05-01 | 2023-09-01 ([RO 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [235.22](235.22%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%E2%80%99information%20E-VERA%20%28O%20E-VERA%29.md) | Ordonnance du 17 août 2016 sur le système d’information E-VERA | O E-VERA | 2016-09-01 | 2023-09-01 ([RO 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
