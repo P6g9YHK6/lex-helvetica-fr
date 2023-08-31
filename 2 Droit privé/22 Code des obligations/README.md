@@ -14,4 +14,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [220](220%20Loi%20f%C3%A9d%C3%A9rale%20compl%C3%A9tant%20le%20Code%20civil%20suisse%20%28Livre%20cinqui%C3%A8me%20-%20Droit%20des%20obligations%29.md) | Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations) | CO | 1912-01-01 | 2023-02-09 ([RO 2023 62](https://fedlex.data.admin.ch/eli/oc/2023/62)) |
+| [220](220%20Loi%20f%C3%A9d%C3%A9rale%20compl%C3%A9tant%20le%20Code%20civil%20suisse%20%28Livre%20cinqui%C3%A8me%20-%20Droit%20des%20obligations%29.md) | Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations) | CO | 1912-01-01 | 2023-09-01 ([RO 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |

@@ -3,8 +3,8 @@ sr: "453"
 title: "Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES)"
 short: "LCITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20220301/fr"
-version_date: "2022-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20230901/fr"
+version_date: "2023-09-01"
 type: "Loi fédérale"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Loi sur les espèces protégées, LCITES)
 
-du 16 mars 2012 (Etat le 1<sup>er</sup> mars 2022)
+du 16 mars 2012 (État le 1<sup>er</sup> septembre 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -274,7 +274,10 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 <sup>1</sup> L’OSAV n’est autorisé à communiquer les données traitées en application de la présente loi, notamment les données sensibles relatives aux sanctions administratives et pénales, à des autorités étrangères et à des organisations supranationales et internationales que dans la mesure où cette communication est nécessaire à l’exécution de la CITES.
 
-<sup>2</sup> Les données peuvent être communiquées en ligne si la législation étrangère assure un niveau de protection adéquat de la personnalité des personnes concernées. Le Conseil fédéral désigne les pays et les organisations supranationales et internationales qui présentent cette garantie.
+<sup>2</sup> Les données peuvent être communiquées en ligne si la législation étrangère assure un niveau de protection adéquat au sens de l’art. 16 de la loi fédérale du 25 septembre 2020 sur la protection des données[^art_23-1].[^art_23-2] Le Conseil fédéral désigne les pays et les organisations supranationales et internationales qui présentent cette garantie.
+
+[^art_23-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_23-2]: Nouvelle teneur selon l’annexe 1 ch. II 38 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ## Section 6 Voies de droit
 
@@ -339,7 +342,7 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 [^art_27-8]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
 [^art_27-9]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
 [^art_27-10]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
-[^art_27-11]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1<sup>er</sup> mai 2017 ([RO **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5181](https://fedlex.data.admin.ch/eli/fga/2011/853)).
+[^art_27-11]: Nouvelle teneur selon l’annexe ch. I 1 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1<sup>er</sup> mai 2017 ([RO **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5181](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## Section 8 Dispositions finales
 
@@ -377,7 +380,7 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
 (art. 29)
 
-### Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)**[^coordination_avec_la_loi_du_1er_juillet_-1]**
+### Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^coordination_avec_la_loi_du_1er_juillet_-1]
 
 [^coordination_avec_la_loi_du_1er_juillet_-1]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
 
