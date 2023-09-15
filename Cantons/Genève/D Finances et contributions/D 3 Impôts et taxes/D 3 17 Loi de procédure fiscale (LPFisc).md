@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2023-08-29"
+version_date: "2023-09-16"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ La présente loi est applicable aux impôts régis par les lois suivantes et for
 
 ### Art. 4 Département et autorités subordonnées <a id="art-4"></a>
 
-<sup>1</sup> Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires extérieures<sup>(40)</sup> (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
+<sup>1</sup> Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires extérieures<sup>(41)</sup> (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
 
 <sup>2</sup> Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
 
@@ -109,7 +109,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 
 #### Art. 12<sup>(2)</sup> Exceptions au secret fiscal En faveur des autorités cantonales  <a id="art-12"></a>
 
-<sup>1</sup> Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014<sup>(29)</sup>; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1<sup>er</sup> mars 1996; de la loi sur l’administration des communes, du 13 avril 1984<sup>(34)</sup>; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021<sup>(39)</sup>; de la loi sur le revenu déterminant unifié, du 19 mai 2005<sup>(31)</sup>; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :<sup>(27)</sup> a)  au personnel du service des bourses et prêts d'études;<sup>(16)</sup>
+<sup>1</sup> Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014 <sup>(29)</sup>; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1<sup>er</sup> mars 1996; de la loi sur l’administration des communes, du 13 avril 1984<sup>(34)</sup>; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021<sup>(39)</sup>; de la loi sur le revenu déterminant unifié, du 19 mai 2005<sup>(31)</sup>; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :<sup>(27)</sup> a)  au personnel du service des bourses et prêts d'études;<sup>(16)</sup>
 
 - b)  au personnel du service de l’assurance-maladie;
 - c)  à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;<sup>(20)</sup>
@@ -127,7 +127,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 - o)  au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assuranceinvalidité, du 19 juin 1959;
 - p)  à l’office cantonal de l’inspection et des relations du travail<sup>(5)</sup>;
 - q)  au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
-- r)  au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;<sup>(31)</sup>
+- r)   au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;<sup>(31)</sup>
 - s)  au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du 19 mai 2005;<sup>(31)</sup>
 - t)   au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006;<sup>(31)</sup>
 - u)  au personnel de l’institution compétente chargée de l’orientation des bénéficiaires au sens de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021;<sup>(39)</sup>
@@ -603,7 +603,9 @@ En cas de recours du contribuable ou du département à la chambre administrativ
 
 La chambre administrative de la Cour de justice<sup>(21)</sup> prend sa décision après instruction du recours. Elle peut à nouveau déterminer tous les éléments imposables et, après avoir entendu le contribuable, elle peut également modifier la taxation au désavantage de ce dernier.
 
-### Titre VI Modification des décisions et prononcés entrés en force Chapitre I Révision 
+### Titre VI Modification des décisions et prononcés entrés en force
+
+### Chapitre I Révision
 
 #### Art. 55 Motifs <a id="art-55"></a>
 
@@ -677,9 +679,7 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 
 <sup>4</sup> L’exécuteur testamentaire ou l’administrateur de la succession peuvent également demander le rappel d’impôt simplifié.
 
-### Titre VII Inventaire
-
-### Chapitre I Obligation de procéder à un inventaire
+### Titre VII Inventaire Chapitre I Obligation de procéder à un inventaire 
 
 #### Art. 62 <a id="art-62"></a>
 
@@ -878,14 +878,15 @@ Le contribuable marié qui vit en ménage commun avec son conjoint ne répond qu
 
 ### Chapitre V Prescription de la poursuite pénale
 
-#### Art. 77 <a id="art-77"></a>
+#### Art. 77<sup>(40)</sup> Prescription de la poursuite pénale <a id="art-77"></a>
 
 <sup>1</sup> La poursuite pénale se prescrit :
 
-- a)  en cas de violation des obligations de procédure par deux ans et en cas de tentative de soustraction d’impôt par quatre ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de procédure ou la tentative de soustraction a été commise;
-- b)  en cas de soustraction d’impôt consommée, par dix ans à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon incomplète ou par dix ans à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise d’impôt injustifiée a été obtenue, ou des biens ont été dissimulés ou distraits dans la procédure d’inventaire.
+- a)  en cas de violation des obligations de procédure par 3 ans et en cas de tentative de soustraction d’impôt par 6 ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de procédure ou la tentative de soustraction a été commise;
+- b)  en cas de soustraction d’impôt consommée, par 10 ans : 1°  à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69,
+- al. 1), 2°  à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise d’impôt injustifiée a été obtenue (art. 69, al. 1), ou des biens successoraux ont été dissimulés ou distraits dans la procédure d’inventaire (art. 72, al. 1 à 3).
 
-<sup>2</sup> La prescription est interrompue par tout acte de procédure tendant à la poursuite du contribuable ou de l’une des personnes visées à l’article 71. L’interruption de la prescription est opposable tant au contribuable qu’à ces autres personnes. Un nouveau délai commence à courir à chaque interruption; la prescription ne peut toutefois être prolongée de plus de la moitié de sa durée initiale.
+<sup>2</sup> La prescription ne court plus si une décision a été rendue par l’autorité compétente (art. 75) avant l’échéance du délai de prescription.
 
 ### Chapitre VI Perception et prescription des amendes et des frais
 
@@ -897,7 +898,7 @@ Les amendes et les frais résultant de la procédure pénale sont perçus selon 
 
 #### Art. 79 Usage de faux <a id="art-79"></a>
 
-<sup>1</sup> Celui qui, dans le but de commettre une soustraction d’impôt au sens des articles 69 à 71, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres comptables, des bilans, des comptes de résultats, des annexes ou des certificats de salaire et autres attestations de tiers, dans le dessein de tromper le département, sera puni d'une peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.<sup>(4)</sup>
+<sup>1</sup> Celui qui, dans le but de commettre une soustraction d’impôt au sens des articles 69 à 71, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres comptables, des bilans, des comptes de résultat ou des certificats de salaire et autres attestations de tiers dans le dessein de tromper l’autorité fiscale, est puni d’une peine privative de liberté de 3 ans au plus ou d’une peine pécuniaire. Une peine avec sursis peut être assortie d’une amende de 10 000 francs au plus.<sup>(40)</sup>
 
 <sup>2</sup> La répression de la soustraction d’impôt demeure réservée.
 
@@ -915,9 +916,11 @@ Les amendes et les frais résultant de la procédure pénale sont perçus selon 
 
 <sup>2</sup> Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent.<sup>(25)</sup>
 
-#### Art. 81<sup>(4)</sup> Prescription de la poursuite pénale <a id="art-81"></a>
+#### Art. 81<sup>(40)</sup> Prescription de la poursuite pénale <a id="art-81"></a>
 
-La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où le délinquant a exercé sa dernière activité coupable.
+<sup>1</sup> La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où l’auteur a commis sa dernière infraction.
+
+<sup>2</sup> La prescription ne court plus si un jugement de première instance a été rendu avant l’échéance du délai de prescription.
 
 ### Titre III Dispositions générales du code pénal suisse
 
@@ -931,9 +934,9 @@ Les dispositions générales du code pénal suisse, du 21 décembre 1937, sont a
 
 La présente loi entre en vigueur le 1<sup>er</sup> janvier 2002.
 
-### Art. 84 Sanctions pénales <a id="art-84"></a>
+### Art. 84<sup>(40)</sup> Sanctions pénales <a id="art-84"></a>
 
-Les sanctions pénales afférentes à des infractions réalisées avant l’entrée en vigueur de la présente loi sont prononcées conformément à l’ancien droit, dans la mesure où le nouveau droit n’est pas plus favorable.
+Le nouveau droit s’applique au jugement des infractions au cours de périodes fiscales précédant l’entrée en vigueur, le 1<sup>er</sup> janvier 2017, de la modification de la loi fédérale sur l’adaptation de la LIFD et de la LHID aux dispositions générales du code pénal, du 26 septembre 2014, s’il est plus favorable que le droit en vigueur au cours de ces périodes fiscales.
 
 ### Art. 85 Autorités compétentes <a id="art-85"></a>
 
@@ -972,12 +975,10 @@ Modifications et commentaire :
 - 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009
 - 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2<sup>e</sup> partie
 - 16. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012
-- 17. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (12/1a)
-- 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 23.09.2010 07.12.2010 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1
-- 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 01.01.2011 01.01.2011 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2<sup>e</sup> partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2<sup>e</sup> partie, 53 (note), 53, 54 (note),
+- 17. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (12/1a) 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 23.09.2010 07.12.2010 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 01.01.2011 01.01.2011 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2<sup>e</sup> partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2<sup>e</sup> partie, 53 (note), 53, 54 (note),
 - 54) 22. n.t. : 12/1 phr. 1, 12/1i 11.02.2011 01.02.2012 23. n.t. : 12/1 phr. 1, 12/1n 11.02.2011 01.11.2012 24. n.t. : 12/1t 18.03.2011 01.01.2012 25. n.t. : 80/2 27.05.2011 27.09.2011 26. n.t. : rectification selon 7C/1, B 2 05 21.02.2012 21.02.2012 (12/1 phr. 1) 27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2 11.10.2012 01.01.2013 28. n.: 34/1d 20.09.2013 01.01.2014 29. n.t. : Remplacement de « de la loi sur la 24.01.2014 26.11.2014 statistique publique cantonale, du 11 mars 1993 » par « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » : 12/1 phr. 1; n.t. : 12/1g 30. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (12/1f, 12/1u) 31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r; 05.06.2014 06.09.2014 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1; n.t. : 12/1s 32. n.t. : 34/3 29.01.2016 30.03.2016 33. n.: 34/1e; n.t. : 34/2; a. : 34/4 04.11.2016 01.01.2017 34. n.t. : Adjonction de « de la loi sur 25.01.2018 24.03.2018 l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1; n.t. : 12/1k 35. n.t. : 62/10 27.04.2018 01.01.2019
 
 | a.   annulation de la loi 11803 (ad 34/1e, | — | — |
 |---|---|---|
 
-34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023
+34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023
