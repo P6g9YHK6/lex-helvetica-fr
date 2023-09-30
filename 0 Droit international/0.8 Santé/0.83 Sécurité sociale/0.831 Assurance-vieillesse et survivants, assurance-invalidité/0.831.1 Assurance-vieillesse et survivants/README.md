@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 116](https://img.shields.io/badge/Actes-116-A3261F)
+![Actes: 117](https://img.shields.io/badge/Actes-117-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.831.107](0.831.107%20Accord%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%20des%20bateliers%20rh%C3%A9nans%20adopt%C3%A9%20par%20la%20Conf%C3%A9rence%E2%80%A6%20%28r%C3%A9vis%C3%A9%29.md) | Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans adopté par la Conférence gouvernementale chargée de réviser l'accord du 13 février 1961 concernant la sécurité sociale des bateliers rhénans (révisé) (avec annexes) |  | 1987-12-01 | 1993-04-14 ([RO 1988 419](https://fedlex.data.admin.ch/eli/oc/1988/419_419_419)) |
 | [0.831.107.1](0.831.107.1%20Arrangement%20administratif%20pour%20l%27application%20de%20l%27Accord%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%E2%80%A6%20%281987%29.md) | Arrangement administratif du 26 novembre 1987 pour l'application de l'Accord du 30 novembre 1979 concernant la sécurité sociale des bateliers rhénans (avec annexes) |  | 1987-12-01 | 1987-12-01 ([RO 1991 534](https://fedlex.data.admin.ch/eli/oc/1991/534_534_534)) |
 | [0.831.108](0.831.108%20Convention%20europ%C3%A9enne%20relative%20%C3%A0%20la%20protection%20sociale%20des%20agriculteurs%20%281974%29.md) | Convention européenne du 6 mai 1974 relative à la protection sociale des agriculteurs (avec annexe) |  | 1977-06-17 | 1989-07-01 ([RO 1975 2239](https://fedlex.data.admin.ch/eli/oc/1975/2240_2239_2239)) |
+| [0.831.109.123.1](0.831.109.123.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20d%E2%80%99Albanie%20%282022%29.md) | Convention de sécurité sociale du 18 février 2022 entre la Confédération suisse et la République d’Albanie |  | 2023-10-01 | 2023-10-01 ([RO 2023 553](https://fedlex.data.admin.ch/eli/oc/2023/553)) |
 | [0.831.109.136.1](0.831.109.136.1%20Convention%20sur%20la%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20%28avec%20protocole%20final%29.md) | Convention du 25 février 1964 sur la sécurité sociale entre la Confédération suisse et la République fédérale d'Allemagne (avec protocole final) |  | 1966-05-01 | 1990-04-01 ([RO 1966 621](https://fedlex.data.admin.ch/eli/oc/1966/601_621_617)) |
 | [0.831.109.136.11](0.831.109.136.11%20Convention%20compl%C3%A9mentaire%20relative%20aux%20assurances%20sociales%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%E2%80%A6%20%281962%29.md) | Convention complémentaire du 24 décembre 1962 relative aux assurances sociales entre la Confédération suisse et la République fédérale d'Allemagne |  | 1963-11-17 | 1963-11-17 ([RO 1963 939](https://fedlex.data.admin.ch/eli/oc/1963/947_939_975)) |
 | [0.831.109.136.121](0.831.109.136.121%20Premi%C3%A8re%20convention%20compl%C3%A9mentaire%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%E2%80%A6%20%281975%29.md) | Première convention complémentaire du 9 septembre 1975 de la Convention de sécurité sociale du 25 février 1964 entre la Confédération suisse et la République fédérale d'Allemagne |  | 1976-11-01 | 1990-04-01 ([RO 1976 2047](https://fedlex.data.admin.ch/eli/oc/1976/2047_2047_2047)) |
