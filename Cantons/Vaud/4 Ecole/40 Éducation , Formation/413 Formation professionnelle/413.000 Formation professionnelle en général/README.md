@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -26,3 +26,4 @@
 | [413.069.1](413.069.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20des%20%C3%A9l%C3%A8ves%20de%20l%27Ecole%20d%27arts%20appliqu%C3%A9s%20et%20des%20apprentis%E2%80%A6%20%28AF-EAAEPV%29.md) | Arrêté instituant un Fonds des élèves de l'Ecole d'arts appliqués et des apprentis des Ecoles professionnelles artisanale et commerciale de Vevey | AF-EAAEPV | 1994-01-05 | 1994-01-05 |
 | [413.071.1](413.071.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20en%20faveur%20de%20l%27Ecole%20sup%C3%A9rieure%20vaudoise%20d%27informatique%E2%80%A6%20%28AF-ESVIG%29.md) | Arrêté instituant un Fonds en faveur de l'Ecole supérieure vaudoise d'informatique de gestion | AF-ESVIG | 1994-01-05 | 1994-01-05 |
 | [413.073.1](413.073.1%20R%C3%A8glement%20instituant%20un%20fonds%20d%27encouragement%20de%20l%27Ecole%20sup%C3%A9rieure%20de%20la%20sant%C3%A9%20%28ESSant%C3%A9%2C%20RF-ESSant%C3%A9%29.md) | Règlement instituant un fonds d'encouragement de l'Ecole supérieure de la santé (ESSanté) | RF-ESSanté | 2014-01-01 | 2014-01-01 |
+| [413.074.1](413.074.1%20R%C3%A8glement%20cr%C3%A9ation%20d%27un%20fonds%20Joseph%20et%20Berthe%20Eschbach%20Autier%20pour%20l%27attribution%E2%80%A6%20%28RF-Eschbach%29.md) | Règlement création d'un fonds "Joseph et Berthe Eschbach Autier" pour l'attribution de bourses non remboursable à des étudiants et apprentis destinées à l'apprentissage des langues | RF-Eschbach | 2023-10-01 | 2023-10-01 |
