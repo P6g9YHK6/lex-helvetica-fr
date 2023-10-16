@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -28,5 +28,6 @@
 | [916.443.112](916.443.112%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20en%20Suisse%E2%80%A6.md) | Ordonnance de l'OSAV du 10 avril 2017 instituant des mesures destinées à prévenir l'introduction en Suisse de la dermatose nodulaire contagieuse (lumpy skin disease) présente dans certains États membres de l'Union européenne |  | 2017-04-12 | 2019-04-03 ([RO 2019 1083](https://fedlex.data.admin.ch/eli/oc/2019/206)) |
 | [916.443.116](916.443.116%20Ordonnance%20de%20l%E2%80%99OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20la%20propagation%20de%20l%E2%80%99influenza%E2%80%A6.md) | Ordonnance de l’OSAV du 25 mai 2023 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire |  | 2023-05-27 | 2023-08-01 ([RO 2023 416](https://fedlex.data.admin.ch/eli/oc/2023/416)) |
 | [916.443.119](916.443.119%20Ordonnance%20de%20l%E2%80%99OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%E2%80%99introduction%20de%20la%20clavel%C3%A9e%E2%80%A6.md) | Ordonnance de l’OSAV instituant des mesures destinées à prévenir l’introduction de la clavelée et de la variole caprine présentes en Bulgarie et en Espagne |  | 2023-10-06 | 2023-10-06 ([RO 2023 564](https://fedlex.data.admin.ch/eli/oc/2023/564)) |
+| [916.443.120](916.443.120%20Ordonnance%20de%20l%E2%80%99OSAV%20instituant%20des%20mesures%20de%20lutte%20contre%20la%20maladie%20%C3%A9pizootique%20h%C3%A9morragique.md) | Ordonnance de l’OSAV du 16 octobre 2023 instituant des mesures de lutte contre la maladie épizootique hémorragique |  | 2023-10-17 | 2023-10-17 ([RO 2023 586](https://fedlex.data.admin.ch/eli/oc/2023/586)) |
 | [916.443.14](916.443.14%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20de%20compagnie%20%28OITE-AC%29.md) | Ordonnance du 28 novembre 2014 concernant l'importation, le transit et l'exportation d'animaux de compagnie (OITE-AC) | OITE-AC | 2014-12-29 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [916.472](916.472%20Ordonnance%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20l%27Office%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27OSAV%29.md) | Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV) |  | 1986-01-01 | 2023-01-01 ([RO 2022 723](https://fedlex.data.admin.ch/eli/oc/2022/723)) |
