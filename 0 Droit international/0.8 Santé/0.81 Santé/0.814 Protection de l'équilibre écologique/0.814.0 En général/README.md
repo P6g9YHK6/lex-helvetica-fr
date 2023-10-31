@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [0.814.012.168.1](0.814.012.168.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20S%C3%A9n%C3%A9gal%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%E2%80%A6%20%282021%29.md) | Accord du 6 juillet 2021 entre le Conseil fédéral suisse et le Gouvernement de la République du Sénégal relatif à la mise en œuvre de l’Accord de Paris de la Convention cadre des Nations Unies sur le changement climatique |  | 2021-09-04 | 2021-09-04 ([RO 2021 526](https://fedlex.data.admin.ch/eli/oc/2021/526)) |
 | [0.814.012.174.5](0.814.012.174.5%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20le%20Royaume%20de%20Tha%C3%AFlande%20%282022%29.md) | Accord de mise en œuvre du 24 juin 2022 de l’Accord de Paris entre la Confédération Suisse et le Royaume de Thaïlande |  | 2022-08-23 | 2022-08-23 ([RO 2022 433](https://fedlex.data.admin.ch/eli/oc/2022/433)) |
 | [0.814.012.176.7](0.814.012.176.7%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20le%20Gouvernement%20d%E2%80%99Ukraine%20%282022%29.md) | Accord de mise en œuvre du 4 juillet 2022 de l’Accord de Paris entre le Conseil fédéral suisse et le Gouvernement d’Ukraine |  | 2022-09-02 | 2022-09-02 ([RO 2022 457](https://fedlex.data.admin.ch/eli/oc/2022/457)) |
+| [0.814.012.177.6](0.814.012.177.6%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20la%20R%C3%A9publique%20orientale%20de%20l%E2%80%99Uruguay%20%282022%29.md) | Accord de mise en œuvre du 12 décembre 2022 de l’Accord de Paris entre la Confédération Suisse et la République orientale de l’Uruguay |  | 2023-11-01 | 2023-11-01 ([RO 2023 608](https://fedlex.data.admin.ch/eli/oc/2023/608)) |
 | [0.814.012.177.9](0.814.012.177.9%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20la%20R%C3%A9publique%20de%20Vanuatu%20%282021%29.md) | Accord de mise en œuvre du 11 novembre 2021 de l’Accord de Paris entre la Confédération suisse et la République de Vanuatu |  | 2022-01-10 | 2022-01-10 ([RO 2021 925](https://fedlex.data.admin.ch/eli/oc/2021/925)) |
 | [0.814.02](0.814.02%20Convention%20de%20Vienne%20pour%20la%20protection%20de%20la%20couche%20d%27ozone%20%281985%29.md) | Convention de Vienne du 22 mars 1985 pour la protection de la couche d'ozone (avec annexes) |  | 1988-09-22 | 2023-07-06 ([RO 2023 376](https://fedlex.data.admin.ch/eli/oc/2023/376)) |
 | [0.814.021](0.814.021%20Protocole%20de%20Montr%C3%A9al%20relatif%20%C3%A0%20des%20substances%20qui%20appauvrissent%20la%20couche%20d%27ozone%20%281987%29.md) | Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d'ozone (avec annexe) |  | 1989-01-01 | 2020-05-27 ([RO 1989 476](https://fedlex.data.admin.ch/eli/oc/1989/476_476_476)) |
