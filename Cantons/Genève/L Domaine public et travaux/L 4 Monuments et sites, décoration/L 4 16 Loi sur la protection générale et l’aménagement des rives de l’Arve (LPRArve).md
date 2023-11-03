@@ -4,7 +4,7 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2019-02-18"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -38,11 +38,9 @@ Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus part
 
 Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
 
-## Art. 5<sup>(8)</sup> Requêtes en autorisation de construire <a id="art-5"></a>
+## Art. 5<sup>(11)</sup> Requêtes en autorisation de construire <a id="art-5"></a>
 
-<sup>1</sup> Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature<sup>(10)</sup>, ainsi que de la commission consultative de la diversité biologique.
-
-<sup>2</sup> Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la nature<sup>(10)</sup>, ainsi qu’à la commission consultative de la diversité biologique.
+Les requêtes en autorisation de construire font l’objet d’un préavis de la commune concernée et de l’office du patrimoine et des sites, ainsi que de l’office cantonal de l’agriculture et de la nature lorsque le projet de construction touche la sauvegarde du cadre végétal.
 
 ## Art. 6 Secteurs inconstructibles <a id="art-6"></a>
 
@@ -95,3 +93,4 @@ Modifications :
 | 8. n.t. : 5 | 22.09.2017 18.11.2017 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 04.09.2018 04.09.2018 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 7) | 18.02.2019 18.02.2019 |
+| 11. n.t. : 5 | 01.09.2023 04.11.2023 |

@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2022-08-20"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -49,7 +49,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b)  formation et recherche;
 - c)  prévention;
 - d)  aide aux malades sur le plan social;
-- e)  soins palliatifs dispensés aux patients selon une approche globale, intégrant notamment les aspects sociaux et psychologiques dans les soins.<sup>(23)</sup>
+- e)  soins palliatifs dispensés aux patients selon une approche globale, intégrant notamment les aspects sociaux et psychologiques dans les soins;<sup>(23)</sup>
+- f)   exploitation d’un centre d’expertises médicales.<sup>(47)</sup>
 
 #### Art. 2A<sup>(37)</sup> Contrats de prestations <a id="art-2a"></a>
 
@@ -243,7 +244,7 @@ Les établissements  reçoivent :<sup>(41)</sup> a)  les personnes malades;
 Le conseil d’administration prévu à l’article 6 de la présente loi est composé des membres suivants :<sup>(41)</sup> a)  1 membre par parti politique représenté au Grand Conseil, désigné par celui-ci;<sup>(42)</sup>
 
 - b)  6 membres désignés par le Conseil d’Etat;<sup>(42)</sup>
-- c)  2 membres désignés par le Conseil d’Etat, sur proposition : 1° du département chargé de la santé du canton de Vaud, 2° des présidents des Conseils départementaux des départements français limitrophes;<sup>(42)</sup>
+- c)  2 membres désignés par le Conseil d’Etat, sur proposition : 1°  du département chargé de la santé du canton de Vaud, 2°  des présidents des Conseils départementaux des départements français limitrophes;<sup>(42)</sup>
 - d)  le président de l’Association des médecins du canton de Genève;<sup>(42)</sup>
 - e)  3 membres élus par le personnel.<sup>(42)</sup>
 
@@ -281,7 +282,7 @@ La responsabilité des questions médicales incombe, sous l’autorité du direc
 
 <sup>1</sup> Les médecins chefs de service sont engagés par le conseil d’administration des établissements et le recteur de l’Université de Genève. Le règlement sur la collaboration hospitalo-universitaire et le statut du corps professoral, du 19 janvier 2011, règle leur statut.
 
-<sup>2</sup> A titre exceptionnel, le conseil d’administration des établissements peut procéder seul à la nomination d’un chef de service hospitalier n’exerçant pas simultanément une fonction professorale lorsque, d’une part, la spécificité et le bon fonctionnement d’un service médical le requièrent et que, d’autres part, l’Université de Genève n’envisage pas la création d’un poste professoral.
+<sup>2</sup> A titre exceptionnel, le conseil d’administration des établissements peut procéder seul à la nomination d’un chef de service hospitalier n’exerçant pas simultanément une fonction professorale lorsque, d’une part, la spécificité et le bon fonctionnement d’un service médical le requièrent et que, d’autre part, l’Université de Genève n’envisage pas la création d’un poste professoral.
 
 #### Art. 21C<sup>(36)</sup> Services d’appui <a id="art-21c"></a>
 
@@ -343,15 +344,17 @@ Modifications :
 |---|---|
 | 2. n.t. : 20/1d | 21.01.1982 13.03.1982 |
 | 3. n. : 11A; n.t. : 10 | 11.11.1983 01.01.1984 |
-| 4. n. : chap. VIII du titre I (17A-17E) | 11.11.1983 01.01.1984 |
+| 4. n. : chap. VIII du titre I, 17A, 17B, 17C, 17D, 17E | 11.11.1983 01.01.1984 |
 | 5. n.t. : 1/c, 13/1, chap. III du titre II, 26, 28/1, 28/5, 29/1 | 24.05.1984 21.07.1984 |
-| 6. n. : 35A, 35B; n.t. : 1/e, chap. V du titre II, 33-35 | 14.12.1984 01.01.1985 |
+| 6. n. : 35A, 35B; n.t. : 1/e, chap. V du titre II, 33, 34, 35 | 14.12.1984 01.01.1985 |
 | 7. n.t. : 17D/4 | 12.09.1985 01.01.1986 |
-| 8. n. : 10/3; n.t. : 3, 5/2, 5/4, chap. IV du titre I, 12, 19, 20/2, 23, 24/1-2, 25/1, 27, 28/2, 31/2, 34/2; n.t. : 13/1; a. : 13/3-4; n.t. : 20/4, 24/4, 28/4, 31/4, 34/4 | 10.04.1987 01.07.1987 01.01.1988 31.12.1989 |
+| 8. n. : 10/3; n.t. : 3, 5/2, 5/4, chap. IV du titre I, 12, 19, 20/2, 23, 24/1, 24/2, 24/4, 25/1, 27, 28/2, 31/2, 34/2 | 10.04.1987 01.07.1987 |
+| n.t. : 13/1; a. : 13/3, 13/4 | 01.01.1988 |
+| n.t. : 20/4, 24/4, 28/4, 31/4, 34/4 | 31.12.1989 |
 | 9. n. : (d. : 35B-36 >> 39-40) 36, 37, (d. : titre III >> titre IV) titre III, 38; n.t. : titre IV | 15.09.1988 12.11.1988 |
 | 10. n.t. : 9/6 | 16.09.1988 12.11.1988 |
 | 11. n.t. : 5/2 phr. 2 | 24.02.1989 22.04.1989 |
-| 12. a. : 10/2-3 | 22.06.1989 19.08.1989 |
+| 12. a. : 10/2, 10/3 | 22.06.1989 19.08.1989 |
 | 13. n.t. : 1/d, chap. IV du titre II, 30, 31/5; a. : 33/2 | 10.11.1989 13.01.1990 |
 | 14. n.t. : 20, 24, 28, 31, 34 | 26.04.1990 23.06.1990 |
 | 15. n.t. : 20/1d | 14.02.1992 11.04.1992 |
@@ -360,7 +363,7 @@ Modifications :
 
 - 18. n.t. : dénomination du département (17B) 28.04.1994 25.06.1994
 
-| 19. n. : 7A, 10A, 17C/6, 20A, 21A-21B; n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1-2, 17A/1a, 17A/4-5, 17C/1-3, 17C/5, 17E, chap. I du titre II, 18-19, 20/1-2, 21, chap. V du titre II, 34/1a, 35/2; a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du titre II (30-32), titre III (36-37), 38-39 | 18.11.1994 05.01.1995 |
+| 19. n. : 7A, 10A, 17C/6, 20A, 21A, 21B; n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1, 11A/2, 17A/1a, 17A/4, 17A/5, 17C/1, 17C/2, 17C/3, 17C/5, 17E, chap. I du titre II, 18, 19, 20/1, 20/2, 21, chap. V du titre II, 34/1a, 35/2; a. : chap. II du titre II, 22, 23, 24, 25, chap. III du titre II, 26, 27, 28, 29, chap. IV du titre II, 30, 31, 32, titre III, 36, 37, 38, 39 | 18.11.1994 05.01.1995 |
 |---|---|
 | 20. n.t. : 17A/5 | 23.03.1995 13.05.1995 |
 | 21. n.t. : 17C/6 | 14.09.1995 11.11.1995 |
@@ -372,7 +375,7 @@ Modifications :
 | 27. n.t. : 6/4 | 18.03.2005 14.05.2005 |
 | 28. n. : (d. : 20/2-6 >> 20/3-7) 20/2; n.t. : 20/1a | 15.12.2005 14.02.2006 |
 | 29. n.t. : rectification selon 7C/1, B 2 05 (17B) | 28.02.2006 28.02.2006 |
-| 30. n. : 9A; n.t. : 9/1, 9/9, 10A, 17; a. : chap. VIII, 17A-17E | 07.04.2006 01.09.2006 |
+| 30. n. : 9A; n.t. : 9/1, 9/9, 10A, 17; a. : chap. VIII, 17A, 17B, 17C, 17D, 17E | 07.04.2006 01.09.2006 |
 | 31. n.t. : 11/2, 21A bis/3 | 13.06.2008 17.03.2009 |
 | 32. n.t. : 9/7 | 27.08.2009 01.01.2011 |
 | 33. n. : (d. : 11/2 >> 11/3) 11/2 | 07.05.2010 06.07.2010 |
@@ -389,3 +392,4 @@ Modifications :
 | 44. n.t. : rectification selon 7C/1, B 2 05 (12/2b) | 04.09.2018 04.09.2018 |
 | 45. n. : 2A/4; n.t. : 2A/2 phr. 2 | 28.08.2020 31.10.2020 |
 | 46. n. : 20A/5, 21A/2; n.t. : 7/h; a. : 21A/3 | 19.05.2022 20.08.2022 |
+| 47. n. : 2/2f | 01.09.2023 04.11.2023 |
