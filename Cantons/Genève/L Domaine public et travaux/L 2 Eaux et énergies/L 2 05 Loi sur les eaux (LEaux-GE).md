@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2018-09-04"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -98,7 +98,9 @@ Il est interdit de porter atteinte aux eaux publiques ou privées, notamment par
 
 <sup>3</sup> Les propriétaires riverains et les communes sont tenus, dès qu’ils en ont connaissance, d’aviser l’autorité compétente de toute observation particulière sur les cours d’eau et les rives.
 
-## Titre II<sup>(21)</sup> Protection des cours d'eau et des rives Chapitre I<sup>(21)</sup> Protection et gestion des cours d'eau et des rives 
+## Titre II<sup>(21)</sup> Protection des cours d'eau et des rives
+
+## Chapitre I<sup>(21)</sup> Protection et gestion des cours d'eau et des rives
 
 ### Art. 10<sup>(21)</sup> Fonctions écologiques des cours d'eau et des rives <a id="art-10"></a>
 
@@ -179,15 +181,13 @@ Le canton assure la protection contre les crues au sens de l'article 6 de la loi
 - b)  des constructions ou installations en relation avec le cours d'eau;
 - c)  la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du terrain naturel.
 
-<sup>4</sup> Ces dérogations doivent être approuvées par le département et faire l’objet, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, d’une consultation de la commune et de la commission des monuments, de la nature et des sites.<sup>(40)</sup>
+<sup>4</sup> Ces dérogations doivent être approuvées par le département et faire l’objet d’une consultation de la commune.<sup>(42)</sup>
 
-<sup>5</sup> Les demandes d’autorisation instruites en procédure accélérée doivent être approuvées par le département et être soumises, pour préavis, à la commune concernée ainsi qu’à l’office du patrimoine et des sites.<sup>(40)</sup>
+<sup>5</sup> Ces dérogations peuvent être assorties de charges ou conditions.<sup>(42)</sup>
 
-<sup>6</sup> Ces dérogations peuvent être assorties de charges ou conditions.<sup>(40)</sup>
+<sup>6</sup> Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département<sup>(41)</sup> peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.<sup>(42)</sup>
 
-<sup>7</sup> Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département<sup>(41)</sup> peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.<sup>(40)</sup>
-
-<sup>8</sup> Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(40)</sup>
+<sup>7</sup> Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(42)</sup>
 
 ## Chapitre II<sup>(21)</sup> Qualité et quantité des eaux
 
@@ -1104,7 +1104,11 @@ Sont abrogés :
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil fédéral le 08.01.1962 Modifications : 1. n.t. : 8/2 phr. 1, 108/2 phr. 2 19.04.1963 31.05.1963 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 06.12.1968 01.03.1969 134-135, 138-142, 144-147 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 09.10.1969 22.11.1969 149;
+L 2 05      L sur les eaux 05.07.1961 18.08.1961
+
+- a. approuvée par le Conseil fédéral le 08.01.1962 Modifications :
+
+1\. n.t. : 8/2 phr. 1, 108/2 phr. 2 19.04.1963 31.05.1963 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 06.12.1968 01.03.1969 134-135, 138-142, 144-147 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 09.10.1969 22.11.1969 149;
 
 - a. : 150
 
@@ -1140,4 +1144,4 @@ L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil f�
 
 - a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV du titre V, chap. V du titre V
 
-36\. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; n.t. : 22.09.2017 18.11.2017 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7)
+36\. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; n.t. : 22.09.2017 18.11.2017 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7) 42. n.t. : 15/4; 01.09.2023 04.11.2023 a. : 15/5 (d. : 15/6-8 >> 15/5-7)

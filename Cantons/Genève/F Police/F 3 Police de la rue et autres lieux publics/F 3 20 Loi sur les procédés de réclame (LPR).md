@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2023-08-29"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -65,12 +65,12 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 
 ### Art. 7 Protection du patrimoine et des sites <a id="art-7"></a>
 
-<sup>1</sup> L’office du patrimoine et des sites doit être consulté préalablement par l’autorité de décision pour les procédés de réclame apposés sur ou à proximité des immeubles suivants :<sup>(13)</sup> a)  immeubles classés ou inscrits à l’inventaire au sens des articles 7 et suivants de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les immeubles situés dans les périmètres des plans de sites au sens des articles 38 et suivants de ladite loi;
+<sup>1</sup> Les procédés de réclame qui répondent aux prescriptions de la présente loi et dont l’emplacement, la forme et l’échelle sont adaptés aux éléments protégés et à l’esthétique des lieux peuvent être autorisés sur ou à proximité des immeubles suivants :<sup>(20)</sup> a)  immeubles classés ou inscrits à l’inventaire au sens des articles 7 et suivants de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les immeubles situés dans les périmètres des plans de sites au sens des articles 38 et suivants de ladite loi;
 
 - b)  immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, ainsi que dans la zone agricole et la zone des bois et forêts au sens des articles 20 et 23 de ladite loi;
 - c)  immeubles situés dans les périmètres délimités par les règlements spéciaux au sens de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
-<sup>2</sup> Si malgré un préavis défavorable, la commune approuve la demande d’autorisation, elle notifie sa décision au département du territoire<sup>(14)</sup>, qui a qualité pour recourir.
+<sup>2</sup> La commune peut solliciter un préavis de l’office du patrimoine et des sites pour les procédés de réclame apposés sur ou à proximité des immeubles visés à l’alinéa 1.<sup>(20)</sup>
 
 <sup>3</sup> Demeurent réservées les prescriptions particulières en matière de procédés de réclame figurant dans les plans de site et leurs règlements ou dans les règlements spéciaux édictés en application de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
@@ -367,3 +367,4 @@ Modifications :
 - 17. n.t. : rectification selon 7C/1, B 2 05 (6/3, 31.08.2021 31.08.2021 6/4)
 - 18. n. : 9/3; n.t. : 3/2 phr. 1 23.03.2023 01.07.2023
 - 19. n.t. : rectification selon 7C/1, B 2 05 (6/3, 29.08.2023 29.08.2023 6/4)
+- 20. n.t. : 7/1 phr. 1, 7/2 01.09.2023 04.11.2023

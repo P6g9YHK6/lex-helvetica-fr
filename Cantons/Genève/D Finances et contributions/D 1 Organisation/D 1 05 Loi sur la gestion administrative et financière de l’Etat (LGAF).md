@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2020-08-27"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -460,13 +460,15 @@ A titre exceptionnel, si des circonstances particulières empêchent absolument 
 
 #### Art. 42 Absence de vote de la loi budgétaire <a id="art-42"></a>
 
-<sup>1</sup> En l'absence de vote de la loi budgétaire au 1<sup>er</sup> janvier, le Conseil d'Etat est autorisé à engager les moyens financiers nécessaires aux activités ordinaires de l'Etat.
+<sup>1</sup> En l’absence de vote de la loi budgétaire annuelle, le Conseil d’Etat est autorisé à engager les moyens financiers nécessaires aux activités ordinaires de l’Etat.<sup>(8)</sup>
 
 <sup>2</sup> Les charges de fonctionnement sont engagées sur la base et en proportion des montants figurant au budget de l'année précédente, selon le principe des douzièmes provisoires.
 
 <sup>3</sup> Les dépenses d'investissement sont engagées conformément aux bases légales qui les ont autorisées.
 
 <sup>4</sup> Le Conseil d’Etat communique au Grand Conseil les autorisations de dépenses et les estimations de revenus résultant de l’application des douzièmes provisoires, avant le 31 janvier.<sup>(2)</sup>
+
+<sup>5</sup> Le Conseil d’Etat est tenu, en l'absence de vote de la loi budgétaire au 1<sup>er</sup> janvier, de transmettre un nouveau projet de loi budgétaire annuelle au Grand Conseil avant le 31 mars. Si la nouvelle loi budgétaire annuelle n'est pas adoptée par le Grand Conseil, l'alinéa 1 s'applique.<sup>(8)</sup>
 
 ## Chapitre V Financements spéciaux et fonds affectés
 
@@ -709,3 +711,4 @@ Modifications :
 - 5. n.t. : rectification selon 7C/1, B 2 05 (2, 19.06.2019 19.06.2019 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e)
 - 6. n. : 68/a<sup>bis</sup>; n.t. : 68/a, 68/c 29.08.2019 02.11.2019
 - 7. n. : 69; n.t. : 12/2a 04.06.2020 27.08.2020
+- 8. n. : 42/5; n.t. : 42/1 01.09.2023 04.11.2023
