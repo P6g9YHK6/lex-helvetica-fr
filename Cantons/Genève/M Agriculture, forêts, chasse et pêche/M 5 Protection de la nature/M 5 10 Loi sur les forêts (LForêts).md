@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2019-10-01"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -159,13 +159,11 @@ A la suite de la constatation de la nature forestière de terrains, la modificat
 - b)  des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de constructions existantes;
 - c)  des constructions respectant l’alignement fixé par un plan d’affectation du sol, un plan d’alignement, ou s’inscrivant dans un alignement de constructions existantes, pour autant que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne porte pas atteinte à la valeur biologique de la lisière.<sup>(3)</sup>
 
-<sup>3</sup> Sont consultés préalablement, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, le département, la commune, la commission consultative de la diversité biologique et la commission des monuments, de la nature et des sites.<sup>(16)</sup>
+<sup>3</sup> Les demandes d’autorisation de construire sont soumises, pour préavis, à la commune concernée ainsi qu’à l’office cantonal de l’agriculture et de la nature.<sup>(19)</sup>
 
-<sup>4</sup> Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, au département, à la commune concernée, à la commission consultative de la diversité biologique ainsi qu’à l’office du patrimoine et des sites.<sup>(16)</sup>
+<sup>4</sup> L’octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bienêtre des habitants, ainsi qu’à la sécurité de ces derniers et des installations; ces dérogations peuvent être assorties de conditions relatives à l’entretien de la lisière et faire l’objet de compensations en faveur de la protection de la nature et du paysage.<sup>(19)</sup>
 
-<sup>5</sup> L’octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bienêtre des habitants, ainsi qu’à la sécurité de ces derniers et des installations; ces dérogations peuvent être assorties de conditions relatives à l’entretien de la lisière et faire l’objet de compensations en faveur de la protection de la nature et du paysage.<sup>(18)</sup>
-
-<sup>6</sup> Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(16)</sup>
+<sup>5</sup> Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(19)</sup>
 
 #### Art. 12 Responsabilité <a id="art-12"></a>
 
@@ -583,4 +581,30 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 ### Art. 69 Dispositions transitoires <a id="art-69"></a>
 
-La commission cantonale consultative des forêts reste en fonction jusqu'au 31 décembre 1999. 56/1, 58/1, 58/2, 63/3; a. : 4/2a (d. : 4/2b-d >> 4/2a-c)
+La commission cantonale consultative des forêts reste en fonction jusqu'au 31 décembre 1999.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+M 5 10     L sur les forêts 20.05.1999 15.11.1999 Modifications :
+
+- 1. n.t. : 11/2 phr. 1, 47 20.05.1999 01.01.2000
+- 2. n.t. : 63-64 11.06.1999 01.01.2000
+- 3. n. : 11/4; n.t. : 11/2c 28.04.2005 28.06.2005
+- 4. n.t. : rectification selon 7C/1, B 2 05 28.02.2006 28.02.2006 (11/2 phr. 1)
+- 5. n.t. : 62/4; a. : 65 17.11.2006 27.01.2007
+- 6. n.t. : 58/2e 23.03.2007 01.01.2008
+- 7. n.t. : 63 (note), 63/1 18.09.2008 01.01.2009
+- 8. a. : 64 26.09.2010 01.01.2011
+- 9. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (63 (note), 63/1)
+- 10. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (11/2 phr. 1)
+- 11. n.t. : 58/2a 04.10.2013 01.01.2014
+- 12. n.t. : 4/5 24.01.2014 04.02.2015
+- 13. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (11/2)
+- 14. n.t. : 43/2 23.01.2015 21.03.2015
+- 15. n. : 4/2d, (d. : 4/3-5 >> 4/5-7) 4/3, 4/4; 01.09.2016 01.01.2017 n.t. : 4/5, 5 (note), 11/1
+- 16. n. : (d. : 11/3-4 >> 11/5-6) 11/3, 11/4; 22.09.2017 18.11.2017 n.t. : 11/2 phr. 1
+- 17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 04.09.2018 04.09.2018 11/2 phr. 1)
+- 18. n. : 25A, 25B; 24.01.2019 01.10.2019 n.t. : 4/2 phr. 1, 4/3, 4/7, 8, 9, 11/5, 19/1, 25, 56/1, 58/1, 58/2, 63/3;
+- a. : 4/2a (d. : 4/2b-d >> 4/2a-c)
+
+19\. n.t. : 11/3; 01.09.2023 04.11.2023 a. : 11/4 (d. : 11/5-6 >> 11/4-5)
