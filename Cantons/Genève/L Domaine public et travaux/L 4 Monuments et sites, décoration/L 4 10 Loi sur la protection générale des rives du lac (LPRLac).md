@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2023-01-28"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -148,9 +148,9 @@ Toute division parcellaire peut être subordonnée au dépôt d’une demande pr
 
 <sup>1</sup> Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11.
 
-<sup>2</sup> Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature<sup>(16)</sup>, ainsi que de la commission consultative de la diversité biologique.
+<sup>2</sup> Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, ainsi que de l’office cantonal de l’agriculture et de la nature lorsque le projet de construction touche la protection des grèves et des roselières ou la sauvegarde du cadre végétal.<sup>(20)</sup>
 
-<sup>3</sup> Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la nature<sup>(16)</sup>, ainsi qu’à la commission consultative de la diversité biologique.
+<sup>3</sup> Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, ainsi qu’à l’office cantonal de l’agriculture et de la nature lorsque le projet de construction touche la protection des grèves et des roselières ou la sauvegarde du cadre végétal.<sup>(20)</sup>
 
 ### Art. 14 Restrictions du droit de propriété <a id="art-14"></a>
 
@@ -183,3 +183,4 @@ Modifications :
 - 17. n.t. : 2/1 phr. 1 07.06.2019 07.09.2019
 - 18. n. : 2/6, 2B; n.t. : 2/1, 2/2, 2/3 25.02.2022 30.04.2022
 - 19. n. : 1A 25.11.2022 28.01.2023
+- 20. n.t. : 13/2, 13/3 01.09.2023 04.11.2023
