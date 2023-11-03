@@ -4,7 +4,7 @@ nr: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 short: "LCCDB"
 link: "https://www.lexfind.ch/fe/de/tol/31691"
-version_date: "2019-02-18"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -48,9 +48,7 @@ La présente loi a pour but d’instituer une commission consultative de la dive
 <sup>2</sup> Elle préavise notamment :
 
 - a)  les mesures régulatrices de la faune, conformément à l’article 34, alinéa 3 de la loi sur la faune, du 7 octobre 1993;
-- b)  les dérogations en matière de distance des constructions par rapport à la lisière de la forêt, conformément à l’article 11 de la loi sur les forêts, du 20 mai 1999;
-- c)  l’aménagement de chemins pédestres et d’emplacements pour les promeneurs dans le périmètre protégé des rives du Rhône, conformément à l’article 4, alinéa 2, de la loi sur la protection générale des rives du Rhône, du 27 janvier 1989;
-- d)  toute autre mesure de sa compétence, par l’effet d’une loi ou d’un règlement.
+- b)  toute autre mesure de sa compétence, par l’effet d’une loi ou d’un règlement.<sup>(9)</sup>
 
 <sup>3</sup> Elle est consultée sur tous les projets susceptibles d’avoir une incidence sur la flore, la faune et les sites et biotopes favorables à la diversité biologique.
 
@@ -127,11 +125,4 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2000.
 
 Modifications :
 
-- 1. n.t. : rectification selon 7C/1, B 2 05 (5) 30.05.2006 30.05.2006
-- 2. n.t. : rectification selon 7C/1, B 2 05 (5/3) 11.11.2008 11.11.2008
-- 3. n.t. : 4/2, 4/3b, 4/3c 02.07.2010 31.08.2010
-- 4. n. : 3/1d 14.09.2012 10.11.2012
-- 5. n. : 3/5 24.01.2014 04.02.2015
-- 6. n.t. : 4/3a, 4/3f, 6/4 23.01.2015 21.03.2015
-- 7. n.t. : 5/3 18.03.2016 17.05.2016
-- 8. n.t. : rectification selon 7C/1, B 2 05 (5/3) 18.02.2019 18.02.2019
+1\. n.t. : rectification selon 7C/1, B 2 05 (5) 30.05.2006 30.05.2006 2. n.t. : rectification selon 7C/1, B 2 05 (5/3) 11.11.2008 11.11.2008 3. n.t. : 4/2, 4/3b, 4/3c 02.07.2010 31.08.2010 4. n. : 3/1d 14.09.2012 10.11.2012 5. n. : 3/5 24.01.2014 04.02.2015 6. n.t. : 4/3a, 4/3f, 6/4 23.01.2015 21.03.2015 7. n.t. : 5/3 18.03.2016 17.05.2016 8. n.t. : rectification selon 7C/1, B 2 05 (5/3) 18.02.2019 18.02.2019 9. a. : 3/2b, 3/2c (d. : 3/2d >> 3/2b) 01.09.2023 04.11.2023
