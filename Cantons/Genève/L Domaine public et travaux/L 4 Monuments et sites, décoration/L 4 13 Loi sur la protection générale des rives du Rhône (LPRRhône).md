@@ -4,7 +4,7 @@ nr: "L 4 13"
 title: "Loi sur la protection générale des rives du Rhône"
 short: "LPRRhône"
 link: "https://www.lexfind.ch/fe/de/tol/31315"
-version_date: "2018-09-04"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ La présente loi a pour but de protéger le site du Rhône, de ses rives et de l
 
 <sup>1</sup> Sous réserve de besoins d’utilité publique, aucune route ou chemin carrossable, aucune modification du relief du terrain existant, aucun parc de stationnement, aucune clôture ne peuvent être réalisés à l’intérieur du périmètre précité. Les aménagements résultant de besoins de l’agriculture ou d’une opération d’amélioration foncière peuvent toutefois être autorisés.
 
-<sup>2</sup> L’aménagement de chemins pédestres et d’emplacements pour les promeneurs peut, sur préavis de la commune intéressée, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique être réalisé en dehors des réserves naturelles.<sup>(2)</sup>
+<sup>2</sup> L’aménagement de chemins pédestres et d’emplacements pour les promeneurs peut, sur préavis de la commune intéressée et de l’office cantonal de l’agriculture et de la nature, être réalisé en dehors des réserves naturelles; leur impact sur le paysage est pris en considération.<sup>(9)</sup>
 
 <sup>3</sup> La réalisation de certains ouvrages utiles à la protection contre l’érosion demeure réservée. Il en est de même pour l’extraction de gravier dans des périmètres agréés par le Conseil d’Etat ou pour l’extension des secteurs boisés, mais pour autant que celles-ci n’entrent pas en contradiction avec le but de la présente loi et qu’elles ne portent pas une atteinte permanente au site.
 
@@ -60,7 +60,7 @@ Les mesures sectorielles de protection, telles que plans de site ou règlements 
 
 Modifications :
 
-| 1. n.t. : dénomination du département (7/1- 2) | 28.04.1994 25.06.1994 |
+| 1. n.t. : dénomination du département (7/1, 7/2) | 28.04.1994 25.06.1994 |
 |---|---|
 | 2. n.t. : 4/2 | 20.05.1999 01.01.2000 |
 | 3. n.t. : 5 | 17.03.2006 16.05.2006 |
@@ -69,3 +69,4 @@ Modifications :
 | 6. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 04.03.2013 04.03.2013 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 15.05.2014 15.05.2014 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 04.09.2018 04.09.2018 |
+| 9. n.t. : 4/2 | 01.09.2023 04.11.2023 |
