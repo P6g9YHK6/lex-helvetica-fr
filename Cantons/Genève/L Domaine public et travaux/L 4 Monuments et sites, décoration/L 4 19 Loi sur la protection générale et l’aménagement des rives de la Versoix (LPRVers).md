@@ -4,7 +4,7 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2019-02-18"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -64,11 +64,11 @@ Sauf dispositions contraires contenues dans les plans de secteurs, aucune constr
 - b)  l'aménagement de structure d'accueil, de chemins pédestres, d’emplacements pour les promeneurs et pistes cavalières;
 - c)  la réalisation de certains ouvrages utiles au cours d'eau, à la protection des milieux naturels ou contre l'érosion.
 
-## Art. 7<sup>(10)</sup> Autorisation de construire <a id="art-7"></a>
+## Art. 7<sup>(13)</sup> Autorisation de construire <a id="art-7"></a>
 
-<sup>1</sup> Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l’article 2, alinéa 1, la délivrance des autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d’assainissement du site.
+<sup>1</sup> Les requêtes en autorisation de construire font l’objet d’un préavis de la commune concernée et de l’office du patrimoine et des sites, ainsi que de l’office cantonal de l’agriculture et de la nature lorsque le projet de construction touche la sauvegarde du cadre végétal.
 
-<sup>2</sup> Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la nature<sup>(12)</sup>, ainsi qu’à la commission consultative de la diversité biologique.
+<sup>2</sup> Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l’article 2, alinéa 1, la délivrance des autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d’assainissement du site.
 
 ## Art. 8 Terres agricoles <a id="art-8ter"></a>
 
@@ -126,3 +126,4 @@ Modifications :
 - 10. n.t. : 7 22.09.2017 18.11.2017
 - 11. n.t. : rectification selon 7C/1, B 2 05 (8, 04.09.2018 04.09.2018 13/1, 13/2)
 - 12. n.t. : rectification selon 7C/1, B 2 05 (7/2, 18.02.2019 18.02.2019 9)
+- 13. n.t. : 7 01.09.2023 04.11.2023

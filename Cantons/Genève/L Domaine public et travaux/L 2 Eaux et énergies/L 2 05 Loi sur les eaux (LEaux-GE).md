@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2018-09-04"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -98,7 +98,9 @@ Il est interdit de porter atteinte aux eaux publiques ou privées, notamment par
 
 <sup>3</sup> Les propriétaires riverains et les communes sont tenus, dès qu’ils en ont connaissance, d’aviser l’autorité compétente de toute observation particulière sur les cours d’eau et les rives.
 
-## Titre II<sup>(21)</sup> Protection des cours d'eau et des rives Chapitre I<sup>(21)</sup> Protection et gestion des cours d'eau et des rives 
+## Titre II<sup>(21)</sup> Protection des cours d'eau et des rives
+
+## Chapitre I<sup>(21)</sup> Protection et gestion des cours d'eau et des rives
 
 ### Art. 10<sup>(21)</sup> Fonctions écologiques des cours d'eau et des rives <a id="art-10"></a>
 
@@ -179,15 +181,13 @@ Le canton assure la protection contre les crues au sens de l'article 6 de la loi
 - b)  des constructions ou installations en relation avec le cours d'eau;
 - c)  la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du terrain naturel.
 
-<sup>4</sup> Ces dérogations doivent être approuvées par le département et faire l’objet, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, d’une consultation de la commune et de la commission des monuments, de la nature et des sites.<sup>(40)</sup>
+<sup>4</sup> Ces dérogations doivent être approuvées par le département et faire l’objet d’une consultation de la commune.<sup>(42)</sup>
 
-<sup>5</sup> Les demandes d’autorisation instruites en procédure accélérée doivent être approuvées par le département et être soumises, pour préavis, à la commune concernée ainsi qu’à l’office du patrimoine et des sites.<sup>(40)</sup>
+<sup>5</sup> Ces dérogations peuvent être assorties de charges ou conditions.<sup>(42)</sup>
 
-<sup>6</sup> Ces dérogations peuvent être assorties de charges ou conditions.<sup>(40)</sup>
+<sup>6</sup> Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département<sup>(41)</sup> peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.<sup>(42)</sup>
 
-<sup>7</sup> Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département<sup>(41)</sup> peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.<sup>(40)</sup>
-
-<sup>8</sup> Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(40)</sup>
+<sup>7</sup> Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(42)</sup>
 
 ## Chapitre II<sup>(21)</sup> Qualité et quantité des eaux
 
@@ -861,9 +861,7 @@ L’organisation, les modalités de fonctionnement et la surveillance du fonds s
 
 ## [Art. 107, 108, 109, 110, 111, 112, 113, 114]<sup>(21)</sup>
 
-## Titre VI<sup>(21)</sup> Mesures administratives, sanctions et recours
-
-## Chapitre I Mesures administratives
+## Titre VI<sup>(21)</sup> Mesures administratives, sanctions et recours Chapitre I Mesures administratives 
 
 ### Art. 115 Nature des mesures <a id="art-115"></a>
 
@@ -1102,7 +1100,11 @@ Sont abrogés :
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur 
 
-L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil fédéral le 08.01.1962 Modifications : 1. n.t. : 8/2 phr. 1, 108/2 phr. 2 19.04.1963 31.05.1963 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 06.12.1968 01.03.1969 134-135, 138-142, 144-147 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 09.10.1969 22.11.1969 149;
+L 2 05      L sur les eaux 05.07.1961 18.08.1961
+
+- a. approuvée par le Conseil fédéral le 08.01.1962 Modifications :
+
+1\. n.t. : 8/2 phr. 1, 108/2 phr. 2 19.04.1963 31.05.1963 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 06.12.1968 01.03.1969 134-135, 138-142, 144-147 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 09.10.1969 22.11.1969 149;
 
 - a. : 150 4. n.t. : section 2 du chap. IV du titre V, 29.05.1970 21.06.1971 137/1;
 - a. : 137/3, section 3 du chap IV du titre V, 143, 148 5. n.t. : 78, 114; a. : 80 11.01.1974 23.02.1974 6. n.t. : 26 12.12.1975 24.01.1976 7. n.t. : 122/1 phr. 1 04.06.1976 01.01.1977 8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 >> 71/2- 24.06.1977 06.08.1977 3) 9. n.t. : 49/2, 59/2, 60 06.12.1979 19.01.1980 10. n.t. : 122/1 phr. 1, 122/2 21.04.1983 18.06.1983 11. n.t. : 25 05.06.1987 01.08.1987 12. n.t. : 108/2 14.04.1988 11.06.1988 13. n. : 32A-32B; 17.06.1988 13.08.1988 n.t. : 3, chap. III du titre I, 5, 26/2, 30-32, 33/2, 36, 37/1, 47/2, 72, 108-109, 113/2;
@@ -1112,4 +1114,4 @@ L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil f�
 - a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149 22. n.t. : 44/1 05.12.2003 31.01.2004 23. a. : 155/b 17.03.2006 16.05.2006 24. n.t. : rectification selon 7C/1, B 2 05 (15) 30.05.2006 30.05.2006 25. n. : 34 (note); 25.01.2007 01.01.2008 n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a;
 - a. : 34/5, 55/3f, 85, 86, 87, 96, 98 26. n. : 11A; n.t. : 47/b 23.03.2007 01.01.2008 27. n.t. : section 1 du chap. IV du titre VI, 18.09.2008 01.01.2009 130 28. n.t. : rectification selon 7C/1, B 2 05 (7/1, 18.05.2010 18.05.2010 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/4, 15/6, 19/1, 33/5, 38, 39/1 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1, 66/2, 67/1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 152, 154A) 29. a. : 137 26.09.2010 01.01.2011 30. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. IV du titre VI, 130);
 - a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI) 31. a. : 128/2 27.05.2011 27.09.2011 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2012 15.05.2012 (19/3, 45/1) 33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 03.06.2013 03.06.2013 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A) 34. n.t. : 46, 47/a; a. : 48 04.10.2013 01.01.2014 35. n. : chap. I du titre IV, chap. II du titre IV, 29.11.2013 01.01.2015 chap. IIA du titre V, 63A, 63B, 63C, section 1 du chap. IV du titre V, 85, 85A, section 2 du chap. IV du titre V, 86, 87, section 3 du chap. IV du titre V, sous-section 1 de la section 3 du chap. IV du titre V, sous-section 2 de la section 3 du chap. IV du titre V, sous-section 3 de la section 3 du chap. IV du titre V, 96, 98, 154C; n.t. : 45/2, 46/1, 47/c, 58/2, 60 (note), 60/1, 64 (note), 64/2, 76 (note), 76/1, chap. IV du titre V, 84, 88, 89, 90, 91, 92, 93, 94, 95, 97, 129/2;
-- a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV du titre V, chap. V du titre V 36. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; n.t. : 22.09.2017 18.11.2017 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7)
+- a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV du titre V, chap. V du titre V 36. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; n.t. : 22.09.2017 18.11.2017 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7) 42. n.t. : 15/4; 01.09.2023 04.11.2023 a. : 15/5 (d. : 15/6-8 >> 15/5-7)
