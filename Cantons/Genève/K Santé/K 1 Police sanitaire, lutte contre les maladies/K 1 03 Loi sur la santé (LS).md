@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2023-07-01"
+version_date: "2023-11-04"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -433,9 +433,9 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
+- a)  le patient ou le résidant : 1°  est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
 
-2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+2°  souffre d’une maladie ou de séquelles d’accident, graves et incurables;
 
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
 
@@ -1026,6 +1026,18 @@ Le département peut interdire la fabrication et/ou la mise sur le marché de m�
 
 <sup>3</sup> Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 
+<sup>4</sup> La délivrance par un prescripteur de plusieurs ordonnances médicales à un même patient pour un même médicament, dans le but d’éluder les règles de la présente loi, est interdite.<sup>(37)</sup>
+
+### Art. 113A<sup>(37)</sup> Fausses ordonnances médicales <a id="art-113a"></a>
+
+<sup>1</sup> Le pharmacien qui identifie une fausse ordonnance médicale en informe le pharmacien cantonal et, dans la mesure du possible, la lui remet.
+
+<sup>2</sup> Lorsqu’un même cas est dénoncé par plusieurs pharmaciens, le pharmacien cantonal peut informer toutes les pharmacies du canton en mentionnant les éléments figurant en en-tête des ordonnances médicales concernées et en précisant l'identité et la date de naissance du patient, de même que les médicaments prescrits, après en avoir contrôlé leur exactitude.
+
+<sup>3</sup> Les destinataires de l'information ne peuvent utiliser les données à d'autres fins que celles d'empêcher l'utilisation de ces fausses ordonnances médicales.
+
+<sup>4</sup> En cas de risque avéré d'utilisation de ces fausses ordonnances médicales hors canton, le pharmacien cantonal peut transmettre les informations figurant à l'alinéa 2 aux autorités compétentes d'autres cantons.
+
 ### Art. 114<sup>(32)</sup> Professionnels de la santé autorisés à remettre des médicaments <a id="art-114"></a>
 
 <sup>1</sup> Les professionnels de la santé habilités à remettre des médicaments le font dans la mesure fixée par le droit fédéral.
@@ -1080,9 +1092,9 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 <sup>2</sup> Elle a notamment les attributions suivantes :
 
-- a)  ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
+- a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
 
-3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
+3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 
 - b)  participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
 
@@ -1402,3 +1414,4 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 34. n. : 122B | 02.03.2023 29.04.2023 |
 | 35. n. : 20A, 48A | 23.03.2023 01.07.2023 |
 | 36. n.t. : 14/2 | 23.03.2023 01.07.2023 |
+| 37. n. : 113/4, 113A | 01.09.2023 04.11.2023 |
