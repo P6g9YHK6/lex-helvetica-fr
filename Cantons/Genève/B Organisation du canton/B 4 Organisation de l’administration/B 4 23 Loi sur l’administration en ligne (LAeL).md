@@ -4,15 +4,13 @@ nr: "B 4 23"
 title: "Loi sur l’administration en ligne"
 short: "LAeL"
 link: "https://www.lexfind.ch/fe/de/tol/32067"
-version_date: "2019-07-03"
+version_date: "2023-11-14"
 type: "Loi"
 in_force_since: "2019-07-03"
 source_format: "pdf"
 ---
 
-# Nouvelle loi
-
-## Loi sur l’administration en ligne (LAeL) 
+# Loi sur l’administration en ligne (LAeL) 
 
 du 23 septembre 2016
 
@@ -35,7 +33,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Champ d’application <a id="art-2"></a>
 
-<sup>1</sup> La présente loi s’applique à l’administration cantonale, à l’exclusion des organismes placés sous la surveillance des départements au sens du règlement sur l’organisation de l’administration cantonale, du 11 décembre 2013.
+<sup>1</sup> La présente loi s’applique à l’administration cantonale, à l’exclusion des organismes placés sous la surveillance des départements au sens du règlement sur l’organisation de l’administration cantonale, du 1<sup>er</sup> juin 2023<sup>(1)</sup>.
 
 <sup>2</sup> Par conventions spéciales, la présente loi peut également s’appliquer :
 
@@ -193,3 +191,9 @@ Le représentant est responsable des actes qu’il exécute en vertu de son pouv
 ### Art. 19 Entrée en vigueur <a id="art-19"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur B 4 23 L sur l'administration en ligne 23.09.2016 03.07.2019 
+
+Modification :
+
+- 1. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.11.2023 14.11.2023
