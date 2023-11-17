@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2023-06-01"
+version_date: "2023-11-18"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - o)  se prononcer sur les pétitions;
 - p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
 - s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion;<sup>(111)</sup>
 - t)   se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance; revêtant un caractère politique prépondérant et étant adoptées par le Grand Conseil, avant d’être soumises au référendum obligatoire, les résolutions de destitution pour perte de confiance ne sont pas sujettes à recours cantonal;<sup>(143)</sup>
 - u)  se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction; les résolutions de destitution pour incapacité durable d’exercer la fonction sont sujettes à recours cantonal.<sup>(143)</sup>
@@ -770,7 +770,7 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans prise de parole.<sup>(147)</sup>
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans prise de parole.<sup>(147)</sup>
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -1445,9 +1445,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -2330,9 +2330,15 @@ La correction adoptée sous forme de résolution est publiée dans la Feuille d�
 
 <sup>2</sup> Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine du logement.
 
-##### Section 11<sup>(83)</sup>
+##### Section 11<sup>(148)</sup> Commission sur le personnel de l’Etat
 
-##### [Art. 218, 219]<sup>(83)</sup> <a id="art-218"></a> <a id="art-219"></a>
+###### Art. 218<sup>(148)</sup> Composition et attributions <a id="art-218"></a>
+
+<sup>1</sup> Dès le début de la législature, le Grand Conseil nomme une commission sur le personnel de l’Etat composée de 15 membres.
+
+<sup>2</sup> Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant les membres du personnel de la fonction publique.
+
+###### Art. 219<sup>(83)</sup> <a id="art-219"></a>
 
 #### Section 12 Commission des pétitions
 
@@ -2692,9 +2698,9 @@ Modifications :
 | 16. n.t. : 207/1 | 12.11.1992 16.01.1993 |
 | 17. n. : 119A, 119B, 122A, 122B, 123A, 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 | 01.04.1993 22.05.1993 |
 | 18. n. : 179/4 | 25.06.1993 04.11.1993 |
-| 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, | 03.12.1993 29.01.1994 |
+| 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; | 03.12.1993 29.01.1994 |
 
-146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215
 
@@ -2755,12 +2761,8 @@ Modifications :
 | 73. n.t. : section 3 du chap. II du titre IV, 200 | 23.05.2008 29.07.2008 |
 | 74. n.t. : 66 | 23.05.2008 29.07.2008 |
 | 75. n. : (d. : 230C/3 >> 230C/4) 230C/3; n.t. : 230C/2 | 13.06.2008 17.03.2009 |
-| 76. n.t. : 9/1, 14/2, 21/1c, 32/1g, 40/1 phr. 1, 40/2 phr. 1, 40/2 phr. 2, chap. X du titre I, | 26.06.2008 02.09.2008 |
-
-41 (note), 41/1, 41/2 phr. 2, 41/3e, 47/4, 100/1, 110 phr. 2, 189/1, 189A/1, 192/4, 205/3 phr. 2, 205/4, 216A/1, 216A/5, 218/4 phr. 2, 219/4, 225/3
-
+| 76. n.t. : 9/1, 14/2, 21/1c, 32/1g, 40/1 phr. 1, 40/2 phr. 1, 40/2 phr. 2, chap. X du titre I, 41 (note), 41/1, 41/2 phr. 2, 41/3e, 47/4, 100/1, 110 phr. 2, 189/1, 189A/1, 192/4, 205/3 phr. 2, 205/4, 216A/1, 216A/5, 218/4 phr. 2, 219/4, 225/3 | 26.06.2008 02.09.2008 |
 | 77. n.t. : 29/1d, chap. VII du titre I, 37/1, 39/1, 176/1 | 26.06.2008 02.09.2008 |
-|---|---|
 | 78. n.t. : 200A/2; a. : 200B/2c | 26.06.2008 01.02.2010 |
 | 79. n. : 186A, (d. : 189A/4g >> 189A/4i) 189A/4g, 189A/4h, 189A/4j, (d. : 194/2-3 >> 194/4-5) 194/2, 194/3, 234; n.t. : 189A/4d, 194/1 | 27.06.2008 02.09.2008 |
 | 80. n.t. : 227/2, 227/4, 228/1, 228A/2, 228A/7, 228B/3 | 28.08.2008 04.11.2008 |
@@ -2831,3 +2833,4 @@ Modifications :
 | 145.  n. : 216/7, 216/8 | 23.09.2022 19.11.2022 |
 | 146.  n.t. : 107B | 24.11.2022 13.05.2023 |
 | 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 | 03.03.2023 29.04.2023 |
+| 148.  n. : section 11 du chap. II du titre IV, 218 | 21.09.2023 18.11.2023 |
