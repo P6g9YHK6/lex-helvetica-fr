@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2023-06-01"
+version_date: "2023-11-18"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - o)  se prononcer sur les pétitions;
 - p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
 - s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion;<sup>(111)</sup>
 - t)   se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance; revêtant un caractère politique prépondérant et étant adoptées par le Grand Conseil, avant d’être soumises au référendum obligatoire, les résolutions de destitution pour perte de confiance ne sont pas sujettes à recours cantonal;<sup>(143)</sup>
 - u)  se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction; les résolutions de destitution pour incapacité durable d’exercer la fonction sont sujettes à recours cantonal.<sup>(143)</sup>
@@ -770,7 +770,7 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans prise de parole.<sup>(147)</sup>
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans prise de parole.<sup>(147)</sup>
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -1445,9 +1445,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -2330,9 +2330,15 @@ La correction adoptée sous forme de résolution est publiée dans la Feuille d�
 
 <sup>2</sup> Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine du logement.
 
-##### Section 11<sup>(83)</sup>
+##### Section 11<sup>(148)</sup> Commission sur le personnel de l’Etat
 
-##### [Art. 218, 219]<sup>(83)</sup> <a id="art-218"></a> <a id="art-219"></a>
+###### Art. 218<sup>(148)</sup> Composition et attributions <a id="art-218"></a>
+
+<sup>1</sup> Dès le début de la législature, le Grand Conseil nomme une commission sur le personnel de l’Etat composée de 15 membres.
+
+<sup>2</sup> Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant les membres du personnel de la fonction publique.
+
+###### Art. 219<sup>(83)</sup> <a id="art-219"></a>
 
 #### Section 12 Commission des pétitions
 
@@ -2739,4 +2745,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218
