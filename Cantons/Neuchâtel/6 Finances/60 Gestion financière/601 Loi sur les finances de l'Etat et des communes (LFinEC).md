@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2023-01-01"
+version_date: "2023-11-22"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -19,6 +19,8 @@ sur la proposition du Conseil d'Etat, du 28 août 2013,
 décrète:
 
 ## Titre premier Dispositions générales 
+
+### État au 22 novembre 2023
 
 ### Objet et but
 
@@ -389,7 +391,7 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 
 <sup>1</sup> Le budget est établi de manière à présenter:
 
-- a) un volume d’investissements nets compris entre 4% et 5% des revenus déterminants (totalité des revenus hors subventions à redistribuer et imputations internes), incluant un écart statistique pour soldes non utilisés de 0,5 point (%);
+- a) un volume d’investissements nets compris entre 4,5% et 5,5% des revenus déterminants (totalité des revenus hors subventions à redistribuer et imputations internes), incluant un écart statistique pour soldes non utilisés de 1 point (%);
 - b) un compte de résultats équilibré ou positif, permettant d’atteindre un degré d’autofinancement (DA) de 70% au moins.
 
 <sup>2</sup> Le volume des investissements nets prévu par l’alinéa 1 peut être augmenté de:
@@ -401,7 +403,7 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 <sup>3</sup> Pour le calcul du degré d’autofinancement au sens des alinéas 1 et 2, sont appliquées les règles suivantes:
 
 - a) l’autofinancement correspond à la somme du solde du compte de résultats et des amortissements du patrimoine administratif, déduction faite du prélèvement à la réserve pour amortissements;
-- b) les investissements nets pris en compte correspondent au montant net total porté au budget, déduction faite d’un écart statistique représentant 0,5% des revenus déterminants;
+- b) les investissements nets pris en compte correspondent au montant net total porté au budget, déduction faite d’un écart statistique représentant 1% des revenus déterminants;
 - c) un volume correspondant à l'écart entre le montant net constaté dans les comptes et le montant minimum selon l'alinéa 1, déduction faite de l’écart statistique, peut être reporté à des exercices futurs dans une limite de cinq ans sans être inclus dans le calcul du degré d’autofinancement. Ce volume est toutefois limité aux investissements autofinancés à 100%.
 
 <sup>4</sup> Ne sont pas pris en considération dans le volume défini selon les alinéas 1 et 2:
@@ -417,7 +419,7 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 
 <sup>6</sup> En cas de refus du budget par le Grand Conseil, les lois et décrets adoptés lors du débat consacré au budget deviennent caducs.
 
-[^art_30-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019), L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat 
+[^art_30-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019), L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat et L du 22 novembre 2023 (FO 2023 N°42) avec effet immédiat 
 
 #### Circonstances extraordinaires
 
