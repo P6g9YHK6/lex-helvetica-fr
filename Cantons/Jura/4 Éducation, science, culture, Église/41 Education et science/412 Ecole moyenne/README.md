@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -17,12 +17,10 @@
 | [412.291](412.291%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99approbation%20de%20la%20convention%20entre%20le%20Canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6.md) | Arrêté concernant l’approbation de la convention entre le Canton de Berne et la République et Canton du Jura concernant I’Ecole secondaire de la Courtine sise à Bellelay |  | 2003-01-01 | 2003-01-01 |
 | [412.292](412.292%20Convention%20de%20collaboration%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20dans%20le%20but%E2%80%A6.md) | Convention de collaboration entre le canton de Berne et la République et Canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-05-08 | 2001-05-08 |
 | [412.311.1](412.311.1%20R%C3%A8glement%20concernant%20l%E2%80%99organisation%20des%20%C3%A9tudes%20au%20Lyc%C3%A9e%20cantonal.md) | Règlement concernant l’organisation des études au Lycée cantonal |  | 2000-08-01 | 2023-08-15 |
-| [412.311.41](412.311.41%20R%C3%A8glement%20concernant%20l%27organisation%20de%20l%27enseignement%2C%20le%20plan%20d%27%C3%A9tudes%20et%20les%20promotions%20dans%E2%80%A6.md) | Règlement concernant l'organisation de l'enseignement, le plan d'études et les promotions dans les écoles supérieures de commerce |  | 2004-08-01 | 2007-01-01 |
 | [412.351](412.351%20Ordonnance%20concernant%20les%20examens%20ordinaires%20de%20la%20maturit%C3%A9%20gymnasiale%20dans%20les%20lyc%C3%A9es%E2%80%A6.md) | Ordonnance concernant les examens ordinaires de la maturité gymnasiale dans les lycées de la République et Canton du Jura |  | 2001-01-01 | 2023-08-01 |
 | [412.351.1](412.351.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20examens%20ordinaires%20de%20maturit%C3%A9%20gymnasiale%20au%20Coll%C3%A8ge%20Saint-Charles%E2%80%A6.md) | Arrêté concernant les examens ordinaires de maturité gymnasiale au Collège Saint-Charles de Porrentruy |  | 1979-01-01 | 2008-08-01 |
 | [412.351.2](412.351.2%20Directives%20concernant%20les%20examens%20ordinaires%20de%20la%20maturit%C3%A9%20gymnasiale%20dans%20les%20lyc%C3%A9es%E2%80%A6.md) | Directives concernant les examens ordinaires de la maturité gymnasiale dans les lycées de la République et Canton du Jura |  | 2003-01-01 | 2016-08-01 |
 | [412.352](412.352%20Ordonnance%20concernant%20les%20fili%C3%A8res%20de%20formation%20%C3%A0%20l%27Ecole%20de%20commerce.md) | Ordonnance concernant les filières de formation à l'Ecole de commerce |  | 2004-08-01 | 2023-08-01 |
-| [412.353](412.353%20R%C3%A8glement%20concernant%20le%20compl%C3%A9ment%20de%20formation%20conduisant%20les%20d%C3%A9tenteurs%20de%20la%20maturit%C3%A9%20commerciale%E2%80%A6.md) | Règlement concernant le complément de formation conduisant les détenteurs de la maturité commerciale à l'obtention de la maturité professionnelle commerciale |  | 2004-08-01 | 2004-08-01 |
 | [412.354](412.354%20Ordonnance%20concernant%20les%20personnes%20associ%C3%A9es%20aux%20examens%20des%20%C3%A9coles%20moyennes.md) | Ordonnance concernant les personnes associées aux examens des écoles moyennes |  | 2005-08-01 | 2005-08-01 |
 | [412.511.1](412.511.1%20R%C3%A8glement%20concernant%20l%E2%80%99organisation%20de%20la%20fili%C3%A8re%20menant%20au%20certificat%20d%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%E2%80%A6.md) | Règlement concernant l’organisation de la filière menant au certificat d’école de culture générale et à la maturité spécialisée |  | 2004-08-01 | 2023-08-01 |
 | [412.513](412.513%20Arr%C3%AAt%C3%A9%20cr%C3%A9ant%20un%20cycle%20de%20promotion%20%C3%A0%20l%27Ecole%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Arrêté créant un cycle de promotion à l'Ecole de culture générale |  | 1988-04-19 | 1988-04-19 |
