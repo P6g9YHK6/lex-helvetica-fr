@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2023-08-29"
+version_date: "2023-12-09"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -97,7 +97,7 @@ Sont exempts de la formalité de l’enregistrement obligatoire :
 - r)  les actes, titres, pièces et documents mentionnés ou décrits dans un inventaire, un vidimus, une procuration, un acte de cautionnement, un acte portant décharge de mandat, un jugement, une ordonnance ou une expédition de jugement, à condition qu’ils ne soient pas de par leur nature soumis obligatoirement à cette formalité;
 - s)  les actes et opérations mentionnés aux articles 121, 125 et 128;
 - t)   les actes, écrits et pièces portant partage sous seing privé de biens exclusivement mobiliers dépendant de successions ouvertes dans le canton de Genève, lorsque l'actif net successoral est inférieur à 50 000 francs et à la condition que cet actif soit dévolu aux héritiers mentionnés aux articles 6A et 17 de la loi sur les droits de succession, du 26 novembre 1960;<sup>(43)</sup>
-- u)  les donations faites aux institutions visées à l’article 28;<sup>(50)</sup>
+- u)  les donations faites aux institutions visées à l’article 28, alinéa 1;<sup>(67)</sup>
 - v)  les donations de biens mobiliers dont il est fait état à l’article 29, alinéa 5;
 - w) les autres actes et opérations spécialement exemptés par des dispositions légales.
 
@@ -423,7 +423,7 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 
 <sup>1</sup> Sont exemptes de tous droits, les donations à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements.
 
-<sup>2</sup> Le Conseil d'Etat peut exempter partiellement ou totalement des droits les donations faites à des personnes morales qui ont leur siège à l'étranger, lorsqu'elles poursuivent un but de service public ou d'utilité publique. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions du Conseil d'Etat ne sont pas sujettes à recours cantonal. Le Conseil d’Etat présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur les réductions des droits d’enregistrement octroyées à des institutions à l’étranger.<sup>(53)</sup>
+<sup>2</sup> Le Conseil d’Etat peut exempter partiellement ou totalement des droits les donations faites à des personnes morales qui ont leur siège à l’étranger, lorsqu’elles poursuivent un but de service public ou d’utilité publique. Les décisions du Conseil d’Etat peuvent faire l’objet d’un recours au Tribunal administratif de première instance.<sup>(67)</sup>
 
 <sup>3</sup> Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.<sup>(53)</sup>
 
@@ -1022,7 +1022,9 @@ Sont exempts de l’enregistrement :
 
 <sup>5</sup> Le droit afférent à la dette est d’autre part exigible, si celle-ci, par sa nature, aurait dû faire l’objet d’un acte soumis obligatoirement à l’enregistrement.
 
-## Titre XV Ouvertures de crédit et affectations hypothécaires Chapitre I Ouvertures de crédit 
+## Titre XV Ouvertures de crédit et affectations hypothécaires
+
+## Chapitre I Ouvertures de crédit
 
 ### Art. 103 Taux <a id="art-103"></a>
 
@@ -1123,7 +1125,9 @@ Sont soumis au droit fixe de 2 francs :
 - h)  les réquisitions de radiation au registre foncier; si celles-ci donnent lieu à un prix ou à une prestation quelconque, le droit de vente prévu à l’article 33 est exigible. Dans les autres cas, les droits prévus par la présente loi selon la nature de l’acte ou de l’opération sont exigibles. Les parties sont tenues de donner dans l’acte ou dans une annexe toutes précisions nécessaires à la perception des droits;
 - i)   tous titres, pièces et autres actes qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou exemptés de tout droit.
 
-## Titre XIX Jugements, actes et décisions judiciaires Chapitre I Principe 
+## Titre XIX Jugements, actes et décisions judiciaires
+
+## Chapitre I Principe
 
 ### Art. 117 Principe <a id="art-117"></a>
 
@@ -1786,6 +1790,8 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 <sup>1</sup> La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
 
+<sup>2</sup> <sup>(52)</sup>
+
 <sup>3</sup> Le conseiller d’Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> statue sur la prolongation du délai en matière de réclamation tardive.
 
 <sup>4</sup> Le Tribunal administratif de première instance<sup>(56)</sup> statue sur la prolongation de délai en matière de recours tardif.<sup>(52)</sup>
@@ -1833,24 +1839,25 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1970.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur D 3 30 L sur les droits d’enregistrement 09.10.1969 01.01.1970 
 
-Modifications et commentaire : 1. n.t. : 180/1; a. : 179/6-7 29.05.1970 21.06.1971
+Modifications et commentaire :
+
+- 1. n.t. : 180/1; a. : 179/6, 179/7 29.05.1970 21.06.1971
 
 | 2. n.t. : 28/1d selon statuts approuvés par | 20.11.1970 | — |
 |---|---|---|
 
-le Conseil d’Etat 3. n.t. : 28/1o 19.02.1971 03.04.1971 4. a. : 28/1n 01.12.1972 01.01.1973 5. n. : (d. : 3/k-l >> 3/l-m) 3/k; 21.09.1973 03.11.1973 n.t. : 4/2, titre IX, 83 6. n.t. : 17/1 01.10.1975 15.11.1975 7. n.t. : 48 dérogation temporaire (du 10.11.1978 01.07.1978 01.07.1978 au 31.12.1981) au taux applicable 8. a. : 19/2 (d. : 19/3-6 >> 19/2-5); 17.05.1979 01.07.1979 n. : 19/6; n.t. : 19/7 9. n.t. : 125/d, 173 07.05.1981 01.01.1982 10. n.t. : 125/c 25.06.1981 01.01.1982 11. n.t. : 48 dérogation temporaire (du 18.03.1982 01.01.1982 01.01.1982 au 31.12.1985) au taux applicable 12. n.t. : 155/b 24.06.1983 01.01.1984 13. n. : 17A, 185/1a 3°; n.t. : 17 15.09.1983 12.11.1983 14. n.t. : 8/7, 59/3, 84, titre XI, 91, 102/1, 01.12.1983 01.01.1984 104-105;
+le Conseil d’Etat 3. n.t. : 28/1o 19.02.1971 03.04.1971 4. a. : 28/1n 01.12.1972 01.01.1973 5. n. : (d. : 3/k-l >> 3/l-m) 3/k; 21.09.1973 03.11.1973 n.t. : 4/2, titre IX, 83 6. n.t. : 17/1 01.10.1975 15.11.1975 7. n.t. : 48 dérogation temporaire (du 10.11.1978 01.07.1978 01.07.1978 au 31.12.1981) au taux applicable 8. a. : 19/2 (d. : 19/3-6 >> 19/2-5); 17.05.1979 01.07.1979 n. : 19/6; n.t. : 19/7 9. n.t. : 125/d, 173 07.05.1981 01.01.1982 10. n.t. : 125/c 25.06.1981 01.01.1982 11. n.t. : 48 dérogation temporaire (du 18.03.1982 01.01.1982 01.01.1982 au 31.12.1985) au taux applicable 12. n.t. : 155/b 24.06.1983 01.01.1984 13. n. : 17A, 185/1a 3°; n.t. : 17 15.09.1983 12.11.1983 14. n.t. : 8/7, 59/3, 84, titre XI, 91, 102/1, 01.12.1983 01.01.1984 104, 105;
 
-- a. : 94 15. n. : 48/2 dérogation temporaire (du 12.03.1987 01.01.1986 01.01.1986 au 31.12.1989) au taux de 48/1 16. n.t. : 125/h, 128/c 10.04.1987 13.06.1987 17. n.t. : 6/h, 163/6, 180/4 10.04.1987 01.08.1987 18. n.t. : 6/l 05.06.1987 01.08.1987 19. n.t. : 62/2-3, 90/a, 113/b; a. : 116/a, 121/j 04.11.1988 01.01.1989 20. n.t. : 48/2 dérogation temporaire (du 02.03.1990 01.01.1990 01.01.1990 au 31.12.1991) au taux de 48/1 21. n.t. : 28/1e-h 09.11.1990 12.01.1991 22. n.t. : 48/2 dérogation temporaire (du 19.09.1991 01.01.1992 01.01.1992 au 31.12.1992) au taux de 48/1
+- a. : 94 15. n. : 48/2 dérogation temporaire (du 12.03.1987 01.01.1986 01.01.1986 au 31.12.1989) au taux de 48/1 16. n.t. : 125/h, 128/c 10.04.1987 13.06.1987 17. n.t. : 6/h, 163/6, 180/4 10.04.1987 01.08.1987 18. n.t. : 6/l 05.06.1987 01.08.1987 19. n.t. : 62/2, 62/3, 90/a, 113/b; 04.11.1988 01.01.1989 a. : 116/a, 121/j 20. n.t. : 48/2 dérogation temporaire (du 02.03.1990 01.01.1990 01.01.1990 au 31.12.1991) au taux de 48/1 21. n.t. : 28/1e, 28/1f, 28/1g, 28/1h 09.11.1990 12.01.1991 22. n.t. : 48/2 dérogation temporaire (du 19.09.1991 01.01.1992 01.01.1992 au 31.12.1992) au taux de 48/1
 
 | a. Taux de 48/1 à nouveau applicable du | — | 01.01.1993 |
 |---|---|---|
 
-fait de la caducité de 48/2 23. n. : 167A; 12.02.1993 01.01.1995 n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1;
+fait de la caducité de 48/2 23. n. : 167A; 12.02.1993 01.01.1995 n.t. : 168, 174/1, 174/2b, 174/2c, 182/1 phr. 1;
 
-- a. : 167/2, 174/3-4, 174/6-7, 178/5, 179/4, 180/5 24. n. : 35A, 63A, 73A; 29.04.1993 01.01.1994 n.t. : 35/1, 63 (note), 72 (note), 73;
-- a. : 43, 63/2 25. n.t. : 28/1i 17.09.1993 13.11.1993 26. n.t. : 52/3, 57 25.03.1994 01.07.1994 27. n.t. : dénomination du département 28.04.1994 25.06.1994 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3-4, 182/2-3, 184/3) 28. n. : 189 23.06.1994 01.01.1995 29. n.t. : 54/5, 48/2 dérogation temporaire 16.12.1994 01.01.1995 (du 01.01.1995 au 31.12.1997) au taux de 48/1 30. n.t. : 48/2 dérogation temporaire (du 15.12.1995 01.01.1996 01.01.1996 au 31.12.1997) au taux de 48/1 31. n.t. : chap. II du titre XIX, 118/b, 134/1, 26.01.1996 23.03.1996 149/5b, 156/2c, 163/5 32. n. : 124/2c; n.t. : 124/2b, 124/4b 08.11.1996 11.01.1997 33. n.t. : 125/h, 128/c 29.05.1997 01.01.1998 34. n.t. : 48/2 dérogation temporaire (du 18.12.1997 01.01.1998 01.01.1998 au 31.12.1998) au taux de 48/1 35. n.t. : 28/1e, 28/3, 180/1; 11.06.1999 01.01.2000 a. : 28/1f-g, 180/2 (d. : 180/3-4 >> 180/2-
-- 3) 36. n.t. : 48/2 dérogation temporaire (du 25.06.1999 21.08.1999 01.01.1999 au 31.12.1999) au taux de 48/1 37. n. : 189/3; n.t. : 189/2 03.12.1999 01.01.2000 38. n.t. : 48/2 dérogation temporaire (du 17.12.1999 01.01.2000 01.01.2000 au 31.12.2000) au taux de 48/1 39. n.t. : 48/2 dérogation temporaire (du 15.12.2000 01.01.2001 01.01.2001 au 31.12.2001) au taux de 48/1 40. n.t. : 186/1 04.10.2001 01.01.2002 41. n. : 48/3; n.t. : 48/2 13.12.2002 01.01.2003 42. n. : 8A 08.02.2004 04.03.2004 43. n. : (d. : 19/1-7 >> 19/2-8) 19/1, 27A; 08.02.2004 01.06.2004 n.t. : 6/t, 19/2, 19/4, 19/5, 24-25, 27/1a, 29/3, 30/1, 36, 62/4, 69;
+- a. : 167/2, 174/3, 174/4, 174/6, 174/7, 178/5, 179/4, 180/5 24. n. : 35A, 63A, 73A; 29.04.1993 01.01.1994 n.t. : 35/1, 63 (note), 72 (note), 73;
+- a. : 43, 63/2 25. n.t. : 28/1i 17.09.1993 13.11.1993 26. n.t. : 52/3, 57 25.03.1994 01.07.1994 27. n.t. : dénomination du département 28.04.1994 25.06.1994 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 28. n. : 189 23.06.1994 01.01.1995 29. n.t. : 54/5, 48/2 dérogation temporaire 16.12.1994 01.01.1995 (du 01.01.1995 au 31.12.1997) au taux de 48/1 30. n.t. : 48/2 dérogation temporaire (du 15.12.1995 01.01.1996 01.01.1996 au 31.12.1997) au taux de 48/1 31. n.t. : chap. II du titre XIX, 118/b, 134/1, 26.01.1996 23.03.1996 149/5b, 156/2c, 163/5 32. n. : 124/2c; n.t. : 124/2b, 124/4b 08.11.1996 11.01.1997 33. n.t. : 125/h, 128/c 29.05.1997 01.01.1998 34. n.t. : 48/2 dérogation temporaire (du 18.12.1997 01.01.1998 01.01.1998 au 31.12.1998) au taux de 48/1 35. n.t. : 28/1e, 28/3, 180/1; 11.06.1999 01.01.2000 a. : 28/1f, 28/1g, 180/2 (d. : 180/3-4 >> 180/2-3) 36. n.t. : 48/2 dérogation temporaire (du 25.06.1999 21.08.1999 01.01.1999 au 31.12.1999) au taux de 48/1 37. n. : 189/3; n.t. : 189/2 03.12.1999 01.01.2000 38. n.t. : 48/2 dérogation temporaire (du 17.12.1999 01.01.2000 01.01.2000 au 31.12.2000) au taux de 48/1 39. n.t. : 48/2 dérogation temporaire (du 15.12.2000 01.01.2001 01.01.2001 au 31.12.2001) au taux de 48/1 40. n.t. : 186/1 04.10.2001 01.01.2002 41. n. : 48/3; n.t. : 48/2 13.12.2002 01.01.2003 42. n. : 8A 08.02.2004 04.03.2004 43. n. : (d. : 19/1-7 >> 19/2-8) 19/1, 27A; 08.02.2004 01.06.2004 n.t. : 6/t, 19/2, 19/4, 19/5, 24, 25, 27/1a, 29/3, 30/1, 36, 62/4, 69;
 - a. : 20 44. n.t. : 48/2 26.06.2004 01.01.2004 45. n.t. : 48/2 17.12.2004 01.01.2005 46. n.t. : 48/2; a. : 48/3 08.06.2006 01.01.2006 47. n.t. : 177/1, 177/5; 17.11.2006 27.01.2007 a. : 177/2, 177/3, 177/4, 177/7, 185/5 48. n. : 1A 20.05.2007 01.01.2007 49. a. : 48, 72/4 30.11.2007 01.01.2008 50. n. : 185/1a 4°; 01.06.2008 01.01.2009 n.t. : 6/u, 11/1, 28, 42, 51, 74/1, 74/2, 89 51. n.t. : 167A/1, 181/1, 181/3, 181/4, 182/1 26.06.2008 01.01.2009 phr. 1, 186/1 52. n.t. : 177/9, 178/7, 179 (note), 179/1, 18.09.2008 01.01.2009 179/2, 179/3, 179/5, 180/1, 184/4;
 - a. : 170/2, 184/2 53. n. : (d. : 28/2 >> 28/3) 28/2, 61A; 27.09.2009 01.01.2010 n.t. : Remplacement de « loi sur l’imposition des personnes physiques (Objet de l’impôt – Assujettissement à l’impôt), du 22 septembre 2000 » par « loi sur l’imposition des personnes physiques, du 27 septembre 2009 » : 27A/2 54. n.t. : 177/8 26.09.2010 01.01.2011 55. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g, 28.11.2010 01.01.2011 128/g, 133, 163/6, 173, 183/5;
 - a. : 125/d, 180/3 56. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4) 57. n.t. : 137/1 14.10.2011 01.01.2012 58. n.t. : 173 18.11.2011 01.01.2012 59. n. : 90A; n.t. : 128/e 27.11.2011 28.01.2012 60. n.t. : 6/h, 55, 90/b, 116/g, chap. II du 11.10.2012 01.01.2013 titre XIX, 118/b, 118/f, 121/c, 121/h, 121/i, 121/l, 134/1, 149/5b, 156/2c, 163/5, 173/1 61. n.t. : 1/1; 27.04.2018 01.01.2019 n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 10/1, 10/2, 10/3, 10/6, 10/7, 10/8, 17A/5, 18/3, 45/4, 90/a, 121/g, 137/1, 140, 142/1, 145, 146/1, 148, 149/1, 149/3 phr. 1, 149/3 in fine, 149/5 phr. 1, 150/1, 151 (note), 151, 152/3, 161/2, 161/4, 162, 163/3, 164/2, 165/1, 167/3, 168/2, 169/1, 170/1, 170/3, 171/2, 172/1 phr. 1, 172/2, 175/2d, 176/2, 178/1, 182/1b;
-- a. : 153 62. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 14.05.2019 14.05.2019 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d) 64. n.t. : 160, 174 15.05.2019 01.01.2020 65. n.t. : 91 07.10.2021 01.01.2022 66. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3)
+- a. : 153 62. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 14.05.2019 14.05.2019 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d) 64. n.t. : 160, 174 15.05.2019 01.01.2020 65. n.t. : 91 07.10.2021 01.01.2022 66. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 67. n.t. : 6/u, 28/2 13.10.2023 09.12.2023
