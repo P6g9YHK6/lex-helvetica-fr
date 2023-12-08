@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2023-08-29"
+version_date: "2023-12-09"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -102,7 +102,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> Sont exempts de tous droits, pour toute succession, les institutions d’héritiers, legs et autres libéralités à cause de mort à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements.
 
-<sup>2</sup> Le Conseil d'Etat peut exempter partiellement ou totalement des droits des personnes morales qui ont leur siège à l'étranger, lorsqu'elles poursuivent un but de service public ou d'utilité publique. Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions du Conseil d'Etat ne sont pas sujettes à recours cantonal. Le Conseil d’Etat présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur les réductions des droits de succession octroyées à des institutions à l’étranger.<sup>(33)</sup>
+<sup>2</sup> Le Conseil d’Etat peut exempter partiellement ou totalement des droits des personnes morales qui ont leur siège à l’étranger, lorsqu’elles poursuivent un but de service public ou d’utilité publique. Les décisions du Conseil d’Etat peuvent faire l’objet d’un recours au Tribunal administratif de première instance.<sup>(45)</sup>
 
 <sup>3</sup> Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits de succession, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.<sup>(33)</sup>
 
@@ -153,7 +153,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>6</sup> La production des pièces justificatives du passif commercial peut être exigée.
 
-### Art. 10<sup>(13)</sup> Immeubles <a id="art-10"></a>
+### Art. 10<sup>(13)</sup> Immeubles Principe  <a id="art-10"></a>
 
 Les immeubles et droits immobiliers sont estimés à leur valeur vénale au jour du décès.
 
@@ -257,7 +257,7 @@ ans,
 
 <sup>2</sup> Les légataires et autres bénéficiaires de libéralités sont tenus aux mêmes obligations que ci-dessus; toutefois, ils en sont dispensés pour les libéralités faites plus de cinq ans avant le décès du donateur.
 
-#### Art. 14 Passif <a id="art-14"></a>
+#### Art. 14 Passif Principe  <a id="art-14"></a>
 
 <sup>1</sup> Il est distrait de toute succession ouverte dans le canton de Genève les dettes non prescrites dont elle est grevée et dont il est justifié, notamment par la production d’actes réguliers, de jugements, de reconnaissances, de factures et de quittances.
 
@@ -895,24 +895,25 @@ Modifications et commentaire :
 - 1. n.t. : 33/1 24.09.1965 06.11.1965
 - 2. n.t. : 5 16.03.1967 01.01.1967
 - 3. n.t. : 6/1l 25.10.1968 01.01.1969
-- 4. n.t. : 3/3-4, 5/3, 12/13c, 17/3-4, 17/6, 26, 15.11.1968 28.12.1968 36/1, 46/14, 47/3, 71/4, 73/2-4, 74; (d. : 75 >> 76), (d. : 76 >> 75)
-- 5. n.t. : 68/1; 06.12.1968 01.03.1969 a. : 67/2-3 (d. : 67/4-5 >> 67/2-3), 67/6-7 (d. : 67/8-9 >> 67/4-5), 68/2-4 (d. : 68/5-8 >> 68/2-5)
-- 6. n.t. : 68/1; 29.05.1970 21.06.1970 a. : 67/4-5
+- 4. n.t. : 3/3, 3/4, 5/3, 12/13c, 17/3, 17/4, 15.11.1968 28.12.1968 17/6, 26, 36/1, 46/14, 47/3, 71/4, 73/2, 73/3, 73/4, 74; (d. : 75 >> 76), (d. : 76 >> 75)
+- 5. n.t. : 68/1; 06.12.1968 01.03.1969 a. : 67/2, 67/3 (d. : 67/4-5 >> 67/2-3), 67/6, 67/7 (d. : 67/8-9 >> 67/4-5), 68/2, 68/3, 68/4 (d. : 68/5-8 >> 68/2-5)
+- 6. n.t. : 68/1; 29.05.1970 21.06.1970 a. : 67/4, 67/5
 - a. ad 6/1e : nouvelle teneur selon statuts 20.11.1970 20.11.1970 approuvés par le Conseil d’Etat
 - 7. n.t. : 6/1p 19.02.1971 03.04.1971
 - 8. a. : 6/1o 01.12.1972 01.01.1973
 - 9. n.t. : 10/1 01.10.1975 15.11.1975
 - 10. n.t. : 5 26.04.1979 01.07.1979
-- 11. n. : 17/8; 17.05.1979 01.07.1979 n.t. : 17/6-7;
-- a. : 17/2 (d. : 17/3-6 >> 17/2-5);
+- 11. n. : 17/8; 17.05.1979 01.07.1979 n.t. : 17/6, 17/7;
+- a. : 17/2 (d. : 17/3-6 >> 17/2-5)
 - 12. n.t. : 48 07.05.1981 01.01.1982
 - 13. n. : 10A, (d. : 73/1b-c >> 73/1c-d) 73/1b; 15.09.1983 12.11.1983 n.t. : 10
-
-14\. n.t. : 73/1a 01.12.1983 01.01.1984 15. n.t. : 45/2, 46/11, 68/4, 71/5 10.04.1987 01.08.1987 16. n.t. : 5/2, 12/6b, 46/1 04.11.1988 01.01.1989 17. a. : 74/b 25.11.1988 21.01.1989 18. n.t. : 6/1f-i 09.11.1990 12.01.1991 19. n. : 61A; 12.02.1993 01.01.1995 n.t. : 49, 62, 70/1 phr. 1;
-
+- 14. n.t. : 73/1a 01.12.1983 01.01.1984
+- 15. n.t. : 45/2, 46/11, 68/4, 71/5 10.04.1987 01.08.1987
+- 16. n.t. : 5/2, 12/6b, 46/1 04.11.1988 01.01.1989
+- 17. a. : 74/b 25.11.1988 21.01.1989 18. n.t. : 6/1f, 6/1g, 6/1h, 6/1i 09.11.1990 12.01.1991 19. n. : 61A; 12.02.1993 01.01.1995 n.t. : 49, 62, 70/1 phr. 1;
 - a. : 61/2, 65/5, 67/3, 68/5
 
-20\. n.t. : 6/1j 17.09.1993 13.11.1993 21. n.t. : dénomination du département (38, 28.04.1994 25.06.1994 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3-4, 70/2-3, 72/3) 22. n.t. : 33/5b 26.01.1996 23.03.1996 23. n.t. : 46/6-7, 46/11, 46/13-15 26.04.1996 01.01.1997 24. n.t. : 6/3, 68/1; 11.06.1999 01.01.2000 a. : 68/2 (d. : 68/3-4 >> 68/2-3) 25. n.t. : 5/3 22.09.2000 01.01.2001 26. n.t. : 30/3, 30/4b, 44/1b, 71/5, 74/a; 04.10.2001 01.01.2002 a. : 46, 50/6 (sous-note), 50/6 27. n. : 6A, 12/13e, (d. : 17/1-8 >> 17/2-9) 08.02.2004 01.06.2004 17/1; n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2;
+20\. n.t. : 6/1j 17.09.1993 13.11.1993 21. n.t. : dénomination du département (38, 28.04.1994 25.06.1994 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 22. n.t. : 33/5b 26.01.1996 23.03.1996 23. n.t. : 46/6, 46/7, 46/11, 46/13, 46/14, 26.04.1996 01.01.1997 46/15 24. n.t. : 6/3, 68/1; 11.06.1999 01.01.2000 a. : 68/2 (d. : 68/3-4 >> 68/2-3) 25. n.t. : 5/3 22.09.2000 01.01.2001 26. n.t. : 30/3, 30/4b, 44/1b, 71/5, 74/a; 04.10.2001 01.01.2002 a. : 46, 50/6 (sous-note), 50/6 27. n. : 6A, 12/13e, 08.02.2004 01.06.2004 (d. : 17/1-8 >> 17/2-9) 17/1; n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2;
 
 - a. : 18
 
@@ -920,4 +921,4 @@ Modifications et commentaire :
 
 - a. : 39
 
-41\. n.t. : rectification selon 7C/1, B 2 05 (38, 04.09.2018 04.09.2018 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 42. n.t. : rectification selon 7C/1, B 2 05 (8/2, 18.02.2019 18.02.2019 59 (note), 59/1, 59/2) 43. n.t. : 49 15.05.2019 01.01.2020 44. n.t. : rectification selon 7C/1, B 2 05 (38, 29.08.2023 29.08.2023 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3)
+41\. n.t. : rectification selon 7C/1, B 2 05 (38, 04.09.2018 04.09.2018 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 42. n.t. : rectification selon 7C/1, B 2 05 (8/2, 18.02.2019 18.02.2019 59 (note), 59/1, 59/2) 43. n.t. : 49 15.05.2019 01.01.2020 44. n.t. : rectification selon 7C/1, B 2 05 (38, 29.08.2023 29.08.2023 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 45. n.t. : 6/2 13.10.2023 09.12.2023
