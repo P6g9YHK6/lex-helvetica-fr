@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2023-06-01"
+version_date: "2023-12-09"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -51,7 +51,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral
 
 <sup>1</sup> L’inspection paritaire est constituée sous la forme d’une commission officielle. Elle est rattachée administrativement au département. Sauf disposition contraire de la présente loi, la loi sur les commissions officielles, du 18 septembre 2009, est applicable. L’inspection paritaire est autonome et agit de son propre chef. Elle est composée paritairement de représentants des employeurs et de représentants des travailleurs, dont les compétences sont définies dans la présente loi.
 
-<sup>2</sup> L’inspection paritaire est composée d’inspecteurs nommés par le Conseil d’Etat pour une durée de 5 ans, sur proposition pour moitié des organisations faîtières représentatives des employeurs et pour moitié des organisations faîtières représentatives des travailleurs. Le nombre d’inspecteurs est fixé par voie réglementaire et doit garantir le ratio de 1 inspecteur pour 10 000 salariés en se basant sur le répertoire des entreprises du canton de Genève, sous déduction des emplois publics. Les inspecteurs qui sont membres du bureau paritaire s’ajoutent à ce ratio. Le mandat des inspecteurs commence au 1<sup>er</sup> décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat. Les inspecteurs désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci. L’arrêté désignant les membres choisis est rendu public.
+<sup>2</sup> L’inspection paritaire est composée d’inspecteurs nommés par le Conseil d’Etat, sur proposition pour moitié des organisations faîtières représentatives des employeurs et pour moitié des organisations faîtières représentatives des travailleurs. Le nombre d’inspecteurs est fixé par voie réglementaire et doit garantir le ratio de 1 inspecteur pour 10 000 salariés en se basant sur le répertoire des entreprises du canton de Genève, sous déduction des emplois publics. Les inspecteurs qui sont membres du bureau paritaire s’ajoutent à ce ratio.<sup>(23)</sup>
 
 <sup>3</sup> L’inspection paritaire est dirigée par un bureau paritaire de 4 membres (ci-après : bureau). Les organisations faîtières représentatives des employeurs et des travailleurs désignent chaque année les membres du bureau parmi les inspecteurs. Le bureau désigne chaque année en son sein un président, qui doit être alternativement un représentant des employeurs et un représentant des travailleurs. La composition du bureau et le nom du président sont communiqués au Conseil d’Etat et sont rendus publics.
 
@@ -782,3 +782,4 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 | 20. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1) | 14.05.2019 14.05.2019 |
 | 21. n. : 1/4, 23/2bis, chap. IVB, 39I, 39J, 39K, 39L, 39M, 39N; n.t. : 2/1, 2/5, 23/3, 45/1 | 27.09.2020 31.10.2020 |
 | 22. n. : 44A; n.t. : 25, 26 (note), 26A/1 | 03.03.2023 01.06.2023 |
+| 23. n.t. : 2A/2 | 13.10.2023 09.12.2023 |
