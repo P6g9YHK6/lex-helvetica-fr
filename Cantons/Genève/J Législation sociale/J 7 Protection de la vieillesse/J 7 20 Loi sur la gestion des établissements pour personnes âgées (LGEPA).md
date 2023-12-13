@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2022-04-30"
+version_date: "2023-12-14"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -20,32 +20,32 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
-### Art. 1 Principe <a id="art-1"></a>
+### Art. 1<sup>(11)</sup> Principe <a id="art-1"></a>
 
-La présente loi vise à assurer, à toutes les personnes âgées, des conditions d'accueil, d'hébergement et de soins de qualité dans les établissements médico-sociaux, subventionnés et reconnus d'utilité publique, ainsi que dans les résidences pour personnes âgées.
+La présente loi vise à assurer, à toutes les personnes âgées, des conditions d’accueil, d’hébergement et de soins de qualité dans les établissements médico-sociaux (ci-après : établissements) ainsi que dans les résidences pour personnes âgées.
 
-### Art. 2 But <a id="art-2"></a>
+### Art. 2<sup>(11)</sup> But <a id="art-2"></a>
 
 La présente loi a pour but de définir :
 
-- a)  les conditions de délivrance des autorisations d'exploitation et les modalités de surveillance des établissements médico-sociaux et des résidences pour personnes âgées;
-- b)  les conditions d'octroi de la subvention et les modalités d'organisation générale des établissements médico-sociaux.
+- a)  les conditions de délivrance des autorisations d’exploitation et les modalités de surveillance des établissements et des résidences pour personnes âgées;
+- b)  les modalités de versement du financement résiduel de soins de longue durée au sens de l’article 25a, alinéa 5, de la loi fédérale sur l’assurance-maladie, du 18 mars 1994 (ci-après : financement résiduel) et les modalités d’organisation générale des établissements.
 
 ### Art. 3 Champ d'application <a id="art-3"></a>
 
-<sup>1</sup> Les établissements médico-sociaux sont régis par le chapitre II de la présente loi qui définit les conditions d'octroi de l'autorisation d'exploitation et de subventionnement ainsi que leur surveillance.
+<sup>1</sup> Les établissements sont régis par le chapitre II de la présente loi qui définit les conditions d’octroi de l’autorisation d’exploitation, les modalités d’octroi du financement résiduel ainsi que leur surveillance.<sup>(11)</sup>
 
 <sup>2</sup> Les résidences pour personnes âgées sont régies par le chapitre III de la présente loi qui définit les conditions d'octroi de l'autorisation d'exploitation ainsi que leur surveillance.
 
-## Chapitre II Etablissements médico-sociaux
+### Chapitre II<sup>(11)</sup> Etablissements
 
 ### Section 1 Définitions et compétences cantonales
 
-#### Art. 4 Définition <a id="art-4"></a>
+#### Art. 4<sup>(11)</sup> Définition <a id="art-4"></a>
 
-<sup>1</sup> Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier.
+<sup>1</sup> Les établissements sont des institutions de santé qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, et dont l’état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier.
 
-<sup>2</sup> Les établissements peuvent, moyennant une dérogation du département de la sécurité, de la population et de la santé<sup>(9)</sup> (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
+<sup>2</sup> Les établissements peuvent, moyennant une dérogation du département chargé de la santé (ci-après : département), accueillir des personnes plus jeunes, dont l’état de santé physique et/ou psychique nécessite un encadrement médico-social.
 
 #### Art. 5 Compétences cantonales <a id="art-5"></a>
 
@@ -57,9 +57,19 @@ La présente loi a pour but de définir :
 - d)  définit les règles de fixation des prix de pension;
 - e)  propose un processus d'information et d'attribution des lits disponibles ainsi que la coordination des démarches administratives;
 - f)   organise la surveillance;
-- g)  prend toute mesure utile à l'amélioration de la qualité et de l'efficience des prestations fournies.
+- g)  prend toute mesure utile à l'amélioration de la qualité et de l'efficience des prestations fournies;
+- h)  décide de l’instrument utilisé pour mesurer le temps de soins nécessaire à la prise en charge des résidantes et résidants;<sup>(11)</sup>
+- i)   détermine la méthode de calcul du financement résiduel.<sup>(11)</sup>
 
 <sup>2</sup> Le département peut confier à des tiers des prestations d'expertise, de support, de coordination ou de formation à l'intention des établissements en consultant préalablement ceux-ci.
+
+<sup>3</sup> Le département se concerte avec les associations faîtières représentatives du secteur et les établissements publics autonomes, avant de statuer ou de soumettre au Conseil d’Etat les points qui relèvent de la compétence de ce dernier.<sup>(11)</sup>
+
+#### Art. 5A<sup>(11)</sup> Commission consultative <a id="art-5a"></a>
+
+<sup>1</sup> Le département institue une commission consultative en matière d’établissements médico-sociaux (ci-après : la commission) sous la présidence de la direction générale de la santé.
+
+<sup>2</sup> Le département détermine par voie réglementaire la composition et les tâches de la commission. Celle-ci mène notamment une réflexion continue au sujet de l’évolution du secteur médico-social, de la planification des besoins, de la définition des standards de construction et d’équipement, de la qualification des unités de soins spécifiques, des critères de définition de la méthode relative au calcul du prix de pension et propose des orientations pour assurer une prise en charge globale de qualité.
 
 ### Section 2 Autorisations d'exploitation
 
@@ -79,7 +89,8 @@ Tout établissement soumis à la présente loi doit être au bénéfice d'une au
 - a)  est reconnue en tant qu'établissement médico-social au sens de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, en conformité avec les besoins de la planification cantonale;
 - b)  présente un projet institutionnel conforme aux directives des départements compétents;
 - c)  dispose de locaux appropriés, répondant aux conditions légales d'hygiène, de salubrité et de sécurité;
-- d)  fournit des prestations d'hébergement, de restauration, de soins, d'animation et d'administration conformes aux normes définies par les départements compétents.
+- d)  fournit des prestations d'hébergement, de restauration, de soins, d'animation et d'administration conformes aux normes définies par les départements compétents;
+- e)  se soumet à la surveillance du service d’audit interne de l’Etat de Genève. Les dispositions de la loi sur la surveillance de l’Etat, du 13 mars 2014, sont applicables.<sup>(11)</sup>
 
 <sup>3</sup> L'autorisation d'exploitation est délivrée, contre émolument, par le département, sur la base du préavis de l'autorité compétente en vertu de la loi sur la santé, du 7 avril 2006.
 
@@ -88,23 +99,25 @@ Tout établissement soumis à la présente loi doit être au bénéfice d'une au
 Chaque établissement au bénéfice d'une autorisation d'exploitation est tenu notamment :
 
 - a)  de respecter les dispositions de la présente loi et de son règlement d'application, ainsi que toute autre disposition légale applicable;
-- b)  de conclure un contrat de prestations, tenant compte des spécificités de chaque structure juridique, avec le département;
-- c)  d’appliquer le contrat-type d'accueil des résidants;
+- b)  de conclure un mandat de prestations avec le département;<sup>(11)</sup>
+- c)  d’appliquer le contrat-type d’accueil;<sup>(11)</sup>
 - d)  de tenir une comptabilité financière et analytique selon les normes comptables fixées par le département et la législation cantonale et fédérale.
 
 #### Art. 9 Retrait <a id="art-9"></a>
 
 <sup>1</sup> L'autorisation d'exploitation peut être suspendue, retirée ou modifiée par le département pour des motifs d'intérêt public, en particulier lorsque les conditions d'octroi ou les obligations de l'établissement ne sont plus respectées.
 
-<sup>2</sup> Le département veille à ce que l'accueil des résidants soit garanti dans d'autres établissements.
+<sup>2</sup> Le retrait, la suspension ou la modification de l’autorisation d’exploitation peuvent intervenir également en cas de manquement grave dans la gestion administrative ou financière de l’établissement. La procédure est réglée par voie réglementaire.<sup>(11)</sup>
+
+<sup>3</sup> Le département veille à ce que l’accueil des résidantes et résidants soit garanti dans d’autres établissements.<sup>(11)</sup>
 
 #### Art. 10 Fermeture <a id="art-10"></a>
 
-<sup>1</sup> La fermeture, provisoire ou définitive, d'un établissement décidée par l'exploitant doit être annoncée préalablement au département.
+<sup>1</sup> La fermeture, provisoire ou définitive, d’un établissement décidée par l’exploitante ou l’exploitant doit être annoncée préalablement au département.<sup>(11)</sup>
 
 <sup>2</sup> Elle entraîne la caducité de l'autorisation d'exploitation et fait l'objet d'une décision.
 
-<sup>3</sup> Le département veille à ce que le détenteur de l'autorisation d'exploitation et les autres parties concernées prennent toutes les mesures utiles à l'accueil des résidants dans d'autres établissements.
+<sup>3</sup> Le département veille à ce que la détentrice ou le détenteur de l’autorisation d’exploitation et les autres parties concernées prennent toutes les mesures utiles à l’accueil des résidantes et résidants dans d’autres établissements.<sup>(11)</sup>
 
 ### Section 3 Structure des établissements
 
@@ -114,49 +127,53 @@ Chaque établissement au bénéfice d'une autorisation d'exploitation est tenu n
 
 <sup>2</sup> Une même personne morale peut être responsable de plusieurs établissements.
 
+<sup>3</sup> Les conseils ou comités d’établissements exercent la surveillance sur les personnes auxquelles ils délèguent la gestion pour s’assurer notamment qu’elles observent la législation applicable.<sup>(11)</sup>
+
 #### Art. 12 Direction <a id="art-12"></a>
 
-<sup>1</sup> Les établissements sont dirigés par un directeur.
+<sup>1</sup> Les établissements sont dirigés par une directrice ou un directeur.<sup>(11)</sup>
 
-<sup>2</sup> Ils sont placés sous la responsabilité médicale d'un médecin répondant.
+<sup>2</sup> Les établissements sont placés sous la responsabilité médico-soignante d’une médecin répondante ou d’un médecin répondant.<sup>(11)</sup>
 
 <sup>3</sup> Une direction unique pour plusieurs établissements est admise.
 
-#### Art. 13 Directeur <a id="art-13"></a>
+#### Art. 13<sup>(11)</sup> Compétences et responsabilités <a id="art-13"></a>
 
-<sup>1</sup> Le directeur de l'établissement doit posséder les compétences professionnelles et l'expérience requises et attestées pour la fonction.
+<sup>1</sup> La directrice ou le directeur de l’établissement doit posséder les compétences professionnelles et l’expérience requises et attestées pour la fonction.
 
-<sup>2</sup> Il est responsable de la gestion organisationnelle, administrative et financière de l'établissement et répond de celle-ci devant la personne morale qui détient l'autorisation d'exploitation.
+<sup>2</sup> La directrice ou le directeur est responsable de la gestion organisationnelle, administrative et financière de l’établissement et répond de celle-ci devant la personne morale qui détient l’autorisation d’exploitation.
 
-#### Art. 14 Médecin répondant <a id="art-14"></a>
+#### Art. 14<sup>(11)</sup> Médecin répondante ou médecin répondant <a id="art-14"></a>
 
-<sup>1</sup> Le médecin répondant de l’établissement doit être au bénéfice d’un droit de pratiquer dans le canton et posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente.<sup>(6)</sup>
+<sup>1</sup> La médecin répondante ou le médecin répondant de l’établissement doit être au bénéfice d’un droit de pratiquer dans le canton et posséder une formation en gériatrie et/ou en soins palliatifs et/ou une expérience équivalente.
 
-<sup>2</sup> Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
+<sup>2</sup> Elle ou il est responsable de la bonne organisation des activités médicales et des soins. En particulier, elle ou il doit :
 
-- a)  organiser, en collaboration directe avec le directeur de l'établissement et l'infirmier-chef, le service médical, les mesures préventives et les soins, y compris les soins palliatifs;
-- b)  s'assurer que les résidants bénéficient en tout temps de la prise en charge que leur état de santé requiert et exercent librement le droit de faire appel au médecin de leur choix.
+- a)  organiser et coordonner en collaboration directe avec la directrice ou le directeur de l’établissement et l’infirmière-cheffe ou l’infirmier-chef, le service médical, les mesures préventives, y compris la prévention et le contrôle des infections, les soins et les soins palliatifs dans le respect de l’autodétermination des résidantes et résidants;
+- b)  s’assurer que les résidantes et résidants bénéficient en tout temps de la prise en charge que leur état de santé requiert et exercent librement le droit de faire appel à la médecin traitante ou au médecin traitant de leur choix;
+- c)  garantir la mise en œuvre et le respect des bases légales et des règles professionnelles issues de son champ de compétences.
 
-<sup>3</sup> Le médecin répondant se rend dans l'établissement aussi souvent que nécessaire. Il est tenu au courant de tout fait relevant de sa responsabilité.
+<sup>3</sup> La médecin répondante ou le médecin répondant se rend dans l’établissement aussi souvent que nécessaire. Elle ou il est tenu au courant de tout fait relevant de sa responsabilité. Sont réservées les demandes contraires expresses des résidantes et résidants.
 
-<sup>4</sup> Le médecin répondant s'entretient librement avec les résidants, leur entourage et le personnel.
+<sup>4</sup> La médecin répondante ou le médecin répondant s’entretient librement avec les résidantes et résidants, leur entourage et le personnel de l’établissement. Elle ou il veille en particulier à s’assurer de l’existence d’éventuelles directives anticipées ou de la volonté des résidantes et résidants relativement à leur fin de vie.
 
-<sup>5</sup> Sa fonction fait l'objet d'un cahier des charges dont les points essentiels sont fixés par le département compétent.
+<sup>5</sup> Sa fonction fait l’objet d’un cahier des charges dont les points essentiels sont fixés par le département, après consultation de l’association faîtière des médecins répondants du secteur des établissements médico-sociaux.
+
+<sup>6</sup> La médecin répondante ou le médecin répondant collabore étroitement avec le service du médecin cantonal sur les thématiques de prévention et du contrôle des infections, en particulier lors d’épidémies potentielles ou avérées.
 
 #### Art. 15 Personnel <a id="art-15"></a>
 
-L'établissement affecte à la prise en charge des résidants le personnel nécessaire, en nombre et en qualification, pour assurer la totalité des prestations nécessaires :
+L’établissement affecte à la prise en charge des résidantes et résidants le personnel nécessaire, en nombre et en qualification, pour assurer la totalité des prestations nécessaires :<sup>(11)</sup> a)  d’hôtellerie, de la technique et de l’administration;
 
-- a)  d’hôtellerie, de la technique et de l’administration;
 - b)  d’animation socioculturelle;
-- c)  de soins infirmiers;
-- d)  des autres professions de la santé, notamment les ergothérapeutes, les physiothérapeutes, les psychomotriciens, les logopédistes, les diététiciens, les laborantins. Ces professionnels peuvent avoir le statut d’indépendants, si les besoins de l’établissement ne justifient pas un engagement, même à temps partiel.
+- c)  de soins infirmiers, avec la désignation d’une infirmière répondante qualifiée ou d’un infirmier répondant qualifié vis-à-vis des autorités sanitaires en matière de prévention et de contrôle des infections. La mutualisation entre EMS est possible;<sup>(11)</sup>
+- d)  des autres professions de la santé, notamment les ergothérapeutes, les physiothérapeutes, les psychomotriciennes ou psychomotriciens, les logopédistes, les diététiciennes ou diététiciens. Ces professionnelles ou professionnels peuvent exercer à titre indépendant, si les besoins de l’établissement ne justifient pas un engagement, même à temps partiel.<sup>(11)</sup>
 
-#### Art. 16 Assistance pharmaceutique <a id="art-16"></a>
+#### Art. 16<sup>(11)</sup> Assistance pharmaceutique <a id="art-16"></a>
 
-<sup>1</sup> Tout établissement désirant acquérir des produits thérapeutiques directement auprès des maisons de gros doit être en possession d'une autorisation d'assistance pharmaceutique délivrée par le département compétent.
+<sup>1</sup> Tout établissement désirant acquérir des produits thérapeutiques directement auprès des maisons de gros doit être en possession d’une autorisation d’exploiter une pharmacie d’établissement médical délivrée par le département.
 
-<sup>2</sup> Celle-ci peut être accordée, sur requête, à la condition notamment que l'établissement dispose des services d'un pharmacien responsable et garantisse une gestion adéquate des médicaments. Les médicaments ainsi commandés sont destinés exclusivement aux résidants.
+<sup>2</sup> Celle-ci peut être accordée, sur requête, à la condition notamment que l’établissement dispose des services d’une pharmacienne ou d’un pharmacien responsable et garantisse une gestion adéquate des médicaments. Les médicaments ainsi commandés sont destinés exclusivement aux résidantes ou résidants.
 
 #### Art. 17 Rapports de travail et rémunération du personnel <a id="art-17"></a>
 
@@ -166,21 +183,21 @@ L'établissement affecte à la prise en charge des résidants le personnel néce
 
 <sup>3</sup> Une convention collective de travail règle les autres questions relatives aux rapports de travail.<sup>(4)</sup>
 
-#### Art. 18 Formation du personnel <a id="art-18"></a>
+#### Art. 18<sup>(11)</sup> Formation du personnel <a id="art-18"></a>
 
-Afin de maintenir et développer des prestations de qualité adaptées à l'évolution des besoins des résidants, chaque établissement veille à assurer une formation professionnelle et continue adéquate de son personnel. Le département veille à son financement.
+Afin de maintenir et développer des prestations de qualité adaptées à l’évolution des besoins des résidantes et résidants, chaque établissement veille à assurer une formation professionnelle et continue adéquate de son personnel. Le département veille à son financement.
 
-### Section 4 Financement et conditions de subventionnement
+#### Section 4<sup>(11)</sup> Financement
 
-#### Art. 19 Financement <a id="art-19"></a>
+##### Art. 19<sup>(11)</sup> Financement <a id="art-19"></a>
 
-Les revenus de l'établissement, dans le cadre de l'autorisation d'exploitation, sont notamment :
+Les revenus de l’établissement, dans le cadre de l’autorisation d’exploitation, sont notamment :
 
-- a)  le prix de pension facturé aux résidants;
-- b)  le forfait versé par les assureurs maladie;
-- c)  la subvention cantonale.
+- a)  le prix de pension facturé aux résidantes ou résidants;
+- b)  les contributions aux coûts des soins conformément à la législation sur l’assurance-maladie;
+- c)  le financement résiduel.
 
-#### Art. 20 Prix de pension <a id="art-20"></a>
+##### Art. 20 Prix de pension <a id="art-20"></a>
 
 <sup>1</sup> Le prix de pension maximum est fixé par le département.
 
@@ -192,60 +209,58 @@ Les revenus de l'établissement, dans le cadre de l'autorisation d'exploitation,
 
 <sup>3</sup> Le prix de pension peut être fixé sur une base pluriannuelle.
 
-#### Art. 21 Assureurs maladie <a id="art-21"></a>
+##### Art. 21 Assureurs maladie <a id="art-21"></a>
 
 Les assureurs maladie participent à la prise en charge des soins et des frais médico-pharmaceutiques remboursables selon la loi fédérale sur l'assurance-maladie, du 18 mars 1994.
 
-#### Art. 22 Subvention cantonale <a id="art-22"></a>
+##### Art. 22<sup>(11)</sup> Financement résiduel <a id="art-22"></a>
 
-<sup>1</sup> La subvention, versée à l'exploitant d'un établissement, est destinée à couvrir la part cantonale du financement des soins, au sens de la législation fédérale. Elle tient compte du financement des mécanismes salariaux au prorata de ce que représente la subvention de l'Etat sur le total des revenus de l'établissement.
+Le financement résiduel versé à l’exploitante ou à l’exploitant d’un établissement est destiné à couvrir la part cantonale au sens de la législation fédérale. Il tient compte du financement des mécanismes salariaux lorsqu’ils sont octroyés.
 
-<sup>2</sup> Elle peut être forfaitaire et pluriannuelle.
+##### Art. 23 Conditions d’admission<sup>(11)</sup> <a id="art-23"></a>
 
-<sup>3</sup> La subvention est une indemnité financière régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+<sup>1</sup> Pour figurer sur la liste des établissements admis par le canton au sens de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, les établissements doivent cumulativement :
 
-#### Art. 23 Conditions de subventionnement <a id="art-23"></a>
+- a)  être au bénéfice d’une autorisation d’exploitation et répondre aux conditions et obligations prévues dans le cadre de celle-ci;
+- b)  renoncer à poursuivre un but lucratif;
+- c)  se conformer aux lois, règlements et directives applicables à leur activité;
+- d)  signer un mandat de prestations.<sup>(11)</sup>
 
-<sup>1</sup> Pour bénéficier de la subvention cantonale, les établissements doivent cumulativement :
-
-- a)  être au bénéfice d'une autorisation d'exploitation et répondre aux conditions et obligations prévues dans le cadre de celle-ci;
-- b)  ne pas avoir de but lucratif.
-
-<sup>2</sup> Le département fixe la procédure en matière de demande de subvention.
+<sup>2</sup> Le département fixe la procédure en matière d’octroi du financement résiduel.<sup>(11)</sup>
 
 <sup>3</sup> Les charges relatives aux activités qui se situent en dehors du cadre défini par l'autorisation d'exploitation ne peuvent pas être couvertes par les financements définis à l'article 19. Elles doivent faire l'objet d'un financement et d'un suivi comptable distinct.
 
-#### Art. 24 Reconnaissance d'utilité publique <a id="art-24"></a>
+##### Art. 24<sup>(11)</sup> Reconnaissance d'utilité publique <a id="art-24"></a>
 
-Les établissements subventionnés sont reconnus d'utilité publique.
+Les établissements figurant sur la liste des établissements admis par le canton au sens de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, sont reconnus d’utilité publique.
 
-#### Art. 25 Admission <a id="art-25"></a>
+##### Art. 25<sup>(11)</sup> Admission <a id="art-25"></a>
 
-<sup>1</sup> Le libre choix est garanti pour le résidant et pour l'établissement.
+<sup>1</sup> Le libre choix est garanti pour la résidante ou le résidant et pour l’établissement.
 
-<sup>2</sup> Le Conseil d'Etat veille à ce que les démarches administratives liées à l'accueil des résidants soient coordonnées entre les établissements. Il peut confier cette tâche de coordination à une structure désignée à cet effet.
+<sup>2</sup> Le Conseil d’Etat veille à ce que les démarches administratives liées à l’accueil des résidantes et résidants soient coordonnées entre les établissements. Il peut confier cette tâche de coordination à une structure désignée à cet effet.
 
-#### Art. 26 Mesures d'optimisation <a id="art-26"></a>
+##### Art. 26<sup>(11)</sup> Mesures d'optimisation <a id="art-26"></a>
 
-Le département encourage et peut fixer des mesures visant à rationaliser la gestion des établissements, notamment par une mutualisation des ressources. Il peut, si nécessaire, édicter des dispositions et en tient compte dans la fixation de la subvention et du prix de pension.
+Le département encourage et peut fixer des mesures visant à rationaliser la gestion des établissements, notamment par une mutualisation des ressources. Il peut, si nécessaire, édicter des dispositions et en tient compte dans la fixation du financement résiduel et du prix de pension.
 
-#### Art. 27<sup>(10)</sup> Sous-traitance <a id="art-27"></a>
+##### Art. 27<sup>(10)</sup> Sous-traitance <a id="art-27"></a>
 
 <sup>1</sup> Les prestations de soins ne peuvent être externalisées ni durablement sous-traitées.
 
 <sup>2</sup> Concernant les autres prestations, le Conseil d’Etat détermine par voie réglementaire, en concertation avec les milieux concernés, celles qui peuvent être externalisées ou sous-traitées, ainsi que les modalités de contrôle.
 
-<sup>3</sup> L’externalisation et la sous-traitance sont dans tous les cas interdites lorsqu’elles contournent les dispositions de la présente loi et ne sont permises que pour autant que l’employeur certifie :
+<sup>3</sup> L’externalisation et la sous-traitance sont dans tous les cas interdites lorsqu’elles contournent les dispositions de la présente loi et ne sont permises que pour autant que l’employeuse ou l’employeur certifie :
 
-- a)  qu’il est à jour avec le paiement des cotisations sociales du personnel et que la couverture de ce dernier en matière d’assurances sociales est garantie conformément à la législation en vigueur;
-- b)  qu’il est lié par la convention collective de travail de sa branche applicable à Genève ou qu’il a signé, auprès de l’office cantonal de l’inspection et des relations du travail, un engagement à respecter les usages de sa profession en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accidents et d’allocations familiales;
-- c)  qu’il présente des garanties quant à sa capacité économique et financière.
+- a)  qu’elle ou il est à jour avec le paiement des cotisations sociales du personnel et que la couverture de ce dernier en matière d’assurances sociales est garantie conformément à la législation en vigueur;
+- b)  qu’elle est liée ou qu’il est lié par la convention collective de travail de sa branche applicable à Genève ou qu’elle ou il a signé, auprès de l’office cantonal de l’inspection et des relations du travail, un engagement à respecter les usages de sa profession en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accidents et d’allocations familiales;
+- c)  qu’elle ou qu’il présente des garanties quant à sa capacité économique et financière.<sup>(11)</sup>
 
 <sup>4</sup> Dans le cas d’une externalisation ou d’une sous-traitance des prestations visées à l’alinéa 2, l’établissement garantit qu’il n’a pas d’intérêt économique avec le fournisseur de prestations.
 
-#### Art. 28 Organe de contrôle <a id="art-28"></a>
+##### Art. 28 Organe de contrôle <a id="art-28"></a>
 
-<sup>1</sup> Un cahier des charges spécifique pour les organes de contrôle des établissements, adapté à leur structure juridique, est établi par le département.
+<sup>1</sup> Un cahier des charges spécifique pour les organes de contrôle des établissements, adapté à leur structure juridique, est établi par le département, en concertation avec les associations faîtières représentatives du secteur et les établissements publics autonomes.<sup>(11)</sup>
 
 <sup>2</sup> Un organe de contrôle ne peut pas exercer son contrôle sur le même établissement durant plus de 5 exercices consécutifs.
 
@@ -253,7 +268,7 @@ Le département encourage et peut fixer des mesures visant à rationaliser la ge
 
 #### Art. 29 Entités propriétaires et exploitantes <a id="art-29"></a>
 
-<sup>1</sup> Le propriétaire de l'infrastructure mobilière et immobilière ainsi que l'exploitant peuvent former une entité juridique unique ou des entités distinctes.
+<sup>1</sup> La ou le propriétaire de l’infrastructure mobilière et immobilière ainsi que l’exploitante ou l’exploitant peuvent former une entité juridique unique ou des entités distinctes.<sup>(11)</sup>
 
 <sup>2</sup> Toutefois, si le choix d'une entité juridique distincte n'obéit à aucun intérêt sérieusement fondé, le département peut ordonner la constitution d'une entité juridique unique ou exiger la présentation d'informations comptables consolidées.
 
@@ -270,7 +285,7 @@ Le département encourage et peut fixer des mesures visant à rationaliser la ge
 
 #### Art. 31 Investissement <a id="art-31"></a>
 
-<sup>1</sup> L'entité propriétaire des immeubles destinés à héberger un établissement finance son investissement par le biais de loyers facturés à l'exploitant ou par les charges immobilières.
+<sup>1</sup> La ou le propriétaire des immeubles destinés à héberger un établissement finance son investissement par le biais de loyers facturés à l’exploitante ou à l’exploitant ou par les charges immobilières.<sup>(11)</sup>
 
 <sup>2</sup> L'Etat peut encourager l'investissement immobilier en vue de la construction et de la transformation d'établissement selon les modalités prévues par la loi générale sur le logement et la protection des locataires du 4 décembre 1977, appliquées par analogie.
 
@@ -295,7 +310,7 @@ Le département encourage et peut fixer des mesures visant à rationaliser la ge
 
 <sup>2</sup> Les résidences peuvent avoir un but lucratif.
 
-<sup>3</sup> Elles ne bénéficient pas de subvention cantonale et ne figurent pas dans la planification cantonale.
+<sup>3</sup> Elles ne sont pas éligibles pour percevoir le financement résiduel et ne figurent pas sur la liste des établissements admis par le canton au sens de la loi fédérale sur l’assurance-maladie, du 18 mars 1994.<sup>(11)</sup>
 
 ### Art. 34 Autorisation d'exploitation <a id="art-34"></a>
 
@@ -305,7 +320,7 @@ Le département encourage et peut fixer des mesures visant à rationaliser la ge
 
 - a)  qui dispose de locaux appropriés, répondant aux conditions légales d'hygiène, de salubrité et de sécurité;
 - b)  qui fournit des prestations d'hébergement, de restauration et d'animation de qualité;
-- c)  lorsque les professionnels de santé qui interviennent dans la résidence et qui dispensent des prestations ambulatoires sont agréés.
+- c)  lorsque les professionnelles ou professionnels de santé qui interviennent dans la résidence et qui dispensent des prestations ambulatoires sont agréés.<sup>(11)</sup>
 
 <sup>3</sup> Les articles 9 et 10 de la présente loi sont applicables.
 
@@ -335,7 +350,7 @@ La surveillance des résidences et l'instruction des réclamations sont assurée
 
 <sup>3</sup> Les états financiers doivent présenter avec clarté et distinctement tous les éléments de charges et de produits des structures financées, lorsqu’exigé par l’Etat, au moyen d’une comptabilité analytique d’exploitation.
 
-<sup>4</sup> La surveillance de l’exploitant est assurée par le département selon le règlement sur les institutions de santé, du 9 septembre 2020.
+<sup>4</sup> La surveillance de l’exploitante ou de l’exploitant est assurée par le département selon le règlement sur les institutions de santé, du 9 septembre 2020.<sup>(11)</sup>
 
 ## Chapitre IV Contentieux
 
@@ -345,7 +360,9 @@ La surveillance des résidences et l'instruction des réclamations sont assurée
 
 <sup>2</sup> Le département assure la coordination générale de l'ensemble des sanctions et mesures.
 
-<sup>3</sup> Il peut, le cas échéant, suspendre le versement de la subvention.
+<sup>3</sup> Il peut, le cas échéant, suspendre le versement du financement résiduel.<sup>(11)</sup>
+
+<sup>4</sup> Il peut également exiger le remboursement de sommes perçues indûment.<sup>(11)</sup>
 
 ### Art. 37 Nature des sanctions <a id="art-37"></a>
 
@@ -361,8 +378,8 @@ La surveillance des résidences et l'instruction des réclamations sont assurée
 <sup>3</sup> Sont passibles des sanctions prévues à l'alinéa 1 :
 
 - a)  les titulaires de l'autorisation d'exploiter;
-- b)  les directeurs d'établissements;
-- c)  les médecins répondants.
+- b)  la directrice ou le directeur de l’établissement;<sup>(11)</sup>
+- c)  la médecin répondante ou le médecin répondant.<sup>(11)</sup>
 
 ### Art. 38 Voies de droit <a id="art-38"></a>
 
@@ -436,3 +453,4 @@ Modifications :
 | 8. n. : chap. IIIA, 35A, 35B, 35C | 28.01.2021 27.03.2021 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 31.08.2021 31.08.2021 |
 | 10. n. : 42/9; n.t. : 27 | 25.02.2022 30.04.2022 |
+| 11. n. : 5/1h, 5/1i, 5/3, 5A, 7/2e, (d. : 9/2 >> 9/3) 9/2, 11/3, 36/4; n.t. : 1, 2, 3/1, chap. II, 4, 8/b, 8/c, 9/3, 10/1, 10/3, 12/1, 12/2, 13, 14, 15 phr. 1, 15/c, 15/d, 16, 18, section 4 du chap. II, 19, 22, 23 (note), 23/1, 23/2, 24, 25, 26, 27/3, 28/1, 29/1, 31/1, 33/3, 34/2c, 35C/4, 36/3, 37/3b, 37/3c | 14.12.2023 14.12.2023 |
