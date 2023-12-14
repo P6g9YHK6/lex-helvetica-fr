@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -11,8 +11,9 @@
 | [J 1 05](J%201%2005%20Loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28LIRT%29.md) | Loi sur l'inspection et les relations du travail | LIRT | 2004-05-15 | 2023-12-09 |
 | [J 1 05.01](J%201%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28RIRT%29.md) | Règlement d’application de la loi sur l'inspection et les relations du travail | RIRT | 2005-03-03 | 2023-10-18 |
 | [J 1 05.03](J%201%2005.03%20Arr%C3%AAt%C3%A9%20relatif%20au%20salaire%20minimum%20cantonal%20pour%20l%E2%80%99ann%C3%A9e%202023%20%28ArSMC-2023%29.md) | Arrêté relatif au salaire minimum cantonal pour l’année 2023 | ArSMC-2023 | 2020-11-01 | 2023-01-01 |
-| [J 1 15](J%201%2015%20Loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28LCRCT%29.md) | Loi concernant la Chambre des relations collectives de travail | LCRCT | 2004-05-15 | 2023-01-14 |
-| [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d’application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2021-08-31 |
+| [J 1 15](J%201%2015%20Loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28LCRCT%29.md) | Loi concernant la Chambre des relations collectives de travail | LCRCT | 2004-05-15 | 2023-12-15 |
+| [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d’application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2023-12-15 |
+| [J 1 15.03](J%201%2015.03%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20allou%C3%A9es%20aux%20juges%20de%20la%20Chambre%20des%20relations%20collectives%E2%80%A6%20%28RIJCRCT%29.md) | Règlement fixant les indemnités allouées aux juges de la Chambre des relations collectives de travail | RIJCRCT | 2023-12-15 | 2023-12-15 |
 | [J 1 20](J%201%2020%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20employ%C3%A9s%20%28LPGFE%29.md) | Loi protégeant les garanties fournies par les employés | LPGFE | 1959-04-01 | 2007-01-27 |
 | [J 1 45](J%201%2045%20Loi%20sur%20les%20jours%20f%C3%A9ri%C3%A9s%20%28LJF%29.md) | Loi sur les jours fériés | LJF | 1991-01-01 | 1991-01-01 |
 | [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20de%20l%E2%80%99%C3%A9conomie%20domestique%20%28CTT-EDom%29.md) | Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique | CTT-EDom | 2005-05-03 | 2023-01-01 |
