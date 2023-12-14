@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -38,5 +38,4 @@
 | [152.513.3](152.513.3%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20ma%C3%AEtre%20titulaire%20de%20laboratoire%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de maître titulaire de laboratoire ou de bureau de construction des écoles professionnelles et des écoles de métiers |  | 1990-08-01 | 2021-05-25 |
 | [152.513.41](152.513.41%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20ma%C3%AEtre%20de%20th%C3%A9orie%20titulaire%20d%27un%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de maître de théorie titulaire d'un laboratoire d'informatique dans les établissements d'enseignement professionnel |  | 1996-08-01 | 2021-05-25 |
 | [152.513.42](152.513.42%20Arr%C3%AAt%C3%A9%20concernant%20les%20assistantes%20ou%20assistants%20techniques%20et%20les%20responsables%20de%20domaine%20du%20Centre%E2%80%A6.md) | Arrêté concernant les assistantes ou assistants techniques et les responsables de domaine du Centre de formation professionnelle neuchâtelois |  | 1998-01-28 | 2022-07-01 |
-| [152.513.6](152.513.6%20Arr%C3%AAt%C3%A9%20concernant%20la%20couverture%20du%20risque%20accident%20non%20professionnel%20pour%20le%20personnel%E2%80%A6.md) | Arrêté concernant la couverture du risque accident non professionnel pour le personnel des établissements d'enseignement public |  | 1984-01-01 | 2021-05-25 |
 | [152.513.7](152.513.7%20Arr%C3%AAt%C3%A9%20concernant%20le%20statut%20des%20enseignants%20porteurs%20d%27un%20titre%20HES%20reconnu.md) | Arrêté concernant le statut des enseignants porteurs d'un titre HES reconnu |  | 2002-08-01 | 2021-05-25 |
