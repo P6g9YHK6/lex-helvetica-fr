@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -18,7 +18,6 @@
 | [416.632.1](416.632.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20convention-cadre%20relative%20%C3%A0%20la%20coordination%20universitaire%20romande.md) | Règlement d'exécution de la convention-cadre relative à la coordination universitaire romande |  | 1981-04-01 | 1981-04-01 |
 | [416.633](416.633%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20visant%20%C3%A0%20la%20cr%C3%A9ation%20d%27une%20haute%20%C3%A9cole%20p%C3%A9dagogique%E2%80%A6.md) | Arrêté portant adhésion à l'accord intercantonal visant à la création d'une haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel |  | 1998-03-02 | 1998-03-02 |
 | [416.633.1](416.633.1%20Accord%20visant%20%C3%A0%20la%20cr%C3%A9ation%20d%27une%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20commune%20aux%20cantons%20de%20Berne%E2%80%A6%20%28HEP-BEJUNE%29.md) | Accord visant à la création d'une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEP/BEJUNE) |  | 1998-03-02 | 1998-03-02 |
-| [416.633.10](416.633.10%20Arr%C3%AAt%C3%A9%20cr%C3%A9ant%20l%27Institut%20p%C3%A9dagogique%20neuch%C3%A2telois.md) | Arrêté créant l'Institut pédagogique neuchâtelois |  | 2001-01-01 | 2013-08-01 |
 | [416.633.2](416.633.2%20Concordat%20intercantonal%20instituant%20la%20Haute%20Ecole%20P%C3%A9dagogique%20commune%E2%80%A6%20%28Concordat%20HEP-BEJUNE%29.md) | Concordat intercantonal instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel | Concordat HEP-BEJUNE | 2000-08-31 | 2021-08-01 |
 | [416.633.3](416.633.3%20Loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28HEP-BEJUNE%29.md) | Loi sur la Haute école pédagogique (HEP-BEJUNE) |  | 2005-05-31 | 2021-09-01 |
 | [416.633.301](416.633.301%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20reconnaissance%20des%20titres%20d%C3%A9livr%C3%A9s%20par%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20BEJUNE.md) | Arrêté relatif à la reconnaissance des titres délivrés par la Haute école pédagogique BEJUNE |  | 2003-03-19 | 2021-05-25 |
