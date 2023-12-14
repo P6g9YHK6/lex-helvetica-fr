@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -10,16 +10,15 @@
 |---|---|---|---|---|
 | [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2021-09-01 |
 | [410.100](410.100%20R%C3%A8glement%20concernant%20les%20fonds%20sp%C3%A9ciaux%20existant%20dans%20les%20lyc%C3%A9es%20et%20les%20%C3%A9tablissements%E2%80%A6.md) | Règlement concernant les fonds spéciaux existant dans les lycées et les établissements de la formation professionnelle |  | 2009-01-01 | 2022-08-01 |
-| [410.101](410.101%20R%C3%A8glement%20du%20cycle%203%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Règlement du cycle 3 de la scolarité obligatoire |  | 2015-08-17 | 2022-08-15 |
+| [410.101](410.101%20R%C3%A8glement%20du%20cycle%203%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Règlement du cycle 3 de la scolarité obligatoire |  | 2015-08-17 | 2023-12-15 |
 | [410.102](410.102%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2007-10-25 | 2007-10-25 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20concernant%20le%20subventionnement%20des%20classes%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant le subventionnement des classes dans la scolarité obligatoire |  | 2005-12-21 | 2021-05-25 |
-| [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20des%20d%C3%A9penses%20scolaires%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2021-05-25 |
+| [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20ou%20la%20participation%20de%20l%E2%80%99Etat%E2%80%A6%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement ou la participation de l’Etat à des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2023-12-15 |
 | [410.107](410.107%20Arr%C3%AAt%C3%A9%20relatif%20aux%20cours%20de%20langue%20et%20de%20culture%20d%E2%80%99origine%20%28LCO%29%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté relatif aux cours de langue et de culture d’origine (LCO) dans la scolarité obligatoire |  | 2017-09-18 | 2023-03-10 |
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20scolarisation%20des%20%C3%A9l%C3%A8ves%20relevant%20du%20domaine%20de%20l%E2%80%99asile%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté relatif à la scolarisation des élèves relevant du domaine de l’asile et des élèves sans-papiers dans la scolarité obligatoire |  | 1993-02-01 | 2021-05-25 |
 | [410.109](410.109%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20place%20d%E2%80%99une%20structure%20de%20suivi%20scolaire%20pour%20les%20enfants%20et%20adolescents%E2%80%A6.md) | Arrêté concernant la mise en place d’une structure de suivi scolaire pour les enfants et adolescents hospitalisés |  | 2011-08-01 | 2021-05-25 |
 | [410.110](410.110%20Arr%C3%AAt%C3%A9%20concernant%20le%20soutien%20imm%C3%A9diat%20et%20temporaire.md) | Arrêté concernant le soutien immédiat et temporaire |  | 2017-08-14 | 2021-05-25 |
-| [410.111](410.111%20Arr%C3%AAt%C3%A9%20fixant%20la%20participation%20de%20l%27Etat%20%C3%A0%20diverses%20d%C3%A9penses%20scolaires%20communales.md) | Arrêté fixant la participation de l'Etat à diverses dépenses scolaires communales |  | 2005-01-01 | 2021-05-25 |
-| [410.115](410.115%20Arr%C3%AAt%C3%A9%20relatif%20aux%20droits%20d%27auteurs%20factur%C3%A9s%20%C3%A0%20l%27Etat.md) | Arrêté relatif aux droits d'auteurs facturés à l'Etat |  | 2005-01-01 | 2005-01-01 |
+| [410.115](410.115%20Arr%C3%AAt%C3%A9%20relatif%20aux%20droits%20d%27auteurs%20factur%C3%A9s%20%C3%A0%20l%27Etat.md) | Arrêté relatif aux droits d'auteurs facturés à l'Etat |  | 2005-01-01 | 2023-12-15 |
 | [410.131](410.131%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Loi sur l'enseignement secondaire supérieur |  | 2005-05-31 | 2021-09-01 |
 | [410.131.0](410.131.0%20D%C3%A9cret%20concernant%20la%20r%C3%A9organisation%20de%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Décret concernant la réorganisation de l'enseignement secondaire supérieur |  | 2005-01-01 | 2005-01-01 |
 | [410.131.3](410.131.3%20Directive%20concernant%20l%E2%80%99admission%20au%20secondaire%202%20des%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20priv%C3%A9es%20suisses%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Directive concernant l’admission au secondaire 2 des élèves des écoles privées suisses et des élèves scolarisés à domicile |  | 2019-03-22 | 2022-08-01 |
