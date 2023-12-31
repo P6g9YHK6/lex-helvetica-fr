@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2023-08-29"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -437,7 +437,7 @@ Les jurés sont chargés du contrôle de l’identité des électeurs et de la s
 
 <sup>2</sup> Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
 
-<sup>3</sup> La récolte des signatures aux abords du local de vote est soumise à autorisation du département des institutions et du numérique<sup>(89)</sup>.
+<sup>3</sup> La récolte des signatures aux abords du local de vote est soumise à autorisation du département des institutions et du numérique<sup>(90)</sup>.
 
 #### [Art. 46, 47]<sup>(9)</sup>
 
@@ -1202,16 +1202,9 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 <sup>1</sup> L’élection des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes a lieu conformément à l’article 123 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1<sup>er</sup> juillet au 31 décembre.
 
-<sup>2</sup> Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, sous réserve des articles 121 à 140.
+<sup>2</sup> Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, sous réserve des articles 122 à 140.<sup>(89)</sup>
 
-###### Art. 121<sup>(73)</sup> Eligibilité des juges prud’hommes <a id="art-121"></a>
-
-<sup>1</sup> Sont éligibles les employeurs et salariés, désignés comme tels par les organisations professionnelles :
-
-- a)  de nationalité suisse, âgés de 18 ans révolus, exerçant depuis 1 an au moins leur activité professionnelle dans le canton ou, pour les personnes sans emploi au moment du dépôt de la candidature, ayant exercé en dernier lieu leur activité professionnelle dans le canton pendant 1 an au moins;
-- b)  de nationalité étrangère ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.
-
-<sup>2</sup> L’exercice effectif d’une activité en tant qu’employeur ou salarié, de même que le caractère privé ou public du rapport de travail, n’ont pas d’incidence sur l’éligibilité.
+###### Art. 121<sup>(89)</sup> <a id="art-121"></a>
 
 ###### Art. 122<sup>(73)</sup> Mode d’élection <a id="art-122"></a>
 
@@ -1290,9 +1283,9 @@ Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de
 
 ###### Art. 140<sup>(73)</sup> Fin de la fonction <a id="art-140"></a>
 
-<sup>1</sup> Le juge prud’homme, le juge conciliateur ou le juge conciliateur-assesseur du Tribunal des prud’hommes qui ne satisfait plus aux conditions définies aux articles 5, 6 et 10 de la loi sur l’organisation judiciaire, du 26 septembre 2010, en avise aussitôt la présidence du Tribunal des prud’hommes, respectivement de la chambre des prud’hommes de la Cour de justice.
+<sup>1</sup> Le juge prud’homme, le juge conciliateur ou le juge conciliateur-assesseur du Tribunal des prud’hommes qui ne satisfait plus aux conditions définies aux articles 5, 5A, 6 et 10 de la loi sur l’organisation judiciaire, du 26 septembre 2010, en avise aussitôt la présidence du Tribunal des prud’hommes.<sup>(89)</sup>
 
-<sup>2</sup> Le Tribunal des prud’hommes, respectivement la chambre des prud’hommes de la Cour de justice, informe d’office et sans délai la commission de gestion du pouvoir judiciaire des cas de fin de fonction dont il ou elle a connaissance.
+<sup>2</sup> Le Tribunal des prud’hommes informe d’office et sans délai la commission de gestion du pouvoir judiciaire des cas de fin de fonction dont il a connaissance.<sup>(89)</sup>
 
 <sup>3</sup> La commission de gestion du pouvoir judiciaire informe l’intéressé que sa fonction prend fin immédiatement.
 
@@ -1511,9 +1504,9 @@ Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du
 
 - b) <sup>(9)</sup>
 - c)  concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin, 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4° distribue des bulletins de vote dans les locaux de vote, 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
-- d)  concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup>
+- d)  concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup> 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup>
 
-2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup> 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
+3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
 
 ##### Art. 184 Jurés électoraux <a id="art-184"></a>
 
@@ -1615,7 +1608,15 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
-a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03.1985 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
+- a. approuvée par le Conseil fédéral le 17.03.1993
+
+Modifications :
+
+- 1. n.t. : 2/d 16.09.1983 01.01.1984
+- 2. a. : 169 17.01.1985 16.03.1985
+- 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146
+
+5\. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
 
 - a. : 2, 4, 7, 16, 35, 44, 46, 47, 49/2, 59/3, 60, 61/2, 61/3, 68, 69, 70, 71/3, 97, 157, 174, 183/a 4°, 183/a 7°, 183/b
 
@@ -1627,7 +1628,7 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2
 
 - a. : 141, 142, 143, 144, 145, 146, 147, 148
 
-18\. n.t. : 180 11.06.1999 01.01.2000 19. n. : 29A 24.06.1999 21.08.1999 20. n.t. : 52, 53, 54 14.04.2000 10.06.2000 21. n.t. : 51/2, 55; a. : 51/3, 51/4, 51/5 14.04.2000 10.06.2000 22. n. : 66/5, 67/3, 67/4; n.t. : 57 01.12.2000 22.01.2001 23. n. : (d. : 24/5 >> 24/8) 24/5, 24/6, 24/7; 23.03.2001 19.05.2001 n.t. : 24/4, 54/4, 116 24. n. : titre V, 192; n.t. : 62/1 30.08.2001 01.01.2002 25. n.t. : 72 05.10.2001 01.03.2002 26. n. : (d. : 30/2-3 >> 30/5-6) 30/2, 30/3, 29.11.2001 01.02.2002 30/4; n.t. : 30/1 27. n.t. : 117/1 25.01.2002 23.03.2002 28. n.t. : 103/2 26.04.2002 22.06.2002 29. n.t. : 4°cons., 119/1; 20.09.2002 16.11.2002 a. : chap. IV du titre II, 178 30. n. : (d. : 119/3 >> 119/4) 119/3 14.11.2003 30.12.2003 31. n. : § 7, 141, 142, 143 10.06.2005 26.01.2006 32. n.t. : 3 27.01.2006 25.03.2006 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; 17.11.2006 27.01.2007 a. : 187 34. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1, 37/2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; 14.06.2007 28.08.2007 n.t. : 53/1 36. n.t. : 119/1 30.11.2007 29.01.2008 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du 27.08.2009 01.01.2010 titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
+18\. n.t. : 180 11.06.1999 01.01.2000 19. n. : 29A 24.06.1999 21.08.1999 20. n.t. : 52, 53, 54 14.04.2000 10.06.2000 21. n.t. : 51/2, 55; a. : 51/3, 51/4, 51/5 14.04.2000 10.06.2000 22. n. : 66/5, 67/3, 67/4; n.t. : 57 01.12.2000 22.01.2001 23. n. : (d. : 24/5 >> 24/8) 24/5, 24/6, 24/7; 23.03.2001 19.05.2001 n.t. : 24/4, 54/4, 116 24. n. : titre V, 192; n.t. : 62/1 30.08.2001 01.01.2002 25. n.t. : 72 05.10.2001 01.03.2002 26. n. : (d. : 30/2-3 >> 30/5-6) 30/2, 30/3, 29.11.2001 01.02.2002 30/4; n.t. : 30/1 27. n.t. : 117/1 25.01.2002 23.03.2002 28. n.t. : 103/2 26.04.2002 22.06.2002 29. n.t. : 4°cons., 119/1; 20.09.2002 16.11.2002 a. : chap. IV du titre II, 178 30. n. : (d. : 119/3 >> 119/4) 119/3 14.11.2003 30.12.2003 31. n. : paragraphe 7, 141, 142, 143 10.06.2005 26.01.2006 32. n.t. : 3 27.01.2006 25.03.2006 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; 17.11.2006 27.01.2007 a. : 187 34. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1, 37/2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; 14.06.2007 28.08.2007 n.t. : 53/1 36. n.t. : 119/1 30.11.2007 29.01.2008 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du 27.08.2009 01.01.2010 titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
 
 - a. : 73/3
 
@@ -1635,9 +1636,9 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2
 
 - a. : 11, 12/2, 13/1c, 14, 25/4 (sous-note), 31/2b, 36, titre V
 
-47\. n.t. : 141 18.11.2011 14.01.2012 48. n.t. : 53/2 phr. 2, 53/3 phr. 2 20.04.2012 16.06.2012 49. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (45/3, 140/2, 140/3) 50. n.t. : 9 11.10.2012 01.01.2013 51. n. : 57/3, 65A/3d 13.12.2012 09.02.2013 52. n. : 30A, 30B; n.t. : 30 25.01.2013 23.03.2013 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; 21.03.2013 01.06.2013 n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, § 3 de la section 2 du chap. III du titre II, 171;
+47\. n.t. : 141 18.11.2011 14.01.2012 48. n.t. : 53/2 phr. 2, 53/3 phr. 2 20.04.2012 16.06.2012 49. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (45/3, 140/2, 140/3) 50. n.t. : 9 11.10.2012 01.01.2013 51. n. : 57/3, 65A/3d 13.12.2012 09.02.2013 52. n. : 30A, 30B; n.t. : 30 25.01.2013 23.03.2013 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; 21.03.2013 01.06.2013 n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, paragraphe 3 de la section 2 du chap. III du titre II, 171;
 
-- a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
+- a. : 53/4, 98, 103/5, 103/6, 105, paragraphe 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
 
 54\. n.t. : 119/2 21.03.2013 18.05.2013 55. n.t. : 24/6 21.03.2013 01.06.2013 56. n.t. : 66/3 28.06.2013 28.09.2013 57. n. : 116A, 193 04.10.2013 30.11.2013 58. n.t. : 29A/5 29.11.2013 01.02.2014 59. n. : 117/5 23.01.2014 22.03.2014 60. n. : 41/1e:, n.t. : 49 24.01.2014 01.05.2014 61. n.t. : rectification selon 7C/1, B 2 05 (4/1, 15.02.2014 15.02.2014 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 62. n.t. : 142/1 phr. 1 13.03.2014 01.06.2014 63. n.t. : 180 11.04.2014 14.06.2014 64. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 06.06.2014 06.09.2014 58/3; n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2;
 
@@ -1659,4 +1660,4 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2
 
 - a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
 
-74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, 31.01.2019 09.02.2019 (d. : 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2 85. n. : (d. : 53/4-5 >> 53/5-6) 53/4 28.01.2022 01.06.2023 86. n. : 116A/4 20.05.2022 20.08.2022 87. n. : 29B, 29C, 29D, 29E, 29F, 187A, 14.10.2022 10.12.2022 193/9, 193/10; n.t. : 28, 29A, 83C/1 88. n.t. : 24/2; a. : 149/2 14.10.2022 10.12.2022 89. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3)
+74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, 31.01.2019 09.02.2019 (d. : 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2 85. n. : (d. : 53/4-5 >> 53/5-6) 53/4 28.01.2022 01.06.2023 86. n. : 116A/4 20.05.2022 20.08.2022 87. n. : 29B, 29C, 29D, 29E, 29F, 187A, 14.10.2022 10.12.2022 193/9, 193/10; n.t. : 28, 29A, 83C/1 88. n.t. : 24/2; a. : 149/2 14.10.2022 10.12.2022 89. n.t. : 120/2, 140/1, 140/2; a. : 121 03.11.2022 01.01.2024 90. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3)
