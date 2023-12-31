@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2023-06-01"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -291,8 +291,6 @@ Les autorités visées à l’article 28 de la présente loi peuvent obliger tou
 
 <sup>2</sup> Ces mesures sont ordonnées par le président s’il s’agit d’une autorité collégiale ou d’une juridiction administrative.
 
-### Art. 21A<sup>(22)</sup> <a id="art-21a"></a>
-
 ## Section 2 Coopération des parties
 
 ### Art. 22 Coopération des parties <a id="art-22"></a>
@@ -531,9 +529,7 @@ L’autorité n’est pas tenue d’entendre les parties avant de prendre :
 
 Une notification irrégulière ne peut entraîner aucun préjudice pour les parties.
 
-## Titre III Procédures spéciales et exécution des décisions
-
-## Chapitre I Demande en reconsidération
+## Titre III Procédures spéciales et exécution des décisions Chapitre I Demande en reconsidération 
 
 ### Art. 48 Demande en reconsidération <a id="art-48"></a>
 
@@ -718,7 +714,7 @@ Le recours n’est en outre pas recevable contre :
 
 <sup>4</sup> Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 à 3, la juridiction saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet un délai supplémentaire convenable.<sup>(26)</sup>
 
-## Chapitre IA<sup>(22)</sup> Conciliation
+## Chapitre IA<sup>(32)</sup> Conciliation et médiation
 
 ### Art. 65A<sup>(22)</sup> En général <a id="art-65a"></a>
 
@@ -753,6 +749,10 @@ Le recours n’est en outre pas recevable contre :
 <sup>3</sup> Les parties peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance.
 
 <sup>4</sup> La procédure est gratuite.
+
+### Art. 65D<sup>(32)</sup> Médiation <a id="art-65d"></a>
+
+La juridiction ou le juge délégué peut en tout temps encourager les parties à tenter une médiation.
 
 ## Chapitre II Effets et instruction du recours
 
@@ -1025,13 +1025,13 @@ Modifications :
 
 - 1. a. : 62 (ATF non publié) 09.10.1986 09.10.1986
 - 2. a. : 33 09.04.1992 13.06.1992
-- 3. n. : titre IVA (89A-89H) 11.02.1993 17.04.1993
+- 3. n. : titre IVA, 89A, 89B, 89C, 89D, 89E, 11.02.1993 17.04.1993 89F, 89G, 89H
 - 4. n.t. : 89F/2 29.05.1997 01.01.1998
 - 5. n.t. : 6, 58, 59 (note), 59/d 11.06.1999 01.01.2000
 - 6. n.t. : 28/2 15.12.2000 10.02.2001
 - 7. n. : 12A 17.05.2001 10.11.2001
 - 8. n.t. : 32, 44/3 05.10.2001 01.03.2002
-- 9. n. : (d. : 6/1b-c >> 6/1c-d) 6/1b, 89I; 14.11.2002 01.08.2003 n.t. : chap. III du titre III, 50/1, titre IVA, 89A-89H
+- 9. n. : (d. : 6/1b-c >> 6/1c-d) 6/1b, 89I; 14.11.2002 01.08.2003 n.t. : chap. III du titre III, 50/1, titre IVA, 89A, 89B, 89C, 89D, 89E, 89F, 89G, 89H
 - 10. n. : 63/6, 69/4, 77/3 21.01.2005 31.03.2005
 - 11. n. : (d. : chap. I >> chap. IA) chap. I, 10A 26.01.2006 04.04.2006
 - 12. n. : 89H/4, 92/2; n.t. : 89H/1 phr. 1 23.02.2007 01.06.2007
@@ -1049,5 +1049,4 @@ Modifications :
 - 22. n. : 10/4, 17A, chap. IA du titre IV, 65A, 27.05.2011 27.09.2011 65B, 65C; n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3;
 - a. : 21A, 63, 89H/5
 - 23. n.t. : 78/c 11.10.2012 01.01.2013
-- 24. n.t. : rectification selon 7B/3, B 2 05 09.09.2013 09.09.2013 (26/2, 78/c, 78/d)
-- 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A 20.09.2013 16.11.2013 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 11.04.2014 14.06.2014 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2; n.t. : 60/1b, 62/3, 65/3 27. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019 31. n. : 63/2f 28.01.2022 01.06.2023
+- 24. n.t. : rectification selon 7B/3, B 2 05 09.09.2013 09.09.2013 (26/2, 78/c, 78/d) 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A 20.09.2013 16.11.2013 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 11.04.2014 14.06.2014 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2; n.t. : 60/1b, 62/3, 65/3 27. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019 31. n. : 63/2f 28.01.2022 01.06.2023 32. n. : 65D; n.t. : chap. IA du titre IV 27.01.2023 01.01.2024
