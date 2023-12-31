@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2021-01-01"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -261,9 +261,7 @@ L'autorité de perception établit et notifie les bordereaux de taxation sur la 
 
 #### Art. 28 Rôles des débiteurs de taxes – Renseignements <a id="art-28"></a>
 
-<sup>1</sup> Les rôles des débiteurs de taxes sont établis et mis à jour par les autorités de perception.
-
-<sup>2</sup> Les autorités communales de taxation en matière de taxe professionnelle sont tenues de fournir gratuitement à l’autorité de perception tous les renseignements nécessaires à la création et à la tenue des rôles des débiteurs de taxes, au sens des articles 15, alinéa 1, et 25.
+Les rôles des débiteurs de taxes sont établis et mis à jour par les autorités de perception.
 
 #### Art. 29 Taxation d’office <a id="art-29"></a>
 
@@ -350,7 +348,7 @@ I 1 60       L sur le tourisme 24.06.1993 01.01.1994 Modifications :
 - 3. n. : 4/2; n.t. : titre V; a. : 36 11.06.1999 01.01.2000
 - 4. n.t. : 10/a 22.09.2000 01.01.2001
 - 5. n. : 8 phr. 2, 25A, 25B, 31A, 33A, 36; 21.05.2006 01.01.2007 n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6, 7, 12, 14, 17/1d, 18, 19, chap. IV du titre III, 25, 26, 32;
-- a. : 17/1a, 17/1b, 17/1c, chap. II du titre III 20-21, chap. III du titre III 22, 23, 24, titre V (d. : titre VI >> titre V)
+- a. : 17/1a, 17/1b, 17/1c, chap. II du titre III, 20, 21, chap. III du titre III, 22, 23, 24, titre V (d. : titre VI >> titre V)
 - 6. n.t. : 35 17.11.2006 27.01.2007
 - 7. n.t. : 32/1, 32/2, 32/3 26.06.2008 01.01.2009
 - 8. n.t. : 10/a 27.09.2009 01.01.2010 9. n.t. : rectification selon 7C/1, B 2 05 (2/b, 31.08.2010 31.08.2010 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3)
@@ -359,4 +357,4 @@ I 1 60       L sur le tourisme 24.06.1993 01.01.1994 Modifications :
 
 - a. : titre I (d. : titres II-V >> chap. IV-VIII), 5/2, chap. I du titre III (d. : chap. IV du titre III >> chap. VI)
 
-12\. n.t. : rectification selon 7C/1, B 2 05 (2/b, 12.11.2012 12.11.2012 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) 13. n.t. : 3/5 13.03.2014 01.06.2014 14. n.t. : 30/2 19.03.2015 01.01.2016 15. n.t. : 25A/1 19.03.2015 01.01.2016 16. n. : 4/4, 4A, (d. : 12/2 >> 12/3) 12/2, 22.11.2019 01.01.2020 (d. : 15/3 >> 15/4) 15/3; n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1, 15/2, 16/1, 16/4, 18 17. n. : 25A/5, 25A/6, 25C 29.01.2021 01.01.2021
+12\. n.t. : rectification selon 7C/1, B 2 05 (2/b, 12.11.2012 12.11.2012 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) 13. n.t. : 3/5 13.03.2014 01.06.2014 14. n.t. : 30/2 19.03.2015 01.01.2016 15. n.t. : 25A/1 19.03.2015 01.01.2016 16. n. : 4/4, 4A, (d. : 12/2 >> 12/3) 12/2, 22.11.2019 01.01.2020 (d. : 15/3 >> 15/4) 15/3; n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1, 15/2, 16/1, 16/4, 18 17. n. : 25A/5, 25A/6, 25C 29.01.2021 01.01.2021 18. a. : 28/2 11.05.2023 01.01.2024

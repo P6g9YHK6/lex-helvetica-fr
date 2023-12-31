@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2023-09-16"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 4 octobre 2001
 
 Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990, décrète ce qui suit :
 
-## 1re partie Champ d’application et autorités
+## Partie I Champ d’application et autorités
 
 ### Art. 1 Champ d’application <a id="art-1"></a>
 
@@ -43,7 +43,7 @@ La présente loi est applicable aux impôts régis par les lois suivantes et for
 
 ### Art. 4 Département et autorités subordonnées <a id="art-4"></a>
 
-<sup>1</sup> Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires extérieures<sup>(41)</sup> (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
+<sup>1</sup> Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires extérieures<sup>(42)</sup> (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
 
 <sup>2</sup> Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
 
@@ -73,7 +73,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 
 <sup>2</sup> La poursuite des délits incombe aux autorités judiciaires.
 
-## 2e partie Procédure
+## Partie II Procédure
 
 ### Titre I Principes généraux
 
@@ -114,7 +114,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 - b)  au personnel du service de l’assurance-maladie;
 - c)  à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;<sup>(20)</sup>
 - d)  au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
-- e)  au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
+- e)<sup>(41)</sup>
 - f)   au personnel de l’office du registre foncier<sup>(36)</sup>;
 - g)  au personnel de l’office cantonal de la statistique chargé de l’élaboration des statistiques cantonales en matière fiscale et en matière de revenus;<sup>(29)</sup>
 - h)  au Tribunal administratif de première instance<sup>(21)</sup> pour l'instruction des cas en matière fiscale dont il est saisi;<sup>(12)</sup>
@@ -326,7 +326,10 @@ Il doit signer personnellement la déclaration et la remettre au département, a
 - b)  les attestations concernant les prestations que le contribuable a obtenues en sa qualité de membre du conseil d’administration ou d’un autre organe d’une personne morale;
 - c)  l’état complet des titres et des créances ainsi que celui des dettes.
 
-<sup>2</sup> Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial, un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
+<sup>2</sup> Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale :
+
+- a)  les comptes annuels signés (bilan, compte de résultats et, le cas échéant, annexe) de la période fiscale concernée; ou
+- b)  en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations : un relevé des recettes et des dépenses, de l’état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.<sup>(43)</sup>
 
 <sup>3</sup> Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés coopératives doivent en outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le montant de leur capital propre. Ce capital propre comprend le capital-actions ou le capital social libéré, les réserves issues d’apports de capital au sens de l’article 22, alinéas 3 à 7, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, portées au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés ainsi que la part des fonds étrangers qui est économiquement assimilable au capital propre.<sup>(37)</sup>
 
@@ -348,7 +351,7 @@ Il doit signer personnellement la déclaration et la remettre au département, a
 
 <sup>2</sup> Sur demande du département, il doit notamment fournir des renseignements oraux ou écrits, présenter ses livres comptables, les pièces justificatives et autres attestations ainsi que les pièces concernant ses relations d’affaires.
 
-<sup>3</sup> Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant dix ans les documents et pièces justificatives en relation avec leur activité.
+<sup>3</sup> Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant 10 ans les documents et pièces justificatives en relation avec leur activité. Le mode de tenue et de conservation de ces documents est régi par les articles 957 à 958f du code des obligations.<sup>(43)</sup>
 
 #### Chapitre III Collaboration de tiers
 
@@ -769,7 +772,7 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 
 <sup>4</sup> Le Conseil d’Etat arrête les dispositions d’exécution du présent titre.
 
-## 3e partie Dispositions pénales
+## Partie III Dispositions pénales
 
 ### Titre I Violation des obligations de procédure et soustraction d’impôt
 
@@ -938,7 +941,7 @@ Les amendes et les frais résultant de la procédure pénale sont perçus selon 
 
 Les dispositions générales du code pénal suisse, du 21 décembre 1937, sont applicables à la troisième partie de la présente loi, sous réserve des prescriptions légales contraires.
 
-## 4e partie Dispositions finales et transitoires
+## Partie IV Dispositions finales et transitoires
 
 ### Art. 83 Entrée en vigueur <a id="art-83"></a>
 
@@ -984,10 +987,8 @@ Modifications et commentaire :
 - 13. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (12/1f, 12/1n)
 - 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009
 - 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2<sup>e</sup> partie
-- 16. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012
-- 17. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (12/1a)
 
-18\. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 23.09.2010 07.12.2010 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 01.01.2011 01.01.2011 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2<sup>e</sup> partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2<sup>e</sup> partie, 53 (note), 53, 54 (note),
+16\. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012 17. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (12/1a) 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 23.09.2010 07.12.2010 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 01.01.2011 01.01.2011 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2<sup>e</sup> partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2<sup>e</sup> partie, 53 (note), 53, 54 (note),
 
 - 54)
 
@@ -996,4 +997,4 @@ Modifications et commentaire :
 | a.   annulation de la loi 11803 (ad 34/1e, | — | — |
 |---|---|---|
 
-34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023
+34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 43. n.t. : 29/2, 31/3 13.10.2023 01.01.2024

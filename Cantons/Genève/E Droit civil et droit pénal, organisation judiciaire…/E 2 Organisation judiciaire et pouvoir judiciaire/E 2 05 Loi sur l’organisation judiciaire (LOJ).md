@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2023-09-01"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -27,15 +27,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Dans la République et canton de Genève, le pouvoir judiciaire est exercé par :
 
 - a)  le Ministère public;
-- b)  le Tribunal civil, comprenant : 1°  le Tribunal de première instance, 2°  le Tribunal des baux et loyers, 3°  la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
-- c)  le Tribunal pénal, comprenant : 1°  le Tribunal des mesures de contrainte, 2°  le Tribunal de police, 3°  le Tribunal correctionnel, 4°  le Tribunal criminel, 5°  le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
+- b)  le Tribunal civil, comprenant : 1° le Tribunal de première instance, 2° le Tribunal des baux et loyers, 3° la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
+- c)  le Tribunal pénal, comprenant : 1° le Tribunal des mesures de contrainte, 2° le Tribunal de police, 3° le Tribunal correctionnel, 4° le Tribunal criminel, 5° le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
 - d)  le Tribunal de protection de l’adulte et de l’enfant;<sup>(12)</sup>
 - e)  le Tribunal des prud’hommes;
 - f)   le Tribunal des mineurs;
 - g)  le Tribunal administratif de première instance;
-- h)  la Cour de justice, comprenant : 1°  la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
+- h)  la Cour de justice, comprenant : 1° la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
 
-2°  la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3°  la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
+2° la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3° la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
 
 - i)   la Cour d’appel du pouvoir judiciaire.
 
@@ -73,7 +73,7 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 
 #### Chapitre I Statut
 
-##### Art. 5 Conditions d’éligibilité <a id="art-5"></a>
+##### Art. 5 Conditions générales d’éligibilité<sup>(40)</sup> <a id="art-5"></a>
 
 <sup>1</sup> Peut être élue à la charge de magistrat du pouvoir judiciaire toute personne qui, cumulativement :
 
@@ -85,15 +85,30 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 - f)   jouit d’une bonne réputation et ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité ou à l’honneur;<sup>(11)</sup>
 - g)  ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite.<sup>(11)</sup>
 
-<sup>2</sup> Les exigences posées à l’alinéa 1, lettres d et e, ne s’appliquent pas aux juges assesseurs.
+<sup>2</sup> Les exigences posées à l’alinéa 1, lettres b à g, ne s’appliquent pas aux procureurs extraordinaires.<sup>(40)</sup>
 
-<sup>3</sup> Les exigences posées à l’alinéa 1, lettres a à e, ne s’appliquent pas aux juges prud’hommes et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes.<sup>(28)</sup>
+<sup>3</sup> Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats.<sup>(40)</sup>
 
-<sup>4</sup> Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des prud’hommes.<sup>(28)</sup>
+##### Art. 5A<sup>(40)</sup> Conditions d’éligibilités des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs  <a id="art-5a"></a>
 
-<sup>5</sup> Les exigences posées à l’alinéa 1, lettres b à g, ne s’appliquent pas aux procureurs extraordinaires.<sup>(43)</sup>
+<sup>1</sup> Les exigences posées à l’article 5, alinéa 1, lettres a à e, ne s’appliquent pas aux juges prud’hommes et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes.
 
-<sup>6</sup> Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats.<sup>(38)</sup>
+<sup>2</sup> Les exigences posées à l’article 5, alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des prud’hommes.
+
+<sup>3</sup> Peuvent être élus à la charge de juge prud’homme les employeurs et salariés désignés comme tels par les organisations professionnelles :
+
+- a)  de nationalité suisse, âgés de 18 ans révolus, exerçant depuis 1 an au moins leur activité professionnelle dans le canton ou, pour les personnes sans emploi au moment du dépôt de la candidature, ayant exercé en dernier lieu leur activité professionnelle dans le canton pendant 1 an au moins;
+- b)  de nationalité étrangère ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.
+
+<sup>4</sup> L’exercice effectif d’une activité en tant qu’employeur ou salarié, de même que le caractère privé ou public du rapport de travail, n’ont pas d’incidence sur l’éligibilité.
+
+##### Art. 5B<sup>(40)</sup> Conditions d’éligibilité des juges assesseurs <a id="art-5b"></a>
+
+<sup>1</sup> Les exigences posées à l’article 5, alinéa 1, lettres d et e, ne s’appliquent pas aux juges assesseurs.
+
+<sup>2</sup> Les exigences posées à l’article 5, alinéa 1, lettres a à e, ne s’appliquent pas aux juges assesseurs de la chambre des prud’hommes.
+
+<sup>3</sup> Les exigences posées à l’article 5A, alinéas 3 et 4, s’appliquent par analogie aux juges assesseurs de la chambre des prud’hommes.
 
 ##### Art. 6 Incompatibilités à raison de la fonction <a id="art-6"></a>
 
@@ -632,7 +647,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 <sup>1</sup> La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
 
-<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département des institutions et du numérique<sup>(44)</sup>.
+<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département des institutions et du numérique<sup>(45)</sup>.
 
 <sup>3</sup> Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
@@ -766,93 +781,27 @@ Le secret de fonction n’est levé que si la révélation est indispensable à 
 
 Le Conseil d’Etat édicte les dispositions d’exécution fixant les conditions et limites selon lesquelles l’assistance juridique est accordée, refusée ou retirée, ainsi que les droits du conseil ou du médiateur assermenté à une indemnisation et au remboursement de ses frais.
 
-### Titre IX Médiation
+#### Titre IX<sup>(43)</sup> Règlement amiable des différends
 
-#### Art. 66 Autorisation <a id="art-66"></a>
+##### Art. 66<sup>(43</sup><sup>)</sup> Promotion <a id="art-66"></a>
 
-L’exercice de la fonction de médiateur assermenté est subordonné à une autorisation du Conseil d’Etat.
+<sup>1</sup> Le pouvoir judiciaire favorise le règlement amiable des différends.
 
-#### Art. 67 Conditions d’exercice <a id="art-67"></a>
+<sup>2</sup> Il soutient notamment la formation des magistrats dans ce domaine.
 
-L’exercice de la fonction de médiateur est réservée aux personnes qui :
+<sup>3</sup> Il promeut le dispositif d’encouragement à la médiation prévu par la loi sur la médiation, du 27 janvier 2023 et favorise la bonne collaboration des juridictions et des magistrats avec celui-ci, notamment par des actions de sensibilisation.
 
-- a)  sont âgées de 30 ans au moins;
-- b)  sont au bénéfice d’un diplôme universitaire ou d’une formation jugée équivalente;
-- c)  disposent d’une bonne expérience professionnelle;
-- d)  disposent d’une expérience ou de connaissances suffisantes dans le domaine d’exercice de la médiation;
-- e)  disposent de qualifications et d’aptitudes particulières en matière de médiation;
-- f)   ne font l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
+##### Art. 67<sup>(43</sup><sup>)</sup> Envoi en médiation <a id="art-67"></a>
 
-#### Art. 68 Commission de préavis <a id="art-68"></a>
+<sup>1</sup> Dans toutes les situations qui leur paraissent se prêter à la médiation, les magistrats encouragent les parties à tenter une médiation et inviter ces dernières à s’adresser au bureau de la médiation tel qu’institué par le chapitre III de la loi sur la médiation, du 27 janvier 2023.
 
-<sup>1</sup> Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
+<sup>2</sup> Ils facilitent le cas échéant le passage de la procédure au processus de médiation.
 
-- a)  d’un représentant du département des institutions et du numérique<sup>(44)</sup>, désigné par le Conseil d’Etat;
-- b)  de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
-- c)  de 4 médiateurs, désignés par le Conseil d’Etat.
+##### Art. 68<sup>(43</sup><sup>)</sup> Statistiques <a id="art-68"></a>
 
-<sup>2</sup> La commission est compétente pour donner un préavis au Conseil d’Etat sur :<sup>(4)</sup> a)  les inscriptions, mises à jour et radiations à effectuer au tableau des médiateurs;
+Le pouvoir judiciaire tient des statistiques relatives à la conciliation et aux envois en médiation par les juridictions.
 
-- b)  les règles de déontologie figurant dans le règlement visé à l’article 75;
-- c)  la conformité de l’activité des médiateurs à leur serment et aux règles de déontologie;
-- d)  une éventuelle sanction disciplinaire.<sup>(4)</sup>
-
-<sup>3</sup> Lors d’une demande d’inscription, la commission examine si le candidat remplit les conditions énumérées à l’article 67. Si nécessaire, elle entend l’intéressé.<sup>(4)</sup>
-
-<sup>4</sup> Dans les limites du règlement visé à l’article 75, la commission arrête son organisation.<sup>(4)</sup>
-
-#### Art. 69 Serment <a id="art-69"></a>
-
-Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité; de sauvegarder l’indépendance inhérente à ma mission; de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée; de veiller à ce que les personnes en litige concluent une entente libre et réfléchie; de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée; de préserver le caractère secret de la médiation; de respecter les règles de déontologie édictées par le Conseil d’Etat. »
-
-#### Art. 70 Indépendance, neutralité et impartialité <a id="art-70"></a>
-
-<sup>1</sup> Le médiateur exerce ses fonctions en toute indépendance, neutralité et impartialité.
-
-<sup>2</sup> Il doit se récuser si l’une des causes prévues aux articles 15 et 15A de la loi sur la procédure administrative, du 12 septembre 1985, est réalisée, à moins que toutes les parties, dûment informées, consentent expressément à ce que la médiation ait lieu.
-
-#### Art. 71 Secret de la médiation <a id="art-71"></a>
-
-<sup>1</sup> Le médiateur est tenu de garder le secret sur les faits dont il a eu connaissance dans l’exercice de la médiation et sur les opérations auxquelles il a procédé, participé ou assisté. Cette obligation subsiste alors même qu’il n’exerce plus la fonction de médiateur.
-
-<sup>2</sup> Le médiateur qui viole le secret auquel il est tenu est passible des sanctions prévues à l’article 72.
-
-<sup>3</sup> Quelle que soit l’issue de la médiation, aucune partie ne peut se prévaloir, en cas de procès, de ce qui a été déclaré devant le médiateur.
-
-<sup>4</sup> L’apport du dossier du médiateur dans une procédure administrative ou judiciaire est exclu.
-
-#### Art. 72 Sanctions disciplinaires <a id="art-72"></a>
-
-<sup>1</sup> En cas de manquement aux dispositions du présent titre ou aux règles déontologiques qui lui sont applicables, le médiateur peut faire l’objet d’une sanction disciplinaire prononcée par le Conseil d’Etat.
-
-<sup>2</sup> Les sanctions peuvent consister, selon la gravité du manquement, en :
-
-- a)  un avertissement;
-- b)  un blâme;
-- c)  une amende jusqu’à 10 000 francs;
-- d)  une radiation provisoire pour 1 an ou plus;
-- e)  une radiation définitive.
-
-<sup>3</sup> Ces sanctions peuvent être combinées.
-
-<sup>4</sup> La poursuite et la sanction disciplinaires se prescrivent par 7 ans.
-
-#### Art. 73 Mesures <a id="art-73"></a>
-
-Le Conseil d’Etat retire l’autorisation d’exercer leur fonction aux médiateurs qui :
-
-- a)  ne remplissent pas ou ne remplissent plus les conditions énumérées à l’article 67;
-- b)  sont incapables de l’exercer notamment en raison de leur état de santé.
-
-#### Art. 74 Tableau <a id="art-74"></a>
-
-<sup>1</sup> Le Conseil d’Etat dresse et tient à jour un tableau des médiateurs assermentés.
-
-<sup>2</sup> Le cas échéant, le tableau mentionne les qualifications particulières ou les domaines de spécialité des médiateurs.
-
-#### Art. 75 Dispositions d’exécution <a id="art-75"></a>
-
-Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution du présent titre.
+#### [Art. 69, 70, 71, 72, 73, 74, 75]<sup>(43)</sup>
 
 ## 2e partie Juridictions
 
@@ -1100,9 +1049,7 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
-###### Titre IV<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant
-
-###### Chapitre I<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant
+###### Titre IV<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant Chapitre I<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant 
 
 ###### Art. 103<sup>(12)</sup> Dotation <a id="art-103"></a>
 
@@ -1210,7 +1157,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 <sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
 
-une décision qu’il a prise.<sup>(35)</sup>
+<sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
 
 #### Art. 116 Compétence <a id="art-116"></a>
 
@@ -1234,7 +1181,7 @@ une décision qu’il a prise.<sup>(35)</sup>
 
 <sup>3</sup> 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 
-<sup>4</sup> 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.<sup>(3)</sup>
+<sup>4</sup> 14 juges assesseurs, représentant paritairement les partenaires sociaux, sont rattachés à la chambre des prud’hommes.<sup>(40)</sup>
 
 <sup>5</sup> 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à la chambre de surveillance.<sup>(11)</sup>
 
@@ -1295,11 +1242,11 @@ La chambre des baux et loyers connaît :
 
 ###### Art. 123 Composition <a id="art-123"></a>
 
-<sup>1</sup> La chambre des prud’hommes siège dans la composition d’un juge, qui la préside, d’un juge prud’homme employeur et d’un juge prud’homme salarié.
+<sup>1</sup> La chambre des prud’hommes siège dans la composition d’un juge, qui la préside, d’un juge assesseur représentant les employeurs et d’un juge assesseur représentant les salariés.<sup>(40)</sup>
 
 <sup>2</sup> Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, la chambre des prud’hommes comprend au moins une personne de chaque sexe.<sup>(3)</sup>
 
-<sup>3</sup> Lorsqu’elle connaît d’un appel ou d’un recours contre une décision du Tribunal des prud’hommes dans sa composition prévue à l’article 12, alinéa 5, LTPH, la chambre des prud’hommes siège dans la composition d’un juge, qui la préside, de 2 juges prud’hommes employeurs et de 2 juges prud’hommes salariés.<sup>(11)</sup>
+<sup>3</sup> Un salarié et son employeur ne peuvent siéger ensemble.<sup>(40)</sup>
 
 ###### Art. 124 Compétence <a id="art-124"></a>
 
@@ -1471,15 +1418,17 @@ La chambre des prud’hommes connaît :
 - a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
 - b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
 
-<sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup> une décision qu’il a prise.<sup>(35)</sup>
+<sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
+
+<sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
 
 ###### Art. 134 Compétence <a id="art-134"></a>
 
 <sup>1</sup> La chambre des assurances sociales connaît en instance cantonale unique :
 
-- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1°  la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2°  la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3°  la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
+- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4°  la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5°  la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6°  la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7°  la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8°  la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9°  la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
+4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1685,21 +1634,25 @@ Modifications et commentaire :
 - 5.   n.t. : 144/4 02.07.2010 31.08.2010
 - 6.   n. : 1/b 3°, 83/4, section 3 du chap. II du 28.11.2010 01.01.2011 titre II; n.t. : 29/2, 83/1, 90/2;
 - a. : 1/j, 10/2a
-
-7\.   n. : 89/2; 28.11.2010 01.01.2011 n.t. : 86/2 phr. 1, 86/2b, 86/2c, 110/2;
-
+- 7.   n. : 89/2; 28.11.2010 01.01.2011 n.t. : 86/2 phr. 1, 86/2b, 86/2c, 110/2;
 - a. : 88/2
-
-8\.   n.t. : 114/1, 117/1 16.12.2010 15.02.2011 9.   a. : 134/3d 11.02.2011 01.02.2012 10.   n.t. : 134/3a 11.02.2011 01.11.2012 11.   n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 27.05.2011 27.09.2011 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
-
+- 8.   n.t. : 114/1, 117/1 16.12.2010 15.02.2011
+- 9.   a. : 134/3d 11.02.2011 01.02.2012
+- 10.   n.t. : 134/3a 11.02.2011 01.11.2012
+- 11.   n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 27.05.2011 27.09.2011 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
 - a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
-
-12\.   n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3 13.   n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a) 14.   n.t. : 4/a, 41/1k 11.10.2012 01.01.2013 15.   n.t. : 76/b 21.03.2013 18.05.2013 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
-
+- 12.   n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
+- 13.   n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a)
+- 14.   n.t. : 4/a, 41/1k 11.10.2012 01.01.2013
+- 15.   n.t. : 76/b 21.03.2013 18.05.2013 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
 - a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
 18\.   n.t. : 91/1, 117/1 14.02.2014 26.04.2014 19.   n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (56/2, 68/1a) 20.   n. : titre VA de la 1<sup>re</sup> partie, 56A, 56B, 13.03.2014 01.06.2014 56C, 56D, 56E, 56F, 56G; n.t. : 41/1f 21.   n. : (d. : sections 1-2 du chap. IV du 11.04.2014 14.06.2014 titre VIII de la 2<sup>e</sup> partie >> sections 2-3 du chap. IV du titre VIII de la 2<sup>e</sup> partie) section 1 du chap. IV du titre VIII de la 2<sup>e</sup> partie, 130A, 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2 22.   n. : 116/4 09.09.2014 01.05.2016 23.   a. : rectification selon 216A/3a, B 1 01 13.11.2014 13.11.2014 (131/2b (d. : 131/2c-e >> 131/2b-d)) 24.   n.t. : 91/3 12.03.2015 09.05.2015 25.   n. : 145/6 02.06.2016 27.08.2016 26.   n. : 127/2, 129/4; 23.09.2016 01.01.2017 n.t. : 101/2, 129/2, 129/3 27.   n. : 17A, 17B, 17C; 24.11.2016 10.02.2017 n.t. : chap. III du titre III de la 1<sup>re</sup> partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2;
 
 - a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 
-28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37.   n. : 134/1a 11° 12.11.2021 01.02.2022 38.   n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 20.05.2022 20.08.2022 145/7 39.   n.t. : 91/1, 111/1, 117/1 20.05.2022 20.08.2022 40.   n. : 144/11, 144/12, 144/13 03.11.2022 14.01.2023 41.   n.t. : 134/1a 7° 24.11.2022 01.02.2023 42.   n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43.   n.t. : 5/5 24.03.2023 20.05.2023 44.   n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a)
+28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37.   n. : 134/1a 11° 12.11.2021 01.02.2022 38.   n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 20.05.2022 20.08.2022 145/7 39.   n.t. : 91/1, 111/1, 117/1 20.05.2022 20.08.2022 40.   n. : 144/11, 144/12, 144/13 03.11.2022 14.01.2023 n. : 5A, 5B; 01.01.2024 n.t. : 5 (note), 117/4, 123/1, 123/3;
+
+- a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3)
+
+41\.   n.t. : 134/1a 7° 24.11.2022 01.02.2023 42.   n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43.   n.t. : titre IX de la 1<sup>re</sup> partie, 66, 67, 68; 27.01.2023 01.01.2024 a. : 69, 70, 71, 72, 73, 74, 75 44.   n.t. : 5/5 24.03.2023 20.05.2023 45.   n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a)

@@ -4,7 +4,7 @@ nr: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 short: "LCRCT"
 link: "https://www.lexfind.ch/fe/de/tol/31218"
-version_date: "2023-12-15"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Les compétences de la chambre s’étendent à toutes les entreprises soumises 
 - a)  d'un président et son suppléant, titulaires d'une licence en droit ou d'une maîtrise en droit ou du brevet de président du Tribunal des prud'hommes, ou professeurs de droit à l'université, ou disposant de compétences jugées équivalentes, élus par le Grand Conseil après consultation des partenaires sociaux;<sup>(8)</sup>
 - b)  de 4 assesseurs (2 employeurs et 2 salariés) et de leurs suppléants (8 employeurs et 8 salariés), nommés par les juges prud’hommes.
 
-<sup>2</sup> La présidence et sa suppléance sont soumises par analogie à l’article 5, alinéa 1, lettres a, f et g, et à l’article 6, alinéa 1, lettres a à c, de la loi sur l’organisation judiciaire, du 26 septembre 2010, ainsi qu’à l’article 121, alinéa 1, lettre a, et alinéa 2, de la loi sur l’exercice des droits politiques, du 15 octobre 1982.<sup>(11)</sup>
+<sup>2</sup> La présidence et sa suppléance sont soumises par analogie à l’article 5, alinéa 1, lettres a, f et g, à l’article 5A, alinéas 3, lettre a, et 4, et à l’article 6, alinéa 1, lettres a à c, de la loi sur l’organisation judiciaire, du 26 septembre 2010.<sup>(11)</sup>
 
 ### Art. 4 Désignation du président et des membres <a id="art-4"></a>
 
@@ -174,8 +174,8 @@ La loi s’applique aux requêtes dont l’office cantonal de conciliation étai
 
 ### J 1 15 L concernant la Chambre des 29.04.1999 26.06.1999 relations collectives de travail 
 
-Modifications : 1. n. : 1/1f; n.t. : 1/1c, 7 12.03.2004 15.05.2004 2. n. : 12/3-4; n.t. : 12/2, 18 17.11.2006 27.01.2007 3. n.t. : 6/1b, 6/1d, 6/1e 24.01.2008 01.07.2008 4. n.t. : 12/4, 18/4 27.08.2009 01.01.2011 5. n.t. : 6/3, 7; a. : 9/4, 10/3, 10/4 28.11.2010 01.01.2011 6. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (3/1a, 4/2b, 17) 7. n.t. : 1/1f, 3, 4/2d, 4/3, 5, 6/1 phr. 1, 6/2, 27.05.2011 27.09.2011 6/4, 6/5, 7, chap. II, 15;
+Modifications : 1. n. : 1/1f; n.t. : 1/1c, 7 12.03.2004 15.05.2004 2. n. : 12/3, 12/4; n.t. : 12/2, 18 17.11.2006 27.01.2007 3. n.t. : 6/1b, 6/1d, 6/1e 24.01.2008 01.07.2008 4. n.t. : 12/4, 18/4 27.08.2009 01.01.2011 5. n.t. : 6/3, 7; a. : 9/4, 10/3, 10/4 28.11.2010 01.01.2011 6. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (3/1a, 4/2b, 17) 7. n.t. : 1/1f, 3, 4/2d, 4/3, 5, 6/1 phr. 1, 6/2, 27.05.2011 27.09.2011 6/4, 6/5, 7, chap. II, 15;
 
 - a. : 1/1d, 4/1 phr. 2, 6/6, 9, 17
 
-8\. n.t. : 3/1a, 4/1 29.11.2013 01.02.2014 9. n.t. : 4/1, 4/2 13.11.2015 16.01.2016 10. n.t. : 4/2b 03.11.2022 14.01.2023 11. n. : 17; n.t. : 3/2 15.12.2023 15.12.2023
+8\. n.t. : 3/1a, 4/1 29.11.2013 01.02.2014 9. n.t. : 4/1, 4/2 13.11.2015 16.01.2016 10. n.t. : 4/2b 03.11.2022 14.01.2023 11. n. : 17; n.t. : 3/2; 15.12.2023 15.12.2023 n.t. : 3/2 01.01.2024

@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2023-09-01"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -215,9 +215,7 @@ Les parties procèdent en langue française.
 
 ### Art. 17 Médiation <a id="art-17"></a>
 
-<sup>1</sup> L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et peuvent les inciter à y recourir.
-
-<sup>2</sup> Lorsque la médiation résulte d’une exhortation faite par le Tribunal de protection (art. 314, al. 2, CC), 3 séances de médiation sont à la charge du pouvoir judiciaire.
+L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et peuvent les inciter à y recourir.
 
 ### Art. 18 Mesures provisionnelles <a id="art-18"></a>
 
@@ -1958,4 +1956,4 @@ Modifications :
 
 - a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap. II du titre I (d. : section 3 du chap. II du titre I >> section 2 du chap. II du titre I), 8, 10/2 (d. : 10/3-4 >> 10/2-3), 96/2
 
-11\. n. : 5/1x, (d. : 5/3c-s >> 5/3f-u) 5/3c, 01.03.2018 19.05.2018 5/3d, 5/3e; n.t. : 38/c, 231 12. n.t. : 34/3 26.04.2018 09.03.2019 13. n.t. : 147/1b 27.04.2018 01.01.2019 14. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (56/1, 119, 145/2, 147/1e, 147/4, 149/2, chap. II du titre V, 151 (note), 151/2, 157/1, 157/4, 159/1, 163/1, 166/1, section 2 du chap. II du titre V, 170 (note), 170/1, 170/3, 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/2, 175/3, 175/4, 178, 180, 181/1, 185/3, 229 (note), 229/1, 229/3, 233 (note), 233/1, 233/2, 233/3, 237 phr. 1, 237/a, 239) 15. n.t. : 22/5 13.09.2019 09.11.2019 16. n. : 147/1d 17° 22.11.2019 25.01.2020 17. n. : 78B 27.01.2023 25.03.2023 18. n. : 12A/2d; n.t. : 6 27.01.2023 01.09.2023
+11\. n. : 5/1x, (d. : 5/3c-s >> 5/3f-u) 5/3c, 01.03.2018 19.05.2018 5/3d, 5/3e; n.t. : 38/c, 231 12. n.t. : 34/3 26.04.2018 09.03.2019 13. n.t. : 147/1b 27.04.2018 01.01.2019 14. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (56/1, 119, 145/2, 147/1e, 147/4, 149/2, chap. II du titre V, 151 (note), 151/2, 157/1, 157/4, 159/1, 163/1, 166/1, section 2 du chap. II du titre V, 170 (note), 170/1, 170/3, 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/2, 175/3, 175/4, 178, 180, 181/1, 185/3, 229 (note), 229/1, 229/3, 233 (note), 233/1, 233/2, 233/3, 237 phr. 1, 237/a, 239) 15. n.t. : 22/5 13.09.2019 09.11.2019 16. n. : 147/1d 17° 22.11.2019 25.01.2020 17. n. : 78B 27.01.2023 25.03.2023 18. n. : 12A/2d; n.t. : 6 27.01.2023 01.09.2023 19. a. : 17/2 27.01.2023 01.01.2024
