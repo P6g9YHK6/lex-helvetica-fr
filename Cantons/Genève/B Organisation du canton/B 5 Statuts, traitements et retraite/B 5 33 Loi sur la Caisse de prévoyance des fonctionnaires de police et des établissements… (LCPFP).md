@@ -4,7 +4,7 @@ nr: "B 5 33"
 title: "Loi sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires"
 short: "LCPFP"
 link: "https://www.lexfind.ch/fe/de/tol/31940"
-version_date: "2018-06-30"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2014-01-01"
 source_format: "pdf"
@@ -68,7 +68,7 @@ La Caisse établit un règlement de liquidation partielle, approuvé par l’aut
 
 <sup>2</sup> La loi ou le règlement général de la Caisse définit les catégories de personnes qui, pour des motifs particuliers, sont admises ou exclues de l'assurance, notamment en raison d'un engagement pour une durée limitée dans le temps.
 
-<sup>3</sup> La Caisse ne pratique pas l'assurance facultative prévue par la loi fédérale.
+<sup>3</sup> La Caisse ne pratique pas l’assurance facultative au sens des articles 44 à 47 de la loi fédérale. La Caisse définit les conditions du maintien d’assurance selon l’article 47a de la loi fédérale.<sup>(3)</sup>
 
 ### Art. 10 Affiliés <a id="art-10"></a>
 
@@ -110,7 +110,7 @@ Les retraités et les invalides ont la qualité de membres pensionnés.
 
 ### Art. 14 Traitement de base <a id="art-14"></a>
 
-<sup>1</sup> Le traitement de base est égal à 12,26/13<sup>es</sup> du traitement légal annuel défini dans l’échelle des traitements des membres du personnel de l’Etat.
+<sup>1</sup> Le traitement de base est égal au traitement légal annuel défini dans l’échelle des traitements des membres du personnel de l’Etat.<sup>(3)</sup>
 
 <sup>2</sup> Le traitement de base et le taux d'activité sont annoncés par l'employeur.
 
@@ -186,7 +186,7 @@ La Caisse est alimentée par :
 
 <sup>1</sup> Le taux d'intérêt technique est fixé par le comité de la Caisse.
 
-<sup>2</sup> Celui-ci prend en considération les recommandations de la Chambre suisse des actuaires-conseils.
+<sup>2</sup> Celui-ci prend en considération les recommandations de la Chambre suisse des experts en caisse de pensions.<sup>(3)</sup>
 
 <sup>3</sup> Les taux servant au calcul des prestations minimales obligatoires sont fixés conformément à la loi fédérale.
 
@@ -209,9 +209,9 @@ La Caisse est alimentée par :
 
 #### Art. 27 Cotisation annuelle ordinaire <a id="art-27"></a>
 
-<sup>1</sup> Pour les sociétaires de plus de 23 ans révolus, le taux de la cotisation annuelle est fixé à 33% du traitement cotisant.
+<sup>1</sup> Pour les sociétaires de plus de 23 ans révolus, le taux de la cotisation annuelle est fixé à 30,9% du traitement cotisant.<sup>(3)</sup>
 
-<sup>2</sup> Cette cotisation est perçue tant que le sociétaire est en fonction mais au maximum pendant 35 années d’assurance. Elle cesse en cas de démission, d’invalidité, de retraite ou de décès. Les années rachetées sont considérées comme des années d’assurance.
+<sup>2</sup> Cette cotisation est perçue tant que le sociétaire est en fonction mais au maximum pendant 37 années d’assurance. Elle cesse en cas de démission, d’invalidité, de retraite ou de décès. Les années rachetées sont considérées comme des années d’assurance.<sup>(3)</sup>
 
 <sup>3</sup> Cette cotisation est à la charge du sociétaire à concurrence de ⅓ et à la charge de l'employeur à concurrence des ⅔.
 
@@ -380,7 +380,7 @@ La répartition des charges au sein du comité est fixée par le règlement gén
 - o)  contrôler périodiquement la concordance à moyen et à long termes entre la fortune placée et les engagements;
 - p)  définir les conditions applicables au rachat de prestations;
 - q)  fixer l’indemnité appropriée à verser à ses membres pour l’accomplissement de leur mandat;
-- r)   garantir la formation initiale et la formation continue de ses membres;
+- r)  garantir la formation initiale et la formation continue de ses membres;
 - s)  désigner les personnes qui ont le pouvoir de représentation de la Caisse, avec signature collective à deux;
 - t)   procéder à l’inscription de la Caisse au registre du commerce;
 - u)  trancher dans l’esprit de la loi et des règlements les cas non explicitement prévus.
@@ -523,8 +523,29 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 #### Art. 66 Gestion du pont-retraite selon la loi concernant le pont-retraite en faveur du personnel assuré par la Caisse  <a id="art-66"></a>
 
-[^n1]: En vertu de la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires, du 3 décembre 2010, la gestion du pont-retraite est déléguée à la Caisse.<sup>(1)</sup>
+<sup>1</sup> En vertu de la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires, du 3 décembre 2010, la gestion du pont-retraite est déléguée à la Caisse.<sup>(1)</sup>
 
-[^n2]: Le coût de la rente pont et de la libération de l'obligation de cotiser sont facturés par la Caisse à l'Etat.
+<sup>2</sup> Le coût de la rente pont et de la libération de l'obligation de cotiser sont facturés par la Caisse à l'Etat.
 
-[^n3]: Le résultat d'exploitation de la rente pont-retraite est attribué à la Caisse.
+<sup>3</sup> Le résultat d'exploitation de la rente pont-retraite est attribué à la Caisse.
+
+#### Art. 67<sup>(3)</sup> Dispositions transitoires Modifications du 3 mars 2023  <a id="art-67"></a>
+
+<sup>1</sup> Si la Caisse décide d’introduire immédiatement un âge-pivot unique de retraite de 60 ans et si elle décide de prolonger de 35 à 37 ans la durée de cotisation donnant droit à une pleine rente, l’Etat verse les montants définis aux alinéas 2 et 3 du présent article.
+
+<sup>2</sup> En particulier, pour les sociétaires présents au 31 décembre 2022, si la Caisse leur garantit les droits selon le règlement général en vigueur au 31 décembre 2022, l’Etat verse à la Caisse le montant en prime unique correspondant à la réserve mathématique nécessaire pour financer la différence de rente entre :
+
+- a)  la rente de l’ancien plan de prévoyance (règlement général en vigueur au 31 décembre 2022), à l’âge de retraite réglementaire de l’ancien plan, sur la base du traitement assuré au 1<sup>er</sup> janvier 2023;
+- b)  la rente du nouveau plan de prévoyance (règlement général en vigueur au 1<sup>er</sup> janvier 2024), à l’âge de retraite réglementaire de l’ancien plan de prévoyance, sur la base du traitement assuré au 1<sup>er</sup> janvier 2023.
+
+Le taux technique et les bases techniques utilisés pour ce calcul sont ceux retenus pour le nouveau plan de prévoyance. Ce montant est ainsi la compensation pour la génération de transition, c’est-à-dire tous les sociétaires présents au 31 décembre 2022, de sorte qu’ils ne soient pas prétérités en raison de l’uniformisation du plan de prévoyance et l’adoption d’un âge-pivot unique pour tous. La gestion technique de ce montant de compensation est de la responsabilité de la Caisse, aucun montant additionnel dans ce but ne pourra être demandé postérieurement à l’Etat.
+
+<sup>3</sup> Afin de contribuer au maintien d’un taux de couverture suffisant, à savoir 106,5% au 1<sup>er</sup> janvier 2023, l’Etat verse à la Caisse un montant correspondant à la différence entre ce taux et le taux effectif à cette date. Pour ces calculs, le taux technique d’évaluation doit être le taux technique retenu pour le nouveau plan de prestations.
+
+<sup>4</sup> Les apports prévus aux alinéas 2 et 3 sont versés dès lors que la Caisse aura procédé à une nouvelle expertise de la situation de la Caisse au 31 décembre 2022. Le total des apports ne pourra toutefois pas dépasser 200 millions de francs.
+
+#### Date Entrée en RSG Intitulé d'adoption vigueur B 5 33 L sur la Caisse de prévoyance 04.10.2013 01.01.2014 des fonctionnaires de police et des établissements pénitentiaires 
+
+Modifications :
+
+- 1. n.t. : intitulé de la loi, 1, 4, 66/1 03.11.2016 01.03.2017 2. n.t. : 29, 30, 31 12.10.2017 30.06.2018 3. n. : 67; n.t. : 9/3, 14/1, 25/2, 27/1, 27/2 03.03.2023 01.01.2024
