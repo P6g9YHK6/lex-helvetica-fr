@@ -3,8 +3,8 @@ sr: "661"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20220101/fr"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20240101/fr"
+version_date: "2024-01-01"
 type: "Loi fédérale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LTEO)
 
-du 12 juin 1959 (Etat le 1<sup>er</sup> janvier 2022)
+du 12 juin 1959 (État le 1<sup>er</sup> janvier 2024)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -194,7 +194,7 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 
 [^art_9a-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)). Voir les disp. transitoires de cette mod. à la fin du texte.
 
-## Chapitre 2 Revenu soumis à la taxe**[^chapitre_2_revenu_soumis_à_la_taxe-1]**
+## Chapitre 2 Revenu soumis à la taxe[^chapitre_2_revenu_soumis_à_la_taxe-1]
 
 [^chapitre_2_revenu_soumis_à_la_taxe-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
 
@@ -438,6 +438,16 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 [^art_30-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
 [^art_30-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
+### Art. 30*a*[^art_30a-1] Procédures électroniques <a id="art-30a"></a>
+
+<sup>1</sup> Les cantons prévoient la possibilité de recourir à des procédures électroniques. Dans ce cadre, ils assurent conformément au droit cantonal l’authenticité et l’intégrité des données transmises.
+
+<sup>2</sup> Lorsqu’un écrit dont la signature est prescrite par la loi est déposé par voie électronique, les cantons prévoient, en lieu et place de la signature, la possibilité d’une confirmation électronique des données par l’assujetti.
+
+<sup>3</sup> Ils prévoient que l’autorité compétente en matière de taxe d’exemption de l’obligation de servir remet des documents à l’assujetti sous forme électronique avec l’accord de ce dernier.
+
+[^art_30a-1]: Introduit par le ch. I 9 de la LF du 18 juin 2021 sur les procédures électroniques en matière d’impôts, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2021** 673](https://fedlex.data.admin.ch/eli/oc/2021/673); [FF **2020** 4579](https://fedlex.data.admin.ch/eli/fga/2020/1111)).
+
 ### Art. 31 Recours <a id="art-31"></a>
 
 <sup>1</sup> Les décisions sur réclamation peuvent, dans les 30 jours suivant leur notification, être attaquées par voie de recours écrit à la commission cantonale de recours. Les dispositions de l’art. 30, al. 2, 3 et 4, sont applicables par analogie.
@@ -596,7 +606,7 @@ Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, 
 [^art_38-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_38-3]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 
-## Chapitre 7**[^chapitre_7_remboursement_de_la_taxe-1]** Remboursement de la taxe
+## Chapitre 7[^chapitre_7_remboursement_de_la_taxe-1] Remboursement de la taxe
 
 [^chapitre_7_remboursement_de_la_taxe-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
@@ -722,7 +732,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1960[^art_49-3]
 [^art_49-2]: Abrogés par le ch. I de la LF du 16 mars 2018, avec effet au 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_49-3]: ACF du 14 déc. 1959
 
-## Dispositions transitoires de la modification du 22 juin 1979**[^dispositions_transitoires_de_la_modifica-1]**
+## Dispositions transitoires de la modification du 22 juin 1979[^dispositions_transitoires_de_la_modifica-1]
 
 [^dispositions_transitoires_de_la_modifica-1]: [RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)
 
@@ -738,7 +748,7 @@ III
 
 <sup>2</sup> Le Conseil fédéral fixe l’entrée en vigueur de la présente loi et l’année d’assujettissement à laquelle elle s’applique pour la première fois.[^dispositions_transitoires_de_la_modifica-4]
 
-## Dispositions transitoires de la modification du 17 juin 1994**[^dispositions_transitoires_de_la_modifica-5]**
+## Dispositions transitoires de la modification du 17 juin 1994[^dispositions_transitoires_de_la_modifica-5]
 
 [^dispositions_transitoires_de_la_modifica-2]: [[RO **1964** 894](https://fedlex.data.admin.ch/eli/oc/1964/898_894_914)]
 [^dispositions_transitoires_de_la_modifica-3]: Abrogée par le ch. 8 de l’appendice à la LF du 22 juin 1990, avec effet au 1<sup>er</sup> janv. 1991 ([RO **1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882); [FF **1989** II 1078](https://fedlex.data.admin.ch/eli/fga/1989/2_1194_1078_942)).
@@ -757,7 +767,7 @@ IV
 
 <sup>2</sup> Le Conseil fédéral fixe l’entrée en vigueur de la présente loi et l’année d’assujettissement à laquelle elle s’applique pour la première fois.[^dispositions_transitoires_de_la_modifica-6]
 
-## Dispositions transitoires relatives à la modification du 16 mars 2018**[^dispositions_transitoires_relatives_à_la-1]**
+## Dispositions transitoires relatives à la modification du 16 mars 2018[^dispositions_transitoires_relatives_à_la-1]
 
 [^dispositions_transitoires_de_la_modifica-6]: Elle est applicable pour la première fois à l’année 1995 (art. 1 du l’O du 9 nov. 1994; RO **1994** 2874).
 [^dispositions_transitoires_relatives_à_la-1]: [RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)
