@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2023-09-01"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -215,9 +215,7 @@ Les parties procèdent en langue française.
 
 ### Art. 17 Médiation <a id="art-17"></a>
 
-<sup>1</sup> L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et peuvent les inciter à y recourir.
-
-<sup>2</sup> Lorsque la médiation résulte d’une exhortation faite par le Tribunal de protection (art. 314, al. 2, CC), 3 séances de médiation sont à la charge du pouvoir judiciaire.
+L’autorité de conciliation et le tribunal informent les parties sur l’existence de la médiation au sens des articles 66 à 75 de la loi sur l’organisation judiciaire, du 26 septembre 2010, et peuvent les inciter à y recourir.
 
 ### Art. 18 Mesures provisionnelles <a id="art-18"></a>
 
@@ -1964,3 +1962,4 @@ Modifications :
 | 16. n. : 147/1d 17° | 22.11.2019 25.01.2020 |
 | 17. n. : 78B | 27.01.2023 25.03.2023 |
 | 18. n. : 12A/2d; n.t. : 6 | 27.01.2023 01.09.2023 |
+| 19. a. : 17/2 | 27.01.2023 01.01.2024 |

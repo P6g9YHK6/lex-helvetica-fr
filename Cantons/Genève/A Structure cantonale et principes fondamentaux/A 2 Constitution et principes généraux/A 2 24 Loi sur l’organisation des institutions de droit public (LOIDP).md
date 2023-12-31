@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2023-05-13"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -65,15 +65,14 @@ La présente loi a pour buts :
 - o)  Fondation HBM Emma Kammacher;
 - p)  Fondation HBM Jean Dutoit;
 - q)  Fondation HBM Emile Dupont;
-- r)   Fondation René et Kate Block;
+- r)  Fondation René et Kate Block;
 
 ### Autres fondations de droit public
 
-- s)  Fondation Eclosion;
-- t)   Fondation d’aide aux entreprises;
-- u)  Fondation pour les terrains industriels de Genève;
-- v)  Fondation pour les zones agricoles spéciales;
-- w) Fondation PAV (Praille-Acacias-Vernets).<sup>(4)</sup>
+- s)  Fondation d’aide aux entreprises;<sup>(7)</sup>
+- t)   Fondation pour les terrains industriels de Genève;<sup>(7)</sup>
+- u)  Fondation pour les zones agricoles spéciales;<sup>(7)</sup>
+- v)  Fondation PAV (Praille-Acacias-Vernets).<sup>(7)</sup>
 
 <sup>2</sup> Seuls sont applicables à des institutions non visées par l’alinéa 1 les articles de la présente loi auxquels il est expressément renvoyé dans les lois régissant ces dernières institutions.
 
@@ -241,14 +240,12 @@ Chaque institution dispose d’un conseil d’administration, d’un conseil de 
 
 <sup>3</sup> Les candidats fournissent tout document utile au Conseil d’Etat, respectivement au Grand Conseil, afin de permettre la vérification des conditions de nomination.
 
-###### Art. 17 Incompatibilités <a id="art-17"></a>
-
-##### De par la loi
+###### Art. 17 Incompatibilités De par la loi  <a id="art-17"></a>
 
 <sup>1</sup> La qualité de membre d’un conseil est incompatible avec celles :
 
 - a)  de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
-- b)  de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1, de la présente loi ainsi qu’à la fondation de droit public définie à l’article 3, alinéa 1, lettre w, de la présente loi;<sup>(4)</sup>
+- b)  de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1, de la présente loi ainsi qu’à la fondation de droit public définie à l’article 3, alinéa 1, lettre v, de la présente loi;<sup>(7)</sup>
 - c)  de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs;<sup>(2)</sup>
 - d)  de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat.<sup>(2)</sup>
 
@@ -482,7 +479,7 @@ Le Conseil d’Etat fixe par voie réglementaire les modalités de l’élection
 - g)  il désigne, par règlement, les comités chargés de tâches spécifiques, ainsi que leur président, et détermine leurs attributions;
 - h)  il fixe, par règlement, les principes du contrôle interne et veille à ce que celui-ci soit adapté aux activités de l’institution;
 - i)   il désigne, sous réserve de ratification par le Conseil d’Etat, l'organe de révision, établit des directives à son intention, définit son cahier des charges et se prononce sur son rapport annuel;
-- j)   sous réserve des compétences spécifiques dévolues au Grand Conseil et au Conseil d’Etat, il veille à l'élaboration d'une planification financière et adopte chaque année les documents suivants qui sont présentés au Conseil d'Etat pour approbation : 1°  le projet de budget d'exploitation et le projet de budget d'investissement, 2°  les états financiers, 3°  le rapport de gestion.
+- j)   sous réserve des compétences spécifiques dévolues au Grand Conseil et au Conseil d’Etat, il veille à l'élaboration d'une planification financière et adopte chaque année les documents suivants qui sont présentés au Conseil d'Etat pour approbation : 1° le projet de budget d'exploitation et le projet de budget d'investissement, 2° les états financiers, 3° le rapport de gestion.
 
 ### Chapitre III Direction générale
 
@@ -610,4 +607,6 @@ Modifications :
 | 3. n.t. : 32/1 | 23.11.2018 26.01.2019 |
 | 4. n. : 3/1w; n.t. : 17/1b | 28.02.2019 11.05.2019 |
 | 5. n.t. : 3/1f | 28.01.2021 27.03.2021 |
-| 6. n. : 55/9; n.t. : 14/2; n. : 15A, 15B, 15C, 15D, 55/10; n.t. : 15 | 24.11.2022 28.01.2023 13.05.2023 |
+| 6. n. : 55/9; n.t. : 14/2; | 24.11.2022 28.01.2023 |
+| n. : 15A, 15B, 15C, 15D, 55/10; n.t. : 15 | 13.05.2023 |
+| 7. n.t. : 17/1b; a. : 3/1s (d. : 3/1t-w >> 3/1s-v) | 22.09.2023 01.01.2024 |
