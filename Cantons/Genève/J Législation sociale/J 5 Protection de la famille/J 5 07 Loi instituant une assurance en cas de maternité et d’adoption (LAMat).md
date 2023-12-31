@@ -4,7 +4,7 @@ nr: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 short: "LAMat"
 link: "https://www.lexfind.ch/fe/de/tol/31290"
-version_date: "2023-02-01"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -54,9 +54,9 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 - a)  ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les 9 mois précédant l’accouchement ou l’accueil de l’enfant en vue de son adoption;<sup>(12)</sup>
 - b)  ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
-- c)  à la date de l’accouchement ou de l’accueil de l’enfant en vue de son adoption :<sup>(12)</sup> 1°  sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève,
+- c)  à la date de l’accouchement ou de l’accueil de l’enfant en vue de son adoption :<sup>(12)</sup> 1° sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève,
 
-2°  exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève, 3°  travaillent dans l’entreprise de leur conjoint ou de leur partenaire enregistré dans le canton de Genève et ont un salaire en espèces.<sup>(3)</sup>
+2° exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève, 3° travaillent dans l’entreprise de leur conjoint ou de leur partenaire enregistré dans le canton de Genève et ont un salaire en espèces.<sup>(3)</sup>
 
 <sup>2</sup> La durée d'assurance prévue à l'alinéa 1, lettre a, est réduite en conséquence si l'accouchement intervient avant la fin du 9<sup>e</sup> mois de grossesse.
 
@@ -68,13 +68,15 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 <sup>1</sup> La mère qui remplit les conditions de la loi fédérale et de la présente loi a droit à une allocation pendant 112 jours, à concurrence du gain assuré maximal défini à l'article 10, alinéa 3, de la présente loi.
 
-<sup>2</sup> Sont déduits de cette allocation les montants et indemnités journalières touchés en vertu de la loi fédérale.
+<sup>2</sup> En cas d’hospitalisation du nouveau-né, le droit à l’allocation selon l’alinéa 1 est prolongé d’une durée équivalente à celle de l’hospitalisation, mais de 84 jours au plus, si les conditions prévues à l’article 16c, alinéa 3, lettres a et b, de la loi fédérale sont réunies.<sup>(13)</sup>
 
-<sup>3</sup> Sont réservées les prestations plus étendues prévues par le droit cantonal, les conventions collectives de travail ou le contrat individuel de travail.
+<sup>3</sup> Sont déduits de cette allocation les montants et indemnités journalières touchés en vertu de la loi fédérale.<sup>(13)</sup>
+
+<sup>4</sup> Sont réservées les prestations plus étendues prévues par le droit cantonal, les conventions collectives de travail ou le contrat individuel de travail.<sup>(13)</sup>
 
 ### Art. 6 Primauté des indemnités fédérales et d'autres indemnités sur les allocations de maternité cantonales  <a id="art-6"></a>
 
-<sup>1</sup> Entre le 99<sup>e</sup> et le 112<sup>e</sup> jour suivant l'octroi du droit aux allocations fédérales, l'allocation cantonale n'est versée que dans la mesure où, ajoutée aux prestations énumérées ci-dessous, elle ne dépasse pas le montant défini à l'article 10, alinéa 1, de la présente loi.
+<sup>1</sup> Entre le premier jour suivant l’extinction du droit à l’allocation fédérale et le dernier jour du droit maximum à l’allocation selon l’article 5, alinéas 1 et 2, de la présente loi, l’allocation cantonale n’est versée que dans la mesure où, ajoutée aux prestations énumérées ci-dessous, elle ne dépasse pas le montant défini à l’article 10, alinéa 1, de la présente loi.<sup>(13)</sup>
 
 <sup>2</sup> Sont visées les :
 
@@ -315,6 +317,10 @@ La présente loi entre en vigueur le 1<sup>er</sup> juillet 2005.
 
 <sup>11</sup> Lorsque l’accueil de l’enfant en vue de son adoption est intervenu avant l’entrée en vigueur de la modification du 24 novembre 2022, l’allocation d’adoption prévue par la présente loi continue à être versée sur la base et selon les modalités de l’ancien droit, jusqu’à épuisement de 112 indemnités journalières; la prise en compte des allocations d’adoption versées en vertu de la loi fédérale est réservée.<sup>(12)</sup>
 
+### Modifications du 24 mars 2023
+
+<sup>12</sup> Lorsque le droit à l’allocation de maternité en cas d’hospitalisation du nouveau-né selon la loi fédérale n’est pas épuisé au moment de l’entrée en vigueur de la modification du 24 mars 2023, le droit à l’allocation cantonale est prolongé conformément au nouveau droit, sous déduction des montants et indemnités touchés en vertu de la loi fédérale.<sup>(13)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 5 07 L instituant une assurance en 21.04.2005 01.07.2005 cas de maternité et d’adoption 
 
 Modifications :
@@ -323,12 +329,6 @@ Modifications :
 - 2. n.t. : 17 17.11.2006 27.01.2007
 - 3. n.t. : 4/1c 3° 24.01.2008 01.07.2008
 - 4. n.t. : 17/3 27.08.2009 01.01.2011
-- 5. n.t. : 20, 23/3 26.09.2010 01.01.2011
-- 6. a. : 13/6 13.03.2014 01.06.2014
-- 7. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (17/2)
-- 8. n. : 13/6 22.09.2017 01.05.2018
-- 9. n.t. : 7, 8/1 26.01.2018 01.04.2018
-- 10. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (17/2)
-- 11. n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (11/1b)
+- 5. n.t. : 20, 23/3 26.09.2010 01.01.2011 6. a. : 13/6 13.03.2014 01.06.2014 7. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (17/2)
 
-12\. n. : 7/3, 8A, 8B, 11A, 27/11; 24.11.2022 01.02.2023 n.t. : cons., 1/b, 2, 4/1a, 4/1c phr. 1, 7/1 phr. 1, 7/2, 8
+8\. n. : 13/6 22.09.2017 01.05.2018 9. n.t. : 7, 8/1 26.01.2018 01.04.2018 10. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (17/2) 11. n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (11/1b) 12. n. : 7/3, 8A, 8B, 11A, 27/11; 24.11.2022 01.02.2023 n.t. : cons., 1/b, 2, 4/1a, 4/1c phr. 1, 7/1 phr. 1, 7/2, 8 13. n. : (d. : 5/2-3 >> 5/3-4) 5/2, 27/12; 24.03.2023 01.01.2024 n.t. : 6/1

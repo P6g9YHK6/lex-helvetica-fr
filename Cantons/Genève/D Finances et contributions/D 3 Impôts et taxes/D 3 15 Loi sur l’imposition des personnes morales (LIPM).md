@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2023-08-29"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -136,7 +136,7 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 
 <sup>1</sup> Le Conseil d’Etat peut, après consultation des communes concernées, accorder des allégements fiscaux à des personnes morales nouvellement créées ou en cours de restructuration, afin de faciliter leur installation et leur développement, si elles sont dans l’intérêt de l’économie du canton; ces allégements ne peuvent aller audelà de 10 ans.
 
-<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal.<sup>(8)</sup>
+<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal. <sup>(8)</sup>
 
 <sup>3</sup> Le Conseil d’Etat informe les communes concernées des allégements fiscaux accordés et présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur sa politique en matière d’allégements fiscaux.<sup>(3)</sup>
 
@@ -262,7 +262,7 @@ Ne constituent pas un bénéfice imposable :
 
 #### Art. 16A<sup>(12)</sup> Amortissements <a id="art-16a"></a>
 
-<sup>1</sup> Les amortissements des actifs justifiés par l’usage commercial sont autorisés, à condition que ceux-ci soient comptabilisés ou, à défaut d’une comptabilité tenue selon l’usage commercial, qu’ils apparaissent dans un plan spécial d’amortissements.
+<sup>1</sup> Les amortissements des actifs justifiés par l’usage commercial sont autorisés, à condition qu’ils soient comptabilisés ou, en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations, qu’ils apparaissent dans un plan spécial d’amortissements.<sup>(20)</sup>
 
 <sup>2</sup> En général, les amortissements sont calculés sur la base de la valeur effective des différents éléments de fortune ou doivent être répartis en fonction de la durée probable d’utilisation de chacun de ces éléments.
 
@@ -521,8 +521,8 @@ Modifications :
 - 1. n. : 7/3; n.t. : 30, 45 10.11.1995 01.01.1996
 - 2. n.t. : 20, 33 18.12.1998 20.02.1999
 - 3. n. : 9/3, (d. : 10/2 >> 10/3) 10/2 11.06.1999 01.01.2000
-- 4. n. : 42/5; n.t. : 42/2-3 03.12.1999 01.01.2000
-- 5. n. : 21/5-6, 45A; 28.11.2004 16.12.2004 n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c;
+- 4. n. : 42/5; n.t. : 42/2, 42/3 03.12.1999 01.01.2000
+- 5. n. : 21/5, 21/6, 45A; 28.11.2004 16.12.2004 n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c;
 - a. : 21/3a
 - 6. n.t. : 42/4 23.03.2007 22.05.2007
 - 7. n.t. : 13/c 01.06.2008 01.01.2009
@@ -540,3 +540,4 @@ Modifications :
 - 17. n. : 18A 30.10.2020 01.01.2021
 - 18. n.t. : 13 23.09.2022 01.01.2023
 - 19. n.t. : rectification selon 7C/1, B 2 05 (9/3) 29.08.2023 29.08.2023
+- 20. n.t. : 16A/1 13.10.2023 01.01.2024
