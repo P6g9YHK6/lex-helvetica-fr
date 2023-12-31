@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,7 +14,4 @@
 | [417.10](417.10%20Loi%20fixant%20la%20contribution%20des%20communes%20si%C3%A8ges%20aux%20institutions%20de%20formation%20et%20de%20recherche%E2%80%A6%20%28LCCS%29.md) | Loi fixant la contribution des communes sièges aux institutions de formation et de recherche du degré tertiaire | LCCS | 2000-04-01 | 2023-01-01 ([VS 2022-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1800/pdf_file)) |
 | [417.100](417.100%20R%C3%A8glement%20fixant%20la%20localisation%20et%20la%20contribution%20des%20communes%20si%C3%A8ges%20aux%20institutions%E2%80%A6%20%28R-LCCS%29.md) | Règlement fixant la localisation et la contribution des communes sièges aux institutions de formation et de recherche du degré tertiaire | R-LCCS | 2015-01-01 | 2023-01-01 ([VS 2022-048](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1802/pdf_file)) |
 | [417.4](417.4%20Loi%20sur%20la%20formation%20continue%20des%20adultes%20%28LFCA%29.md) | Loi sur la formation continue des adultes | LFCA | 2001-07-01 | 2022-04-22 ([VS 2022-057](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1822/pdf_file)) |
-| [417.400](417.400%20Arr%C3%AAt%C3%A9%20concernant%20les%20modalit%C3%A9s%20financi%C3%A8res%20pour%20l%27obtention%20d%27un%20titre%20de%20la%20formation%E2%80%A6.md) | Arrêté concernant les modalités financières pour l'obtention d'un titre de la formation professionnelle initiale pour adultes |  | 2011-01-01 | 2011-01-01 |
-| [417.401](417.401%20R%C3%A8glement%20sur%20les%20reconnaissances%20et%20soutiens%20en%20mati%C3%A8re%20de%20formation%20continue%20des%20adultes.md) | Règlement sur les reconnaissances et soutiens en matière de formation continue des adultes |  | 2002-10-25 | 2002-10-25 |
 | [417.403](417.403%20R%C3%A8glement%20concernant%20la%20reconnaissance%20institutionnelle%20des%20acquis%20informels%20%28RRI%29.md) | Règlement concernant la reconnaissance institutionnelle des acquis informels | RRI | 2007-01-01 | 2007-01-01 |
-| [417.405](417.405%20R%C3%A8glement%20concernant%20l%27octroi%20d%27aides%20financi%C3%A8res%20dans%20le%20cadre%20du%20processus%20de%20validation%E2%80%A6.md) | Règlement concernant l'octroi d'aides financières dans le cadre du processus de validation des acquis |  | 2007-01-01 | 2007-01-01 |
