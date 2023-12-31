@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2023-08-29"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 9 novembre 1887<sup>(a)</sup>
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-## 1re partie Impôts cantonaux
+## Partie I Impôts cantonaux
 
 ### Titre I Impôts directs sur le revenu et le capital
 
@@ -176,7 +176,7 @@ Dans le présent titre, les partenaires enregistrés ont le même statut que des
 
 <sup>3</sup> Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession.
 
-<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances, des ressources humaines et des affaires extérieures<sup>(257)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
+<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances, des ressources humaines et des affaires extérieures<sup>(258)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
 
 <sup>5</sup> Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.<sup>(231)</sup>
 
@@ -1458,7 +1458,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir au Tri
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département des institutions et du numérique<sup>(257)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département des institutions et du numérique<sup>(258)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1498,25 +1498,18 @@ Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encou
 
 <sup>3</sup> Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
-## 2e partie Impôts communaux
+## Partie II Impôts communaux
 
 ### Titre I Dispositions générales
 
-#### Art. 291 Droit fiscal des communes <a id="art-291"></a>
+#### Art. 291<sup>(257)</sup> Droit fiscal des communes <a id="art-291"></a>
 
-Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir les impôts suivants :
+Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir un impôt communal, sous forme de centimes additionnels applicables en supplément :
 
-#### Centimes additionnels
+- a)  aux impôts cantonaux sur le revenu et la fortune des personnes physiques et sur le bénéfice net et le capital des personnes morales;
+- b)  aux taxes cantonales mentionnées à l’article 293, lettre C.
 
-- a)  un impôt communal, sous forme de centimes additionnels applicables en supplément : 1° aux impôts cantonaux sur le revenu et la fortune des personnes physiques et sur le bénéfice net et le capital des personnes morales;
-
-2° aux taxes cantonales mentionnées à l’article 293, lettre C;
-
-#### Taxe professionnelle communale
-
-- b)  une taxe professionnelle communale.<sup>(90)</sup>
-
-##### Art. 292 Durée <a id="art-292"></a>
+#### Art. 292 Durée <a id="art-292"></a>
 
 <sup>1</sup> Ces impôts sont perçus en vertu de délibérations des conseils municipaux, qui sont soumises au référendum municipal à l’approbation du Conseil d’Etat.
 
@@ -1524,7 +1517,7 @@ Lorsque les recettes d’une commune, provenant de ses propres biens, des alloca
 
 <sup>3</sup> Dans les autres communes, l’imposition de centimes additionnels doit être décidée et le taux en être fixé chaque année, lors de l’établissement du budget communal et suivant les besoins de la commune.
 
-<sup>4</sup> L’imposition d’une taxe professionnelle communale est, pour toutes les communes qui en décident l’introduction, votée pour une durée indéterminée.<sup>(90)</sup>
+<sup>4</sup> Les centimes additionnels complémentaires sur l’impôt sur le bénéfice des personnes morales au sens du titre III de la 2<sup>e</sup> partie de la présente loi ne sont pas soumis à la délibération des communes et perçus sans limitation de durée.<sup>(257)</sup>
 
 ### Titre II Centimes additionnels communaux
 
@@ -1620,281 +1613,62 @@ Le taux des centimes additionnels imposés par les communes est fixé par elles,
 
 Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur budget prévisionnel, notamment la production de l’impôt par tranches de revenus.
 
-#### Titre III<sup>(90)</sup> Taxe professionnelle communale
+#### Titre III<sup>(257)</sup> Centimes additionnels complémentaires sur l’impôt sur le bénéfice des personnes morales 
 
-##### Art. 301<sup>(150)</sup> Assujettissement <a id="art-301"></a>
+##### Art. 301<sup>(257)</sup> Fonds de compensation <a id="art-301"></a>
 
-<sup>1</sup> Les communes peuvent prélever une taxe annuelle, dénommée taxe professionnelle communale, auprès de toutes les personnes physiques ou morales dès qu’elles remplissent les conditions d’assujettissement ci-dessous :
+<sup>1</sup> Il est constitué un fonds de compensation géré par le département, distinct du fonds de péréquation intercommunale institué par l’article 295.
 
-- a)  les personnes physiques qui exercent dans le canton une activité lucrative indépendante ou y exploitent une entreprise commerciale;
-- b)  les sociétés de personnes, telles que les sociétés simples, les sociétés en nom collectif et les sociétés en commandite, qui ont dans le canton leur siège ou un établissement stable et qui exercent une activité lucrative, dans la mesure où cette activité n’est pas taxée en vertu de la lettre a;
-- c)  les sociétés anonymes, les sociétés en commandite par actions, les sociétés à responsabilité limitée, les sociétés coopératives, qui ont dans le canton leur siège ou un établissement stable;
-- d)  les autres personnes morales, qui exercent une activité lucrative dans le canton par l’intermédiaire d’un siège ou un établissement stable;
-- e)  les contribuables énumérés aux lettres b, c et d, qui, n’ayant dans le canton ni siège, ni établissement stable, y exercent pour leur compte une activité lucrative, notamment par l’intermédiaire de bureaux de domiciliation, de commandes, de publicité, de renseignements, d’agents non indépendants ou de chantiers de courte durée.
+<sup>2</sup> Ce fonds est alimenté par les centimes additionnels complémentaires perçus en vertu de l’article 302.
 
-<sup>2</sup> Ne sont pas assujettis à la taxe professionnelle communale :
+<sup>3</sup> Ce fonds est réparti entre les communes conformément aux articles 303 et 459, alinéas 3 et 4.
 
-- a)  les personnes physiques qui exercent une activité dépendante, pour cette part d’activité;
-- b)  les personnes morales exonérées des impôts cantonaux en application de l’article 75, sauf pour la part éventuelle de leur activité ayant un caractère commercial;
-- c)  les personnes physiques et morales qui possèdent des biens immobiliers et dont la seule activité est de les louer non meublés par contrat de bail à loyer;
-- d)  les exploitations agricoles, pour la part d’activité qui ne revêt pas un caractère industriel ou commercial;
-- e)  les services publics, fédéraux, cantonaux ou communaux.
+##### Art. 302<sup>(257)</sup> Centimes additionnels complémentaires <a id="art-302"></a>
 
-##### Art. 302<sup>(150)</sup> Objet de la taxe <a id="art-302"></a>
+En sus des centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi, sont perçus 28,5 centimes additionnels complémentaires, par franc et fraction de franc, sur le montant de l’impôt cantonal sur le bénéfice des personnes morales.
 
-La taxe professionnelle communale de chaque contribuable est établie sur la base de coefficients, applicables aux chiffres annuels de ses affaires, aux loyers annuels de tous les immeubles, locaux et terrains qu’il occupe professionnellement et à l’effectif annuel des personnes travaillant dans son entreprise.
+##### Art. 303<sup>(257)</sup> Répartition entre communes <a id="art-303"></a>
 
-##### Art. 303<sup>(150)</sup> Répartition des éléments de taxation <a id="art-303"></a>
+<sup>1</sup> Au débit du fonds, le département répartit entre les communes le montant, afférent à chaque exercice, des centimes additionnels complémentaires perçus.
 
-<sup>1</sup> La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles.
+<sup>2</sup> La répartition est effectuée proportionnellement au nombre de places de travail en équivalent temps plein situées sur chaque commune, en appliquant les facteurs de pondération suivants :
 
-<sup>2</sup> S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. Le contribuable ou l'autorité de taxation peuvent recourir au Tribunal administratif de première instance contre la décision du département, dans les 30 jours dès sa notification conformément aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.<sup>(245)</sup>
+- a)  3 pour les activités de l’industrie manufacturière (NOGA section C);
+- b)  0 pour les activités de la production et distribution d’électricité, de gaz, de vapeur et d’air conditionné (NOGA section D);
+- c)  4,5 pour les activités financières et d’assurance (NOGA section K);
+- d)  4,5 pour les activités immobilières (NOGA section L);
+- e)  4,5 pour les activités spécialisées, scientifiques et techniques (NOGA section M);
+- f)   0 pour les activités des administrations publiques (NOGA section O);
+- g)  0 pour les activités de l’enseignement (NOGA section P);
+- h)  0,5 pour les activités dans la santé humaine et l’action sociale (NOGA section Q);
+- i)   0 pour les activités des institutions internationales (NOGA section U);
+- j)   1 pour toutes les autres activités.
 
-##### Art. 303A<sup>(150)</sup> Double imposition <a id="art-303a"></a>
+<sup>3</sup> Chaque emploi est classé dans la catégorie d’activité de l’entreprise à laquelle il est rattaché, en suivant les codes de la nomenclature générale des activités économiques (NOGA) du registre fédéral des entreprises et des établissements. Le Conseil d’Etat est habilité à adapter par voie réglementaire le libellé des catégories d’activités selon l’alinéa 2 en cas de changement de dénomination des codes NOGA.
 
-Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une commune genevoise exerce également son activité dans d’autres cantons ou à l’étranger, par l’intermédiaire d’un siège, d’un établissement stable ou d’une autre forme de base d’activité, telle que décrite à l’article 301, alinéa 1, lettre e, les éléments de taxation directement afférents à cette activité hors du canton ne sont pas pris en considération.
+<sup>4</sup> Pour le rattachement des emplois aux catégories d’activités, les données des statistiques cantonales officielles pour la deuxième année précédant l’exercice fiscal considéré (N-2) sont déterminantes.
 
-##### Art. 304<sup>(150)</sup> Chiffre des affaires <a id="art-304"></a>
+<sup>5</sup> La clé de répartition est arrêtée pour chaque exercice fiscal et reste déterminante pour la répartition de tous les centimes additionnels complémentaires versés ultérieurement au fonds au terme des opérations de taxation et perception afférentes aux impôts dus pour ce même exercice. Elle s’applique également aux charges liées à la perception des centimes additionnels complémentaires (frais de perception, remises et irrécouvrables).
 
-<sup>1</sup> Le chiffre des affaires du contribuable est la somme des prestations brutes qu’il a obtenues pour son propre compte et en son nom, en contrepartie de livraisons ou de mise à disposition de marchandises et de biens, ainsi que de services rendus.
+##### Art. 303A<sup>(257)</sup> <a id="art-303a"></a>
 
-<sup>2</sup> Sont notamment compris dans le chiffre des affaires :
+##### Art. 304<sup>(257)</sup> Modalités de perception et de répartition <a id="art-304"></a>
 
-- a)  les prestations obtenues par le contribuable pour des travaux remis en sous-traitance. Est réservée la facturation directe par le sous-traitant aux clients;
-- b)  la part de son chiffre d’affaires que le contribuable réalise dans un consortium ou une association temporaire;
-- c)  le fermage que le contribuable reçoit lorsqu’une activité exercée dans des locaux lui appartenant est affermée;
-- d)  lors de la cessation de l’activité du contribuable, les montants bruts provenant de la liquidation de ses stocks.
+Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités que celle prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi.
 
-<sup>3</sup> Ne sont pas compris dans le chiffre des affaires pour autant qu’ils ressortent clairement de la comptabilité :
-
-- a)  les rabais et escomptes accordés aux clients;
-- b)  les impôts à la consommation, tels que la TVA, les taxes à l’importation sur les carburants et les combustibles, ainsi que les impôts spéciaux sur les boissons et sur le tabac;<sup>(238)</sup>
-- c)  les droits de douane;
-- d)  les émoluments administratifs, pour autant qu’ils constituent des frais directs d’exploitation;
-- e)  les bénéfices en capital, sauf s’ils constituent le produit d’une activité lucrative, même accessoire;
-- f)   le produit de la gestion de la fortune privée des personnes physiques;
-- g)  les commissions rétrocédées à des tiers, pour autant que le contribuable en fournisse la justification;
-- h)  la valeur des produits consommés par le contribuable et ses employés;
-- i)   les indemnités d’assurances, sauf celles qui sont acquises en relation avec l’activité lucrative;
-- j)   le produit de la location non meublée de biens immobiliers.
-
-<sup>4</sup> Le chiffre des affaires des sociétés de base est constitué :
-
-- a)  du chiffre des affaires réalisé en Suisse; et
-- b)  des frais généraux attribuables aux activités à l’étranger majorés de 5%.<sup>(252)</sup>
-
-<sup>5</sup> Le Conseil d’Etat définit par voie réglementaire la notion de société de base et les frais généraux admis au sens de la présente disposition.<sup>(252)</sup>
-
-##### Art. 305<sup>(150)</sup> Loyer <a id="art-305"></a>
-
-<sup>1</sup> Le loyer des locaux occupés professionnellement par le contribuable ne comprend pas les charges de service, ni le coût des meubles et des installations mobilières spéciales et accessoires.
-
-<sup>2</sup> Lorsque le contribuable est propriétaire de l’immeuble, son loyer présumé correspond à 5% de la valeur fiscale de cet immeuble.
-
-<sup>3</sup> Lorsque le contribuable est au bénéfice d’un droit de superficie, son loyer taxable correspond à la rente due pour ce droit.
-
-<sup>4</sup> Lorsqu’une partie des locaux occupés par le contribuable est utilisée pour le logement de son personnel, il n’est pas tenu compte pour le calcul de la taxe du loyer afférent à ces locaux.
-
-##### Art. 306<sup>(150)</sup> Effectif du personnel <a id="art-306"></a>
-
-<sup>1</sup> L’effectif du personnel comprend les chefs d’entreprises et les membres de leur famille qui y exercent une activité, l’ensemble du personnel salarié à plein temps, à temps partiel et temporaire, à l’exclusion des apprentis sous contrat.
-
-<sup>2</sup> Les contribuables exerçant une activité indépendante, même s’ils travaillent seuls, sont assimilés à des chefs d’entreprises.
-
-<sup>3</sup> La part de taxe relative au personnel à temps partiel ou temporaire est calculée proportionnellement. Les administrateurs qui n’exercent pas une activité continue dans l’entreprise ne sont pas comptés dans l’effectif du personnel de celle-ci.
-
-##### Art. 307<sup>(150)</sup> Groupes professionnels <a id="art-307"></a>
-
-<sup>1</sup> Les contribuables sont classés par l’autorité de taxation dans le groupe professionnel correspondant à leur activité principale ou auquel elle peut être rattachée par analogie.
-
-<sup>2</sup> Les coefficients prévus pour les groupes professionnels correspondant aux éventuelles activités accessoires des contribuables sont applicables au chiffre des affaires provenant de chacune de ces activités distinctes.
-
-<sup>3</sup> La création, la modification et la suppression des groupes professionnels sont de la compétence du Conseil d’Etat, par voie de règlement.
-
-##### Art. 307A<sup>(150)</sup> Coefficients <a id="art-307a"></a>
-
-<sup>1</sup> Les coefficients applicables au chiffre des affaires ne peuvent dépasser :
-
-- a)  1,7‰ sur le chiffre des affaires du commerce de gros ou des entreprises de fabrication;
-- b)  3‰ sur le chiffre des affaires du commerce de détail;
-- c)  6‰ sur les commissions, les rémunérations de service et les honoraires.
-
-<sup>2</sup> Le coefficient de taxation du loyer est de 5‰.<sup>(160)</sup>
-
-<sup>3</sup> Le coefficient de taxation de l’effectif du personnel correspond à 10 francs par personne.
-
-##### Art. 307B<sup>(150)</sup> Calcul des coefficients sur le chiffre des affaires Principes  <a id="art-307b"></a>
-
-<sup>1</sup> Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération.
-
-<sup>2</sup> Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans.
-
-<sup>3</sup> Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur.
-
-#### Intensité de rendement
-
-<sup>4</sup> L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré.
-
-<sup>5</sup> Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable.
-
-<sup>6</sup> Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification.
-
-#### Echelonnement des coefficients
-
-<sup>7</sup> Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1.
-
-#### Règlement
-
-<sup>8</sup> Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
-
-##### Art. 308<sup>(150)</sup> Arrondi <a id="art-308"></a>
-
-Le montant de la taxe professionnelle communale déterminé conformément aux articles 304 à 306 et 310 à 310D est arrondi au multiple inférieur de 10 francs.
-
-##### Art. 308A<sup>(150)</sup> Déduction <a id="art-308a"></a>
-
-Après fixation du montant annuel arrondi, il est procédé sur chaque taxe à une déduction de 170 francs ou jusqu’à concurrence du montant annuel arrondi, s’il est inférieur à 170 francs.
-
-##### Art. 308B<sup>(150)</sup> Taxe minimum <a id="art-308b"></a>
-
-<sup>1</sup> Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 francs, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue.
-
-<sup>2</sup> Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
-
-##### Art. 308C<sup>(150)</sup> Dégrèvement linéaire <a id="art-308c"></a>
-
-Sous réserve de l’approbation du Conseil d’Etat, les communes peuvent prévoir des dégrèvements annuels dont le taux doit être identique pour tous les contribuables de la commune.
-
-##### Art. 309<sup>(150)</sup> Rôle des contribuables <a id="art-309"></a>
-
-<sup>1</sup> Le rôle des contribuables est établi et mis à jour par l’autorité communale de taxation.
-
-<sup>2</sup> Tous les contribuables assujettis à la taxe professionnelle communale sont tenus de s’annoncer spontanément auprès de cette autorité.
-
-##### Art. 310<sup>(150)</sup> Taxation Principes  <a id="art-310"></a>
-
-<sup>1</sup> Les principes de taxation sont les suivants :
-
-- a)  les périodes de taxation et de calcul sont de 2 ans chacune. La période de calcul précède la période de taxation. La période de taxation comprend une année de révision et une année de reconduction;
-- b)  la taxe est établie en année de révision, sur la moyenne annuelle des éléments ressortant de la période de calcul. Elle est reconduite l’année suivante pour le même montant.
-
-#### Déclaration
-
-<sup>2</sup> Les bordereaux sont établis sur la base des déclarations des contribuables. Ceux-ci sont tenus de joindre à leur déclaration les documents nécessaires à la taxation et, notamment, leurs bilans, leurs comptes d’exploitation et leurs comptes de pertes et profits.
-
-#### Bordereaux
-
-<sup>3</sup> Les bordereaux sont traités de la manière suivante :
-
-- a)  leur notification est annuelle. Ils doivent être acquittés dans le délai prévu à l'article 24 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;<sup>(225)</sup>
-- b)  lorsqu’un contribuable possède dans une commune plusieurs établissements ou locaux distincts, il reçoit un bordereau unique établi sur les éléments afférents à l’ensemble de ses activités dans cette commune.
-
-##### Art. 310A<sup>(150)</sup> Cas particuliers Début d’assujettissement  <a id="art-310a"></a>
-
-<sup>1</sup> Lorsque la période de calcul ne comprend pas encore deux années complètes d’assujettissement au sens de l’article 301, alinéa 1, la taxe professionnelle communale est établie sur la base du premier exercice comptable. Si cet exercice est de moins de 12 mois, la taxe ne peut être reconduite l’année suivante.
-
-#### Taxe provisoire
-
-<sup>2</sup> L’autorité de taxation peut établir une taxe provisoire pour l’année lorsque les éléments nécessaires au calcul de la taxe définitive font encore défaut et qu’une taxe d’office n’est pas justifiée. Cette taxe ne devient définitive que dans l’année qui suit la mise à disposition de ces éléments de calcul.
-
-#### Changement total d’activité
-
-<sup>3</sup> En cas de changement total du type d’activité, la taxe professionnelle communale est établie comme en début d’assujettissement.
-
-#### Cessation d’activité
-
-<sup>4</sup> En cas de cessation d’activité, la taxation est la suivante :
-
-- a)  les contribuables qui mettent fin à leur activité lucrative principale sont taxés normalement, sur les bases définies à l’article 310, alinéa 1, mais en proportion du temps pendant lequel ils l’ont exercée;
-- b)  cependant, les effets de la lettre a sont annulés pour les contribuables visés à l’article 301, alinéa 1, lettre c, s’ils reprennent cette activité dans l’année même de sa cessation ou au cours des 5 ans qui suivent.
-
-##### Art. 310B<sup>(210)</sup> Taxe d’office <a id="art-310b"></a>
-
-L’autorité de taxation peut établir des taxations d’office selon les modalités définies à l’article 37 de la loi de procédure fiscale, du 4 octobre 2001.
-
-##### Art. 310C<sup>(226)</sup> Entreprises nouvelles ou en cours de restructuration <a id="art-310c"></a>
-
-Sur demande du contribuable, le conseil administratif ou le maire peuvent étendre à la taxe professionnelle communale les allégements fiscaux accordés par le Conseil d'Etat en application des articles 15 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ou 10 de la loi sur l'imposition des personnes morales, du 23 septembre 1994, et selon les mêmes modalités.<sup>(231)</sup> Revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, ces décisions ne sont pas sujettes à recours.
-
-##### Art. 310D<sup>(150)</sup> Renseignements <a id="art-310d"></a>
-
-<sup>1</sup> A la demande de l’autorité communale de taxation, le département fournit les renseignements nécessaires à la détermination de la taxe professionnelle communale.
-
-<sup>2</sup> Conformément à l’article 14 de la loi de procédure fiscale, du 4 octobre 2001, les autres administrations publiques sont également tenues de fournir des informations.<sup>(210)</sup>
-
-<sup>3</sup> Les renseignements visés aux alinéas 1 et 2 sont soumis au secret le plus absolu, tel que prévu à l’article 313, alinéa 1.
-
-##### Art. 311<sup>(150)</sup> Autorité de taxation <a id="art-311"></a>
-
-<sup>1</sup> L’autorité de taxation est constituée par le maire ou un conseiller administratif.
-
-<sup>2</sup> Cette autorité peut déléguer sa fonction à un adjoint du maire ou à un service municipal placé sous sa responsabilité.
-
-<sup>3</sup> Cependant, elle ne peut déléguer sa compétence d’accorder des remises de taxe professionnelle communale au sens de l’article 317 ainsi que des allégements fiscaux au sens de l’article 310C.
+#### [Art. 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311]<sup>(257)</sup>  <a id="art-305"></a> <a id="art-306"></a> <a id="art-307"></a>
 
 ##### Art. 312<sup>(245)</sup> <a id="art-312"></a>
 
-##### Art. 313<sup>(150)</sup> Secret fiscal et devoirs de fonction <a id="art-313"></a>
+#### [Art. 313, 314, 315, 316, 317, 318, 318A, 318B, 318C]<sup>(257)</sup> <a id="art-313"></a> <a id="art-314"></a> <a id="art-315"></a> <a id="art-316"></a> <a id="art-317"></a> <a id="art-318"></a>
 
-<sup>1</sup> Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance.
-
-<sup>2</sup> Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et exclusivement au personnel de l’autorité de perception des taxes de séjour et de tourisme.<sup>(181)</sup>
-
-##### Art. 314<sup>(150)</sup> Réclamation <a id="art-314"></a>
-
-<sup>1</sup> Tout contribuable peut présenter une réclamation au sujet de sa taxation.
-
-<sup>2</sup> Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion.<sup>(245)</sup>
-
-<sup>3</sup> L’autorité de taxation se prononce sur la réclamation. Ses décisions sont immédiatement transmises au département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale.<sup>(245)</sup>
-
-##### Art. 315<sup>(226)</sup> Recours au Tribunal administratif de première instance<sup>(236)</sup> <a id="art-315"></a>
-
-<sup>1</sup> Le contribuable peut recourir au Tribunal administratif de première instance contre la décision sur réclamation de l'autorité de taxation, dans les 30 jours dès sa notification conformément aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.<sup>(245)</sup>
-
-<sup>2</sup> Sur leur demande, le Tribunal administratif de première instance<sup>(236)</sup> doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée.
-
-<sup>3</sup> Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance<sup>(236)</sup>, ils ne peuvent être communiqués au contribuable recourant.
-
-##### Art. 316<sup>(226)</sup> Recours à la chambre administrative de la Cour de justice<sup>(236)</sup> <a id="art-316"></a>
-
-En cas de recours du contribuable ou de l’autorité de taxation à la chambre administrative de la Cour de justice<sup>(236)</sup> contre la décision du Tribunal administratif de première instance<sup>(236)</sup>, les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
-
-##### Art. 317<sup>(150)</sup> Remises <a id="art-317"></a>
-
-<sup>1</sup> L’autorité communale de taxation peut accorder des remises partielles ou totales de taxe aux contribuables qui se trouvent, par suite de circonstances indépendantes de leur volonté, dans une situation telle que le paiement intégral de la somme due aurait pour eux des conséquences particulièrement dures ou qui ont eu recours à des mesures d’assainissement dans l’année de notification du bordereau.
-
-<sup>2</sup> Les demandes de remise doivent être formulées dans un délai de 6 mois, dès la notification du bordereau ou dès la prise des mesures d’assainissement.
-
-<sup>3</sup> En cas de réclamation ou de recours, le contribuable peut encore formuler cette demande dans les 30 jours de la date où le bordereau litigieux est devenu définitif.
-
-<sup>4</sup> Les décisions de l'autorité de taxation statuant sur une demande de remise ouvrent les mêmes voies de droit que des décisions de taxation.<sup>(225)</sup>
-
-##### Art. 318<sup>(150)</sup> Autorisation de perception et de recouvrement <a id="art-318"></a>
-
-<sup>1</sup> Le Conseil d’Etat peut autoriser toute commune qui le demande à procéder elle-même et sans limitation de durée aux formalités de perception et de recouvrement de la taxe professionnelle communale. Ces communes agissent alors au nom de l’Etat, sous la signature de l’administration communale.
-
-<sup>2</sup> Les communes au bénéfice de l’autorisation du Conseil d’Etat ne peuvent y renoncer dans un délai de 5 ans, dès son entrée en vigueur. Par la suite, elles doivent respecter un préavis de 12 mois.
-
-##### Art. 318A<sup>(150)</sup> Recouvrement par le canton <a id="art-318a"></a>
-
-<sup>1</sup> Lorsque le département procède au recouvrement de la taxe professionnelle communale, les communes concernées lui fournissent à cet effet leur rôle définitif et les montants des bordereaux à percevoir.
-
-<sup>2</sup> En fin d’année, le département remet à ces communes le détail du compte de chaque contribuable.
-
-##### Art. 318B<sup>(245)</sup> Frais <a id="art-318b"></a>
-
-Les frais occasionnés par la tenue du rôle des contribuables, leur taxation et la perception de la taxe professionnelle communale sont à la charge des communes.
-
-##### Art. 318C<sup>(225)</sup> Troisième partie de la loi <a id="art-318c"></a>
-
-L'article 370 de la présente loi ainsi que les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie à la taxe professionnelle communale.
-
-## 3e partie Perception des impôts<sup>(210)</sup>
+## Partie III Perception des impôts<sup>(210)</sup>
 
 ### Titre I<sup>(210)</sup>
 
-### [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331]<sup>(210)</sup>  <a id="art-319"></a> <a id="art-320"></a> <a id="art-321"></a> <a id="art-322"></a> <a id="art-323"></a> <a id="art-324"></a> <a id="art-325"></a> <a id="art-326"></a> <a id="art-327"></a> <a id="art-328"></a> <a id="art-329"></a> <a id="art-330"></a> <a id="art-331"></a>
+### [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, <a id="art-319"></a> <a id="art-320"></a> <a id="art-321"></a> <a id="art-322"></a> <a id="art-323"></a> <a id="art-324"></a> <a id="art-325"></a> <a id="art-326"></a> <a id="art-327"></a> <a id="art-328"></a> <a id="art-329"></a>
+
+### 330, 331]<sup>(210)</sup>
 
 ### Titre II<sup>(210)</sup>
 
@@ -1968,7 +1742,7 @@ Sont abrogés :
 
 et généralement toutes dispositions contraires à la présente loi.
 
-## 4e partie Autres impôts cantonaux
+## Partie IV Autres impôts cantonaux
 
 ### Titre I Taxe personnelle
 
@@ -1992,8 +1766,9 @@ Sont exemptés du paiement de la taxe personnelle :
 
 - a)  les enfants mineurs;
 - b)  <sup>(161)</sup>
-- c)  le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 francs ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 francs;<sup>(231)</sup>
+- c)  le contribuable sans fortune auquel s’applique le barème de l’article 41, alinéa 1, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 francs, et celui auquel s’appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 francs, ainsi que celui auquel s’applique l’article 41, alinéa 4, de la loi précitée et dont le revenu ne dépasse pas 4 500 francs;<sup>(259)</sup>
 - d)  les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007<sup>(239)</sup>;
+- e)  <sup>(103)</sup>
 - f)   les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h)  les catégories de chômeurs désignées par le Conseil d’Etat.
 
@@ -2081,7 +1856,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ##### Art. 404<sup>(166)</sup> Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département de la santé et des mobilités<sup>(257)</sup> à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la santé et des mobilités<sup>(258)</sup> à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ##### Art. 405<sup>(166)</sup> Montant <a id="art-405"></a>
 
@@ -2444,19 +2219,31 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 <sup>3</sup> L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation et celui du mois de janvier 1991, ou du mois de l’entrée en vigueur de la dernière augmentation légale ultérieure du montant de la contribution en cause.
 
-## 5e partie<sup>(234)</sup> Dispositions finales et transitoires
+#### Partie V<sup>(234)</sup> Dispositions finales et transitoires
 
-### Art. 459<sup>(234)</sup> Dispositions transitoires <a id="art-459"></a>
+##### Art. 459<sup>(234)</sup> Dispositions transitoires <a id="art-459"></a>
 
 <sup>1</sup> Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1<sup>er</sup> juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009.
 
-### Modification du 15 octobre 2015
+#### Modification du 15 octobre 2015
 
 <sup>2</sup> Les commissions de réclamation en matière de taxe professionnelle communale sont dissoutes de plein droit dès l'entrée en vigueur de la loi 11458. Les réclamations pendantes devant ces commissions et formées avant son entrée en vigueur sont transmises d'office aux autorités de taxation en matière de taxe professionnelle communale.<sup>(245)</sup>
 
-### Extrait des dispositions transitoires de la modification du 16 octobre 1986
+#### Modification du 11 mai 2023
 
-#### Art. 4 Dispositions transitoires <a id="art-4-4"></a>
+<sup>3</sup> Durant les 9 premières années suivant l’entrée en vigueur de la modification du 11 mai 2023, la distribution aux communes au sens de l’article 303 s’effectue sur la base d’une combinaison évolutive entre, d’une part, la clé de répartition définie par l’article 303 et, d’autre part, la production moyenne comptabilisée par chacune des communes au titre de la taxe professionnelle communale, au sens du titre III de la 2<sup>e</sup> partie (ancienne teneur) de la présente loi, sur les exercices 2020, 2021 et 2022.<sup>(257)</sup>
+
+<sup>4</sup> Lors de la première année de cette période transitoire, la répartition en proportion de la production moyenne de la taxe professionnelle communale compte pour 90% et la répartition selon l’article 303 pour 10%; pour chaque année subséquente, ces pourcentages diminuent, respectivement augmentent de 10%.<sup>(257)</sup>
+
+<sup>5</sup> Lors des 6 premières années de cette période transitoire, les montants suivants sont versés aux communes de Bellevue, Meyrin et Versoix par le fonds intercommunal institué par la loi sur le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009, sans requérir une décision de l’Association des communes genevoises selon l’article 79 de la loi sur l’administration des communes, du 13 avril 1984, comme suit :
+
+- a)  Bellevue : la première année, 50 000 francs, la deuxième, 100 000 francs, la troisième, 150 000 francs, la quatrième, 200 000 francs, la cinquième, 200 000 francs, et la sixième, 100 000 francs;
+- b)  Meyrin : la première année, 500 000 francs, la deuxième, 1 000 000 francs, la troisième, 1 500 000 francs, la quatrième, 2 000 000 francs, la cinquième, 2 000 000 francs, et la sixième, 1 000 000 francs;
+- c)  Versoix : la première année, 40 000 francs, la deuxième, 80 000 francs, la troisième, 120 000 francs, la quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.<sup>(257)</sup>
+
+#### Extrait des dispositions transitoires de la modification du 16 octobre 1986
+
+##### Art. 4 Dispositions transitoires <a id="art-4-4"></a>
 
 <sup>1</sup> (sans objet à ce jour)
 
@@ -2465,7 +2252,7 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 - a)  75% si le contribuable a versé entièrement les cotisations sur lesquelles se fonde sa prétention;
 - b)  90% si le contribuable n’a versé qu’en partie, mais au moins 20% des cotisations sur lesquelles se fonde sa prétention.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur D 3 05 L générale sur les contributions 09.11.1887 14.12.1887 publiques 
+#### Date Entrée en RSG Intitulé d'adoption vigueur D 3 05 L générale sur les contributions 09.11.1887 14.12.1887 publiques 
 
 - a. les modifications n° 1 à 51, qui sont antérieures à la parution de la première édition du recueil systématique, se réfèrent à une ancienne numérotation; leur énumération n’est pas nécessairement exhaustive
 
@@ -2475,8 +2262,16 @@ Modifications et commentaires :
 |---|---|
 | 2. n.t. : titre I de la quatrième partie | 29.05.1912 01.01.1913 |
 | 3. n.t. : titre X de la quatrième partie 455- 457 (articles de l’annexe 1958 correspondant à ceux du ROLG 1922) | 07.10.1922 01.01.1923 |
-| 4. n. : 14/2, 337bis; n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357; a. : 30, 38; d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe 1958) | 24.12.1924 01.01.1925 |
+| 4. n. : 14/2, 337bis; n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, | 24.12.1924 01.01.1925 |
+
+357;
+
+- a. : 30, 38;
+- d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe
+- 1958)
+
 | 5. n.t. : 415-421, 427, 431 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926) | 29.05.1926 11.07.1926 |
+|---|---|
 | 6. Collationnement et coordination de la loi générale sur les contributions publiques avec les autres lois d’impôts et de taxes | 20.10.1928 28.11.1928 |
 | 7. n.t. : 266-268 | 17.11.1928 01.01.1929 |
 | 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928) | 01.12.1928 12.01.1929 |
@@ -2522,127 +2317,127 @@ Modifications et commentaires :
 | 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; n.t. : 111/1d Création du rs/GE | 15.11.1958 01.04.1959 |
 | 49. n. : 424; n.t. : 423/1 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958) | 23.12.1958 01.01.1959 |
 | 50. n. : 21/16° | 18.02.1959 01.01.1959 |
-| 51. n. : titre IV de la première partie, chap. II-III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g-h, 129-131, 133-134, 143/4, 289, 302bis, 309/1, | 18.02.1959 01.04.1959 |
-
-355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430
-
+| 51. n. : titre IV de la première partie, chap. II du titre VI de la quatrième partie, chap. III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129, 130, 131, 133, 134, 143/4, 289, 302bis, 309/1, 355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430 | 18.02.1959 01.04.1959 |
 | 52. n. : 74/2, 75/1f; a. : 75/1c in fine, 75/1e in fine | 06.03.1959 01.01.1959 |
-|---|---|
-| 53. n. : 406/a 3°; n.t. : 400/2, 406/a 1°-2° | 19.12.1959 30.12.1959 |
-| 54. n.t. : 117; a. : 121-123, 144 | 19.12.1959 01.01.1960 |
+| 53. n. : 406/a 3°; n.t. : 400/2, 406/a 1°, 406/a 2° | 19.12.1959 30.12.1959 |
+| 54. n.t. : 117; a. : 121, 122, 123, 144 | 19.12.1959 01.01.1960 |
 | 55. n.t. : 295/3 | 19.02.1960 01.01.1960 |
 | 56. n.t. : 443/2 | 25.03.1960 06.05.1960 |
-| 57. n. : 128/2; n.t. : 121-122, 174/1d | 29.04.1960 12.06.1960 |
-| 58. n. : 4bis-4ter; n.t. : 4 | 26.11.1960 01.01.1961 |
-| 59. n.t. : restructuration du titre V de la quatrième partie (400-408) | 26.11.1960 01.01.1961 |
-| 60. n.t. : restructuration du titre VI de la quatrième partie (411-431); a. : 409-410 | 26.11.1960 01.01.1961 |
+| 57. n. : 128/2; n.t. : 121, 122, 174/1d | 29.04.1960 12.06.1960 |
+| 58. n. : 4bis, 4ter; n.t. : 4 | 26.11.1960 01.01.1961 |
+| 59. n.t. : restructuration du titre V de la quatrième partie (400, 401, 402, 403, 404, 405, 406, 407, 408) | 26.11.1960 01.01.1961 |
+| 60. n.t. : restructuration du titre VI de la quatrième partie (411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431); a. : 409, 410 | 26.11.1960 01.01.1961 |
 | 61. n.t. : 117 | 18.03.1961 01.04.1961 |
-| 62. n. : 16/3, (d. : 56/2-3 >> 56/4-5) 56/2-3, 80-87; n.t. : 368, titre II de la première partie | 13.05.1961 13.05.1961 |
+| 62. n. : 16/3, (d. : 56/2-3 >> 56/4-5) 56/2, 56/3, 80, 81, 82, 83, 84, 85, 86, 87; n.t. : 368, titre II de la première partie | 13.05.1961 13.05.1961 |
 | 63. n.t. : 81/3 | 23.06.1961 13.05.1961 |
-| 64. n.t. : 48/b-e | 29.09.1961 10.11.1961 |
+| 64. n.t. : 48/b, 48/c, 48/d, 48/e | 29.09.1961 10.11.1961 |
 | 65. n.t. : 420/2 | 13.01.1962 01.01.1962 |
 | 66. n. : 21/p, 30; n.t. : 21/h, 21/o, 31/1, 31/5 | 13.01.1962 01.01.1962 |
 | 67. n. : 21/q; n.t. : 21bis/b | 24.03.1962 01.01.1962 |
-| 68. n. : (d. : 58/3-4 >> 58/4-5) 58/3; n.t. : 58/1-2 | 26.10.1962 07.12.1962 |
+| 68. n. : (d. : 58/3-4 >> 58/4-5) 58/3; n.t. : 58/1, 58/2 | 26.10.1962 07.12.1962 |
 | 69. n.t. : 21/o 2° | 08.12.1962 01.01.1963 |
 | 70. n.t. : 295/3 | 02.02.1963 01.01.1963 |
-| 71. n. : 2/1c 4°, 2/1d, 3A, (d. : 16/2d >> 16/2j) 16/2d, 17/4-5, 23/g, 64/2, 66/g-h; n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f, 31, 32, 32A/1, 32B/1, 33, 47/2, 50-51, 320, 365/1, 375, 377; a. : 4/1 (d. : 4/2-4 >> 4/1-3) | 16.11.1963 01.01.1964 |
-| 72. n. : 21/r-s | 16.11.1963 01.01.1964 |
+| 71. n. : 2/1c 4°, 2/1d, 3A, (d. : 16/2d >> 16/2j) 16/2d, 17/4, 17/5, 23/g, 64/2, 66/g, 66/h; n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f, 31, 32, 32A/1, 32B/1, 33, 47/2, 50, 51, 320, 365/1, 375, 377; a. : 4/1 (d. : 4/2-4 >> 4/1-3) | 16.11.1963 01.01.1964 |
+| 72. n. : 21/r, 21/s | 16.11.1963 01.01.1964 |
 | 73. n.t. : 19/3 | 03.04.1964 15.05.1964 |
-| 74. n. : 56/6; n.t. : 57/2, 58; n. : (d. : 18 >> 18A) 18; n.t. : 48/c-d, 76/2 | 24.04.1964 01.01.1964 01.01.1965 |
+| 74. n. : 56/6; n.t. : 57/2, 58; n. : (d. : 18 >> 18A) 18; n.t. : 48/c, 48/d, 76/2 | 24.04.1964 01.01.1964 01.01.1965 |
 | 75. n.t. : 316/2 | 22.05.1964 03.07.1964 |
 | 76. n.t. : 386 | 19.06.1964 31.07.1964 |
 | 77. n.t. : 321 | 12.12.1964 22.01.1965 |
-| 78. n. : 331A, 332/2-3, 341A, 345A; n.t. : 326/1, 333/2, 335, 340/3, 341, 342 | 11.09.1965 23.10.1965 |
+| 78. n. : 331A, 332/2, 332/3, 341A, 345A; n.t. : 326/1, 333/2, 335, 340/3, 341, 342 | 11.09.1965 23.10.1965 |
 | 79. n.t. : 347/1 | 24.09.1965 06.11.1965 |
-| 80. n. : chap. I du titre VIII de la quatrième partie, 440A, chap. II du titre VIII de la quatrième partie, 442A-442C, chap. III du titre VIII de la quatrième partie (442D- 442H), chap. IV du titre VIII de la quatrième partie (442I-442J), chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L; | 10.09.1966 01.01.1967 |
-
-n.t. : titre VIII de la quatrième partie, 438-440, 441-442
-
+| 80. n. : chap. I du titre VIII de la quatrième partie, 440A, chap. II du titre VIII de la quatrième partie, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L; n.t. : titre VIII de la quatrième partie, 438, 439, 440, 441, 442 | 10.09.1966 01.01.1967 |
 | 81. n.t. : 457 | 10.09.1966 01.01.1967 |
-|---|---|
 | 82. n. : 350/3 | 07.10.1966 19.11.1966 |
-| 83. n. : titre IIA de la première partie (88-90, 90A, 91, 91A); n.t. : 21/g | 12.11.1966 01.01.1967 |
+| 83. n. : titre IIA de la première partie, 88, 89, 90, 90A, 91, 91A; n.t. : 21/g | 12.11.1966 01.01.1967 |
 | 84. n.t. : 391/1 | 02.12.1966 14.01.1967 |
 | 85. n.t. : 2/2, 4A/2 | 16.12.1966 01.01.1967 |
 | 86. n.t. : 11/1, 21/p, 21A/b, 31/1, 32, 32A/1, 32B/1, 51, 65, 73/1, 73/4, 377/e | 16.03.1967 01.01.1967 |
-| 87. a. : titre VII de la quatrième partie (432- 437) | 02.02.1968 16.03.1968 |
-| 88. n.t. : 58/2, 313; a. : 299/3 in fine, 314/1 in fine, 314/2-5, 351/1 in fine, 351/2, 358/1, 358/3-4, 358/6 phr. 2, 358/7-8, 359/1 in fine | 06.12.1968 01.03.1969 |
+| 87. a. : titre VII de la quatrième partie, 432, 433, 434, 435, 436, 437 | 02.02.1968 16.03.1968 |
+| 88. n.t. : 58/2, 313; a. : 299/3 in fine, 314/1 in fine, 314/2, 314/3, 314/4, 314/5, 351/1 in fine, 351/2, 358/1, 358/3, 358/4, 358/6 phr. 2, 358/7, 358/8, 359/1 in fine | 06.12.1968 01.03.1969 |
 | 89. n.t. : 16/2e, 21/f, 31/1a | 31.01.1969 01.01.1969 |
-| 90. n.t. : 21/i, 75/1e-f, 291/b, 292/4, titre III de la deuxième partie (301-318); d.t. : 310/1, 301/4d | 26.09.1969 01.01.1970 |
-| 91. n.t. : 316, 347/2c, 359/1; a. : 351/2-3 | 29.05.1970 21.06.1971 |
+| 90. n.t. : 21/i, 75/1e, 75/1f, 291/b, 292/4, titre III de la deuxième partie, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318; d.t. : 310/1, 301/4d | 26.09.1969 01.01.1970 |
+
+91\. n.t. : 316, 347/2c, 359/1; a. : 351/2, 351/3 29.05.1970 21.06.1971
+
 | 92. n.t. : 111/1j statuts du bureau central d’aide sociale approuvés par le Conseil d’Etat | 20.11.1970 — |
-
-93\. n. : 21/t; n.t. : 21/h, 21/n-p, 30, 31/1, 32/2 18.12.1970 01.01.1971
-
-| 94. d.t. : 310/1 devenu sans objet (cf. modification n° 90) | — 01.01.1972 |
 |---|---|
-| 95. n. : 347/3-4, 416/3; n.t. : 10A, 21/h, 21/k, 21/n-p, 21/t, 30, 31/1, 32/2, 347/2, 415/1-2, 416/2, 417, 418/2-3, 418/5, 419, 420/2, 421-422; a. : 414 | 04.02.1972 01.01.1972 |
-| 96. n. : 83/3, 86A; n.t. : 56/2, 81/1a, 85/1e, 87/1; a. : 85/2 (d. : 85/3 >> 85/2) | 04.02.1972 15.03.1972 |
-| 97. n. : (d. : 30 >> 30A) 30; n.t. : 21/n-p, 21/t, 30A, 31/1, 32/2; a. : 426 | 04.02.1972 01.01.1973 |
-| b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30) |  |
-| 97A. n.t. : 308/3; a. : 302/3 | 25.02.1972 01.01.1972 |
-| 98. a. : 111/h | 01.12.1972 01.01.1973 |
-| 99. n.t. : 21A/a, 347/2 | 25.05.1973 01.09.1973 |
-| 100.  n. : 332A, 342A | 21.09.1973 03.11.1973 |
-| 101.  n. : (d. : 295 >> 295A) 295; n.t. : 293/B phr.1, 295A, 296; d.t. : 293/B phr.1, 295/2 | 15.02.1974 01.01.1974 |
-| 102.  n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 48A/a-b, 48A/c 2°, 48A/d; n.t. : 17/1, 21/f, 32B/2b, 48/a-b, 48/d-e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67- 68, 73, 80/2, 88/1, 415/3; | 25.10.1974 01.01.1975 |
+| 93. n. : 21/t; n.t. : 21/h, 21/n, 21/o, 21/p, 30, 31/1, 32/2 | 18.12.1970 01.01.1971 |
+| 94. d.t. : 310/1 devenu sans objet (cf. modification n° 90) | — 01.01.1972 |
+| 95. n. : 347/3, 347/4, 416/3; n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p, 21/t, 30, 31/1, 32/2, 347/2, 415/1, 415/2, 416/2, 417, 418/2, 418/3, 418/5, 419, | 04.02.1972 01.01.1972 |
+
+420/2, 421, 422;
+
+- a. : 414
+
+96\. n. : 83/3, 86A; 04.02.1972 15.03.1972 n.t. : 56/2, 81/1a, 85/1e, 87/1;
+
+- a. : 85/2 (d. : 85/3 >> 85/2)
+
+97\. n. : (d. : 30 >> 30A) 30; 04.02.1972 01.01.1973 n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1, 32/2;
+
+- a. : 426
+
+b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30) 97A. n.t. : 308/3; a. : 302/3 25.02.1972 01.01.1972 98. a. : 111/h 01.12.1972 01.01.1973 99. n.t. : 21A/a, 347/2 25.05.1973 01.09.1973 100.  n. : 332A, 342A 21.09.1973 03.11.1973 101.  n. : (d. : 295 >> 295A) 295; 15.02.1974 01.01.1974 n.t. : 293/B phr. 1, 295A, 296; d.t. : 293/B phr. 1, 295/2 102.  n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 25.10.1974 01.01.1975 48A; n.t. : 17/1, 21/f, 32B/2b, 48/a, 48/b, 48/d, 48/e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67, 68, 73, 80/2, 88/1, 415/3;
 
 - a. : 19 (d. : 18A >> 19), 74;
 - n. : 48A/c 1°; 01.01.1976 n.t. : 20, 48/c
 
-103\.  n.t. : 21/q, 21A/b; a. : 377/e 21.02.1975 01.01.1975 104.  n. : 360/3; n.t. : 84/a, 86/1; a. : 81/3 21.02.1975 01.03.1975 105.  n.t. : 75/1e-f 08.10.1976 20.11.1976 106.  n.t. : 326/1, 331, 332 29.09.1977 19.11.1977 107.  n.t. : 87/1, 91A 10.11.1978 01.07.1978 108.  n. : 362/4; 10.11.1978 01.01.1979 n.t. : 321 (note), 321/2-3, 331/1, 337, 360/3, 362/1, 363/1, 366, 370/2 109.  n.t. : 45; a. : 45/a-l 09.03.1979 01.01.1979
+103\.  n.t. : 21/q, 21A/b; a. : 377/e 21.02.1975 01.01.1975 104.  n. : 360/3; n.t. : 84/a, 86/1; a. : 81/3 21.02.1975 01.03.1975 105.  n.t. : 75/1e, 75/1f 08.10.1976 20.11.1976 106.  n.t. : 326/1, 331, 332 29.09.1977 19.11.1977 107.  n.t. : 87/1, 91A 10.11.1978 01.07.1978 108.  n. : 362/4; 10.11.1978 01.01.1979 n.t. : 321 (note), 321/2, 321/3, 331/1, 337, 360/3, 362/1, 363/1, 366, 370/2 109.  n.t. : 45; a. : 45a, 45b, 45c, 45d, 45e, 09.03.1979 01.01.1979 45f, 45g, 45h, 45i, 45j, 45k, 45l
 
 | 110.  d.t. : 301/4d devenu sans objet (cf. modification n° 90) | — | 01.01.1980 |
 |---|---|---|
 | 111.  d.t. : 293/B phr. 1, 295/2 devenus sans objet (cf. modification n° 101) | — | 01.01.1980 |
 | 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 | 11.10.1979 01.01.1980 |
 | 113.  n.t. : 21/t | 11.10.1979 01.01.1980 |
-| 114.  n.t. : 21/l-m, 66A | 08.11.1979 01.01.1980 |
+| 114.  n.t. : 21/l, 21/m, 66A | 08.11.1979 01.01.1980 |
 | 115.  n. : titre VII de la quatrième partie, | 06.12.1979 01.01.1980 |
 
-chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
+chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre VII de la quatrième partie, 434, 435, 436, 437, 437A
 
 | 116.  d.t. : 434/b 2° devenu sans objet | — | 01.01.1981 |
 |---|---|---|
 
-(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 18.09.1980 01.01.1981 119.  n. : (d. : 89/5 >> 89/6) 89/5 18.09.1980 01.01.1981 120.  n. : 12/4 18.09.1980 01.01.1981 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2-3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C-32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°-2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
+(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 18.09.1980 01.01.1981 119.  n. : (d. : 89/5 >> 89/6) 89/5
+
+120\.  n. : 12/4 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
 
 - a. : 30
 
-128\.  n.t. : 401/1b, 408/2 17.12.1981 30.01.1982 129.  n. : 347/2e; 22.01.1982 13.03.1982 n.t. : 347/2 premier paragraphe, 347/3 130.  n.t. : 443/1a; a. : 443/1c 18.03.1982 01.01.1982 131.  n.t. : 2A 14.05.1982 10.07.1982 132.  n.t. : 271-275, 283 23.06.1983 01.09.1983 133.  n.t. : 295A/3 15.09.1983 01.01.1984 134.  n.t. : 374, 378 16.09.1983 01.01.1984 135.  n.t. : 21/t 13.10.1983 01.01.1984 136.  n.t. : 65 13.10.1983 01.01.1984 137.  n.t. : 405 13.10.1983 01.01.1984 138.  n.t. : 21/h 2° 11.11.1983 01.01.1984 139.  d.t. : 21/h 2° (pour l’année 1985) 11.11.1983 01.01.1985
+128\.  n.t. : 401/1b, 408/2 17.12.1981 30.01.1982 129.  n. : 347/2e; 22.01.1982 13.03.1982 n.t. : 347/2 premier paragraphe, 347/3 130.  n.t. : 443/1a; a. : 443/1c 18.03.1982 01.01.1982 131.  n.t. : 2A 14.05.1982 10.07.1982 132.  n.t. : 271, 272, 273, 274, 275, 283 23.06.1983 01.09.1983 133.  n.t. : 295A/3 15.09.1983 01.01.1984 134.  n.t. : 374, 378 16.09.1983 01.01.1984 135.  n.t. : 21/t 13.10.1983 01.01.1984 136.  n.t. : 65 13.10.1983 01.01.1984 137.  n.t. : 405 13.10.1983 01.01.1984 138.  n.t. : 21/h 2° 11.11.1983 01.01.1984 139.  d.t. : 21/h 2° (pour l’année 1985) 11.11.1983 01.01.1985
 
 | 140.  d.t. : 21/h 2° devenu sans objet | — | 01.01.1986 |
 |---|---|---|
 | 141.  d.t. : 21/h 2° (pour l’année 1986) | 11.11.1983 01.01.1986 |
 | 142.  d.t. : 21/h 2° devenu sans objet | — | 01.01.1987 |
 | 143.  n.t. : 21/h 2° | 11.11.1983 01.01.1987 |
-
-144\.  n. : 31A 145.  n.t. : 64/1-2
-
+| 144.  n. : 31A | 01.12.1983 01.01.1984 |
+| 145.  n.t. : 64/1, 64/2 | 01.12.1983 01.01.1984 |
 | 146.  n.t. : 21/q | 12.04.1984 01.01.1985 |
-|---|---|
 | 147.  n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2 | 09.11.1984 01.01.1985 |
 | 148.  n. : 21/u | 14.03.1985 01.01.1986 |
 | 149.  n.t. : 21A/a, 347/2 premier paragraphe | 21.06.1985 01.09.1985 |
-| 150.  n. : 308A; n. : 303A, 307A-307B, 308B-308C, 310A-310D, 318A-318C, 347/2f; n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3 | 21.06.1985 01.01.1985 01.01.1986 |
-| 151.  n.t. : 33A/1-2 | 20.09.1985 01.01.1986 |
-| 152.  n.t. : 21/p in fine, 21/r-s, 31, 31A, 50/1a | 01.11.1985 01.01.1986 |
-| 153.  n.t. : 347/2 premier paragraphe, 347/2a-g, 347/3 | 20.06.1986 02.03.1987 |
-| 154.  n. : 2A/1e, 16/2k, 21A/h, 31C; n.t. : 2A/2, 16/1, 21/h, 21A/e-f, 31B, 32B/2; a. : 16/2 in fine, 21/s; d.t. : 21A/e | 16.10.1986 01.01.1987 |
-| 155.  n. : 86B; n.t. : titre II de la première partie, 53/1, 80-86, 86A, 87 | 13.11.1986 01.01.1987 |
+| 150.  n. : 308A; | 21.06.1985 01.01.1985 |
+| n. : 303A, 307A, 307B, 308B, 308C, | 01.01.1986 |
+
+310A, 310B, 310C, 310D, 318A, 318B, 318C, 347/2f; n.t. : 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 347/2 premier paragraphe, 347/3 151.  n.t. : 33A/1, 33A/2 20.09.1985 01.01.1986 152.  n.t. : 21/p in fine, 21/r, 21/s, 31, 31A, 01.11.1985 01.01.1986 50/1a 153.  n.t. : 347/2, 347/3 20.06.1986 02.03.1987 154.  n. : 2A/1e, 16/2k, 21A/h, 31C; 16.10.1986 01.01.1987 n.t. : 2A/2, 16/1, 21/h, 21A/e, 21A/f, 31B, 32B/2;
+
+- a. : 16/2 in fine, 21/s; d.t. : 21A/e
+
+| 155.  n. : 86B; n.t. : titre II de la première partie, 53/1, 80, 81, 82, 83, 84, 85, 86, 86A, 87 | 13.11.1986 01.01.1987 |
+|---|---|
 | 156.  n.t. : 18/b, 76/2, 399/4 | 10.04.1987 13.06.1987 |
 | 157.  n.t. : 198/r, 220/1, 359/3 | 10.04.1987 01.08.1987 |
-| 158.  n. : 32/2; n.t. : 31/2, 31/3a-b, 31/3d, 33A | 05.06.1987 01.01.1988 |
-| 159.  n. : 409; n.t. : 293C, 377/d, 401/1, 404, 405/1, 405/4, 408, 444/3, 446/4, 447-449, 450/1, 452; a. : titre II de la quatrième partie (379- 385), titre III de la quatrième la partie, chap. I-II du titre III de la quatrième partie (386-390), titre VIII de la quatrième partie, chap. I-VI du titre VIII de la quatrième partie (438-442, 442A- 442L), 453 | 12.11.1987 01.01.1988 |
+| 158.  n. : 32/2; n.t. : 31/2, 31/3a, 31/3b, 31/3d, 33A | 05.06.1987 01.01.1988 |
+| 159.  n. : 409; n.t. : 293C, 377/d, 401/1, 404, 405/1, 405/4, 408, 444/3, 446/4, 447, 448, 449, 450/1, 452; a. : titre II de la quatrième partie, 379, 380, 381, 382, 383, 384, 385, titre III de la quatrième partie, chap. I du titre III de la quatrième partie, 386, 387, 388, chap. II du titre III de la quatrième partie, 389, 390, titre VIII de la quatrième partie, chap. I du titre VIII de la quatrième partie, 438, 439, 440, 441, chap. II du titre VIII de la quatrième partie, 442, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L), 453 | 12.11.1987 01.01.1988 |
 | 160.  n.t. : 307A/2 | 17.03.1988 01.01.1989 |
 | 161.  n. : 374/2; n.t. : 10, 11/3, 21/h 5° phr. 1, 21/k 2° phr. 1, 31/1, 32A/1, 47/2, 50/1a premier et deuxième paragraphes, 80/3, 377/c; a. : 348/3, 377/b | 06.05.1988 01.01.1989 |
-| 162.  n.t. : 32/1, 32A/1, 32B/1, 33, 375; a. : 32C-32D, 33A | 17.06.1988 01.01.1989 |
+| 162.  n.t. : 32/1, 32A/1, 32B/1, 33, 375; a. : 32C, 32D, 33A | 17.06.1988 01.01.1989 |
 | 163.  n.t. : 21A/a, 347/2 phr. 1 | 04.10.1989 01.09.1991 |
 | 164.  n.t. : 56/3 | 05.10.1989 02.12.1989 |
 | 165.  n. : 347/2h; n.t. : 347/2 premier paragraphe | 10.11.1989 13.01.1990 |
-| 166.  n.t. : titre V de la quatrième partie, 400, 402, 404-407, 409; a. : 401, 412 | 30.11.1989 01.01.1990 |
-| 167.  n.t. : 455-456 | 25.01.1990 01.08.1990 |
+| 166.  n.t. : titre V de la quatrième partie, 400, 402, 404, 405, 406, 407, 409; a. : 401, 412 | 30.11.1989 01.01.1990 |
+| 167.  n.t. : 455, 456 | 25.01.1990 01.08.1990 |
 | 168.  n. : 300A; n.t. : 14A, 65A | 13.09.1990 01.01.1991 |
 | 169.  n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. : 89/3 | 09.11.1990 01.01.1991 |
 | 170.  n.t. : 4, 4A | 28.11.1991 01.01.1992 |
@@ -2657,42 +2452,49 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 | 179.  n.t. : 20, 48/c, 48/e phr. 1, 55/1 | 29.04.1993 01.01.1994 |
 | 180.  n.t. : 75/1f; a. : 73/5, 75/1e | 24.06.1993 01.01.1994 |
 | 181.  n. : (d. : 313/2-3 >> 313/3-4) 313/2 | 24.06.1993 01.01.1994 |
-| 182.  n.t. : 32/1, 32A/1, 32B/1, 33/2-3; a. : 33A | 16.09.1993 01.01.1994 |
+| 182.  n.t. : 32/1, 32A/1, 32B/1, 33/2, 33/3; a. : 33A | 16.09.1993 01.01.1994 |
 | 183.  n.t. : 32/1, 32A/1, 32B/1 (ACE) | 17.11.1993 01.01.1994 |
-| 184.  n.t. : dénomination du département (21 phr. 1, 266, 347/2c, 392/1, 395/4, 396/2, 404, 437A/2, 444/3, 446/4, 448/1-2, 449, 450/1, 452, 456) | 28.04.1994 25.06.1994 |
+| 184.  n.t. : dénomination du département (21 phr. 1, 266, 347/2c, 392/1, 395/4, 396/2, 404, 437A/2, 444/3, 446/4, 448/1, 448/2, 449, 450/1, 452, 456) | 28.04.1994 25.06.1994 |
 | 185.  n. : 347A | 17.06.1994 06.08.1994 |
 | 186.  n. : section 2 du chap. II du titre I de la première partie, 74 | 23.06.1994 01.01.1995 |
-| 187.  n. : 33A; n.t. : 74, titre II de la première partie, 80-86, 86A-86B, 371; d.t. : 85/4 in fine | 23.06.1994 01.01.1995 |
-| 188.  a. : chap. II du titre I de la première partie (60-75) | 23.09.1994 01.01.1995 |
+| 187.  n. : 33A; n.t. : 74, titre II de la première partie, 80, 81, 82, 83, 84, 85, 86, 86A, 86B, 371; d.t. : 85/4 in fine | 23.06.1994 01.01.1995 |
+| 188.  a. : chap. II du titre I de la première partie, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75 | 23.09.1994 01.01.1995 |
 | 189.  n.t. : 31C; a. : 2A | 23.09.1994 01.01.1995 |
-| 190.  n. : 363A, 367A, 371A-371B; n.t. : 320, 360-363, 364-367, 368 (note), 369/1, 371 | 23.09.1994 01.01.1995 |
-| 191.  n. : 30, 30B, 32C, (d. : 33A >> 33C) 33A-33B, annexe A (art. 32A), annexe B (art. 32B), annexe C (art. 33); n.t. : 31A, 32, 32A-32B, 33 | 23.09.1994 01.01.1995 |
-| 192.  n.t. : 347/2 premier paragraphe, 347/3, 354/3; n. : 347/2j-k | 18.11.1994 04.03.1995 |
-| 193.  n. : 457/d; n.t. : 87/2, 91A, 457/b-c | 16.12.1994 01.01.1995 |
+| 190.  n. : 363A, 367A, 371A, 371B; n.t. : 320, 360, 361, 362, 363, 364, 365, 366, 367, 368 (note), 369/1, 371 | 23.09.1994 01.01.1995 |
+| 191.  n. : 30, 30B, 32C, (d. : 33A >> 33C) 33A, 33B, annexe A (art. 32A), annexe B (art. 32B), annexe C (art. 33); n.t. : 31A, 32, 32A, 32B, 33 | 23.09.1994 01.01.1995 |
+| 192.  n.t. : 347/2 premier paragraphe, 347/2j, 347/2k, 347/3, 354/3 | 18.11.1994 04.03.1995 |
+
+193\.  n. : 457/d; n.t. : 87/2, 91A, 457/b, 457/c 16.12.1994 01.01.1995
+
 | 194.  n.t. : 50/1b | 14.12.1995 01.01.1996 |
+|---|---|
 | 195.  n. : 347/2l; n.t. : 347/2 paragraphe 1 in fine, 347/3 | 01.03.1996 01.01.1997 |
 | 196.  n.t. : 347/2 paragraphe 1 in fine | 01.03.1996 01.01.1997 |
 | 197.  n.t. : 399/4 | 29.05.1997 01.01.1998 |
 | 198.  n. : 16/2 l | 18.12.1997 07.02.1998 |
 | 199.  n. : 81/4, 82/9, 86A/5, 371/2; n.t. : 371A/1b, 371A/2 | 26.06.1998 22.08.1998 |
 | 200.  a. : 342A | 23.10.1998 19.12.1998 |
-| 201.  n. : (d. : 14A/2 >> 14A/3) 14A/2; n.t. : 316, 359/1-2; a. : 449 | 11.06.1999 01.01.2000 |
+| 201.  n. : (d. : 14A/2 >> 14A/3) 14A/2; n.t. : 316, 359/1, 359/2; a. : 449 | 11.06.1999 01.01.2000 |
 | 202.  n.t. : 347/2 | 18.05.2000 01.01.2001 |
-| 203.  n. : 76/5-7; a. : 10/1, 10A, 10B, 12, 17, 21/k-m, 30A, 45/1-2, 45/4-5 | 31.08.2000 01.01.2001 |
-| 204.  a. : 2, 3, 3A, 4, 4A-4B, 5-9, 11, 13-14, 14A, 15 | 22.09.2000 01.01.2001 |
-| 205.  a. : 34-42, 43/1-2, 44-51A, 53-56, 58 | 22.09.2000 01.01.2001 |
-| 206.  a. : 16, 18-20, 21A, 24-29, | 22.09.2000 01.01.2001 |
-| 207.  a. : 21, 22-23, 30, 30B, 31-31C, 32- 32C, 33-33C, 43/3, 52, 57, 59, 88-91A | 22.09.2000 01.01.2001 |
-| 208.  n. : 444/4-5; n.t. : 444/1, 445, 448/1; a. : 446-447, 454 | 26.11.2000 15.12.2000 |
-| 209.  n. : 414, 426, 430A, 433B, 437B-437C; n.t. : 415, 416 (note), 416/1, 418-419, 420 (note), 420/1, 422/1-3, 422/5-6, 423, 429-430, 434, 436, 437A; a. :  424/2 | 29.06.2001 01.01.2002 |
-| 210.  n. : 350/4, 367/5; n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409; a. : 10/2-7, titre I de la troisième partie, 319-331A, titre II de la troisième partie, 332-339, titre III de la troisième partie, 340-345A, 346-349, titre V de la troisième partie, 351-359, 368-369 | 04.10.2001 01.01.2002 |
+| 203.  n. : 76/5, 76/6, 76/7; a. : 10/1, 10A, 10B, 12, 17, 21/k, 21/l, 21/m, 30A, 45/1, 45/2, 45/4, 45/5 | 31.08.2000 01.01.2001 |
+| 204.  a. : 2, 3, 3A, 4, 4A, 4B, 5, 6, 7, 8, 9, 11, 13, 14, 14A, 15 | 22.09.2000 01.01.2001 |
+| 205.  a. : 34, 35, 36, 37, 38, 39, 40, 41, 42, 43/1, 43/2, 44, 45, 46, 47, 48, 49, 50, 51, 51A, 53, 54, 55, 56, 58 | 22.09.2000 01.01.2001 |
+| 206.  a. : 16, 18, 19, 20, 21A, 24, 25, 26, 27, 28, 29 | 22.09.2000 01.01.2001 |
+| 207.  a. : 21, 22, 23, 30, 30B, 31, 31A, 31B, 31C, 32, 32A, 32B, 32C, 33, 33A, 33B, | 22.09.2000 01.01.2001 |
+
+33C, 43/3, 52, 57, 59, 88, 89, 90, 91, 91A
+
+| 208.  n. : 444/4, 444/5; n.t. : 444/1, 445, 448/1; a. : 446, 447, 454 | 26.11.2000 15.12.2000 |
+|---|---|
+| 209.  n. : 414, 426, 430A, 433B, 437B, 437C; n.t. : 415, 416 (note), 416/1, 418 (note), 418/1, 418/2, 418/3, 419/1, 419/2, 420 (note), 420/1, 422/1, 422/2, 422/3, 422/5, 422/6, 423, 429, 430, 434, 436, 437A; a. : 418/4, 418/5, 418/6, 424/2 | 29.06.2001 01.01.2002 |
+| 210.  n. : 350/4, 367/5; n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409; a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7, titre I de la troisième partie, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 331A, titre II de la troisième partie, 332, 333, 334, 335, 336, 337, 338, 339, titre III de la troisième partie, 340, 341, 342, 343, 344, 345, 345A, 346, 347, 348, 349, titre V de la troisième partie, 351, 352, 353, 354, 355, 356, 357, 358, 359, 368, 369 | 04.10.2001 01.01.2002 |
 | 211.  a. : 10/8 | 27.06.2003 01.01.2006 |
 | 212.  n.t. : 394, 395/1 | 01.10.2003 29.11.2003 |
 | 213.  n.t. : 378 | 24.10.2003 10.06.2004 |
 | 214.  n.t. : 445 | 12.03.2004 15.05.2004 |
 | 215.  n.t. : 444/1, 445 | 17.12.2004 01.01.2005 |
 | 216.  n.t. : rectification selon 7C/1, B 2 05 (266, 395, 404, 444, 448, 450, 452) | 30.05.2006 30.05.2006 |
-| 217.  n. : 87/4-5, 370/3 | 08.06.2006 01.01.2006 |
+| 217.  n. : 87/4, 87/5, 370/3 | 08.06.2006 01.01.2006 |
 | 218.  n.t. : 259, 283, 396/1, 450; a. : 134/3, 451 | 17.11.2006 27.01.2007 |
 | 219.  n.t. : 377/d | 22.03.2007 19.06.2007 |
 | 220.  n. : 391/7; n.t. : 391/1, 393 | 17.06.2007 01.01.2008 |
@@ -2732,4 +2534,6 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 | 254.  n.t. : 457 | 30.10.2020 01.01.2021 |
 | 255.  n.t. : rectification selon 7C/1, B 2 05 (266) | 31.08.2021 31.08.2021 |
 | 256.  n. : 426/2d | 28.01.2022 01.11.2022 |
-| 257.  n.t. : rectification selon 7C/1, B 2 05 (82/4, 266, 404) | 29.08.2023 29.08.2023 |
+| 257.  n. : 459/3, 459/4, 459/5; n.t. : 291, 292/4, titre III de la 2<sup>e</sup> partie, 301, 302, 303, 304; a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C | 11.05.2023 01.01.2024 |
+| 258.  n.t. : rectification selon 7C/1, B 2 05 (82/4, 266, 404) | 29.08.2023 29.08.2023 |
+| 259.  n.t. : 377/c | 01.09.2023 01.01.2024 |

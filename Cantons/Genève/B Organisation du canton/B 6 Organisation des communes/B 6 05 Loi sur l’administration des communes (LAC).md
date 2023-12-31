@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2023-08-29"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -315,7 +315,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 
 - a)  le budget de fonctionnement annuel de la commune;<sup>(9)</sup>
 - b)  le nombre des centimes additionnels communaux à percevoir;
-- c)  la taxe professionnelle communale;
+- c)<sup>(65)</sup>
 - d)  les crédits budgétaires supplémentaires et les moyens de les couvrir;
 - e)  les crédits d’engagement et complémentaires relatifs aux dépenses d’investissement du patrimoine administratif et les moyens de les couvrir, ainsi que les crédits relatifs aux placements du patrimoine financier sous réserve de l’article 48, lettre j;<sup>(9)</sup>
 - f)   les comptes annuels de la commune dans leur intégralité;<sup>(49)</sup>
@@ -595,7 +595,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département des institutions et du numérique<sup>(65)</sup>.
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département des institutions et du numérique<sup>(66)</sup>.
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -1149,11 +1149,11 @@ Le budget et les comptes sont régis par les principes suivants :
 
 #### Art. 109<sup>(49)</sup> Informations des départements <a id="art-109"></a>
 
-Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup>, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
+Le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
 
-#### Art. 110<sup>(49)</sup> Comptes tenus par le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup>  <a id="art-110"></a>
+#### Art. 110<sup>(49)</sup> Comptes tenus par le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>  <a id="art-110"></a>
 
-<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
+<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
 
 <sup>2</sup> En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 
@@ -1207,9 +1207,9 @@ Le département des finances, des ressources humaines et des affaires extérieur
 
 #### Art. 117<sup>(49)</sup> Informations aux communes <a id="art-117"></a>
 
-<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
+<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
 
-<sup>2</sup> Le département et le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+<sup>2</sup> Le département et le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 
 #### Art. 118<sup>(49)</sup> Evaluation des recettes fiscales <a id="art-118"></a>
 
@@ -1430,4 +1430,5 @@ Modifications :
 | 62. n.t. : 131/1 | 29.01.2021 27.03.2021 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (49) | 31.08.2021 31.08.2021 |
 | 64. n. : 7; n.t. : 8/1 | 03.09.2021 06.11.2021 |
-| 65. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) | 29.08.2023 29.08.2023 |
+| 65. a. : 30/1c | 11.05.2023 01.01.2024 |
+| 66. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) | 29.08.2023 29.08.2023 |

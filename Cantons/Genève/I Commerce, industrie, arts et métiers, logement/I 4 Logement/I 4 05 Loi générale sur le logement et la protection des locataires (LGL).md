@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2022-03-19"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -153,7 +153,7 @@ Dans le cas d’expropriation prévu à l’article 7, l’Etat et les communes 
 - g)  assumer toute autre tâche en matière d’acquisition, d’exploitation ou de mise en valeur d’immeubles ou de constructions d’utilité publique que le Conseil d’Etat ou d’autres collectivités publiques lui confient;
 - h)  favoriser la réalisation d’un programme de logements pour les personnes en formation.<sup>(29)</sup>
 
-<sup>3</sup> La Fondation est déclarée d’utilité publique. Elle est exonérée de tout impôt cantonal et communal sur le bénéfice, le capital, et la liquidation, ainsi que sur l’impôt immobilier complémentaire, de l’impôt sur les gains immobiliers, des droits d’enregistrement et de la taxe professionnelle communale.
+<sup>3</sup> La Fondation est déclarée d’utilité publique. Elle est exonérée de tout impôt cantonal et communal sur le bénéfice, le capital, et la liquidation, ainsi que sur l’impôt immobilier complémentaire, de l’impôt sur les gains immobiliers et des droits d’enregistrement.<sup>(52)</sup>
 
 <sup>4</sup> Son siège est dans le canton de Genève.
 
@@ -235,6 +235,8 @@ qui ont pour but principal la construction, l’acquisition et l’exploitation 
 <sup>2</sup> La Fondation René et Kate Block, créée par la loi concernant la Fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1 du présent article.<sup>(31)</sup>
 
 <sup>3</sup> Chaque fondation présente un rapport d’activité annuel au Conseil d’Etat.
+
+<sup>4</sup> Les fondations immobilières visées aux alinéas 1 et 2 sont exonérées de l’impôt immobilier complémentaire.<sup>(53)</sup>
 
 ##### Art. 14B<sup>(28)</sup> Fortune <a id="art-14b"></a>
 
@@ -510,11 +512,14 @@ Les plans techniques et financiers, notamment les normes applicables à l’éta
 
 <sup>3</sup> Les taux d’effort sont les suivants :
 
-- a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes 21%
-- b) pour une occupation supérieure à celle visée à la lettre a 19%
-- c) pour une occupation inférieure à celle visée à la lettre a 23%
-- d) en cas de sous-occupation au sens de l’article 31C 29%
-- e) lorsque le barème de sortie est atteint 29%<sup>(43)</sup>
+- a) pour l’occupation d’un logement d’une pièce de plus que
+
+| le nombre de personnes | 21% |
+|---|---|
+| b) pour une occupation supérieure à celle visée à la lettre a | 19% |
+| c) pour une occupation inférieure à celle visée à la lettre a | 23% |
+| d) en cas de sous-occupation au sens de l’article 31C | 29% |
+| e) lorsque le barème de sortie est atteint | 29%<sup>(43)</sup> |
 
 #### Accès au logement
 
@@ -780,7 +785,7 @@ Le présent chapitre règle également le régime du contrôle des loyers et de 
 Les dispositions suivantes sont abrogées :
 
 - a)  loi générale d’encouragement à la construction de logements à caractère social, du 28 juin 1974;
-- b)  article 8, alinéa 1, chiffre 32° bis, de la loi sur le Tribunal administratif et le Tribunal des conflits, du 29 mai 1970.
+- b)  article 8, alinéa 1, chiffre 32bis, de la loi sur le Tribunal administratif et le Tribunal des conflits, du 29 mai 1970.
 
 ### Art. 50<sup>(18)</sup> Emoluments <a id="art-50"></a>
 
@@ -821,12 +826,12 @@ Modifications et commentaires:
 
 | 1. n.t. : 48 | 19.05.1978 01.07.1978 |
 |---|---|
-| 2. n.t. : 25-26 | 18.01.1979 03.03.1979 |
+| 2. n.t. : 25, 26 | 18.01.1979 03.03.1979 |
 | a. ad 41/1 : ne saurait viser les immeubles propriété privée de l’Etat (ATF 106 Ia 389) | 14.03.1980 14.03.1980 |
 | 3. n. : 41/2b 4° | 08.05.1980 28.06.1980 |
 | 4. n.t. : 51 | 19.06.1980 01.09.1980 |
 | 5. n.t. : 35/2 | 07.05.1981 01.01.1982 |
-| 6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 42/2; n.t. : 16/2, 30, 31 | 25.06.1981 01.08.1981 |
+| 6. n. : 31A, 31B, 31C, (d. : 42/2-7 >> 42/3- 8) 42/2; n.t. : 16/2, 30, 31 | 25.06.1981 01.08.1981 |
 | 7. n.t. : 37 | 19.03.1982 15.05.1982 |
 | 8. n.t. : 29/1, 31/1, 39 | 24.06.1982 01.01.1983 |
 | 9. n. : 42/1 phr. 2; n.t. : 23/2, 24/1c, 24/2, 51/5b; a. : 24/3, 51/5c | 24.03.1983 28.05.1983 |
@@ -835,22 +840,22 @@ Modifications et commentaires:
 | 11. n.t. : 23/1a | 20.03.1986 24.05.1986 |
 | 12. n. : 23A | 27.11.1986 24.01.1987 |
 | c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi. |  |
-| 13. n.t. : 42/3-7, 43-44 | 05.06.1987 01.08.1987 |
+| 13. n.t. : 42/3, 42/4, 42/5, 42/6, 42/7, 43, 44 | 05.06.1987 01.08.1987 |
 | 14. n.t. : 23 | 23.02.1989 22.04.1989 |
 | 15. n.t. : 42/7 | 17.01.1991 01.07.1991 |
 | 16. n.t. : 1/3 | 21.06.1991 17.08.1991 |
 | 17. n.t. : 23A | 13.09.1991 09.11.1991 |
-| 18. n. : 31C/1d-e, 39/3, chap. IIIA, section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B-39C; n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50; a. : 30/4, 31/5, 32 | 18.06.1992 01.10.1992 |
+| 18. n. : 31C/1d, 31C/1e, 39/3, chap. IIIA, section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B, 39C; n.t. : 24/1a, 24/1b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50; a. : 30/4, 31/5, 32 | 18.06.1992 01.10.1992 |
 | 19. n.t. : 13 | 15.10.1992 01.01.1994 |
-| 20. n.t. : 3/1-2, 4/1-2, 5 | 11.02.1993 17.04.1993 |
+| 20. n.t. : 3/1, 3/2, 4/1, 4/2, 5 | 11.02.1993 17.04.1993 |
 | 21. n. : 23B, 24/1d, 30A; n.t. : 16, 25/a, 26/d, 30/1, 31A | 13.10.1995 09.12.1995 |
 | 22. n.t. : 13 | 20.02.1998 25.04.1998 |
 | 23. n. : 15/2, 39A/3; n.t. : 5/1d phr. 1, 5/2d; a. : 5/6, 43/4, 44/5 | 11.06.1999 01.01.2000 |
 | 24. n.t. : 31C/1a | 22.09.2000 01.01.2001 |
-| 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2-3, 31C/1f-g, 35/3; n.t. : 1/1, 1/2b-d, 1/3 phr. 1, 5/1c-d, 5/2cd, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/2-3, 31C/1a, 31C/1e, 34/1, 35/2, 37/2-3, 39/1c, 39A/1, 44/1, 44/5, 45; a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40, | 17.11.2000 11.01.2001 |
-| 26. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A-13B; n.t. : 10-11, 12-13, 14; a. : section 5 du chap. II | 30.08.2001 27.10.2001 |
-| 27. n. : chap. IIIB, 39D-39E; n.t. : 37/3 | 30.08.2001 27.10.2001 |
-| 28. n. : section 2 du chap. IIA, 14A-14G | 05.10.2001 01.12.2001 |
+| 25. n. : 1/2e, 9/3, 15/3, 24A, 25/d, 26/e, 30/4, 31B/2, 31B/3, 31C/1f, 31C/1g, 35/3; n.t. : 1/1, 1/2b, 1/2c, 1/2d, 1/3 phr. 1, 5/1c, 5/1d, 5/2c, 5/2d, 9/1, 15/2, 17/1, 17/3a, 19/2, 21, 23B, paragraphe 2 de la section 2 du chap. III, 24, 25/a, 26/c, 27, 30/1, 30/3, 30A/1, 31/4, 31A/2, 31A/3, 31C/1a, 31C/1e, 34/1, 35/2, 37/2, 37/3, 39/1c, 39A/1, 44/1, 44/5, 45; a. : 9/2, 16/1c, 20, 23/1c, 26/d, 29, 31/3, 32A, 37A, 38, chap. IV, 40 | 17.11.2000 11.01.2001 |
+| 26. n. : chap. IIA, section 1 du chap. IIA, 11A, 13A, 13B; n.t. : 10, 11, 12, 13, 14; a. : section 5 du chap. II | 30.08.2001 27.10.2001 |
+| 27. n. : chap. IIIB, 39D, 39E; n.t. : 37/3 | 30.08.2001 27.10.2001 |
+| 28. n. : section 2 du chap. IIA, 14A, 14B, 14C, 14D, 14E, 14F, 14G | 05.10.2001 01.12.2001 |
 | 29. n. : 10/2h, 11/4; n.t. : 13/1 | 23.01.2004 20.03.2004 |
 | 30. n. : 34/4 | 07.10.2005 10.12.2005 |
 | 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; n.t. : 14F/1 | 17.02.2006 29.04.2006 |
@@ -874,3 +879,5 @@ Modifications et commentaires:
 | 49. n.t. : 31C (note), 31C/1g | 30.10.2020 19.12.2020 |
 | 50. n.t. : 31B/3 | 02.07.2021 19.03.2022 |
 | 51. n.t. : 23B/4, 39A/4 | 12.11.2021 01.02.2022 |
+| 52. n.t. : 10/3 | 11.05.2023 01.01.2024 |
+| 53. n. : 14A/4 | 21.06.2024 01.01.2022 |

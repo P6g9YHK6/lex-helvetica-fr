@@ -4,7 +4,7 @@ nr: "C 3 09"
 title: "Loi relative au Fonds cantonal d'art contemporain"
 short: "LFCAC"
 link: "https://www.lexfind.ch/fe/de/tol/31858"
-version_date: "2018-11-15"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2010-07-06"
 source_format: "pdf"
@@ -42,12 +42,12 @@ Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds prop
 <sup>2</sup> Ils sont notamment utilisés pour :
 
 - a)  effectuer des commandes d'œuvres conçues en rapport aux édifices et espaces publics, aux sites et paysages;
-- b)  acquérir des œuvres mobiles d’art moderne ou contemporain afin d'enrichir la collection d'art de l'Etat (ciaprès : la collection du Fonds);
+- b)  acquérir des œuvres mobiles d’art contemporain afin d’enrichir la collection d’art de l’Etat (ci-après : la collection du Fonds);<sup>(5)</sup>
 - c)  accorder des subventions destinées à encourager la commande publique par les communes comme prévu à l'article 8;
 - d)  accorder des subsides et aides diverses à la production artistique ou des bourses de résidences d'artistes;
-- e)  diffuser les œuvres de la collection du Fonds dans les édifices et espaces publics, dans ceux des institutions et établissements de droit public liés à l'Etat ainsi que dans les musées et centres d'art;
-- f)   coopérer avec les institutions artistiques et culturelles, municipales, cantonales et régionales ou privées, dont les activités contribuent au soutien et au développement de l'art contemporain;
-- g)  informer et sensibiliser les publics à l'utilisation des crédits alloués;
+- e)  diffuser les œuvres de la collection du Fonds dans des bâtiments et lieux accueillant du public, notamment au moyen de prêts à des administrations publiques ou à des entités nationales, internationales ou privées, dans le but de les mettre en valeur, tout en leur assurant des conditions satisfaisantes de conservation et de sécurité;<sup>(5)</sup>
+- f)   coopérer avec les institutions artistiques et culturelles municipales, cantonales, régionales, nationales, internationales ou privées, dont les activités contribuent au soutien et à la diffusion de l’art contemporain et de la culture;<sup>(5)</sup>
+- g)  informer et sensibiliser les publics aux missions, actions et réalisations du Fonds ainsi qu’à l’utilisation des crédits alloués;<sup>(5)</sup>
 - h)  conserver les œuvres de la collection du Fonds conformément à l'article 7, alinéa 2, lettre f.
 
 ## Art. 4 Appel et concours <a id="art-4"></a>
@@ -62,7 +62,7 @@ Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds prop
 
 <sup>1</sup> Il est constitué une commission consultative (ci-après : la commission) ayant les attributions suivantes :
 
-- a)  donner son préavis : 1°  sur les propositions de commandes d'œuvres artistiques intégrées aux édifices et espaces publics, 2°  sur les propositions d'achats et d'aides à la production d'œuvres mobiles, 3°  sur les projets soumis au département par les communes, 4°  sur l'ouverture de concours;
+- a)  donner son préavis : 1° sur les propositions de commandes d'œuvres artistiques intégrées aux édifices et espaces publics, 2° sur les propositions d'achats et d'aides à la production d'œuvres mobiles, 3° sur les projets soumis au département par les communes, 4° sur l'ouverture de concours;
 - b)  formuler toute proposition de soutien à la création.
 
 <sup>2</sup> La commission se compose d'au minimum 5 membres et d'au maximum 7 membres désignés par le conseiller d'Etat chargé du département sur la base de leurs compétences et de leur intérêt en matière artistique.
@@ -110,9 +110,9 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 Modifications :
 
-- 1. n.t. : 2/1, 2/2 04.10.2013 01.01.2014
-
-| 2. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2) | 01.01.2017 01.01.2017 |
+| 1. n.t. : 2/1, 2/2 | 04.10.2013 01.01.2014 |
 |---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2) | 01.01.2017 01.01.2017 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1) | 04.09.2018 04.09.2018 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2) | 15.11.2018 15.11.2018 |
+| 5. n.t. : 3/2b, 3/2e, 3/2f, 3/2g | 01.09.2023 01.01.2024 |
