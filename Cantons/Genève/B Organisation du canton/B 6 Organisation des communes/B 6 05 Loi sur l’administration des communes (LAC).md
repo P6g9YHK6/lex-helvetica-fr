@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2023-08-29"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -319,7 +319,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 
 - a)  le budget de fonctionnement annuel de la commune;<sup>(9)</sup>
 - b)  le nombre des centimes additionnels communaux à percevoir;
-- c)  la taxe professionnelle communale;
+- c)<sup>(65)</sup>
 - d)  les crédits budgétaires supplémentaires et les moyens de les couvrir;
 - e)  les crédits d’engagement et complémentaires relatifs aux dépenses d’investissement du patrimoine administratif et les moyens de les couvrir, ainsi que les crédits relatifs aux placements du patrimoine financier sous réserve de l’article 48, lettre j;<sup>(9)</sup>
 - f)   les comptes annuels de la commune dans leur intégralité;<sup>(49)</sup>
@@ -599,7 +599,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département des institutions et du numérique<sup>(65)</sup>.
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département des institutions et du numérique<sup>(66)</sup>.
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -1153,11 +1153,11 @@ Le budget et les comptes sont régis par les principes suivants :
 
 #### Art. 109<sup>(49)</sup> Informations des départements <a id="art-109"></a>
 
-Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup>, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
+Le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
 
-#### Art. 110<sup>(49)</sup> Comptes tenus par le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup>  <a id="art-110"></a>
+#### Art. 110<sup>(49)</sup> Comptes tenus par le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup>  <a id="art-110"></a>
 
-<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
+<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève.
 
 <sup>2</sup> En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 
@@ -1211,9 +1211,9 @@ Le département des finances, des ressources humaines et des affaires extérieur
 
 #### Art. 117<sup>(49)</sup> Informations aux communes <a id="art-117"></a>
 
-<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
+<sup>1</sup> Le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux.
 
-<sup>2</sup> Le département et le département des finances, des ressources humaines et des affaires extérieures<sup>(65)</sup> coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+<sup>2</sup> Le département et le département des finances, des ressources humaines et des affaires extérieures<sup>(66)</sup> coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 
 #### Art. 118<sup>(49)</sup> Evaluation des recettes fiscales <a id="art-118"></a>
 
@@ -1373,8 +1373,10 @@ Modifications :
 - 3. n.t. : 30/1p, 30/1r 07.06.1990 11.08.1990
 - 4. n.t. : 71 13.03.1992 21.07.1992
 - 5. n. : 30/1y, 36A, 36B, 36C, 36D, 36E, 01.04.1993 22.05.1993 36F, 36G; n.t. : 29/2
+- 6. n. : (d. : 77/2 >> 77/4) 77/2, 77/3; 01.04.1993 22.05.1993 n.t. : 73/1
+- 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2 29.04.1993 26.06.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (48/d, 49/1)
 
-6\. n. : (d. : 77/2 >> 77/4) 77/2, 77/3; 01.04.1993 22.05.1993 n.t. : 73/1 7. n. : 30A, 48/w; n.t. : 29/3; a. : 30/2 29.04.1993 26.06.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (48/d, 49/1) 9. n.t. : 30/1a, 30/1e, 30/1f, 30/1k, 30/1m, 14.05.1998 11.07.1998 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3, 74/4, 75/1, 76, 77/1, 77/2, 77/4 10. n.t. : 30/1x 14.05.1998 11.07.1998 11. n. : 74/6 23.10.1998 19.12.1998 12. n.t. : 48/f 05.11.1998 01.06.1999 13. n. : 30/1z, 30A/1f 04.12.1998 06.02.1999 14. n.t. : 28/1, 28/2 20.05.1999 10.07.1999 15. n. : 86A; n.t. : 85, 86 11.06.1999 01.01.2000 16. n.t. : 30/1r, 48/w 28.10.1999 01.01.2000 17. n. : 65A; n.t. : 65 01.12.2000 01.09.2001 18. n. : 30/2, (d. : 48/w >> 48/x) 48/w; 22.03.2001 19.05.2001 n.t. : 48/v 19. n.t. : 47/1 23.03.2001 19.05.2001 20. n.t. : 10/2 05.04.2001 02.06.2003 21. n.t. : 30/1k 3° 06.04.2001 02.06.2001 22. n. : 30/3, chap. VA, 37A 28.06.2001 15.11.2001 23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 05.10.2001 01.03.2002 48/y; n.t. : 8/2, 18, 29/2;
+9\. n.t. : 30/1a, 30/1e, 30/1f, 30/1k, 30/1m, 14.05.1998 11.07.1998 31, 48/d, 68/1a phr. 1, 70/1a, 70/1g, 74/1, 74/3, 74/4, 75/1, 76, 77/1, 77/2, 77/4 10. n.t. : 30/1x 14.05.1998 11.07.1998 11. n. : 74/6 23.10.1998 19.12.1998 12. n.t. : 48/f 05.11.1998 01.06.1999 13. n. : 30/1z, 30A/1f 04.12.1998 06.02.1999 14. n.t. : 28/1, 28/2 20.05.1999 10.07.1999 15. n. : 86A; n.t. : 85, 86 11.06.1999 01.01.2000 16. n.t. : 30/1r, 48/w 28.10.1999 01.01.2000 17. n. : 65A; n.t. : 65 01.12.2000 01.09.2001 18. n. : 30/2, (d. : 48/w >> 48/x) 48/w; 22.03.2001 19.05.2001 n.t. : 48/v 19. n.t. : 47/1 23.03.2001 19.05.2001 20. n.t. : 10/2 05.04.2001 02.06.2003 21. n.t. : 30/1k 3° 06.04.2001 02.06.2001 22. n. : 30/3, chap. VA, 37A 28.06.2001 15.11.2001 23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 05.10.2001 01.03.2002 48/y; n.t. : 8/2, 18, 29/2;
 
 - a. : 27
 
@@ -1395,4 +1397,4 @@ erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008) 31. a. : 49/2 
 
 - a. : chap. III du titre V (d. : chap. IV-V du titre V >> chap. III-IV du titre V), 94, 95, 96, 97, 98, 99 (d. : 100-107 >> 94-101)
 
-50\. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016 51. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016 52. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017 53. n. : 47A; n.t. : 30/1v 25.01.2018 01.01.2019 54. n.t. : rectification selon 7C/1, B 2 05 (49, 04.09.2018 04.09.2018 109, 110 (note), 110/1, 117/1, 117/2) 55. n.t. : 30A/3a 12.10.2018 08.12.2018 56. n.t. : 52/2, 57/2 25.01.2019 23.03.2019 57. n. : 131 31.01.2019 15.06.2019 58. n.t. : rectification selon 7C/1, B 2 05 (49, 14.05.2019 14.05.2019 81/4) 59. n.t. : 113 18.10.2019 01.01.2020 60. n.t. : 9 26.06.2020 01.06.2020 61. n. : 60A 30.10.2020 01.01.2021 62. n.t. : 131/1 29.01.2021 27.03.2021 63. n.t. : rectification selon 7C/1, B 2 05 (49) 31.08.2021 31.08.2021 64. n. : 7; n.t. : 8/1 03.09.2021 06.11.2021 65. n.t. : rectification selon 7C/1, B 2 05 (49, 29.08.2023 29.08.2023 109, 110 (note), 110/1, 117/1, 117/2)
+50\. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016 51. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016 52. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017 53. n. : 47A; n.t. : 30/1v 25.01.2018 01.01.2019 54. n.t. : rectification selon 7C/1, B 2 05 (49, 04.09.2018 04.09.2018 109, 110 (note), 110/1, 117/1, 117/2) 55. n.t. : 30A/3a 12.10.2018 08.12.2018 56. n.t. : 52/2, 57/2 25.01.2019 23.03.2019 57. n. : 131 31.01.2019 15.06.2019 58. n.t. : rectification selon 7C/1, B 2 05 (49, 14.05.2019 14.05.2019 81/4) 59. n.t. : 113 18.10.2019 01.01.2020 60. n.t. : 9 26.06.2020 01.06.2020 61. n. : 60A 30.10.2020 01.01.2021 62. n.t. : 131/1 29.01.2021 27.03.2021 63. n.t. : rectification selon 7C/1, B 2 05 (49) 31.08.2021 31.08.2021 64. n. : 7; n.t. : 8/1 03.09.2021 06.11.2021 65. a. : 30/1c 11.05.2023 01.01.2024 66. n.t. : rectification selon 7C/1, B 2 05 (49, 29.08.2023 29.08.2023 109, 110 (note), 110/1, 117/1, 117/2)

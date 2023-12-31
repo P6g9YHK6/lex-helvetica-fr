@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2023-08-29"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ La présente loi est applicable à la perception des impôts, rappels d'impôt, 
 
 ### Art. 3 Autorité compétente <a id="art-3"></a>
 
-Le département des finances, des ressources humaines et des affaires extérieures<sup>(11)</sup> (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
+Le département des finances, des ressources humaines et des affaires extérieures<sup>(12)</sup> (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
 
 ## Titre II Perception des impôts périodiques
 
@@ -345,11 +345,9 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>3</sup> En ce qui concerne les amendes et les frais résultant de la procédure pénale, en cas de réclamation et de recours, l'intérêt commence à courir à l'expiration du délai de 30 jours à compter de la notification d’un prononcé rectificatif ou de l'entrée en force de la décision ou du jugement.
 
-## Titre IV Dispositions générales relatives à la perception
+## Titre IV Dispositions générales relatives à la perception Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance 
 
-### Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance
-
-#### Art. 28<sup>(7)</sup> Taux d’intérêt <a id="art-28"></a>
+### Art. 28<sup>(7)</sup> Taux d’intérêt <a id="art-28"></a>
 
 <sup>1</sup> Pour chaque année civile, le Conseil d’Etat fixe, sur proposition du département, un taux d’intérêt différent pour les intérêts en faveur du contribuable et les intérêts en faveur de l’Etat, en tenant compte des taux habituellement pratiqués sur le marché.
 
@@ -359,7 +357,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>4</sup> En dérogation aux alinéas qui précèdent, le taux d’intérêt applicable en cas de poursuite pour dettes est de 5% l’an à compter de la réquisition de poursuite et jusqu’au terme de la procédure de recouvrement.
 
-#### Art. 29 Montants de peu d'importance <a id="art-29"></a>
+### Art. 29 Montants de peu d'importance <a id="art-29"></a>
 
 <sup>1</sup> Le Conseil d’Etat fixe une limite en francs au-dessous de laquelle les montants en faveur de l’Etat ou du contribuable ne sont ni remboursés, ni perçus.
 
@@ -453,7 +451,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 #### Art. 37 Remise de l'impôt <a id="art-37"></a>
 
-<sup>1</sup> Le contribuable peut se voir remettre tout ou partie de l'impôt dû, du rappel d'impôt, de l'amende infligée suite à une contravention, des intérêts et des frais si, par suite de circonstances indépendantes de sa volonté, il est tombé dans le dénuement et que le paiement intégral de la somme due aurait pour lui des conséquences très dures.
+<sup>1</sup> Le département peut accorder au contribuable une remise totale ou partielle de l’impôt dû, du rappel d’impôt, de l’amende infligée suite à une contravention, des intérêts et des frais lorsque leur paiement intégral frapperait trop lourdement le contribuable en raison de circonstances particulières indépendantes de sa volonté, telles que charge exceptionnelle d’entretien de famille, chômage, maladie, accident, pertes importantes ou d’autres motifs graves. Cette remise peut être accordée à un contribuable engagé dans un processus d’assainissement ou de désendettement au sens de l’article 3, alinéas 2 et 3, de la loi sur la prévention et la lutte contre le surendettement, du 2 mars 2023.<sup>(11)</sup>
 
 <sup>2</sup> Dans les cas d’imposition à la source, seul le contribuable ou un représentant contractuel désigné par lui peut déposer une demande en remise.<sup>(9)</sup>
 
@@ -468,6 +466,58 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 <sup>7</sup> Le Conseil d'Etat précise, par voie réglementaire, la procédure et les conditions de la remise.<sup>(9)</sup>
 
 <sup>8</sup> Les décisions en matière de remise ouvrent les mêmes voies de droit que les décisions de taxation.<sup>(9)</sup>
+
+#### Art. 37A<sup>(13)</sup> But de la procédure de remise <a id="art-37a"></a>
+
+<sup>1</sup> La remise de l’impôt a pour but d’assainir durablement la situation économique du contribuable. Elle doit profiter au contribuable lui-même et pas à ses créanciers.
+
+<sup>2</sup> Les amendes et les rappels d’impôt peuvent faire l’objet d’une remise uniquement dans des cas exceptionnels particulièrement fondés.
+
+#### Art. 37B<sup>(13)</sup> Remise au stade de la poursuite <a id="art-37b"></a>
+
+L’autorité de remise n’entre en matière que sur les demandes en remise déposées avant la notification du commandement de payer (art. 38, al. 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889).
+
+#### Art. 37C<sup>(13)</sup> Motifs de refus de la remise <a id="art-37c"></a>
+
+La remise de l’impôt peut être en partie ou en totalité refusée, notamment lorsque le contribuable :
+
+- a)  a manqué gravement ou de manière répétée à ses devoirs dans la procédure de taxation, de sorte que l’évaluation de sa situation financière pour la période fiscale concernée n’est plus possible;
+- b)  n’a pas créé de réserves malgré la disponibilité de moyens à partir de la période fiscale à laquelle se rapporte la demande en remise;
+- c)  n’a pas effectué de versements malgré la disponibilité de moyens à l’échéance de la créance d’impôt;
+- d)  doit son incapacité contributive à la renonciation volontaire à un revenu ou à une fortune sans motif important, à un niveau de vie exagéré ou à tout autre comportement imprudent ou gravement négligent;
+- e)  a privilégié d’autres créanciers au cours de la période évaluée.
+
+#### Art. 37D<sup>(13)</sup> Droits et obligations de procédure du requérant <a id="art-37d"></a>
+
+<sup>1</sup> Les droits et obligations de procédure du requérant sont, outre les dispositions de la présente loi, régis par la loi de procédure fiscale. Le requérant est tenu de renseigner de manière exhaustive l’autorité de remise sur sa situation économique.
+
+<sup>2</sup> Si, malgré rappel et sommation, le requérant refuse de prêter le concours nécessaire que l’autorité de remise peut attendre de lui, cette dernière peut décider de ne pas entrer en matière sur sa demande.
+
+#### Art. 37E<sup>(13)</sup> Instruction de la demande <a id="art-37e"></a>
+
+Le département examine la demande et prend d’office les mesures d’instruction nécessaires, en demandant au besoin des renseignements complémentaires au contribuable. Il dispose de tous les moyens d’enquête prévus dans la présente loi et son règlement d’application, ainsi que dans la loi de procédure fiscale.
+
+#### Art. 37F<sup>(13)</sup> Procédure de réclamation <a id="art-37f"></a>
+
+<sup>1</sup> Le contribuable peut adresser au département une réclamation écrite contre la décision de remise, dans les 30 jours qui suivent sa notification. Sauf dispositions contraires de la présente loi, les articles 39 à 43 de la loi de procédure fiscale sont applicables.
+
+<sup>2</sup> La réclamation énonce les conclusions retenues par le contribuable et contient un exposé des motifs; les pièces justificatives sont jointes.
+
+<sup>3</sup> La réclamation n’a pas d’effet suspensif quant au montant objet de la demande de remise.
+
+<sup>4</sup> Le département prend, après instruction, une décision sur réclamation. Il peut déterminer à nouveau tous les éléments constitutifs de sa décision initiale et, après avoir entendu le requérant, modifier celle-ci au désavantage de celui-ci.
+
+#### Art. 37G<sup>(13)</sup> Procédure de recours <a id="art-37g"></a>
+
+Le contribuable peut recourir contre la décision sur réclamation du département au Tribunal administratif de première instance, puis à la chambre administrative de la Cour de justice. Les articles 44 et suivants de la loi de procédure fiscale sont applicables par analogie.
+
+#### Art. 37H<sup>(13)</sup> Révocation de la remise <a id="art-37h"></a>
+
+<sup>1</sup> La remise peut être révoquée lorsqu’il apparaît que les conditions contenues à l’article 59, alinéa 1, de la loi de procédure fiscale, applicable par analogie, sont réalisées. La procédure et le délai de péremption sont régis par les articles 60 et 61 de la loi de procédure fiscale.
+
+<sup>2</sup> Les dispositions contenues dans la 3<sup>e</sup> partie de la loi de procédure fiscale, (art. 69 et suivants), sont applicables en cas de faute du contribuable.
+
+<sup>3</sup> Les procédures de réclamation et de recours sont régies par les articles 39 et suivants de la loi de procédure fiscale.
 
 ## Titre V Garanties
 
@@ -497,7 +547,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>3</sup> S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation.
 
-<sup>4</sup> En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice<sup>(3)</sup> contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
+<sup>4</sup> En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice <sup>(3)</sup> contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
 
 ### Art. 41<sup>(4)</sup> Hypothèque légale <a id="art-41"></a>
 
@@ -545,6 +595,7 @@ Modifications :
 - 6. n.t. : 41/1 11.10.2012 01.01.2013
 - 7. n.t. : chap. I du titre IV, 28 12.10.2012 01.01.2013
 - 8. n.t. : rectification selon 7C/1, B 2 05 (3, 04.09.2018 04.09.2018 32/2)
-- 9. n.: (d. : 1/d >> 1/e) 1/d, chap. IV du 16.01.2020 01.01.2021 titre II, section 1 du chap. IV du titre II, 20A, 20B, section 2 du chap. IV du titre II, 20C, 20D, 20E, 20F, 20G, 32/7, 36/6, (d. : 37/2-7 >> 37/3-8) 37/2
+- 9. n. : (d. : 1/d >> 1/e) 1/d, chap. IV du 16.01.2020 01.01.2021 titre II, section 1 du chap. IV du titre II, 20A, 20B, section 2 du chap. IV du titre II, 20C, 20D, 20E, 20F, 20G, 32/7, 36/6, (d. : 37/2-7 >> 37/3-8) 37/2
 - 10. n.t. : 31/2 12.11.2021 01.01.2023
-- 11. n.t. : rectification selon 7C/1, B 2 05 (3) 29.08.2023 29.08.2023
+- 11. n.t. : 37/1 02.03.2023 01.01.2024
+- 12. n.t. : rectification selon 7C/1, B 2 05 (3) 29.08.2023 29.08.2023 13. n. : 37A, 37B, 37C, 37D, 37E, 37F, 37G, 13.10.2023 01.01.2024 37H
