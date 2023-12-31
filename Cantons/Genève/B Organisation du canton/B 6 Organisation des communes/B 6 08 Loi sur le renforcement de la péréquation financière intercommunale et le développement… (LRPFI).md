@@ -4,7 +4,7 @@ nr: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 short: "LRPFI"
 link: "https://www.lexfind.ch/fe/de/tol/31830"
-version_date: "2023-03-25"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2009-11-26"
 source_format: "pdf"
@@ -33,9 +33,9 @@ La présente loi a pour buts :
 
 Pour atteindre les buts définis à l’article 1, la présente loi a pour objets :
 
-- a)  d’élargir la péréquation financière intercommunale par l’instauration : 1°  d’une contribution générale des communes à fort potentiel de ressources en faveur des communes à faible potentiel de ressources,
+- a)  d’élargir la péréquation financière intercommunale par l’instauration : 1° d’une contribution générale des communes à fort potentiel de ressources en faveur des communes à faible potentiel de ressources,
 
-2°  d’une contribution de « ville-centre » en faveur de la Ville de Genève et à charge des autres communes, 3°  d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes à faible indice de capacité financière pour leurs équipements publics, 4°  d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour<sup>(2)</sup>, 5°  d’une contribution destinée au financement de l’accueil d’urgence des personnes sans abri;<sup>(6)</sup>
+2° d’une contribution de « ville-centre » en faveur de la Ville de Genève et à charge des autres communes, 3° d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes à faible indice de capacité financière pour leurs équipements publics, 4° d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour<sup>(2)</sup>, 5° d’une contribution destinée au financement de l’accueil d’urgence des personnes sans abri;<sup>(6)</sup>
 
 - b)  d’instaurer un Fonds intercommunal participant, au moyen de contribution des communes, au financement de certains investissements et dépenses de fonctionnement relatifs à des prestations de caractère intercommunal assumées par une entité intercommunale, des prestations assumées par une seule commune mais bénéficiant aux habitants d’autres communes ou des prestations incombant à l’ensemble des communes.
 
@@ -83,11 +83,11 @@ Au sens de la présente loi, on entend par :
 
 - a)  des centimes additionnels sur l’impôt cantonal sur le revenu et la fortune des personnes physiques;
 - b)  des centimes additionnels sur l’impôt cantonal sur le bénéfice net et le capital des personnes morales, compte tenu également des attributions à la commune concernée en provenance du fonds de péréquation intercommunale institué par l’article 295 de la loi générale sur les contributions publiques, du 9 novembre 1887;
-- c)  de la taxe professionnelle communale.
+- c)  des centimes additionnels complémentaires afférents aux impôts sur les personnes morales en vertu de l’article 302 de la loi générale sur les contributions publiques, du 9 novembre 1887.<sup>(7)</sup>
 
 <sup>2</sup> Les potentiels de ressources de chacune des communes au sens de l’alinéa 1, lettres a et b, sont obtenus en multipliant la valeur du centime relative à chacun des impôts concernés par le centime moyen pondéré respectif.
 
-<sup>3</sup> Le potentiel de ressources de chacune des communes au sens de l’alinéa 1, lettre c, correspond à la production de la taxe professionnelle communale, abstraction faite des éventuels dégrèvements concédés par la commune.
+<sup>3</sup> Le potentiel de ressources de chacune des communes au sens de l’alinéa 1, lettre c, correspond au montant comptabilisé par chaque commune, pour l’exercice considéré, en application de l’article 303 de la loi générale sur les contributions publiques, du 9 novembre 1887.<sup>(7)</sup>
 
 <sup>4</sup> Les ajustements intervenus durant l’année fiscale en cause mais liés à des années fiscales précédentes sont également pris en considération pour le calcul du montant des recettes au titre des centimes additionnels visés à l’alinéa 1, indépendamment du taux des centimes additionnels applicable lors des années fiscales précédentes.
 
@@ -364,7 +364,7 @@ N ∑                   [(IRH<sup>c.contr</sup> – 100)<sup>1 + Pcontr</sup> x 
 
 étant entendu que :
 
-- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRH<sup>c.contr</sup> =           Indice de ressources par habitant d’une commune dont ledit indice est supérieur à 100 Hab<sup>c.contr</sup> =          Nombre d’habitants d’une commune dont l’indice de ressources est supérieur à 100 N<sup>contr</sup> =                Nombre de communes dont l’indice de ressources par habitant est supérieur à 100 P<sup>contr</sup> =                Paramètre déterminant la progressivité exponentielle du barème
+- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRH<sup>c.contr</sup> =          Indice de ressources par habitant d’une commune dont ledit indice est supérieur à 100 Hab<sup>c.contr</sup> =          Nombre d’habitants d’une commune dont l’indice de ressources est supérieur à 100 N<sup>contr</sup> =               Nombre de communes dont l’indice de ressources par habitant est supérieur à 100 P<sup>contr</sup> =                Paramètre déterminant la progressivité exponentielle du barème
 - b)  valeur P<sup>contr</sup> :
 
 Pour un taux de progression P<sup>contr</sup> donné, la valeur maximale de l’indice de ressources IRH<sup>c.contr</sup> sera égale à la division de :
@@ -416,4 +416,4 @@ Pour que cette condition soit dûment remplie, il faut ensuite rechercher la val
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur B 6 08 L sur le renforcement de la 03.04.2009 26.11.2009 péréquation financière intercommunale et le développement de l'intercommunalité 
 
-Modifications : 1. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (32 (note), 32) 2. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (2/a 4°, chap. IV du titre II, 20 (note), 20/1, 20/2) 3. n. : 27/1c 23.09.2016 19.11.2016 4. n. : 36/2; n.t. : 5/1, 13, annexe 1, annexe 22.09.2017 31.12.2017 2 5. n.t. : 20/2 12.09.2019 01.01.2020 6. n. : 1/d, 2/a 5°, (d. : 18/2 >> 18/3) 18/2, 27.01.2023 25.03.2023 chap. IVA du titre II, 20A, 20B, 20C, 22/3, (d. : 26/2 >> 26/3) 26/2, 36/3, 36/4, 36/5, 36/6, 36/7, 36/8; n.t. : 5/1, 13, 30/2, 30/3, annexe 1, annexe 2
+Modifications : 1. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (32 (note), 32) 2. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (2/a 4°, chap. IV du titre II, 20 (note), 20/1, 20/2) 3. n. : 27/1c 23.09.2016 19.11.2016 4. n. : 36/2; n.t. : 5/1, 13, annexe 1, annexe 22.09.2017 31.12.2017 2 5. n.t. : 20/2 12.09.2019 01.01.2020 6. n. : 1/d, 2/a 5°, (d. : 18/2 >> 18/3) 18/2, 27.01.2023 25.03.2023 chap. IVA du titre II, 20A, 20B, 20C, 22/3, (d. : 26/2 >> 26/3) 26/2, 36/3, 36/4, 36/5, 36/6, 36/7, 36/8; n.t. : 5/1, 13, 30/2, 30/3, annexe 1, annexe 2 7. n.t. : 7/1c, 7/3 11.05.2023 01.01.2024
