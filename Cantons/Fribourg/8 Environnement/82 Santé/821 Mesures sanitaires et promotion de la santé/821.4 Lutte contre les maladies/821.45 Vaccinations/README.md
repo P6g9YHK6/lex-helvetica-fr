@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.45.112](821.45.112%20Ordonnance%20DSAS%20concernant%20les%20vaccinations%20par%20les%20pharmaciens%20et%20pharmaciennes.md) | Ordonnance DSAS concernant les vaccinations par les pharmaciens et pharmaciennes |  | 2015-07-01 | 2018-09-01 ([FR 2018_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5201/pdf_file)) |
+| [821.45.112](821.45.112%20Ordonnance%20DSAS%20concernant%20les%20vaccinations%20par%20les%20pharmaciens%20et%20pharmaciennes.md) | Ordonnance DSAS concernant les vaccinations par les pharmaciens et pharmaciennes |  | 2015-07-01 | 2024-01-01 ([FR 2024_005](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9345/pdf_file)) |
 | [821.45.21](821.45.21%20Ordonnance%20concernant%20la%20vaccination%20contre%20le%20papillomavirus%20humain.md) | Ordonnance concernant la vaccination contre le papillomavirus humain |  | 2008-07-01 | 2019-01-01 ([FR 2018_128](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5355/pdf_file)) |
