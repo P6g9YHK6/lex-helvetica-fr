@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [128](128%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20au%20sein%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28Loi%20sur%20la%20s%C3%A9curit%C3%A9%E2%80%A6.md) | Loi fédérale sur la sécurité de l’information au sein de la Confédération (Loi sur la sécurité de l’information, LSI) | LSI | 2022-05-01 | 2024-01-01 ([RO 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [128.1](128.1%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20dans%20l%E2%80%99administration%20f%C3%A9d%C3%A9rale%20et%20l%E2%80%99arm%C3%A9e%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 8 novembre 2023 sur la sécurité de l’information dans l’administration fédérale et l’armée (Ordonnance sur la sécurité de l’information, OSI) | OSI | 2024-01-01 | 2024-01-01 ([RO 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [128.31](128.31%20Ordonnance%20sur%20les%20contr%C3%B4les%20de%20s%C3%A9curit%C3%A9%20relatifs%20aux%20personnes%20%28OCSP%29.md) | Ordonnance du 8 novembre 2023 sur les contrôles de sécurité relatifs aux personnes (OCSP) | OCSP | 2024-01-01 | 2024-01-01 ([RO 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
+| [128.41](128.41%20Ordonnance%20sur%20la%20proc%C3%A9dure%20de%20s%C3%A9curit%C3%A9%20relative%20aux%20entreprises%20%28OPSEnt%29.md) | Ordonnance du 8 novembre 2023 sur la procédure de sécurité relative aux entreprises (OPSEnt) | OPSEnt | 2024-01-01 | 2024-01-01 ([RO 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
