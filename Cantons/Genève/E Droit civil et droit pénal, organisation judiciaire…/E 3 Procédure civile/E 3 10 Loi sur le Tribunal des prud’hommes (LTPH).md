@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 short: "LTPH"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2023-01-14"
+version_date: "2024-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -49,17 +49,24 @@ L’élection des juges prud’hommes, des juges conciliateurs et des juges conc
 
 ### Chapitre II Organisation interne
 
-#### Art. 3 Groupes professionnels <a id="art-3"></a>
+#### Art. 3<sup>(6)</sup> Groupes professionnels <a id="art-3"></a>
 
-<sup>1</sup> Les juges prud’hommes forment 5 groupes professionnels correspondant aux domaines d’activité (de l’employeur) suivants :
+<sup>1</sup> Le Tribunal des prud’hommes comprend 4 groupes professionnels correspondant aux domaines d’activité suivants :
 
-- a)  groupe 1 : agriculture et paysagisme; conciergerie et nettoyage; bâtiment et matériaux de construction (gros œuvre, second œuvre, travaux publics, métallurgie du bâtiment, toute autre profession touchant au bâtiment, y compris le ramonage et la machinerie du bâtiment); industrie et artisanat (horlogerie, bijouterie, joaillerie et orfèvrerie; industrie métallurgique; mécanique, mécanique de précision, garages, carrosseries et stations-service; électronique; instruments d’optique; industrie et métiers du bois; industrie chimique; industrie du textile, habillement et cuir; industrie du papier, imprimerie, arts graphiques, photographie, édition; artisanat de toute matière non alimentaire);
-- b)  groupe 2 : hôtellerie, cafés et restaurants; industrie, artisanat et commerce alimentaires;
-- c)  groupe 3 : tourisme, transports, commerce non alimentaire (y compris agences de voyage, transitaires, voyageurs de commerce, représentants, droguerie, librairie, coiffure et soins esthétiques);
-- d)  groupe 4 : banques, assurances et sociétés de service; employés d’administrations publiques, d’établissements ou fondations de droit public, dans la mesure où leur activité ne ressortit pas à un autre groupe;
-- e)  groupe 5 : professions diverses, non comprises dans les autres groupes, notamment: professions médicales et paramédicales (y compris les pharmaciens et opticiens); professions juridiques et judiciaires; agents d’affaires et agents intermédiaires; professions artistiques; enseignement privé; presse et autres médias; ingénieurs et architectes; informatique; publicité; relations publiques; économie domestique et aides familiales.
+- a)  groupe 1 : agriculture et paysagisme; conciergerie et nettoyage; bâtiment et matériaux de construction (gros œuvre, second œuvre, travaux publics, métallurgie du bâtiment, toute autre profession touchant au bâtiment, y compris le ramonage et la machinerie du bâtiment); architecture et ingénierie; industrie et artisanat non alimentaire (horlogerie, bijouterie, joaillerie et orfèvrerie); industrie métallurgique; mécanique, mécanique de précision, garages et carrosseries à l’exception de la vente; électronique; instruments d’optique; habillement et cuir; imprimerie et édition;
+- b)  groupe 2 : hôtellerie, cafés et restaurants; artisanat et industrie alimentaire; commerce et distribution; négoce; transports et voyages; coiffure et soins esthétiques;
+- c)  groupe 3 : banques, assurances et sociétés de services; sociétés financières et de sécurité; gestion immobilière et courtage immobilier; employés d’administrations publiques, d’établissements ou de fondations de droit public, dans la mesure où leur activité ne ressortit pas à un autre groupe;
+- d)  groupe 4 : professions diverses non comprises dans les autres groupes, notamment : établissements et professions médicales et paramédicales; droguerie et industrie pharmaceutique; professions juridiques; agents intermédiaires; professions artistiques; enseignement et formation; presse et autres médias; informatique; publicité; relations publiques; économie domestique et aides à domicile.
 
-<sup>2</sup> Si l’employeur déploie son activité dans plusieurs domaines, c’est l’activité exercée par le salarié qui détermine l’attribution au groupe.
+<sup>2</sup> Les juges prud’hommes appartiennent au groupe professionnel correspondant à leur activité, à leur formation ou à leur expérience professionnelle.
+
+#### Art. 3A<sup>(6)</sup> Compétence à raison du groupe <a id="art-3a"></a>
+
+<sup>1</sup> Les causes sont attribuées à l’un des 4 groupes professionnels selon le domaine d’activité de l’employeur. Si l’employeur déploie son activité dans plusieurs domaines, c’est l’activité exercée par le salarié qui détermine l’attribution au groupe.
+
+<sup>2</sup> Si le tribunal constate que la cause relève de la compétence d’un autre groupe, il la transmet au groupe qu’il estime compétent.
+
+<sup>3</sup> Le tribunal saisi est compétent à raison du groupe lorsque les parties procèdent sans faire de réserve sur cette compétence.
 
 #### Art. 4<sup>(5)</sup> Prestation de serment <a id="art-4"></a>
 
@@ -117,9 +124,7 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>2</sup> Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel.
 
-<sup>3</sup> Les mêmes règles s’appliquent par analogie lorsque le juge prud’homme siège à la chambre des prud’hommes de la Cour de justice.<sup>(4)</sup>
-
-<sup>4</sup> Les fonctions de juge prud’homme, de juge conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes sont incompatibles.<sup>(5)</sup>
+<sup>3</sup> Les fonctions de juge prud’homme, de juge conciliateur et de juge conciliateur-assesseur sont incompatibles.<sup>(6)</sup>
 
 ### Chapitre III Degrés d’instance
 
@@ -139,7 +144,7 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>2</sup> Dans la mesure du possible, les causes sont attribuées alternativement à un tribunal présidé par un employeur et à un tribunal présidé par un salarié.
 
-<sup>3</sup> En cas de besoin, un président de tribunal peut assurer, à titre exceptionnel, la présidence d’un tribunal d’un autre groupe que le sien.
+<sup>3</sup> En cas de besoin, un président de tribunal peut assurer la présidence d’un tribunal d’un autre groupe que le sien.<sup>(6)</sup>
 
 <sup>4</sup> Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe.
 
@@ -171,15 +176,15 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 Le président de tribunal prend seul les ordonnances nécessaires à la conduite de la procédure.
 
-## Titre III Fonctionnement du tribunal
+## Titre III Fonctionnement du tribunal Chapitre I<sup>(6)</sup> Formation continue 
 
-### Chapitre I Indemnités et pénalités
+### Art. 17<sup>(6)</sup> Formation continue des présidents de tribunal et des juges conciliateurs <a id="art-17"></a>
 
-#### Art. 17 Compétence à raison du groupe <a id="art-17"></a>
+<sup>1</sup> Les présidents de tribunal et les juges conciliateurs doivent se former de manière continue. Ils veillent à mettre à jour leurs connaissances en matière juridique, notamment en matière de droit privé du travail, de procédure civile, de règlement amiable des différends et dans le domaine de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995.
 
-<sup>1</sup> Le tribunal saisi est compétent à raison du groupe lorsque les parties procèdent sans faire de réserve sur cette compétence.
+<sup>2</sup> Ils sont tenus de suivre la formation organisée par le Tribunal des prud’hommes.
 
-<sup>2</sup> Si le tribunal constate que la cause relève de la compétence d’un autre groupe, il la transmet au groupe qu’il estime compétent. Si ce dernier groupe décline également sa compétence, il porte sans délai le litige devant la chambre des prud’hommes de la Cour de justice, qui désigne le groupe compétent.
+### Chapitre II<sup>(6)</sup> Indemnités et pénalités
 
 #### Art. 18 Indemnités <a id="art-18"></a>
 
@@ -198,13 +203,9 @@ Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent
 
 <sup>3</sup> Le président du tribunal est compétent pour statuer sur les recours. Si la sanction a été prononcée par ce président, le juge de la chambre des prud’hommes de la Cour de justice est compétent pour statuer sur les recours.
 
-#### Art. 20 Formation continue des présidents de tribunal <a id="art-20"></a>
+#### Art. 20<sup>(6)</sup> <a id="art-20"></a>
 
-<sup>1</sup> Les présidents de tribunal sont tenus de suivre la formation continue organisée par le tribunal.
-
-<sup>2</sup> Cette dernière inclut les spécificités liées à la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995.
-
-### Chapitre II Greffe
+### Chapitre III<sup>(6)</sup> Greffe
 
 #### Art. 21 Greffe <a id="art-21"></a>
 
@@ -232,7 +233,7 @@ Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent
 
 <sup>3</sup> Le greffier rédige les jugements pour le tribunal.
 
-### Chapitre III Frais
+### Chapitre IV<sup>(6)</sup> Frais
 
 #### Art. 24 Frais <a id="art-24"></a>
 
@@ -279,6 +280,8 @@ Nonobstant la gratuité de la procédure, les parties sont tenues de rembourser 
 
 Les juges prud’hommes appartiennent au groupe professionnel correspondant à leur activité, à leur formation ou à leur expérience professionnelle.<sup>(6)</sup>
 
+<sup>8</sup> Dans les causes pour lesquelles il a déjà tenu audience, le tribunal siège dans la composition prévue par la loi sur le Tribunal des prud’hommes, du 11 février 2010, dans sa teneur précédant l’entrée en vigueur des modifications du 3 novembre 2022.<sup>(6)</sup>
+
 #### Art. 28 Clause abrogatoire <a id="art-28"></a>
 
 La loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999, est abrogée.
@@ -296,5 +299,7 @@ Modifications :
 | 2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2) | 27.05.2011 27.09.2011 |
 | 3. n.t. : 13/2, 24/2 | 11.10.2012 01.01.2013 |
 | 4. n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; n.t. : 5, 6/1, 6/5, 11/4, 12/5 | 13.11.2015 16.01.2016 |
-| 5. n. : 6A, 10/4, 27/5, 27/6; n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d; n.t. : 11/1, 11/2, 11/3, 14 | 25.11.2016 28.01.2017 01.01.2018 |
+| 5. n. : 6A, 10/4, 27/5, 27/6; n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d; | 25.11.2016 28.01.2017 |
+| n.t. : 11/1, 11/2, 11/3, 14 | 01.01.2018 |
 | 6. n. : 27/7; n.t. : 6A/2, 6A/3; a. : 6/5 | 03.11.2022 14.01.2023 |
+| n. : 3A, (d. : chap. I-III du titre III >> chap. II-IV du titre III) chap. I du titre III, 27/8; n.t. : 3, 10/3, 12/3, 17; a. : 10/4, 20 | 01.01.2024 |
