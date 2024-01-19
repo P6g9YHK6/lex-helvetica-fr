@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2024-01-01"
+version_date: "2024-01-20"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -323,9 +323,9 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - h)  la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
 - i)   les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
 - j)   l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
-- k)  les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant : 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci,<sup>(21)</sup>
+- k)  les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant : 1°  les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2°  les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3°  les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci,<sup>(21)</sup>
 
-4° les constitutions de servitudes et autres droits réels à la charge de la commune et au profit de l’Etat de Genève, d’une autre commune et des régies publiques cantonales,<sup>(41)</sup>
+4°  les constitutions de servitudes et autres droits réels à la charge de la commune et au profit de l’Etat de Genève, d’une autre commune et des régies publiques cantonales,<sup>(41)</sup>
 
 | 5° | les | changements | d’assiettes | de | voies | publiques | communales, |
 |---|---|---|---|---|---|---|---|
@@ -338,11 +338,11 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - o)  la modification des limites du territoire de la commune;
 - p)  les plans d’utilisation du sol et leurs règlements d’application;<sup>(3)</sup>
 - q)  le préavis à donner sur la modification des limites de zones de constructions de la commune;
-- r)  le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction;<sup>(16)</sup>
+- r)   le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction;<sup>(16)</sup>
 - s)  l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu ou sous forme d’habitat groupé en cinquième zone dont la surface de plancher habitable excède 48% de la surface du terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations diverses, du 14 avril 1988;<sup>(39)</sup>
 - t)   la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
 - u)  la création et la dissolution de groupements intercommunaux, l’adhésion de la commune et son retrait, ainsi que ses statuts et leur modification;<sup>(46)</sup>
-- v)  les traitements, les indemnités alloués aux conseillers administratifs, maires et adjoints, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;<sup>(53)</sup>
+- v)  les traitements, les indemnités et les indemnités de fin de fonction alloués aux conseillers administratifs, maires et adjoints, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;<sup>(67)</sup>
 - w) le statut du personnel communal et l’échelle des traitements et des salaires;
 - x)  les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de préaviser sur ces demandes;<sup>(10)</sup>
 - y)  le préavis à donner sur les plans localisés de chemin pédestre;<sup>(46)</sup>
@@ -559,7 +559,8 @@ Le Conseil d’Etat révoque, par décision motivée, les conseillers administra
 <sup>2</sup> Il édicte les règles impératives minimales relatives à :
 
 - a)  l’affiliation à un système de prévoyance professionnelle;
-- b)  les indemnités journalières consécutives à une incapacité de travail pour cause de maladie, de grossesse ou d’accident.
+- b)  les indemnités journalières consécutives à une incapacité de travail pour cause de maladie, de grossesse ou d’accident;
+- c)  les indemnités de fin de fonction, tenant compte de la durée du mandat ainsi que du traitement et des indemnités visés à l’alinéa 1.<sup>(67)</sup>
 
 ### Chapitre II Attributions
 
@@ -584,7 +585,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 - o)  d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
 - p)  d’accomplir toutes les autres fonctions qui lui sont attribuées par la législation;
 - q)  d’afficher dans la commune les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé et la date de leur publication dans la Feuille d’avis officielle, ainsi que l’expiration du délai référendaire;
-- r)  d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler et de le révoquer conformément au statut du personnel;
+- r)   d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler et de le révoquer conformément au statut du personnel;
 - s)  d’assermenter les agents municipaux ainsi que les autres personnes qui sont tenus au secret par une disposition légale expresse;
 - t)   de présenter à la nomination du Conseil d’Etat les officiers d’état civil et leurs suppléants;
 - u)  de fournir au Conseil d’Etat ou à ses départements les renseignements qui peuvent lui être demandés;
@@ -609,7 +610,9 @@ Le conseil administratif, le maire ou les adjoints sont chargés, sous la survei
 
 <sup>5</sup> Le conseil administratif peut, pour des cas précis, déléguer ses compétences de représentation. Cette délégation est en tout temps révocable.
 
-#### Titre IV<sup>(35)</sup> Intercommunalité Chapitre I<sup>(35)</sup> Groupements intercommunaux 
+#### Titre IV<sup>(35)</sup> Intercommunalité
+
+#### Chapitre I<sup>(35)</sup> Groupements intercommunaux
 
 ##### Art. 51 Définition <a id="art-51"></a>
 
@@ -948,7 +951,7 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 - f)   les projets de construction, de transformation ou de démolition d’immeubles communaux et de travaux publics;
 - g)  l’ouverture, la suppression ainsi que les changements d’assiettes de voies publiques communales;
 - h)  la garantie financière accordée à des entreprises privées;
-- i)   les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : 1° 50 000 francs dans les communes jusqu’à 3 000 habitants, 2° 300 000 francs dans les communes de plus de 3 000 habitants, 3° 1 000 000 de francs en Ville de Genève;
+- i)   les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : 1°  50 000 francs dans les communes jusqu’à 3 000 habitants, 2°  300 000 francs dans les communes de plus de 3 000 habitants, 3°  1 000 000 de francs en Ville de Genève;
 - j)   la création de fonds;
 - k)  les baux d’une durée qui excède 12 ans;
 - l)   les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
@@ -1432,3 +1435,4 @@ Modifications :
 | 64. n. : 7; n.t. : 8/1 | 03.09.2021 06.11.2021 |
 | 65. a. : 30/1c | 11.05.2023 01.01.2024 |
 | 66. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) | 29.08.2023 29.08.2023 |
+| 67. n. : 47A/2c; n.t. : 30/1v | 17.11.2023 20.01.2024 |
