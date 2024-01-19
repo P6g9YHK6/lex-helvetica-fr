@@ -4,15 +4,13 @@ nr: "F 1 51"
 title: "Loi sur le convoyage et la surveillance des détenus hors des établissements pénitentiaires"
 short: "LCSD"
 link: "https://www.lexfind.ch/fe/de/tol/32073"
-version_date: "2019-12-21"
+version_date: "2024-01-20"
 type: "Loi"
 in_force_since: "2019-12-21"
 source_format: "pdf"
 ---
 
-# Nouvelle loi
-
-## Loi sur le convoyage et la surveillance des détenus hors des établissements pénitentiaires (LCSD) 
+# Loi sur le convoyage et la surveillance des détenus hors des établissements pénitentiaires (LCSD) 
 
 du 18 octobre 2019
 
@@ -20,7 +18,7 @@ du 18 octobre 2019
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-### Art. 1 Tâches de convoyage et de surveillance des détenus hors des établissements pénitentiaires <a id="art-1"></a>
+## Art. 1 Tâches de convoyage et de surveillance des détenus hors des établissements pénitentiaires <a id="art-1"></a>
 
 <sup>1</sup> Le département chargé de la sécurité (ci-après : département) exécute les tâches de convoyage des personnes détenues, consistant en leur transport sécurisé de ou vers un établissement pénitentiaire ou un autre lieu de privation de liberté.
 
@@ -28,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> Le convoyage des personnes détenues dans le cadre de la collaboration intercantonale demeure réservé.
 
-### Art. 2 Personnel chargé du convoyage et de la surveillance des personnes détenues hors des établissements pénitentiaires  <a id="art-2"></a>
+## Art. 2 Personnel chargé du convoyage et de la surveillance des personnes détenues hors des établissements pénitentiaires  <a id="art-2"></a>
 
 <sup>1</sup> Les tâches de convoyage et de surveillance des personnes détenues hors des établissements pénitentiaires sont effectuées par des assistants de sécurité publique armés au sens de l’article 3.
 
@@ -38,7 +36,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>4</sup> Ne sont pas concernés les autres types d’accompagnements de personnes détenues lors d’allègements dans l’exécution de la sanction pénale.
 
-### Art. 3 Assistants de sécurité publique <a id="art-3"></a>
+## Art. 3 Assistants de sécurité publique <a id="art-3"></a>
 
 <sup>1</sup> Les assistants de sécurité publique chargés du convoyage et de la surveillance des personnes détenues sont armés pour leur service.
 
@@ -48,13 +46,13 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>4</sup> Le Conseil d’Etat peut prévoir par voie réglementaire des analogies entre les assistants de sécurité publique au sens de la présente loi et ceux soumis à la loi sur la police, du 9 septembre 2014.
 
-### Art. 4 Usage de la force et proportionnalité <a id="art-4"></a>
+## Art. 4 Usage de la force et proportionnalité <a id="art-4"></a>
 
 <sup>1</sup> Le personnel chargé du convoyage et de la surveillance des personnes détenues ne peut employer la force et les moyens de contrainte qu’en dernier recours; l’intervention doit être conforme au principe de la proportionnalité.
 
 <sup>2</sup> Le Conseil d’Etat fixe au surplus les modalités de l’usage de la force et des moyens de contrainte par voie réglementaire.
 
-### Art. 5 Recours aux armes <a id="art-5"></a>
+## Art. 5 Recours aux armes <a id="art-5"></a>
 
 <sup>1</sup> L’usage de l’arme, proportionné aux circonstances, est autorisé comme ultime moyen dans les cas suivants :
 
@@ -65,7 +63,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> Le Conseil d’Etat fixe au surplus la procédure à suivre lorsque l’arme a été engagée.
 
-### Art. 6 Fouilles de personnes détenues <a id="art-6"></a>
+## Art. 6 Fouilles de personnes détenues <a id="art-6"></a>
 
 <sup>1</sup> Le personnel chargé du convoyage et de la surveillance des personnes détenues peut fouiller ces dernières, lorsque des raisons de sécurité le justifient.
 
@@ -73,7 +71,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> Le Conseil d’Etat précise les autres modalités de la fouille par voie réglementaire.
 
-### Art. 7 Traitement de données personnelles et vidéosurveillance <a id="art-7"></a>
+## Art. 7 Traitement de données personnelles et vidéosurveillance <a id="art-7"></a>
 
 <sup>1</sup> Le département collecte et exploite des données personnelles, y compris sensibles, et établit des profils de la personnalité, dans la mesure rendue nécessaire par l’exécution des tâches de convoyage et de surveillance des personnes détenues.
 
@@ -81,12 +79,18 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> Les images filmées peuvent être conservées jusqu’à 100 jours avant d’être détruites, sauf décision émanant d’une autorité compétente par laquelle ce délai est prolongé. Les modalités de visionnement des images filmées sont précisées par voie réglementaire.
 
-### Art. 8 Dispositions transitoires <a id="art-8"></a>
+## Art. 8 Dispositions transitoires <a id="art-8"></a>
 
 <sup>1</sup> Jusqu’à l’entrée en vigueur d’une nouvelle grille salariale ayant fait l’objet d’une négociation avec les organisations représentatives du personnel, les assistants de sécurité publique de la brigade de sécurité et des audiences continuent de percevoir une indemnité pour risques inhérents à la fonction, dont le montant est défini par le Conseil d’Etat.
 
-<sup>2</sup> En dérogation aux articles 1 et 2, les contrats existants au moment de l’entrée en vigueur de la présente loi, conclus entre le département et les prestataires privés et portant sur les conduites de détenus, les conduites médicales et les surveillances hospitalières, peuvent être exécutés jusqu’à leur terme prévu, mais ne peuvent être reconduits par le département. Au plus tard le 1<sup>er</sup> mars 2022, ces tâches seront exercées par des agents publics.
+<sup>2</sup> En dérogation aux articles 1 et 2, les contrats existants au moment de l’entrée en vigueur de la présente loi, conclus entre le département et les prestataires privés et portant sur les conduites de détenus, les conduites médicales et les surveillances hospitalières, peuvent être exécutés et reconduits jusqu’au 28 février 2026 au plus tard. Jusqu’à cette date, les prestations fournies par des prestataires privés seront reprises progressivement par des assistants de sécurité publique, en fonction des capacités concrètes de formation et d’engagement de ces derniers.<sup>(1)</sup>
 
-### Art. 9 Entrée en vigueur <a id="art-9"></a>
+## Art. 9 Entrée en vigueur <a id="art-9"></a>
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d’avis officielle.
+
+## Date Entrée en RSG Intitulé d'adoption vigueur F 1 51 L sur le convoyage et la 18.10.2019 21.12.2019 surveillance des détenus hors des établissements pénitentiaires 
+
+Modification :
+
+- 1. n.t. : 8/2 16.11.2023 20.01.2024
