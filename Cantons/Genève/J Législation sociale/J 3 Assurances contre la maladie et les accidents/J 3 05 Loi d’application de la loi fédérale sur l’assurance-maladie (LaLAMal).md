@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2023-03-25"
+version_date: "2024-01-20"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -642,6 +642,10 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>11</sup> En dérogation à l’article 22, alinéa 3, lettre a, pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, le montant des subsides pour l’année 2023 des groupes 1 à 8 couvre le 50% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 15 francs.<sup>(39)</sup>
 
+### Modification du 17 novembre 2023 – Dérogation relative au montant des subsides pour l’année 2024 
+
+<sup>12</sup> Les alinéas 9 à 11 du présent article s’appliquent au montant des subsides pour l’année 2024.<sup>(40)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 3 05 L d’application de la loi fédérale 29.05.1997 01.01.1998 sur l’assurance-maladie 
 
 Modifications :
@@ -666,10 +670,7 @@ Modifications :
 - 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b; 25.01.2008 01.01.2009 n.t. : 20/3, 23/6, 23/7, 37/c
 - 18. n. : 21/4; n.t. : 22/4 10.10.2008 01.01.2009
 - 19. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
-- 20. n.t. : 27/a 27.09.2009 01.01.2010
-- 21. n.t. : 40/1a, 46/1 19.03.2010 18.05.2010
-- 22. a. : 3/2b 07.05.2010 06.07.2010
-- 23. a. : 40/2 phr. 2 02.07.2010 31.08.2010 24. n.t. : 36, 38/3, 40/1a, 45/1 26.09.2010 01.01.2011 25. n. : (d. : 22/7 >> 22/8) 22/7; 11.02.2011 01.11.2012 n.t. : 20/1b, 22/6, 23A
+- 20. n.t. : 27/a 27.09.2009 01.01.2010 21. n.t. : 40/1a, 46/1 19.03.2010 18.05.2010 22. a. : 3/2b 07.05.2010 06.07.2010 23. a. : 40/2 phr. 2 02.07.2010 31.08.2010 24. n.t. : 36, 38/3, 40/1a, 45/1 26.09.2010 01.01.2011 25. n. : (d. : 22/7 >> 22/8) 22/7; 11.02.2011 01.11.2012 n.t. : 20/1b, 22/6, 23A
 
 26\. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 23.09.2011 01.01.2012 16F, 16G, 16H, 51/5, 51/6 27. n. : 10A, 19/3, 33/3, 51/7; 15.12.2011 15.02.2012 n.t. : section 5 du chap. III, 10, 11, 31;
 
@@ -679,4 +680,4 @@ Modifications :
 
 - a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
 
-37\. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 28.08.2020 31.10.2020 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 29.01.2021 01.04.2021 39. n. : 51/9, 51/10, 51/11 27.01.2023 25.03.2023
+37\. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 28.08.2020 31.10.2020 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 29.01.2021 01.04.2021 39. n. : 51/9, 51/10, 51/11 27.01.2023 25.03.2023 40. n. : 51/12 17.11.2023 20.01.2024
