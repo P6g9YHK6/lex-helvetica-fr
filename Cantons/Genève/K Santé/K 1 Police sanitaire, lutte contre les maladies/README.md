@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [K 1 04](K%201%2004%20Loi%20sur%20l%E2%80%99organisation%20du%20r%C3%A9seau%20de%20soins%20en%20vue%20du%20maintien%20%C3%A0%20domicile%20%28LORSDom%29.md) | Loi sur l’organisation du réseau de soins en vue du maintien à domicile | LORSDom | 2021-03-27 | 2021-03-27 |
 | [K 1 04.01](K%201%2004.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99organisation%20du%20r%C3%A9seau%20de%20soins%20en%20vue%20du%20maintien%E2%80%A6%20%28RORSDom%29.md) | Règlement d’application de la loi sur l’organisation du réseau de soins en vue du maintien à domicile | RORSDom | 2021-03-27 | 2021-03-27 |
 | [K 1 07](K%201%2007%20Loi%20sur%20l%E2%80%99Institution%20genevoise%20de%20maintien%20%C3%A0%20domicile%20%28LIMAD%29.md) | Loi sur l’Institution genevoise de maintien à domicile | LIMAD | 2005-01-01 | 2021-03-27 |
+| [K 1 10.0](K%201%2010.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20en%20mati%C3%A8re%20de%20sant%C3%A9%E2%80%A6%20%28L-CISN%29.md) | Loi autorisant le Conseil d’Etat à adhérer à la convention intercantonale en matière de santé numérique | L-CISN | 2024-01-20 | 2024-01-20 |
 | [K 1 15.01](K%201%2015.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20RaLEpid%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies) | RaLEpid | 1994-01-01 | 2023-08-29 |
 | [K 1 15.04](K%201%2015.04%20R%C3%A8glement%20relatif%20aux%20frais%20de%20d%C3%A9sinfection%20et%20de%20d%C3%A9sinfestation%20%28RFDD%29.md) | Règlement relatif aux frais de désinfection et de désinfestation | RFDD | 1983-05-12 | 1983-05-12 |
 | [K 1 15.08](K%201%2015.08%20R%C3%A8glement%20concernant%20les%20vaccinations%20obligatoires%20et%20facultatives%20%28RVOF%29.md) | Règlement concernant les vaccinations obligatoires et facultatives | RVOF | 1994-01-01 | 2023-08-29 |

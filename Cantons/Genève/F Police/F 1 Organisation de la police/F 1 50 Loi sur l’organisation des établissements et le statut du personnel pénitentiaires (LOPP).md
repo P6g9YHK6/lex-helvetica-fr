@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2021-06-26"
+version_date: "2024-01-20"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -347,7 +347,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 - a)  indemnité pour risques inhérents à la fonction;
 - b)  assurance-maladie.
 
-<sup>5</sup> En dérogation à l’article 7, alinéa 2, les contrats existants au moment de l’entrée en vigueur de la présente loi, conclus entre le département et les prestataires privés et portant sur les conduites de détenus, les conduites médicales et les surveillances hospitalières, ainsi que sur la surveillance externe et interne des établissements pénitentiaires, peuvent être exécutés jusqu’à leur terme prévu, mais ne peuvent être reconduits par le département. Au plus tard 5 ans après l’entrée en vigueur de la présente loi, ces tâches seront exercées par des agents publics.
+<sup>5</sup> En dérogation à l’article 7, alinéa 2, les contrats existants au moment de l’entrée en vigueur de la présente loi, conclus entre le département et les prestataires privés et portant sur les conduites de détenus, les conduites médicales et les surveillances hospitalières, ainsi que sur la surveillance externe et interne des établissements pénitentiaires, peuvent être exécutés et reconduits selon les conditions prévues par la loi sur le convoyage et la surveillance des détenus hors des établissements pénitentiaires, du 18 octobre 2019.<sup>(3)</sup>
 
 ### Modifications du 25 mai 2018
 
@@ -366,9 +366,11 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 <sup>10</sup> Les articles 15 et 32 de la présente loi ne sont pas applicables aux membres du personnel pénitentiaire, qui demeurent affiliés à la Caisse de prévoyance de l’Etat de Genève (CPEG), conformément à l’alinéa 9.<sup>(2)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur F 1 50 L sur l’organisation des 03.11.2016 01.03.2017 établissements et le statut du personnel pénitentiaires 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-Modifications :
-
-- 1. n. : 36/6, 36/7, 36/8 25.05.2018 28.07.2018
-- 2. n. : 36/9, 36/10; n.t. : 32, 36/1, 36/2 29.04.2021 26.06.2021
+| F 1 50      L sur l’organisation des établissements et le statut du personnel pénitentiaires | 03.11.2016 01.03.2017 |
+|---|---|
+| Modifications : |  |
+| 1. n. : 36/6, 36/7, 36/8 | 25.05.2018 28.07.2018 |
+| 2. n. : 36/9, 36/10; n.t. : 32, 36/1, 36/2 | 29.04.2021 26.06.2021 |
+| 3. n.t. : 36/5 | 16.11.2023 20.01.2024 |
