@@ -4,7 +4,7 @@ nr: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 short: "LNav"
 link: "https://www.lexfind.ch/fe/de/tol/31606"
-version_date: "2018-05-01"
+version_date: "2024-01-26"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -198,20 +198,9 @@ Les bateaux doivent être munis de permis de navigation et de signes distinctifs
 
 Les détenteurs de bateaux habituellement stationnés à l'étranger doivent être au bénéfice d'une autorisation pour la mise à l’eau du bateau.
 
-#### Section 2<sup>(2)</sup> Contrôle de la capacité de conduire
+#### Section 2<sup>(7)</sup>
 
-##### Art. 21<sup>(2)</sup> Mesures de contrôle <a id="art-21"></a>
-
-<sup>1</sup> Les mesures permettant de contrôler la capacité de conduire des conducteurs de bateaux ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
-
-- a)  le Ministère public;
-- b)  tout policier<sup>(5)</sup>.
-
-<sup>2</sup> Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers<sup>(5)</sup> titulaires d’un grade ou d’une fonction déterminés.
-
-##### Art. 22<sup>(2)</sup> Dispositions applicables <a id="art-22"></a>
-
-Les articles 10 à 19 de l’ordonnance sur le contrôle de la circulation routière, du 28 mars 2007, s’appliquent par analogie.
+#### [Art. 21, 22]<sup>(7)</sup>
 
 ## Chapitre V Usages particuliers
 
@@ -422,3 +411,9 @@ La loi sur la navigation dans les eaux genevoises, du 26 novembre 1987, est abro
 #### Art. 44 Entrée en vigueur <a id="art-44"></a>
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+### H 2 05 L sur la navigation dans les eaux 17.03.2006 16.05.2006 genevoises 
+
+Modifications : 1. n.t. : 41/1 17.11.2006 27.01.2007 2. n.t. : section 2 du chap. IV, 21, 22 27.08.2009 01.01.2011 3. n.t. : 11/4 phr. 1, 11/4a, 11/4c 28.06.2013 01.01.2014 4. n.t. : 3/1 24.01.2014 04.02.2015 5. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (21/1b, 21/2) 6. n. : (d. : chap. VII-VIII >> chap. VIII-IX) 31.08.2017 01.05.2018 chap. VII, 40A, 40B, 40C 7. a. : section 2 du chap. IV, 21, 22 26.01.2024 26.01.2024
