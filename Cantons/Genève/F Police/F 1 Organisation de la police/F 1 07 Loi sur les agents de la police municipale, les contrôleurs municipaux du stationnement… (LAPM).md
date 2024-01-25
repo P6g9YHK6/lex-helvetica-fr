@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2023-07-01"
+version_date: "2024-01-26"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -94,7 +94,7 @@ Lors des engagements mixtes et des engagements sous commandement cantonal, les a
 
 ### Art. 10 Compétence matérielle <a id="art-10"></a>
 
-Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1° la sécurité, la propreté et la salubrité publiques, 2° la tranquillité publique et l'exercice des libertés publiques, 3° l'affichage public, les enseignes et les réclames, 4° la circulation routière, 5° la police rurale, 6° les mesures à prendre pour combattre les épizooties, 7° la surveillance des chiens, 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement;<sup>(7)</sup>
+Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1°  la sécurité, la propreté et la salubrité publiques, 2°  la tranquillité publique et l'exercice des libertés publiques, 3°  l'affichage public, les enseignes et les réclames, 4°  la circulation routière, 5°  la police rurale, 6°  les mesures à prendre pour combattre les épizooties, 7°  la surveillance des chiens, 8°  l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement;<sup>(7)</sup>
 
 - b)  les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer.<sup>(3)</sup>
 
@@ -104,9 +104,8 @@ Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  l
 
 <sup>2</sup> Dans ces mêmes limites, ils sont compétents pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2 CPP).
 
-<sup>3</sup> Toutefois, seuls les commissaires<sup>(10)</sup> de police, au sens de l’article 6, lettre c, de la loi sur la police, du 9 septembre 2014<sup>(10)</sup>, sont compétents pour :
+<sup>3</sup> Toutefois, seuls les commissaires de police au sens des articles 6, alinéa 3, et 12 de la loi sur la police, du 9 septembre 2014, sont compétents pour :<sup>(13)</sup> a)  ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217,
 
-- a)  ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217,
 - al. 2, CPP);
 - b)  prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
 
@@ -212,4 +211,4 @@ Modifications :
 - 6. n.t. : cons. 23.01.2015 21.03.2015
 - 7. n.t. : 10/a 8°; a. : 10/a 9° 19.03.2015 01.01.2016 8. n.t. : 10A/4 23.09.2016 01.01.2017 9. n.t. : rectification selon 7C/1, B 2 05 (3/3) 20.11.2016 20.11.2016 10. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10A/3 phr. 1)
 
-11\. n.t. : rectification selon 7C/1, B 2 05 15.11.2022 15.11.2022 (11A/a) 12. n.t. : 11/5 23.03.2023 01.07.2023
+11\. n.t. : rectification selon 7C/1, B 2 05 15.11.2022 15.11.2022 (11A/a) 12. n.t. : 11/5 23.03.2023 01.07.2023 13. n.t. : 10A/3 phr. 1 26.01.2024 26.01.2024
