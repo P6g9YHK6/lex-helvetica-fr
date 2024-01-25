@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2023-04-29"
+version_date: "2024-01-26"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -192,22 +192,13 @@ Les véhicules de service des Transports publics genevois (TPG) et de leurs sous
 
 Le département auquel est rattaché l’office cantonal des véhicules<sup>(39)</sup> prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
 
-### Art. 9A<sup>(8)</sup> Obligation de renseigner <a id="art-9a"></a>
+### Art. 10<sup>(47)</sup> Obligation de renseigner <a id="art-10"></a>
 
 <sup>1</sup> En cas d’infraction à la loi sur la circulation routière commise avec un véhicule immatriculé au nom d’une personne morale ou immatriculé sous l’adresse d’une entreprise à raison individuelle, le détenteur de ce véhicule est tenu d’indiquer à la police l’identité du conducteur ou de désigner la personne à laquelle le véhicule a été confié.
 
 <sup>2</sup> Si le détenteur est une personne morale, notamment une société anonyme, l’obligation de renseigner incombe à l’administrateur de la société. Lorsqu’il y a plusieurs administrateurs, l’obligation de renseigner incombe au président du conseil d’administration.
 
 <sup>3</sup> Celui qui professionnellement loue des véhicules à moteur doit tenir un registre des locataires auxquels la police peut accéder en tout temps.
-
-### Art. 10<sup>(18)</sup> Contrôle de la capacité de conduire <a id="art-10"></a>
-
-<sup>1</sup> Les mesures permettant de contrôler la capacité de conduire des conducteurs de véhicules ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
-
-- a)  le Ministère public;
-- b)  tout policier<sup>(37)</sup>.
-
-<sup>2</sup> Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers<sup>(37)</sup> titulaires d’un grade ou d’une fonction déterminés.
 
 ### Art. 11<sup>(36)</sup> Enlèvement, saisie et mise en fourrière <a id="art-11"></a>
 
@@ -333,17 +324,17 @@ Modifications et commentaire :
 | a. ad 10 : (autre date d’entrée en vigueur) | 18.12.1987 16.05.1988 |
 |---|---|
 | 1. n.t. : 10/a | 28.11.1991 25.01.1992 |
-| 2. n. : 7/2 phr. 3; n.t. : 3-4 | 01.04.1993 22.05.1993 |
+| 2. n. : 7/2 phr. 3; n.t. : 3, 4 | 01.04.1993 22.05.1993 |
 | 3. n.t. : dénomination du département (2/1, 13) | 28.04.1994 25.06.1994 |
 | 4. n. : 7A | 19.06.1997 23.08.1997 |
 | 5. n.t. : 12/3 | 05.11.1998 01.06.1999 |
-| 6. n. : 6A; a. : chap. VI, 17-19 | 11.06.1999 01.01.2000 |
+| 6. n. : 6A; a. : chap. VI, 17, 18, 19 | 11.06.1999 01.01.2000 |
 | 7. n.t. : 12/3 | 17.03.2000 13.05.2000 |
 | 8. n. : 9A | 14.04.2000 10.06.2000 |
-| 9. n.t. : 12/1-2 | 14.04.2000 10.06.2000 |
-| 10. n. : 12/4-5 | 17.05.2001 14.07.2001 |
+| 9. n.t. : 12/1, 12/2 | 14.04.2000 10.06.2000 |
+| 10. n. : 12/4, 12/5 | 17.05.2001 14.07.2001 |
 | 11. n. : 24; n.t. : 6A, chap. VIII | 25.10.2002 01.01.2003 |
-| 12. n.t. : section 2 du chapitre V, 15-16 | 29.08.2003 25.10.2003 |
+| 12. n.t. : section 2 du chapitre V, 15, 16 | 29.08.2003 25.10.2003 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (2, 5, 9, 10, 12, 13) | 28.02.2006 28.02.2006 |
 | 14. n.t. : 20/1 | 17.11.2006 27.01.2007 |
 | 15. n.t. : 4 | 30.11.2007 01.01.2008 |
@@ -378,3 +369,4 @@ Modifications et commentaire :
 | 44. n.t. : rectification selon 7C/1, B 2 05 (6B) | 15.11.2022 15.11.2022 |
 | 45. n.t. : rectification selon 7C/1, B 2 05 (8B) | 28.02.2023 28.02.2023 |
 | 46. n. : 8I; n.t. : 8B | 03.03.2023 29.04.2023 |
+| 47. a. : 10 (d. : 9A >> 10) | 26.01.2024 26.01.2024 |
