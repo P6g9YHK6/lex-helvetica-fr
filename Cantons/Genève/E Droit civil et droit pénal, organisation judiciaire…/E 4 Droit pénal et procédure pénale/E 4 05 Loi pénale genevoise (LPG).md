@@ -4,7 +4,7 @@ nr: "E 4 05"
 title: "Loi pénale genevoise"
 short: "LPG"
 link: "https://www.lexfind.ch/fe/de/tol/31323"
-version_date: "2022-02-12"
+version_date: "2024-01-26"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -22,10 +22,10 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Application du droit fédéral <a id="art-1"></a>
 
-<sup>1</sup> Sauf prescription contraire de la loi, les dispositions suivantes s'appliquent à titre de droit cantonal supplétif aux infractions prévues par la législation genevoise :
+<sup>1</sup> Sauf prescription contraire de la loi, les dispositions suivantes s’appliquent à titre de droit cantonal supplétif aux infractions prévues par la législation genevoise :
 
-- a)  les articles 1 à 110 du code pénal suisse, du 21 décembre 1937;
-- b)  les articles 1 à 43 de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, hormis l’article 1, alinéa 2, lettres m à o.
+- a)  les articles 1 à 110, 372 à 380, 381 à 383 et 388 à 390 du code pénal suisse, du 21 décembre 1937;
+- b)  les articles 1 à 37, hormis l’article 1, alinéa 2, lettres m et n, de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, et les articles 372 à 379, 381 à 383, 388, alinéas 1 et 2, 389 et 390 du code pénal suisse, du 21 décembre 1937.<sup>(8)</sup>
 
 <sup>2</sup> En matière de contraventions, la tentative et la complicité sont punissables.<sup>(3)</sup>
 
@@ -41,25 +41,25 @@ La présente loi s'applique également aux infractions commises dans un autre ca
 
 ### Art. 3 Refus d'un service légalement dû <a id="art-3"></a>
 
-<sup>1</sup> Le membre d’une autorité et le fonctionnaire qui, après en avoir été régulièrement requis, aura refusé d’accomplir un acte auquel ses fonctions l'astreignent, sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+<sup>1</sup> Le membre d’une autorité et le fonctionnaire qui, après en avoir été régulièrement requis, aura refusé d’accomplir un acte auquel ses fonctions l’astreignent, sera puni d’une peine pécuniaire.<sup>(8)</sup>
 
 <sup>2</sup> Est passible de la même peine tout commandant de la force publique qui, après en avoir été requis, aura refusé de faire agir la force à ses ordres.
 
-### Art. 4 Provocation à la désobéissance <a id="art-4"></a>
+### Art. 4<sup>(8)</sup> Provocation à la désobéissance <a id="art-4"></a>
 
-Le membre d’une autorité et le fonctionnaire qui aura, verbalement ou par l’écriture, l’image, le geste ou tout autre moyen, directement provoqué à la désobéissance aux lois ou à tout acte de l’autorité publique, sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+Le membre d’une autorité et le fonctionnaire qui aura, verbalement ou par l’écriture, l’image, le geste ou tout autre moyen, directement provoqué à la désobéissance aux lois ou à tout acte de l’autorité publique, sera puni d’une peine pécuniaire.
 
 ### Art. 5 Exercice anticipé d'une fonction <a id="art-5"></a>
 
 Le membre d’une autorité et le fonctionnaire qui, astreint au serment, aura commencé l’exercice de ses fonctions sans avoir prêté ce serment, sera puni de l'amende.
 
-### Art. 6 Exercice illégalement prolongé d'une fonction <a id="art-6"></a>
+### Art. 6<sup>(8)</sup> Exercice illégalement prolongé d'une fonction <a id="art-6"></a>
 
-Le membre d’une autorité et le fonctionnaire révoqué, destitué, suspendu ou interdit légalement qui, après en avoir eu la connaissance officielle, aura continué l’exercice de ses fonctions ou qui, étant électif ou temporaire, les aura exercées après avoir été remplacé, sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+Le membre d’une autorité et le fonctionnaire révoqué, destitué, suspendu ou interdit légalement qui, après en avoir eu la connaissance officielle, aura continué l’exercice de ses fonctions ou qui, étant électif ou temporaire, les aura exercées après avoir été remplacé, sera puni d’une peine pécuniaire.
 
-### Art. 7 Négligence en cas d'évasion <a id="art-7"></a>
+### Art. 7<sup>(8)</sup> Négligence en cas d'évasion <a id="art-7"></a>
 
-Le fonctionnaire qui, par négligence, aura laissé s’évader une personne arrêtée, détenue ou renvoyée dans un établissement par décision de justice sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+Le fonctionnaire qui, par négligence, aura laissé s’évader une personne arrêtée, détenue ou renvoyée dans un établissement par décision de justice sera puni d’une peine pécuniaire.
 
 ### Art. 8 Falsification de sceaux officiels <a id="art-8"></a>
 
@@ -177,3 +177,4 @@ E 4 05      L pénale genevoise 17.11.2006 27.01.2007 Modifications :
 - 5. n. : 11C, 11D, 11E, 11F 22.09.2017 01.01.2018
 - 6. n. : 11G 01.03.2018 19.05.2018
 - 7. n.t. : 11A 10.12.2021 12.02.2022
+- 8. n.t. : 1/1, 3/1, 4, 6, 7 26.01.2024 26.01.2024
