@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2023-02-28"
+version_date: "2024-01-26"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -32,7 +32,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - f)   la loi fédérale sur l’entraide internationale en matière pénale, du 20 mars 1981 (ci-après : EIMP);
 - g)  la loi fédérale relative au traité conclu avec les Etats-Unis d’Amérique sur l’entraide judiciaire en matière pénale, du 3 octobre 1975 (ci-après : LTEJUS);
 - h)  la loi fédérale sur la surveillance de la correspondance par poste et télécommunication, du 18 mars 2016 (ci-après : LSCPT);<sup>(17)</sup>
-- i)   la loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues, du 20 juin 2003 (ci-après : LPADN).
+- i)   la loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues, du 20 juin 2003 (ci-après : LPADN);
+- j)   la loi fédérale sur le casier judiciaire informatique VOSTRA, du 17 juin 2016 (ci-après : LCJ).<sup>(19)</sup>
 
 <sup>2</sup> Elle complète les dispositions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010 (ci-après : LOJ).
 
@@ -61,47 +62,45 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a)  l’inobservation d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique, ainsi que l’inobservation, l’impossibilité d’exécuter ou l'absence de nécessité de maintenir l’assistance de probation dont ces interdictions sont assorties (art. 67c, al. 7, phr. 1, CP);
 - b)  l’inobservation de l’assistance de probation ou des règles de conduite, l’impossibilité d’exécuter ou l'absence de nécessité de maintenir l’assistance de probation ou les règles de conduite (art. 95, al. 3, CP).<sup>(11)</sup>
 
-<sup>3</sup> Le Ministère public assume les tâches du service de coordination pour le traitement des données enregistrées dans le casier judiciaire (art. 367, al. 5 CP). Il enregistre notamment les jugements et décisions ultérieures de toutes les juridictions.<sup>(17)</sup>
+#### Art. 3<sup>(19)</sup> Tribunal d’application des peines et des mesures <a id="art-3"></a>
 
-#### Art. 3 Tribunal d’application des peines et des mesures <a id="art-3"></a>
+<sup>1</sup> Le Tribunal d’application des peines et des mesures connaît de toutes les procédures postérieures au jugement, notamment celles visées aux alinéas suivants.
 
-Le Tribunal d’application des peines et des mesures est compétent pour statuer dans toutes les procédures postérieures au jugement, notamment pour :
+<sup>2</sup> Il est compétent pour :
 
-- a) <sup>(11)</sup>
-- b) <sup>(11)</sup>
-- c) <sup>(11)</sup>
-- d) <sup>(11)</sup>
-- e)  ordonner la prolongation de la mesure thérapeutique institutionnelle (art. 59, al. 4, phr. 2, et 60, al. 4, phr. 2, CP);
-- f)   ordonner la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle, fixer le délai d’épreuve, ordonner un traitement ambulatoire, ordonner une assistance de probation et imposer des règles de conduite (art. 62, al. 1 à 3, et 62d CP);
-- g)  prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62, al. 4, et 62d CP);
-- h)  ordonner la réintégration de la personne libérée conditionnellement de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a, al. 3, CP);
-- i)   renoncer à ordonner la réintégration ou une nouvelle mesure à l’encontre de la personne libérée conditionnellement de l’exécution d’une mesure thérapeutique institutionnelle et lui adresser un avertissement, ordonner un traitement ambulatoire, ordonner une assistance de probation, lui imposer des règles de conduite et prolonger le délai d’épreuve (art. 62a, al. 5, CP);
-- j)   lever la mesure thérapeutique institutionnelle, ordonner l’exécution du reste de la peine privative de liberté suspendue, suspendre l’exécution du reste de la peine privative de liberté, ordonner une nouvelle mesure, ordonner l’internement et proposer une mesure de protection (art. 62c, al. 1 à 5, et 62d CP);<sup>(3)</sup>
-- k)  remplacer une mesure thérapeutique institutionnelle par une autre (art. 62c, al. 6, et 62d CP);
-- l)   ordonner le traitement institutionnel initial temporaire de l’auteur astreint à un traitement ambulatoire (art. 63, al. 3, CP) lorsque la juridiction de jugement ne l’a pas prescrit;
-- m) prolonger le traitement ambulatoire (art. 63, al. 4, phr. 2, CP);
-- n)  ordonner la poursuite ou l’arrêt du traitement ambulatoire (art. 63a, al. 1 et 2, CP);
-- o)  statuer sur l’exécution de la peine privative de liberté suspendue pendant un traitement ambulatoire, ordonner la poursuite du traitement ambulatoire durant l’exécution de la peine privative de liberté, déterminer dans quelle mesure la durée du traitement ambulatoire est imputée sur la peine privative de liberté mise à exécution, suspendre l’exécution du reste de la peine privative de liberté et remplacer l’exécution de la peine privative de liberté par une mesure thérapeutique institutionnelle (art. 63b CP);
-- p)  fixer le moment de la libération conditionnelle de l’exécution de la peine privative de liberté lorsque l’internement a été ordonné (art. 64, al. 3, CP);
-- q)  ordonner la libération conditionnelle de l’exécution de l’internement, fixer le délai d’épreuve, ordonner une assistance de probation et imposer des règles de conduite (art. 64a, al. 1, 64b, al. 1, lettre a, et al. 2, et 64c, al. 4, phr. 2, CP);
-- r)   prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution de l’internement (art. 64a, al. 2, et 64c, al. 4, phr. 2, CP);
-- s)  ordonner la réintégration de la personne libérée conditionnellement de l’exécution de l’internement (art. 64a, al. 3, et 64c, al. 4, phr. 2, CP);
-- t)   examiner si de nouvelles connaissances scientifiques pourraient permettre de traiter l’auteur interné à vie, lui proposer un traitement, lever l’internement à vie et ordonner une mesure thérapeutique institutionnelle (art. 64c, al. 1 à 3 et 5, CP);
-- u)  ordonner la libération conditionnelle de l’exécution de l’internement à vie (art. 64c, al. 4 et 5, CP);
-- v)  ordonner une mesure thérapeutique institutionnelle dont les conditions se réalisent avant ou pendant l’exécution de la peine privative de liberté ou de l’internement et prononcer la suspension de l’exécution du solde de la peine (art. 64b, al. 1, lettre b, et al. 2, et 65, al. 1, CP);
-- w)  prolonger l’interdiction d’exercer une activité (art. 67, al. 6, phr. 2, CP);<sup>(11)</sup>
-- wa) prolonger l’interdiction de contact et l’interdiction géographique (art. 67b, al. 5, CP);<sup>(11)</sup>
-- wb) lever l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, ainsi qu’en limiter la durée ou le contenu (art. 67c, al. 4 à 6, CP);<sup>(11)</sup>
-- wc) recevoir le rapport constatant l’inobservation d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique, ainsi que l’inobservation, l’impossibilité d’exécuter ou l'absence de nécessité de maintenir l’assistance de probation dont ces interdictions sont assorties, puis lever l’assistance de probation ou en ordonner une nouvelle (art. 67c, al. 7, CP);<sup>(11)</sup>
-- wd) étendre, ajouter ou prononcer subséquemment une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 67d CP);<sup>(11)</sup>
-- x)  restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 70,
-- al. 4, phr. 2, CP);
-- y)  allouer au lésé le montant de la peine pécuniaire et de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation, les créances compensatrices et le montant du cautionnement préventif lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP);
-- z)  renoncer à faire exécuter la peine privative de liberté (art. 75, al. 6, CP);
-- za) ordonner la libération conditionnelle de l’exécution de la peine privative de liberté, fixer le délai d’épreuve, ordonner une assistance de probation et imposer des règles de conduite (art. 86 et 87, al. 1 et 2, CP);
-- zb) prolonger l’assistance de probation, prolonger les règles de conduite et en ordonner de nouvelles (art. 87, al. 3, CP);
-- zc) ordonner l’interruption puis la reprise de l’exécution de la peine privative de liberté ou de la mesure entraînant une privation de liberté (art. 92 CP);
-- zd) recevoir le rapport constatant l’inobservation, l’impossibilité d’exécuter ou la contingence de l’assistance de probation ou des règles de conduite, puis prolonger le délai d’épreuve, lever l’assistance de probation, en ordonner une nouvelle, modifier les règles de conduite, les révoquer, en imposer de nouvelles, révoquer le sursis et ordonner la réintégration dans l’exécution de la peine ou de la mesure (art. 95, al. 3 à 5, CP).
+- a)  ordonner la prolongation de la mesure thérapeutique institutionnelle (art. 59, al. 4, phr. 2, et art. 60, al. 4, phr. 2, CP);
+- b)  prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62, al. 4, et art. 62d CP);
+- c)  ordonner la réintégration de la personne libérée conditionnellement de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a, al. 3, CP);
+- d)  renoncer à ordonner la réintégration ou une nouvelle mesure à l’encontre de la personne libérée conditionnellement de l’exécution d’une mesure thérapeutique institutionnelle et lui adresser un avertissement, ordonner un traitement ambulatoire, ordonner une assistance de probation, lui imposer des règles de conduite et prolonger le délai d’épreuve (art. 62a, al. 5, CP);
+- e)  lever la mesure thérapeutique institutionnelle, ordonner l’exécution du reste de la peine privative de liberté suspendue, suspendre l’exécution du reste de la peine privative de liberté, ordonner une nouvelle mesure thérapeutique institutionnelle, ordonner l’internement et proposer une mesure de protection de l’adulte (art. 62c, al. 1 à 5, et art. 62d CP);
+- f)   remplacer la mesure thérapeutique institutionnelle par une autre (art. 62c, al. 6, et art. 62d CP);
+- g)  prolonger le traitement ambulatoire (art. 63, al. 4, phr. 2, CP);
+- h)  ordonner la poursuite ou l’arrêt du traitement ambulatoire (art. 63a, al. 1 et 2, CP);
+- i)   statuer sur l’exécution de la peine privative de liberté suspendue pendant un traitement ambulatoire, ordonner la poursuite du traitement ambulatoire durant l’exécution de la peine privative de liberté, déterminer dans quelle mesure la durée du traitement ambulatoire est imputée sur la peine privative de liberté mise à exécution, suspendre l’exécution du reste de la peine privative de liberté et remplacer l’exécution de la peine privative de liberté par une mesure thérapeutique institutionnelle (art. 63b CP);
+- j)   fixer le moment de la libération conditionnelle de l’exécution de la peine privative de liberté lorsque l’internement a été ordonné (art. 64, al. 3, CP);
+- k)  prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution de l’internement (art. 64a, al. 2, et art. 64c, al. 4, phr. 2, CP);
+- l)   ordonner la réintégration de la personne libérée conditionnellement de l’exécution de l’internement (art. 64a, al. 3, et art. 64c, al. 4, phr. 2, CP);
+- m) examiner si de nouvelles connaissances scientifiques pourraient permettre de traiter l’auteur interné à vie, lui proposer un traitement, lever l’internement à vie et ordonner une mesure thérapeutique institutionnelle (art. 64c, al. 1 à 3 et 5, CP);
+- n)  ordonner la libération conditionnelle de l’exécution de l’internement à vie (art. 64c, al. 4 et 5, CP);
+- o)  ordonner une mesure thérapeutique institutionnelle dont les conditions se réalisent avant ou pendant l’exécution de la peine privative de liberté ou de l’internement et prononcer la suspension de l’exécution du solde de la peine (art. 64b, al. 1, lettre b, et al. 2, et art. 65, al. 1, CP);
+- p)  prolonger l’interdiction de contact et l’interdiction géographique (art. 67b, al. 5, CP);
+- q)  recevoir le rapport constatant l’inobservation de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique, ainsi que l’inobservation, l’impossibilité d’exécuter ou l’absence de nécessité de maintenir l’assistance de probation dont ces interdictions sont assorties, puis lever l’assistance de probation ou en ordonner une nouvelle (art. 67c, al. 7, CP);
+- r)   étendre, ajouter ou prononcer subséquemment une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique (art. 67d CP);
+- s)  restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale, l’ordonnance de classement ou l’ordonnance de confiscation (art. 70, al. 4, phr. 2, CP);
+- t)   allouer au lésé le montant de la peine pécuniaire et de l’amende payées par le condamné, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation, les créances compensatrices et le montant du cautionnement préventif lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale, l’ordonnance de classement ou l’ordonnance de confiscation (art. 73, al. 3, CP);
+- u)  prolonger l’assistance de probation, prolonger les règles de conduite et en ordonner de nouvelles (art. 87, al. 3, CP);
+- v)  recevoir le rapport constatant l’inobservation, l’impossibilité d’exécuter ou l’absence de nécessité de maintenir l’assistance de probation ou les règles de conduite, puis prolonger le délai d’épreuve, lever l’assistance de probation, en ordonner une nouvelle, modifier les règles de conduite, les révoquer, en imposer de nouvelles, révoquer le sursis et ordonner la réintégration dans l’exécution de la peine ou de la mesure (art. 95, al. 3 à 5, CP).
+
+<sup>3</sup> Il est également compétent pour :
+
+- a)  ordonner la libération conditionnelle de l’exécution de la mesure thérapeutique institutionnelle, fixer le délai d’épreuve, ordonner un traitement ambulatoire, ordonner une assistance de probation et imposer des règles de conduite (art. 62, al. 1 à 3, et art. 62d CP);
+- b)  libérer définitivement l’auteur lorsque la durée maximale prévue aux articles 60 et 61 CP est atteinte et si les conditions de la libération conditionnelle sont réunies (art. 62b, al. 1, CP);
+- c)  ordonner le traitement institutionnel initial temporaire de l’auteur astreint à un traitement ambulatoire (art. 63, al. 3, CP) lorsque la juridiction de jugement ne l’a pas prescrit;
+- d)  ordonner la libération conditionnelle de l’exécution de l’internement, fixer le délai d’épreuve, ordonner une assistance de probation et imposer des règles de conduite (art. 64a, al. 1, art. 64b, al. 1, lettre a, et al. 2, et art. 64c, al. 4, phr. 2, CP);
+- e)  lever l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, ainsi qu’en limiter la durée ou le contenu (art. 67c, al. 4 à 6, CP);
+- f)   renoncer à faire exécuter la peine privative de liberté (art. 75, al. 6, CP);
+- g)  ordonner la libération conditionnelle de l’exécution de la peine privative de liberté, fixer le délai d’épreuve, ordonner une assistance de probation et imposer des règles de conduite (art. 86 et art. 87, al. 1 et 2, CP);
+- h)  ordonner l’interruption puis la reprise de l’exécution de la peine privative de liberté ou de la mesure entraînant une privation de liberté (art. 92 CP).
 
 ### Chapitre II Autres autorités
 
@@ -138,22 +137,24 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - d)  s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer de manière catégorique sur cette question, saisir la commission visée à l’article 4 (art. 75a, al. 1, et art. 90, al. 4bis, CP);<sup>(11)</sup>
 - e)  statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution d'une peine ou d'une mesure (art. 92a CP).<sup>(11)</sup>
 
-<sup>2</sup> Le département est compétent pour :<sup>(11)</sup> a)  ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
+<sup>2</sup> Le département est compétent pour :<sup>(11)</sup> a)  ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1, et art. 106, al. 5, CP);<sup>(19)</sup>
 
-- b) <sup>(11)</sup>
-- c)  statuer sur le report de l'exécution de l'expulsion (art. 66D CP);<sup>(17)</sup>
-- d)  ordonner l’utilisation d’un appareil technique fixé à l’auteur pour exécuter l’interdiction de contact ou l’interdiction géographique (art. 67b, al. 3, CP);<sup>(11)</sup>
-- da)     ordonner une assistance de probation pour toute la durée de l'interdiction d'exercer une activité, de l'interdiction de contact ou de l'interdiction géographique (art. 67c, al. 7bis CP);<sup>(17)</sup>
-- e)  prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des décisions visées aux articles 75, alinéa 6, et 86 à 89 CP;<sup>(11)</sup>
-- f)   fournir l’assistance de probation et rédiger les rapports y relatifs (art. 93 et 95, al. 1, phr. 1, CP);<sup>(11)</sup>
-- g)  contrôler l’observation des règles de conduite et rédiger les rapports y relatifs (art. 94 et 95, al. 1, phr. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;<sup>(11)</sup>
-- h)  contrôler l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact et de l’interdiction géographique, ainsi que rédiger les rapports y relatifs (art. 95, al. 1, phr. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;<sup>(11)</sup>
-- i)   faire exécuter les peines et les mesures (art. 372 CP);<sup>(11)</sup>
-- ia) déterminer la nature et la forme du travail d'intérêt général à exécuter (art. 375, al. 2 CP);<sup>(17)</sup>
-- j)   surveiller les associations privées chargées de l’assistance de probation (art. 376, al. 1, phr. 2, CP);<sup>(11)</sup>
-- k)  exploiter les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 et 3, CP);<sup>(11)</sup>
-- l)   surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP);<sup>(11)</sup>
-- m) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP).<sup>(11)</sup>
+- b)  libérer définitivement la personne libérée conditionnellement de l’exécution d’une mesure thérapeutique institutionnelle si elle a subi la mise à l’épreuve avec succès (art. 62b, al. 1, CP);<sup>(19)</sup>
+- c)  dire que la peine privative de liberté suspendue n’est pas exécutée si le traitement ambulatoire s’est achevé avec succès (art. 63b, al. 1, CP);<sup>(19)</sup>
+- d)  libérer définitivement la personne libérée conditionnellement de l’exécution d’un internement si elle a subi la mise à l’épreuve avec succès (art. 64a, al. 5, CP);<sup>(19)</sup>
+- e)  statuer sur le report de l'exécution de l'expulsion (art. 66D CP);<sup>(19)</sup>
+- f)   ordonner l’utilisation d’un appareil technique fixé à l’auteur pour exécuter l’interdiction de contact ou l’interdiction géographique (art. 67b, al. 3, CP);<sup>(19)</sup>
+- g)  ordonner une assistance de probation pour toute la durée de l'interdiction d'exercer une activité, de l'interdiction de contact ou de l'interdiction géographique (art. 67c, al. 7bis CP);<sup>(19)</sup>
+- h)  prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des décisions visées aux articles 75, alinéa 6, et 86 à 89 CP;<sup>(19)</sup>
+- i)   fournir l’assistance de probation et rédiger les rapports y relatifs (art. 93 et 95, al. 1, phr. 1, CP);<sup>(19)</sup>
+- j)   contrôler l’observation des règles de conduite et rédiger les rapports y relatifs (art. 94 et 95, al. 1, phr. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;<sup>(19)</sup>
+- k)  contrôler l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact et de l’interdiction géographique, ainsi que rédiger les rapports y relatifs (art. 95, al. 1, phr. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;<sup>(19)</sup>
+- l)   faire exécuter les peines et les mesures (art. 372 CP);<sup>(19)</sup>
+- m) déterminer la nature et la forme du travail d'intérêt général à exécuter (art. 375, al. 2 CP);<sup>(19)</sup>
+- n)  surveiller les associations privées chargées de l’assistance de probation (art. 376, al. 1, phr. 2, CP);<sup>(19)</sup>
+- o)  exploiter les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 et 3, CP);<sup>(19)</sup>
+- p)  surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP);<sup>(19)</sup>
+- q)  fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP).<sup>(19)</sup>
 
 <sup>3</sup> Le département assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure.<sup>(11)</sup>
 
@@ -167,8 +168,6 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 impose à l’autorité désignée d’obtenir l’approbation de l’entité administrative immédiatement supérieure.<sup>(11)</sup>
 
 <sup>6</sup> Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
-
-#### Art. 5A<sup>(13)</sup> <a id="art-5a"></a>
 
 #### Art. 6 Conseil d’Etat <a id="art-6"></a>
 
@@ -244,19 +243,11 @@ En matière de procédure pénale, sont régies par le code de procédure pénal
 
 La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en faveur de la juridiction de jugement habilitée à prononcer la sanction la plus grave.
 
-#### Art. 12A<sup>(11)</sup> Peine d’ensemble <a id="art-12a"></a>
+#### Art. 12A<sup>(19)</sup> Peine d’ensemble <a id="art-12a"></a>
 
-<sup>1</sup> Le Tribunal pénal est compétent pour fixer une peine d’ensemble lorsque le condamné aurait dû faire l’objet d’une peine complémentaire (art. 34, al. 3, CPP).
+<sup>1</sup> Le Tribunal d’application des peines et des mesures est compétent pour fixer une peine d’ensemble lorsque le condamné aurait dû faire l’objet d’une peine complémentaire (art. 34, al. 3, CPP).
 
-<sup>2</sup> L’alinéa 1 s'applique par analogie lorsque des ordonnances pénales ou des jugements rendus dans le seul canton de Genève sont concernés.
-
-<sup>3</sup> Le Tribunal pénal statue en tant que :
-
-- a)  Tribunal criminel lorsque la peine d’ensemble est une peine privative de liberté susceptible d’excéder 10 ans;
-- b)  Tribunal correctionnel lorsque la peine d’ensemble est une peine privative de liberté susceptible d’excéder 2 ans, mais sans dépasser 10 ans;
-- c)  Tribunal de police dans les autres cas.
-
-<sup>4</sup> Le condamné saisit le Tribunal pénal au moyen d’une requête écrite.
+<sup>2</sup> L’alinéa 1 s’applique par analogie lorsque des ordonnances pénales ou des jugements rendus dans le seul canton de Genève sont concernés. Le CPP s’applique à titre de droit cantonal supplétif. La procédure est notamment régie par les articles 363 à 365 CPP.
 
 #### Art. 13 Langue de la procédure <a id="art-13"></a>
 
@@ -287,11 +278,7 @@ La loi sur les jours fériés, du 3 novembre 1951, détermine quels sont les jou
 
 L’assistance de la partie plaignante et des autres participants à la procédure est réservée aux avocats qui, en vertu de la loi fédérale sur la libre circulation des avocats, du 23 juin 2000, sont habilités à représenter les parties devant les tribunaux (art. 127, al. 4, phr. 2, CPP).
 
-#### Art. 19 Assistance judiciaire pour les autres participants à la procédure <a id="art-19"></a>
-
-<sup>1</sup> La direction de la procédure est compétente pour accorder l’assistance judiciaire aux autres participants à la procédure.
-
-<sup>2</sup> Les articles 136 à 138 et 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.<sup>(11)</sup>
+#### Art. 19<sup>(19)</sup> <a id="art-19"></a>
 
 #### Art. 20 Etablissement de la situation financière <a id="art-20"></a>
 
@@ -341,13 +328,13 @@ Revêtent la qualité d’experts officiels (art. 183, al. 2, CPP) :
 
 #### Art. 26 Compétences de la police <a id="art-26"></a>
 
-<sup>1</sup> Tout policier<sup>(12)</sup> est compétent pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2, CPP).
+<sup>1</sup> Toute policière ou tout policier peut ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2, CPP).<sup>(19)</sup>
 
-<sup>2</sup> Toutefois, seul le commandant de la police cantonale et les commissaires de police sont compétents pour :<sup>(9)</sup> a)  ordonner l’arrestation provisoire et la conduite au poste de police d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217, al. 2, CPP);
+<sup>2</sup> Toutefois, seuls la commandante ou le commandant, la commandante adjointe ou le commandant adjoint et les commissaires de police sont compétents pour :<sup>(19)</sup> a)  ordonner l’arrestation provisoire et la conduite au poste de police d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217, al. 2, CPP);
 
 - b)  prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
 
-<sup>3</sup> Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut réserver par règlement la compétence pour ordonner ou exécuter d’autres mesures de contrainte à des policiers<sup>(12)</sup> titulaires d’un grade ou d’une fonction déterminés (art. 198, al. 2, CPP).<sup>(11)</sup>
+<sup>3</sup> Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut réserver la compétence pour ordonner ou exécuter certaines mesures de contrainte à des policières ou des policiers titulaires d’un grade ou d’une fonction déterminés (art. 198, al. 2, CPP).<sup>(19)</sup>
 
 #### Art. 27 Récompense <a id="art-27"></a>
 
@@ -437,14 +424,6 @@ Dans la procédure pénale en matière de contraventions, le Ministère public a
 - d)  le tiers qui sollicite la remise de valeurs patrimoniales confisquées (art. 364, al. 2, CPP);
 - e)  le lésé qui sollicite l’allocation d’une peine pécuniaire, d’une amende, d’objets ou de valeurs patrimoniales confisqués ou le produit de leur réalisation, de créances compensatrices ou du montant du cautionnement préventif (art. 364, al. 2, CPP).
 
-#### Art. 36A<sup>(11)</sup> Privation de liberté en vue d’une décision judiciaire ultérieure indépendante <a id="art-36a"></a>
-
-<sup>1</sup> Lorsque des motifs de détention apparaissent dans le cadre d’une procédure postérieure au jugement pendante devant le Tribunal d’application des peines et des mesures conformément à l’article 36, la direction de la procédure exécute la procédure de détention en appliquant par analogie l’article 224 CPP et demande au Tribunal des mesures de contrainte d’ordonner la détention pour des motifs de sûreté.
-
-<sup>2</sup> S’il y a péril en la demeure et qu’aucune procédure postérieure au jugement n’est encore pendante, le Ministère public peut décerner un mandat d’amener à l'encontre du condamné et proposer au Tribunal des mesures de contrainte, sans retard mais au plus tard dans les 48 heures à compter de l’arrestation, d’ordonner la détention pour des motifs de sûreté ou une mesure de substitution. Dans le même délai, il doit saisir le Tribunal d’application des peines et des mesures conformément à l’article 36.
-
-<sup>3</sup> Les articles 196 à 240 CPP s’appliquent à titre de droit cantonal supplétif.
-
 #### Art. 37 Prévenus irresponsables <a id="art-37"></a>
 
 Lorsqu’un prévenu irresponsable doit faire l’objet d’une mesure, le Ministère public saisit le Tribunal correctionnel (art. 374, al. 1, CPP).
@@ -490,24 +469,23 @@ Lorsqu’un prévenu irresponsable doit faire l’objet d’une mesure, le Minis
 
 <sup>1</sup> Le Tribunal d’application des peines et des mesures connaît des procédures postérieures au jugement visées à l’article 3, aux fins desquelles le droit fédéral n’impose pas l’intervention du juge (art. 363, al. 3, et art. 439, al. 1, CPP).
 
-<sup>2</sup> Le code de procédure pénale suisse, du 5 octobre 2007, s’applique à titre de droit cantonal supplétif (art. 439, al. 1, CPP). La procédure est notamment régie par les articles 363 à 365 CPP et leurs dispositions cantonales d’application.
+<sup>2</sup> Le CPP s’applique à titre de droit cantonal supplétif (art. 439, al. 1, CPP). La procédure est notamment régie par les articles 363 à 364b, ainsi que par l’article 365, alinéas 1 et 2, CPP.<sup>(19)</sup>
 
-#### Art. 41A<sup>(11)</sup> Privation de liberté aux fins d’une procédure d’exécution des décisions <a id="art-41a"></a>
+<sup>3</sup> Le Tribunal d’application des peines et des mesures statue sous la forme :
 
-<sup>1</sup> Lorsque des motifs de détention apparaissent dans le cadre d’une procédure postérieure au jugement pendante devant le Tribunal d’application des peines et des mesures conformément à l’article 41, la direction de la procédure exécute la procédure de détention en appliquant par analogie l’article 224 CPP et demande au Tribunal des mesures de contrainte d’ordonner la détention pour des motifs de sûreté.
+- a)  de jugements dans les cas visés à l’article 3, alinéa 2;
+- b)  d’ordonnances ou de décisions dans les cas visés à l’article 3, alinéa 3.<sup>(19)</sup>
 
-<sup>2</sup> S’il y a péril en la demeure et qu’aucune procédure postérieure au jugement n’est encore pendante, le Ministère public peut décerner un mandat d’amener à l’encontre du condamné et proposer au Tribunal des mesures de contrainte, sans retard mais au plus tard dans les 48 heures à compter de l'arrestation, d’ordonner la détention pour des motifs de sûreté ou une mesure de substitution. Dans le même délai, il doit saisir le Tribunal d’application des peines et des mesures conformément à l’article 41.
+#### Art. 42<sup>(19)</sup> Cour de justice <a id="art-42"></a>
 
-<sup>3</sup> Les articles 196 à 240 CPP s’appliquent à titre de droit cantonal supplétif.
+<sup>1</sup> La chambre pénale de recours de la Cour de justice connaît (art. 439, al. 1, CPP) des recours dirigés contre :
 
-#### Art. 42<sup>(1)</sup> Cour de justice <a id="art-42"></a>
+- a)  les décisions rendues par le département, ses offices et ses services conformément à l’article 40;
+- b)  les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’article 41.
 
-<sup>1</sup> La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre :
+<sup>2</sup> La chambre pénale d’appel et de révision de la Cour de justice connaît (art. 439, al. 1, CPP) des appels dirigés contre les jugements rendus par le Tribunal d’application des peines et des mesures statuant conformément à l’article 41.
 
-- a)  les décisions rendues par le département, ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP);<sup>(11)</sup>
-- b)  les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’article 41 (art. 439, al. 1, CPP).
-
-<sup>2</sup> Le code de procédure pénale suisse, du 5 octobre 2007, s’applique à titre de droit cantonal supplétif (art. 439, al. 1, CPP). La procédure est notamment régie par les articles 379 à 397 CPP.<sup>(11)</sup>
+<sup>3</sup> Le CPP s’applique à titre de droit cantonal supplétif (art. 439, al. 1, CPP). Les procédures de recours et d’appel sont notamment régies par les articles 379 à 409 CPP.
 
 #### Art. 43 Publications officielles <a id="art-43"></a>
 
@@ -818,7 +796,9 @@ La présentation à un Etat étranger d’une demande d’exécution d’une dé
 
 <sup>3</sup> La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP).<sup>(11)</sup>
 
-<sup>4</sup> Le code de procédure pénale suisse, du 5 octobre 2007, s'applique à titre de droit cantonal supplétif. La procédure devant le Tribunal d'application des peines et des mesures est régie notamment par les articles 363 à 365 CPP et leurs dispositions cantonales d'application, celle devant la chambre pénale de recours de la Cour de justice, notamment par les articles 379 à 397 CPP.<sup>(11)</sup>
+<sup>4</sup> La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements rendus par le Tribunal d’application des peines et des mesures statuant conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP).<sup>(19)</sup>
+
+<sup>5</sup> Le CPP s’applique à titre de droit cantonal supplétif. La procédure devant le Tribunal d’application des peines et des mesures est régie notamment par les articles 363 à 365 CPP, celle devant la Cour de justice, notamment par les articles 379 à 409 CPP.<sup>(19)</sup>
 
 ##### Art. 80 Procédure pénale des mineurs <a id="art-80"></a>
 
@@ -831,7 +811,9 @@ La présentation à un Etat étranger d’une demande d’exécution d’une dé
 
 <sup>3</sup> La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre les ordonnances, les décisions et les actes de procédure du Tribunal des mineurs statuant conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP).<sup>(11)</sup>
 
-<sup>4</sup> Le code de procédure pénale suisse, du 5 octobre 2007, s'applique à titre de droit cantonal supplétif. La procédure devant le Tribunal des mineurs est régie notamment par les articles 363 à 365 CPP et leurs dispositions cantonales d'application, celle devant la chambre pénale de recours de la Cour de justice, notamment par les articles 379 à 397 CPP.<sup>(11)</sup>
+<sup>4</sup> La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements rendus par le Tribunal des mineurs statuant conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP).<sup>(19)</sup>
+
+<sup>5</sup> Le CPP s’applique à titre de droit cantonal supplétif. La procédure devant le Tribunal des mineurs est régie notamment par les articles 363 à 365 CPP, celle devant la Cour de justice, notamment par les articles 379 à 409 CPP.<sup>(19)</sup>
 
 ## Titre VIII Application de la loi fédérale relative au traité conclu avec les Etats- Unis d'Amérique sur l'entraide judiciaire en matière pénale (LTEJUS) 
 
@@ -909,9 +891,23 @@ L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1,
 
 Le Ministère public assume les tâches du service central visé à l’article 12, alinéa 1, phrase 2, de l’ordonnance fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues, du 3 décembre 2004.
 
-## Titre XI Dispositions finales et transitoires
+### Titre XI<sup>(19)</sup> Application de la loi fédérale sur le casier judiciaire informatique VOSTRA (LCJ) 
 
-### Art. 86 Clause abrogatoire <a id="art-86"></a>
+#### Art. 85B<sup>(19)</sup> Service cantonal de coordination <a id="art-85b"></a>
+
+Le Ministère public est le service cantonal de coordination (SERCO) chargé de traiter les données du casier judiciaire (art. 4, al. 1, LCJ).
+
+#### Art. 85C<sup>(19)</sup> Transmission et saisie des données <a id="art-85c"></a>
+
+<sup>1</sup> Les autorités visées à l’article 6, alinéa 1, LCJ transmettent au Ministère public les données qu’elles génèrent (art. 6, al. 2, LCJ).
+
+<sup>2</sup> Le Grand Conseil et la commission formée en son sein transmettent au Ministère public les données qu’ils génèrent en matière de grâce (art. 7, al. 2, LCJ).
+
+<sup>3</sup> Le Ministère public saisit les données susmentionnées.
+
+### Titre XII<sup>(19)</sup> Dispositions finales et transitoires
+
+#### Art. 86 Clause abrogatoire <a id="art-86"></a>
 
 Sont abrogés :
 
@@ -920,11 +916,11 @@ Sont abrogés :
 - c)  la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973;
 - d)  la loi relative au concordat sur l’entraide judiciaire et la coopération intercantonale en matière pénale, du 10 juin 1993.<sup>(1)</sup>
 
-### Art. 87 Entrée en vigueur <a id="art-87"></a>
+#### Art. 87 Entrée en vigueur <a id="art-87"></a>
 
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-### Art. 88<sup>(11)</sup> Dispositions transitoires <a id="art-88"></a>
+#### Art. 88<sup>(11)</sup> Dispositions transitoires <a id="art-88"></a>
 
 Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’article 1, alinéa 1, s’appliquent à titre de droit cantonal supplétif.
 
@@ -932,12 +928,13 @@ Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’
 
 Modifications :
 
-1\. n. : 4/6, 34A, 79/4, 80/4, 86/d; 27.05.2011 27.09.2011 n.t. : 42, 79/3, 80/3, 83, 85;
-
+- 1. n. : 4/6, 34A, 79/4, 80/4, 86/d; 27.05.2011 27.09.2011 n.t. : 42, 79/3, 80/3, 83, 85;
 - a. : 3/ze, 11/5
 
-2\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) 3. n.t. : 3/j 11.10.2012 01.01.2013 4. n. : 10A 21.02.2013 01.06.2013 5. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (4/3b, 4/4) 6. n.t. : 25/a 26.04.2013 01.10.2013 7. n.t. : rectification selon 7C/1, B 2 05 03.06.2013 03.06.2013 (49/1) 8. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) 9. n.t. : 26/2 phr. 1 09.09.2014 01.05.2016 10. n. : 5A 04.02.2016 09.04.2016 11. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 23.09.2016 01.01.2017 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, (d. : 5/2d-k 01.01.2018 >> 5/2e-l) 5/2d, (d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
+2\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) 3. n.t. : 3/j 11.10.2012 01.01.2013 4. n. : 10A 21.02.2013 01.06.2013 5. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (4/3b, 4/4) 6. n.t. : 25/a 26.04.2013 01.10.2013 7. n.t. : rectification selon 7C/1, B 2 05 03.06.2013 03.06.2013 (49/1) 8. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) 9. n.t. : 26/2 phr. 1 09.09.2014 01.05.2016 10. n. : 5A 04.02.2016 09.04.2016 11. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 23.09.2016 01.01.2017 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, (d. : 5/2d-k >> 5/2e-l) 5/2d, (d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
 
 - a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 (d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2;
 
-a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c 01.01.2018 12. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66 phr. 1, 70, 73, 85/2, 85/3) 13. a. : 5A 30.08.2018 24.11.2018 14. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (5A/1, 5A/2) 15. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (63 phr. 1) 16. n. : 33/3 29.01.2021 26.03.2022 17. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A; 26.03.2021 22.05.2021 n.t. : 1/1h, 83 18. n.t. : rectification selon 7C/1, B 2 05 28.02.2023 28.02.2023 (10A (note), 10A/c)
+a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c 01.01.2018 12. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66 phr. 1, 70, 73, 85/2, 85/3) 13. a. : 5A 30.08.2018 24.11.2018 14. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (5A/1, 5A/2) 15. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (63 phr. 1) 16. n. : 33/3 29.01.2021 26.03.2022 17. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A; 26.03.2021 22.05.2021 n.t. : 1/1h, 83 18. n.t. : rectification selon 7C/1, B 2 05 28.02.2023 28.02.2023 (10A (note), 10A/c) 19. n. : 1/1j, (d. : 5/2c-m >> 5/2e-q) 5/2b, 26.01.2024 26.01.2024 5/2c, 5/2d, 41/3, 79/5, 80/5, (d. : titre XI >> titre XII) titre XI, 85B, 85C; n.t. : 3, 5/2a, 12A, 26/1, 26/2 phr. 1, 26/3, 41/2, 42, 79/4, 80/4;
+
+- a. : 2/3, 19, 36A, 41A
