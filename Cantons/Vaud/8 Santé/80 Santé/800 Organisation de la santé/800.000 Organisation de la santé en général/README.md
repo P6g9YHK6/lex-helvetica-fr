@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,3 +18,5 @@
 | [800.032](800.032%20D%C3%A9cret%20sur%20la%20r%C3%A9gulation%20des%20%C3%A9quipements%20m%C3%A9dico-techniques%20lourds%20%28DREMTL%29.md) | Décret sur la régulation des équipements médico-techniques lourds | DREMTL | 2015-12-15 | 2020-12-16 |
 | [800.032.1](800.032.1%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20pr%C3%A9vus%20par%20le%20d%C3%A9cret%20sur%20la%20r%C3%A9gulation%20des%20%C3%A9quipements%E2%80%A6%20%28AE-REMTL%29.md) | Arrêté fixant les émoluments prévus par le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds | AE-REMTL | 2015-12-15 | 2020-12-15 |
 | [800.033](800.033%20D%C3%A9cret%20sur%20le%20d%C3%A9veloppement%20d%27outils%20et%20de%20processus%20favorisant%20la%20continuit%C3%A9%20et%20la%20coordination%E2%80%A6%20%28DCCS%29.md) | Décret sur le développement d'outils et de processus favorisant la continuité et la coordination des soins | DCCS | 2017-09-01 | 2018-01-01 |
+| [800.034](800.034%20D%C3%A9cret%20approuvant%20la%20Convention%20intercantonale%20en%20mati%C3%A8re%20de%20sant%C3%A9%20num%C3%A9rique%20%28D-CSN%29.md) | Décret approuvant la Convention intercantonale en matière de santé numérique | D-CSN | 2024-02-01 | 2024-02-01 |
+| [800.93](800.93%20CONVENTION%20INTERCANTONALE%20en%20mati%C3%A8re%20de%20sant%C3%A9%20num%C3%A9rique.md) | CONVENTION INTERCANTONALE en matière de santé numérique |  | 2024-02-01 | 2024-02-01 |
