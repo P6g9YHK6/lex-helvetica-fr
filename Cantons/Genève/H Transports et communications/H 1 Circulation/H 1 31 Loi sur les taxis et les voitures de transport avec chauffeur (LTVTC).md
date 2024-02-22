@@ -4,15 +4,13 @@ nr: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 short: "LTVTC"
 link: "https://www.lexfind.ch/fe/de/tol/32030"
-version_date: "2022-11-01"
+version_date: "2024-02-23"
 type: "Loi"
 in_force_since: "2017-07-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC) 
+# Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC) 
 
 du 28 janvier 2022
 
@@ -143,7 +141,7 @@ Le département est chargé de l’organisation des examens. Il peut déléguer 
 
 - a)  a son domicile, respectivement son siège en Suisse;
 - b)  est inscrite au registre du commerce;
-- c)  est titulaire de la carte professionnelle de chauffeur de taxi, respectivement de VTC selon la catégorie des services qu’elle propose, et en réalise toujours les conditions de délivrance. Lorsque la requérante est une personne morale, le titulaire de la carte professionnelle doit être une personne ayant le pouvoir d’engager et de représenter valablement l’entreprise;
+- c)  est titulaire de la carte professionnelle de chauffeur de taxi, respectivement de VTC selon la catégorie des services qu’elle propose, et en réalise toujours les conditions de délivrance;<sup>(1)</sup>
 - d)  est affiliée auprès d’une caisse de compensation ou dispose d’une attestation d’annonce délivrée par une caisse de compensation, a déclaré l’ensemble de son personnel et est à jour avec le paiement des cotisations sociales qui lui incombent;
 - e)  garantit la conformité de son activité aux obligations de la présente loi et de ses dispositions d’exécution.
 
@@ -379,7 +377,7 @@ Les VTC ne peuvent être équipées de caractéristiques créant une confusion a
 
 <sup>1</sup> Les prix des courses des VTC sont fixés librement et par entente entre le client et le chauffeur ou entre le client et l’entreprise de transport. L’accord sur le prix maximal doit intervenir avant la course et ne peut être modifié unilatéralement.
 
-<sup>2</sup> Le Conseil d’Etat peut fixer des prix maximum si des abus sont constatés.
+<sup>2</sup> <sup>(1)</sup>
 
 ### Section 4 Droits et obligations spécifiques aux entreprises de transport
 
@@ -629,4 +627,6 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur H 1 31 L sur les taxis et les voitures de 28.01.2022 01.11.2022 transport avec chauffeur 
 
-Modification :  néant
+Modifications :
+
+- 1. a. : 10/2c phr. 2, 26/2 23.02.2024 23.02.2024 (Arrêt TF 2C_79/2023)
