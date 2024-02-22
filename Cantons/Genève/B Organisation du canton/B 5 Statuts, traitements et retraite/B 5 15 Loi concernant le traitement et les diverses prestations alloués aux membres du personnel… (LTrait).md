@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2018-09-04"
+version_date: "2024-02-23"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -61,35 +61,33 @@ Pos. 562 566
 
 Augmentations 12 à 22 annuelles Pos. 1'490 1'498 1'493 1'565 4 à 11 Position
 
-| 5 | 57'682 | 60'096 |
+| 6 | 59'172 | 61'594 |
 |---|---|---|
-| 55'412 | 62'799 |
-| 59'172 | 61'594 |
-| 6 | 56'905 | 64'364 |
+| 56'905 | 64'364 |
 | 60'662 | 63'092 |
 | 7 | 58'398 | 65'929 |
 | 62'152 | 64'590 |
 | 8 | 59'891 | 67'494 |
-| 9 | 63'642 | 66'088 |
-| 61'384 | 69'059 |
-| 65'132 | 67'586 |
-| 10 | 62'877 | 70'624 |
+| 63'642 | 66'088 |
+| 9 | 61'384 | 69'059 |
+| 10 | 65'132 | 67'586 |
+| 62'877 | 70'624 |
 | 66'622 | 69'084 |
 | 11 | 64'370 | 72'189 |
 | 67'184 | 69'650 |
 | 12 | 64'934 | 72'780 |
-| 13 | 67'746 | 70'216 |
-| 65'498 | 73'371 |
-| 68'308 | 70'782 |
-| 14 | 66'062 | 73'962 |
+| 67'746 | 70'216 |
+| 13 | 65'498 | 73'371 |
+| 14 | 68'308 | 70'782 |
+| 66'062 | 73'962 |
 | 68'870 | 71'348 |
 | 15 | 66'626 | 74'553 |
 | 69'432 | 71'914 |
 | 16 | 67'190 | 75'144 |
-| 17 | 69'994 | 72'480 |
-| 67'754 | 75'735 |
-| 70'556 | 73'046 |
-| 18 | 68'318 | 76'326 |
+| 69'994 | 72'480 |
+| 17 | 67'754 | 75'735 |
+| 18 | 70'556 | 73'046 |
+| 68'318 | 76'326 |
 | 71'118 | 73'612 |
 | 19 | 68'882 | 76'917 |
 | 71'680 | 74'178 |
@@ -279,7 +277,7 @@ L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour le
 
 <sup>3</sup> Le traitement maximum de chaque fonction est atteint par 22 augmentations annuelles successives.
 
-<sup>4</sup> Le calcul du droit à une annuité supplémentaire s'établit au 1<sup>er</sup> janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1<sup>er</sup> septembre de chaque année dès 2010) et du corps enseignant universitaire (1<sup>er</sup> août de chaque année). Les fractions d'année ne sont pas prises en compte dans le calcul du droit à une annuité supplémentaire.<sup>(a)</sup>
+<sup>4</sup> Le calcul d’une annuité supplémentaire s’établit au 1<sup>er</sup> janvier de chaque année à l’exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1<sup>er</sup> septembre de chaque année dès 2010) et du corps enseignant universitaire (1<sup>er</sup> août de chaque année). Les fractions d’année ne sont pas prises en compte.<sup>(52)</sup>
 
 <sup>5</sup> Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d'une classification supérieure à celle prévue normalement pour leur fonction; ces derniers peuvent toutefois demander par la voie de service à réintégrer la classe de traitement prévue normalement pour leur fonction et bénéficier ainsi des annuités supplémentaires.
 
@@ -345,9 +343,9 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 #### Art. 12<sup>(a)</sup> Augmentations annuelles <a id="art-12"></a>
 
-<sup>1</sup> Au début de chaque année civile et après 6 mois au moins d’activité dans sa fonction, le membre du personnel a droit, jusqu’au moment où le maximum de la classe dans laquelle est rangée sa fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.<sup>(7)</sup>
+<sup>1</sup> Le Conseil d’Etat peut accorder aux membres du personnel à la fin de chaque année, pour l’année suivante, tout ou partie de l’augmentation annuelle prévue par l’échelle des traitements. Il consulte préalablement les représentants du personnel et tient compte de la situation économique et budgétaire du canton.<sup>(52)</sup>
 
-<sup>2</sup> Demeurent réservés les cas où l’autorité d’engagement ou de nomination prononce une sanction disciplinaire affectant les augmentations de traitement.
+<sup>2</sup> L’augmentation annuelle est perçue par le membre du personnel après 6 mois au moins d’activité dans sa fonction, jusqu’au moment où le maximum de la classe dans laquelle est rangée sa fonction est atteint.<sup>(52)</sup>
 
 #### Art. 13<sup>(2)</sup> Promotions <a id="art-13"></a>
 
@@ -389,8 +387,6 @@ de l'échelle des traitements à l'exclusion de toute indemnité.<sup>(29)</sup>
 <sup>7</sup> L’allocation unique de vie chère est versée prorata temporis en fonction de la date de la fin des rapports de service aux membres du personnel ayant quitté l’administration en cours d’année après avoir été en fonction pendant au moins 1 an.<sup>(15)</sup>
 
 <sup>8</sup> Si, en raison de la situation économique générale ou pour des raisons budgétaires impérieuses, le Conseil d’Etat ne peut pas assurer la compensation du renchérissement conformément aux alinéas 1 à 7, il doit, au préalable, consulter les organisations du personnel ainsi que les autres administrations publiques genevoises.<sup>(15)</sup>
-
-#### Art. 14A<sup>(39)</sup> <a id="art-14a"></a>
 
 ### Titre III<sup>(2)</sup> Diverses prestations
 
@@ -572,7 +568,9 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1974.
 
 <sup>5</sup> L'année de l'entrée en vigueur de la modification du 28 mai 2010, l'indexation annuelle est calculée sur la base de la différence entre l'indice du mois de novembre de l'année précédente et celui du mois d’octobre de l'année en cours.<sup>(36)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur B 5 15 L concernant le traitement et les 21.12.1973 01.01.1974 diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+### B 5 15 L concernant le traitement et les 21.12.1973 01.01.1974 diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers 
 
 Modifications et commentaire : 1. n. : (d. : chap. IV (15-18) >> chap. V 27.06.1975 01.07.1975 (28-31)) chap. IV (15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27), 32; n.t. : 1/1, 1/2 2. Restructuration de la loi en titres et 23.06.1977 01.01.1977 renumérotation des articles de la loi;
 
@@ -586,4 +584,4 @@ Modifications et commentaire : 1. n. : (d. : chap. IV (15-18) >> chap. V 27.06.1
 
 - a. : 17/4, 19
 
-30\. n.t. : 21 25.06.2009 25.08.2009 31. n.t. : intitulé de la loi, 1/1, 6 26.06.2009 01.06.2010 32. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1 17.12.2009 16.02.2010 33. n.t. : 1 18.03.2010 01.06.2010 34. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (25/1) 35. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 36. n. : 46/5; n.t. : 14/2 28.05.2010 21.09.2010 37. n.t. : 16/1 18.03.2011 17.05.2011 38. n.t. : 24/1 23.06.2011 01.07.2011 39. a. : 14A, 46/4 14.09.2012 23.03.2013 40. n. : 40; n.t. : 1/1c, titre V 29.08.2013 01.04.2014 41. n.t. : 23 03.10.2013 01.01.2014 42. n.t. : 9/3 04.10.2013 01.01.2014 43. n.t. : 1/1d 09.09.2014 01.05.2016 44. n.t. : 3/2 23.01.2015 21.03.2015 45. n. : 23B; a. : 23A 29.01.2015 28.03.2015 46. n.t. : 1/1c 17.09.2015 01.01.2016 47. n.t. : 2/4, 12 17.12.2015 01.01.2016 a.   abrogation de la loi 11721 (ad 2/4, 12) 26.02.2016 23.04.2016 48. n.t. : 1/1e 03.11.2016 01.03.2017 49. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (1/1d) 50. n.t. : 23B 14.12.2017 01.01.2018 51. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (25/1)
+30\. n.t. : 21 25.06.2009 25.08.2009 31. n.t. : intitulé de la loi, 1/1, 6 26.06.2009 01.06.2010 32. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1 17.12.2009 16.02.2010 33. n.t. : 1 18.03.2010 01.06.2010 34. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (25/1) 35. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 36. n. : 46/5; n.t. : 14/2 28.05.2010 21.09.2010 37. n.t. : 16/1 18.03.2011 17.05.2011 38. n.t. : 24/1 23.06.2011 01.07.2011 39. a. : 14A, 46/4 14.09.2012 23.03.2013 40. n. : 40; n.t. : 1/1c, titre V 29.08.2013 01.04.2014 41. n.t. : 23 03.10.2013 01.01.2014 42. n.t. : 9/3 04.10.2013 01.01.2014 43. n.t. : 1/1d 09.09.2014 01.05.2016 44. n.t. : 3/2 23.01.2015 21.03.2015 45. n. : 23B; a. : 23A 29.01.2015 28.03.2015 46. n.t. : 1/1c 17.09.2015 01.01.2016 47. n.t. : 2/4, 12 17.12.2015 01.01.2016 a.   abrogation de la loi 11721 (ad 2/4, 12) 26.02.2016 23.04.2016 48. n.t. : 1/1e 03.11.2016 01.03.2017 49. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (1/1d) 50. n.t. : 23B 14.12.2017 01.01.2018 51. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (25/1) 52. n.t. : 2/4, 12/1, 12/2 25.01.2024 23.03.2024
