@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2018-09-04"
+version_date: "2024-02-23"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -61,21 +61,20 @@ Pos. 562 566
 
 Augmentations 12 à 22 annuelles Pos. 1'490 1'498 1'493 1'565 4 à 11 Position
 
-| 5 | 55'412 | 57'682 59'172 | 60'096 61'594 | 62'799 |
+| 6 | 56'905 | 59'172 60'662 | 61'594 63'092 | 64'364 |
 |---|---|---|---|---|
-| 6 | 56'905 | 60'662 | 63'092 | 64'364 |
 | 7 | 58'398 | 62'152 | 64'590 | 65'929 |
-| 8 | 59'891 |  |  | 67'494 |
-| 9 | 61'384 | 63'642 65'132 | 66'088 67'586 | 69'059 |
-| 10 | 62'877 | 66'622 | 69'084 | 70'624 |
+| 8 | 59'891 | 63'642 | 66'088 | 67'494 |
+| 9 | 61'384 |  |  | 69'059 |
+| 10 | 62'877 | 65'132 66'622 | 67'586 69'084 | 70'624 |
 | 11 | 64'370 | 67'184 | 69'650 | 72'189 |
-| 12 | 64'934 |  |  | 72'780 |
-| 13 | 65'498 | 67'746 68'308 | 70'216 70'782 | 73'371 |
-| 14 | 66'062 | 68'870 | 71'348 | 73'962 |
+| 12 | 64'934 | 67'746 | 70'216 | 72'780 |
+| 13 | 65'498 |  |  | 73'371 |
+| 14 | 66'062 | 68'308 68'870 | 70'782 71'348 | 73'962 |
 | 15 | 66'626 | 69'432 | 71'914 | 74'553 |
-| 16 | 67'190 |  |  | 75'144 |
-| 17 | 67'754 | 69'994 70'556 | 72'480 73'046 | 75'735 |
-| 18 | 68'318 | 71'118 | 73'612 | 76'326 |
+| 16 | 67'190 | 69'994 | 72'480 | 75'144 |
+| 17 | 67'754 |  |  | 75'735 |
+| 18 | 68'318 | 70'556 71'118 | 73'046 73'612 | 76'326 |
 | 19 | 68'882 | 71'680 | 74'178 | 76'917 |
 | 20 | 69'446 | 72'242 | 74'744 | 77'508 |
 | 21 | 70'010 | 72'804 | 75'310 | 78'099 |
@@ -255,7 +254,7 @@ L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour le
 
 <sup>3</sup> Le traitement maximum de chaque fonction est atteint par 22 augmentations annuelles successives.
 
-<sup>4</sup> Le calcul du droit à une annuité supplémentaire s'établit au 1<sup>er</sup> janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1<sup>er</sup> septembre de chaque année dès 2010) et du corps enseignant universitaire (1<sup>er</sup> août de chaque année). Les fractions d'année ne sont pas prises en compte dans le calcul du droit à une annuité supplémentaire.<sup>(a)</sup>
+<sup>4</sup> Le calcul d’une annuité supplémentaire s’établit au 1<sup>er</sup> janvier de chaque année à l’exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1<sup>er</sup> septembre de chaque année dès 2010) et du corps enseignant universitaire (1<sup>er</sup> août de chaque année). Les fractions d’année ne sont pas prises en compte.<sup>(52)</sup>
 
 <sup>5</sup> Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d'une classification supérieure à celle prévue normalement pour leur fonction; ces derniers peuvent toutefois demander par la voie de service à réintégrer la classe de traitement prévue normalement pour leur fonction et bénéficier ainsi des annuités supplémentaires.
 
@@ -321,9 +320,9 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 #### Art. 12<sup>(a)</sup> Augmentations annuelles <a id="art-12"></a>
 
-<sup>1</sup> Au début de chaque année civile et après 6 mois au moins d’activité dans sa fonction, le membre du personnel a droit, jusqu’au moment où le maximum de la classe dans laquelle est rangée sa fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.<sup>(7)</sup>
+<sup>1</sup> Le Conseil d’Etat peut accorder aux membres du personnel à la fin de chaque année, pour l’année suivante, tout ou partie de l’augmentation annuelle prévue par l’échelle des traitements. Il consulte préalablement les représentants du personnel et tient compte de la situation économique et budgétaire du canton.<sup>(52)</sup>
 
-<sup>2</sup> Demeurent réservés les cas où l’autorité d’engagement ou de nomination prononce une sanction disciplinaire affectant les augmentations de traitement.
+<sup>2</sup> L’augmentation annuelle est perçue par le membre du personnel après 6 mois au moins d’activité dans sa fonction, jusqu’au moment où le maximum de la classe dans laquelle est rangée sa fonction est atteint.<sup>(52)</sup>
 
 #### Art. 13<sup>(2)</sup> Promotions <a id="art-13"></a>
 
@@ -365,8 +364,6 @@ de l'échelle des traitements à l'exclusion de toute indemnité.<sup>(29)</sup>
 <sup>7</sup> L’allocation unique de vie chère est versée prorata temporis en fonction de la date de la fin des rapports de service aux membres du personnel ayant quitté l’administration en cours d’année après avoir été en fonction pendant au moins 1 an.<sup>(15)</sup>
 
 <sup>8</sup> Si, en raison de la situation économique générale ou pour des raisons budgétaires impérieuses, le Conseil d’Etat ne peut pas assurer la compensation du renchérissement conformément aux alinéas 1 à 7, il doit, au préalable, consulter les organisations du personnel ainsi que les autres administrations publiques genevoises.<sup>(15)</sup>
-
-#### Art. 14A<sup>(39)</sup> <a id="art-14a"></a>
 
 ### Titre III<sup>(2)</sup> Diverses prestations
 
@@ -548,7 +545,9 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1974.
 
 <sup>5</sup> L'année de l'entrée en vigueur de la modification du 28 mai 2010, l'indexation annuelle est calculée sur la base de la différence entre l'indice du mois de novembre de l'année précédente et celui du mois d’octobre de l'année en cours.<sup>(36)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur B 5 15 L concernant le traitement et les 21.12.1973 01.01.1974 diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+### B 5 15 L concernant le traitement et les 21.12.1973 01.01.1974 diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers 
 
 Modifications et commentaire :
 
@@ -581,14 +580,8 @@ Modifications et commentaire :
 | 26. n.t. : 22 | 24.01.2008 01.07.2008 |
 | 27. a. : 26, 27, 28, 29, 30/b, 30/c, 30/f; a. : 30/a, 30/e, 32, 33, 34, 35, 36 | 14.03.2008 01.09.2007 15.05.2008 |
 | 28. n.t. : 39; a. : chap. I du titre V, 38, chap. II du titre V, 40, chap. III du titre V, 41, 47 | 13.06.2008 17.03.2009 |
-| 29. n. : 23A, 44/5, 46; n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. | 13.11.2008 01.01.2009 |
-
-II du titre III, 16, 18, 24/1;
-
-- a. : 17/4, 19
-
+| 29. n. : 23A, 44/5, 46; n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. : 17/4, 19 | 13.11.2008 01.01.2009 |
 | 30. n.t. : 21 | 25.06.2009 25.08.2009 |
-|---|---|
 | 31. n.t. : intitulé de la loi, 1/1, 6 | 26.06.2009 01.06.2010 |
 | 32. n. : (d. : 1/3 >> 1/4) 1/3; n.t. : 1/1 | 17.12.2009 16.02.2010 |
 | 33. n.t. : 1 | 18.03.2010 01.06.2010 |
@@ -611,3 +604,4 @@ II du titre III, 16, 18, 24/1;
 | 49. n.t. : rectification selon 7C/1, B 2 05 (1/1d) | 15.04.2017 15.04.2017 |
 | 50. n.t. : 23B | 14.12.2017 01.01.2018 |
 | 51. n.t. : rectification selon 7C/1, B 2 05 (25/1) | 04.09.2018 04.09.2018 |
+| 52. n.t. : 2/4, 12/1, 12/2 | 25.01.2024 23.03.2024 |
