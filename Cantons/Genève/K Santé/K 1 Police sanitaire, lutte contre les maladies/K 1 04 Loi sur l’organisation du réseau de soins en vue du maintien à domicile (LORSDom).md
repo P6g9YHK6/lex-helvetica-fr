@@ -4,15 +4,13 @@ nr: "K 1 04"
 title: "Loi sur l’organisation du réseau de soins en vue du maintien à domicile"
 short: "LORSDom"
 link: "https://www.lexfind.ch/fe/de/tol/33416"
-version_date: "2021-03-27"
+version_date: "2024-02-27"
 type: "Loi"
 in_force_since: "2021-03-27"
 source_format: "pdf"
 ---
 
-# Nouvelle loi
-
-## Loi sur l’organisation du réseau de soins en vue du maintien à domicile (LORSDom) 
+# Loi sur l’organisation du réseau de soins en vue du maintien à domicile (LORSDom) 
 
 du 28 janvier 2021
 
@@ -130,7 +128,7 @@ Le Conseil d’Etat fixe par règlement les modalités d’organisation du rése
 - o)  les associations représentant les personnes handicapées;
 - p)  les associations représentant les proches aidants;
 - q)  tout autre professionnel de santé ou institution de santé au sens de la loi sur la santé;
-- r)  les associations représentant les personnes atteintes dans leur santé;
+- r)   les associations représentant les personnes atteintes dans leur santé;
 - s)  les services sociaux publics ou privés intervenant auprès des catégories de personnes précitées;
 - t)   les communes.
 
@@ -251,7 +249,7 @@ Les partenaires s’informent mutuellement des nouveautés et des changements en
 
 #### Art. 19 Commission consultative <a id="art-19"></a>
 
-<sup>1</sup> Il est institué une commission consultative pour le soutien des proches aidants actifs à domicile, sous la présidence de la direction générale de la santé.
+<sup>1</sup> Il est institué une commission consultative pour le soutien des proches aidants actifs à domicile, sous la présidence de l’office cantonal de la santé<sup>(1)</sup>.
 
 <sup>2</sup> Le département fixe par voie réglementaire la composition et les tâches de cette commission ainsi que le catalogue des prestations aux proches aidants.
 
@@ -410,4 +408,6 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur K 1 04 L sur l’organisation du réseau de 28.01.2021 27.03.2021 soins en vue du maintien à domicile 
 
-Modification :  néant
+Modification :
+
+- 1. n.t. : rectification selon 7C/1, B 2 05 27.02.2024 27.02.2024 (19/1)
