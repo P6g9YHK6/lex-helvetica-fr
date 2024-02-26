@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2023-11-04"
+version_date: "2024-02-27"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -90,7 +90,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à
 
 <sup>3</sup> Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi ainsi que toutes celles qui ne relèvent pas d’un autre organe de l’Etat conformément aux législations fédérale et cantonale en la matière.
 
-<sup>4</sup> Le département dispose à cet effet de la direction générale de la santé, comprenant le médecin, le pharmacien, le chimiste et le vétérinaire cantonal.<sup>(23)</sup>
+<sup>4</sup> Le département dispose à cet effet de l’office cantonal de la santé<sup>(38)</sup>, comprenant le médecin, le pharmacien, le chimiste et le vétérinaire cantonal.<sup>(23)</sup>
 
 <sup>5</sup> Il collabore avec les départements dont les tâches et les activités peuvent avoir une influence sur la santé.
 
@@ -104,11 +104,11 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à
 
 <sup>4</sup> Le département peut révoquer le mandat lorsque l’organisme mandaté ne remplit pas ses obligations. En cas de dol ou de négligence grave, il peut exiger le remboursement de tout ou partie des montants versés.
 
-### Art. 8 Direction générale de la santé <a id="art-8"></a>
+### Art. 8 Office cantonal de la santé<sup>(38)</sup> <a id="art-8"></a>
 
-<sup>1</sup> La direction générale de la santé accomplit toutes les tâches de planification et de gestion du domaine de la santé qui ne sont pas attribuées à une autre autorité.
+<sup>1</sup> L’office cantonal de la santé<sup>(38)</sup> accomplit toutes les tâches de planification et de gestion du domaine de la santé qui ne sont pas attribuées à une autre autorité.
 
-<sup>2</sup> Elle conseille le département dans tous ces domaines.
+<sup>2</sup> Il conseille le département dans tous ces domaines.
 
 ### Art. 9 Médecin, pharmacien et chimiste cantonaux <a id="art-9"></a>
 
@@ -138,7 +138,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à
 
 <sup>1</sup> Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ciaprès : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse, du 21 décembre 1937.
 
-<sup>2</sup> Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients.<sup>(12)</sup>
+<sup>2</sup> Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de l’office cantonal de la santé<sup>(38)</sup> et un représentant d’organisations se vouant statutairement à la défense des droits des patients.<sup>(12)</sup>
 
 <sup>3</sup> Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux.
 
@@ -162,7 +162,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à
 
 <sup>5</sup> Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse, du 21 décembre 1937.
 
-<sup>6</sup> La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé, un spécialiste de bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients.
+<sup>6</sup> La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de l’office cantonal de la santé<sup>(38)</sup>, un spécialiste de bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients.
 
 <sup>7</sup> La commission peut être saisie par toute personne qui, connaissant l’existence d’un projet d’assistance au suicide, aurait des raisons sérieuses de penser que la personne suicidante est sous influence ou incapable de discernement et n’est donc pas libre d’exprimer ses doutes, cas échéant de changer son projet de suicide.
 
@@ -353,7 +353,7 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 <sup>2</sup> Les professionnels et les institutions de santé sont tenus de fournir les données et statistiques nécessaires à l’élaboration et à l’évaluation de la planification sanitaire cantonale, pour autant que ces informations ne soient pas déjà disponibles auprès d’autres organismes publics.
 
-<sup>3</sup> En cas de non-respect de l’obligation prévue à l’alinéa 2, la direction générale de la santé peut prononcer une amende n’excédant pas 5 000 francs.
+<sup>3</sup> En cas de non-respect de l’obligation prévue à l’alinéa 2, l’office cantonal de la santé<sup>(38)</sup> peut prononcer une amende n’excédant pas 5 000 francs.
 
 ### Art. 32 Rapport sur la santé de la population <a id="art-32"></a>
 
@@ -593,11 +593,11 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 
 ### Art. 58 Sort du dossier en cas de cessation d'activité <a id="art-58"></a>
 
-<sup>1</sup> Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe la direction générale de la santé sur le sort des dossiers.<sup>(13)</sup>
+<sup>1</sup> Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe l’office cantonal de la santé<sup>(38)</sup> sur le sort des dossiers.<sup>(13)</sup>
 
 <sup>2</sup> Les dossiers des professionnels de la santé exerçant en institution privée sont archivés par cette dernière sous la responsabilité du médecin responsable de l’institution.<sup>(13)</sup>
 
-<sup>3</sup> En cas d’incapacité durable ou de décès du professionnel de la santé, ses dossiers sont placés sous la responsabilité de la direction générale de la santé qui peut habiliter, avec leur accord, l’association de son groupe professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession.<sup>(13)</sup>
+<sup>3</sup> En cas d’incapacité durable ou de décès du professionnel de la santé, ses dossiers sont placés sous la responsabilité de l’office cantonal de la santé<sup>(38)</sup> qui peut habiliter, avec leur accord, l’association de son groupe professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession.<sup>(13)</sup>
 
 <sup>4</sup> Les dépositaires sont tenus au respect de la protection des données. En particulier, ils ne peuvent ni consulter, ni utiliser, ni communiquer les données contenues dans les dossiers placés sous leur responsabilité.<sup>(13)</sup>
 
@@ -802,11 +802,11 @@ En plus de la présente loi, les dispositions de la loi fédérale sur les profe
 
 <sup>3</sup> Il ne peut déléguer des soins à un autre professionnel de la santé ou à un auxiliaire de soins que si celui-ci possède la formation et les compétences pour fournir ces soins. Le Conseil d'Etat établit la liste des professions admises en tant qu'auxiliaires de soins en concertation avec les associations professionnelles et les partenaires sociaux de la branche.
 
-<sup>4</sup> La direction générale de la santé valide la procédure de délégation mise en place au sein des institutions.
+<sup>4</sup> L’office cantonal de la santé<sup>(38)</sup> valide la procédure de délégation mise en place au sein des institutions.
 
 <sup>5</sup> Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à fournir ces soins ou d’adresser le patient à un professionnel compétent.
 
-<sup>6</sup> Dans certaines situations, le département peut autoriser des pratiques infirmières avancées. La direction générale de la santé valide les formations dispensées en matière de pratiques infirmières avancées.
+<sup>6</sup> Dans certaines situations, le département peut autoriser des pratiques infirmières avancées. L’office cantonal de la santé<sup>(38)</sup> valide les formations dispensées en matière de pratiques infirmières avancées.
 
 ### Art. 86<sup>(28)</sup> Secret professionnel <a id="art-86"></a>
 
@@ -1085,9 +1085,9 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 ### Art. 121<sup>(23)</sup> Lutte contre les maladies transmissibles – Principes <a id="art-121"></a>
 
-<sup>1</sup> La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014<sup>(27)</sup>.
+<sup>1</sup> L’office cantonal de la santé<sup>(38)</sup>, soit pour lui le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014<sup>(27)</sup>.
 
-<sup>2</sup> Elle a notamment les attributions suivantes :
+<sup>2</sup> Il a notamment les attributions suivantes :
 
 - a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé, 3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 - b)  participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
@@ -1127,7 +1127,7 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 ### Art. 122B<sup>(34)</sup> Base de données en cas de maladie présentant un risque sanitaire pour la population <a id="art-122b"></a>
 
-<sup>1</sup> Si le canton engage une campagne de vaccination contre une maladie contagieuse présentant un risque sanitaire pour la population, ou déclare une vaccination obligatoire au sens de l’article 22 de la loi fédérale sur les épidémies, la direction générale de la santé est habilitée à constituer un fichier et à traiter les données administratives et vaccinales des personnes vaccinées, dans la mesure nécessaire à la mise en œuvre des exigences du droit fédéral en matière de lutte contre les épidémies.
+<sup>1</sup> Si le canton engage une campagne de vaccination contre une maladie contagieuse présentant un risque sanitaire pour la population, ou déclare une vaccination obligatoire au sens de l’article 22 de la loi fédérale sur les épidémies, l’office cantonal de la santé<sup>(38)</sup> est habilité à constituer un fichier et à traiter les données administratives et vaccinales des personnes vaccinées, dans la mesure nécessaire à la mise en œuvre des exigences du droit fédéral en matière de lutte contre les épidémies.
 
 <sup>2</sup> Les données personnelles sensibles, au sens de l’article 35, alinéa 2, de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, traitées dans ce cadre sont limitées à celles permettant de connaître le statut vaccinal d’une personne relatif à la maladie concernée.
 
@@ -1388,4 +1388,4 @@ K 1 03     L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 - 14. n. : 55A 29.11.2013 01.02.2014 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
 - a. : 41 16. n.t. : 61, 62, 63, 64 29.01.2016 30.03.2016 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 18.03.2016 14.05.2016 18. n. : 37/5; n.t. : 37/4 26.04.2018 09.03.2019 19. n. : 12A, 39A 24.05.2018 28.07.2018 20. n. : chap. IIIA, 27A, 27B, 27C 30.08.2018 24.11.2018 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, (d. : 74/2 21.09.2018 17.11.2018 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
 - a. : 114/2 (d. : 114/3-4 >> 114/2-3) 22. n.t. : 125B, 127/1a, 127/2, 127/3a; 21.09.2018 17.11.2018 a. : 127/1e, 127/3c, 135/2 23. n. : cons., 21/4, 21A, 21B, (d. : 126/3 >> 01.11.2019 18.01.2020 126/4) 126/3, 133B, 136/f; n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 01.11.2019 18.01.2020 33A, 138/4, 138/5 25. n. : 62/3; n.t. : 64 17.01.2020 14.03.2020 26. n.t. : 27/2 17.01.2020 04.07.2020 27. n.t. : rectification selon 7C/1, B 2 05 18.01.2020 18.01.2020 (7°cons., 121/1) 28. n. : 76, 77, section 4 du chap. VI, section 02.10.2020 02.06.2021 5 du chap. VI, section 6 du chap. VI, section 7 du chap. VI, section 8 du chap. VI; n.t. : section 1 du chap. VI, 71 (note), 71/4, 72, section 2 du chap. VI, 73, 74, 75, section 3 du chap. VI, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 99/1, 99/3, 127/7, 128 (note), 128/1, 128/2, 128/3, 129/1 phr. 1, 129/1a;
-- a. : 71A, 72A, 80A, 98 29. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022 32. n.t. : 114, 116 27.01.2023 25.03.2023 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; 02.03.2023 29.04.2023 n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f 34. n. : 122B 02.03.2023 29.04.2023 35. n. : 20A, 48A 23.03.2023 01.07.2023 36. n.t. : 14/2 23.03.2023 01.07.2023 37. n. : 113/4, 113A 01.09.2023 04.11.2023
+- a. : 71A, 72A, 80A, 98 29. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022 32. n.t. : 114, 116 27.01.2023 25.03.2023 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; 02.03.2023 29.04.2023 n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f 34. n. : 122B 02.03.2023 29.04.2023 35. n. : 20A, 48A 23.03.2023 01.07.2023 36. n.t. : 14/2 23.03.2023 01.07.2023 37. n. : 113/4, 113A 01.09.2023 04.11.2023 38. n.t. : rectification selon 7C/1, B 2 05 (6/4, 27.02.2024 27.02.2024 8 (note), 8/1, 12/2, 12A/6, 31/3, 58/1, 58/3, 85/4, 85/6, 121/1, 122B/1)
