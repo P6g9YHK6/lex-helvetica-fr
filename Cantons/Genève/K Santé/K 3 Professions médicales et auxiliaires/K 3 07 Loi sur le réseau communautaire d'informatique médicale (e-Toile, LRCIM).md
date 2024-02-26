@@ -4,7 +4,7 @@ nr: "K 3 07"
 title: "Loi sur le réseau communautaire d'informatique médicale (e-Toile)"
 short: "LRCIM"
 link: "https://www.lexfind.ch/fe/de/tol/31813"
-version_date: "2023-08-29"
+version_date: "2024-02-27"
 type: "Loi"
 in_force_since: "2009-04-01"
 source_format: "pdf"
@@ -304,7 +304,7 @@ Les prestataires de soins qui contreviennent intentionnellement ou par négligen
 
 <sup>4</sup> La phase pilote s’étend sur une durée maximum de 3 ans.
 
-<sup>5</sup> L’organe cantonal compétent au sens de l’article 16 de l’ordonnance fédérale sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007, est la direction générale de la santé.
+<sup>5</sup> L’organe cantonal compétent au sens de l’article 16 de l’ordonnance fédérale sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007, est l’office cantonal de la santé<sup>(8)</sup>.
 
 <sup>6</sup> La phase pilote est soumise à une évaluation externe indépendante dans l’année qui suit la phase pilote.
 
@@ -314,7 +314,7 @@ Les prestataires de soins qui contreviennent intentionnellement ou par négligen
 
 <sup>2</sup> Le but de la phase intermédiaire est d’une part de développer et consolider la phase pilote initiale sur tout le territoire cantonal, parallèlement à la distribution de la carte permettant l'accès au réseau, d’autre part de documenter l’intérêt et les besoins des partenaires, en vue de l’exploitation durable du réseau.
 
-<sup>3</sup> La direction générale de la santé est chargée de promouvoir le réseau pour le compte du département de la santé et des mobilités<sup>(7)</sup>.
+<sup>3</sup> L’office cantonal de la santé<sup>(8)</sup> est chargé de promouvoir le réseau pour le compte du département de la santé et des mobilités<sup>(7)</sup>.
 
 <sup>4</sup> A l’issue de la phase intermédiaire, une évaluation externe indépendante est effectuée et un rapport remis au Grand Conseil au plus tard dans un délai de 6 mois après la remise de l'évaluation.
 
@@ -326,7 +326,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur K 3 07 L sur le réseau communautaire 14.11.2008 01.04.2009 d’informatique médicale (e- Toile) 
+### Date Entrée en RSG Intitulé d'adoption vigueur K 3 07 L sur le réseau communautaire 14.11.2008 01.04.2009 d’informatique médicale (e-Toile) 
 
 Modifications :
 
@@ -338,3 +338,4 @@ Modifications :
 - 5. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (26/2, 26A/3)
 - 6. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (26/2, 26A/3)
 - 7. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (26/2, 26A/3)
+- 8. n.t. : rectification selon 7C/1, B 2 05 27.02.2024 27.02.2024 (26/5, 26A/3)

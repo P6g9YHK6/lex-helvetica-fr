@@ -4,7 +4,7 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2023-08-29"
+version_date: "2024-02-27"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -61,7 +61,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>4</sup> Les membres titulaires sans droit de vote sont :
 
-- a)  le directeur de la direction générale de la santé;
+- a)  le directeur de l’office cantonal de la santé<sup>(15)</sup>;
 - b)  le médecin cantonal;
 - c)  le pharmacien cantonal.
 
@@ -271,4 +271,4 @@ Modifications :
 - 10. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018 11. n. : (d. : 10/3-4 >> 10/4-5) 10/3; 21.09.2018 17.11.2018 n.t. : 10/2, 16, 32;
 - a. : 7/1b (d. : 7/1c >> 7/1b)
 
-12\. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019 13. n.t. : rectification selon 7C/1, B 2 05 (2/1) 31.08.2021 31.08.2021 14. n.t. : rectification selon 7C/1, B 2 05 (2/1) 29.08.2023 29.08.2023
+12\. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019 13. n.t. : rectification selon 7C/1, B 2 05 (2/1) 31.08.2021 31.08.2021 14. n.t. : rectification selon 7C/1, B 2 05 (2/1) 29.08.2023 29.08.2023 15. n.t. : rectification selon 7C/1, B 2 05 27.02.2024 27.02.2024 (3/4a)
