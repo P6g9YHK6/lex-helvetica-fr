@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [812.1](812.1%20Loi%20sur%20les%20eaux%20%28LCEaux%29.md) | Loi sur les eaux | LCEaux | 2005-01-01 | 2023-01-01 ([FR 2021_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6507/pdf_file)) |
+| [812.1](812.1%20Loi%20sur%20les%20eaux%20%28LCEaux%29.md) | Loi sur les eaux | LCEaux | 2005-01-01 | 2024-03-01 ([FR 2023_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9277/pdf_file)) |
 | [812.11](812.11%20R%C3%A8glement%20sur%20les%20eaux%20%28RCEaux%29.md) | Règlement sur les eaux | RCEaux | 2003-01-01 | 2023-01-01 ([FR 2022_088](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8111/pdf_file)) |
