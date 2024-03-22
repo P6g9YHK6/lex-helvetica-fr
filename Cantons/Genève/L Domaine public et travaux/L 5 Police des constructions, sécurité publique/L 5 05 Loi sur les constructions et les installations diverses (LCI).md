@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2023-08-29"
+version_date: "2024-03-23"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -103,7 +103,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>9</sup> Les communes et les organismes intéressés consultés doivent formuler leur préavis dans un délai de 15 jours; toutefois, les départements consultés se déterminent, en règle générale, sans délai. A l'échéance du délai de 15 jours, le département peut statuer, considérant que le défaut de réponse équivaut à une approbation sans réserve.<sup>(57)</sup>
 
-<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d'un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse.<sup>(57)</sup>
+<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. Le refus doit être motivé.<sup>(80)</sup>
 
 #### Procédure par annonce de travaux
 
@@ -123,7 +123,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>2</sup> Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit.
 
-<sup>3</sup> Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit.
+<sup>3</sup> Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou renseignements complémentaires motivée par le département ne suspend pas le délai.<sup>(80)</sup>
 
 <sup>4</sup> Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux.
 
@@ -347,7 +347,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 <sup>3</sup> La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).<sup>(7)</sup>
 
-<sup>4</sup> Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m 5 (H ≤ D + 3 ≤ 18).
+<sup>4</sup> Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m 5 (H ≤ D + 3 ≤ 18). 3
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -440,7 +440,9 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 <sup>4</sup> Pour les quartiers de Sécheron-est, Grand-Pré/Servette/Prairie, Saint-Jean/Les Délices, La Jonction, Arve/Acacias, Carouge-est, Malagnou, Les Vollandes et avenue de la Roseraie/avenue de Champel, le département établit, après consultation de la commune et de la commission des monuments, de la nature et des sites, des cartes indicatives des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.<sup>(41)</sup>
 
-<sup>5</sup> A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements 3 (H ≤ D + 6). 4 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2 5 (H ≤ D + 6).<sup>(41)</sup> 3
+<sup>5</sup> A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements
+
+(H ≤ D + 6). La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2 5 (H ≤ D + 6).<sup>(41)</sup> 3
 
 <sup>6</sup> La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).<sup>(41)</sup>
 
@@ -1511,22 +1513,22 @@ Modifications :
 | 1. n. : 108A | 23.06.1989 19.08.1989 |
 |---|---|
 | 2. n.t. : 117 | 15.09.1989 11.11.1989 |
-| 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, (d. : 59/8 >> 59/11) 59/8-10; n.t. : 15/2, 36, 42, 59/2, 77/2 | 05.10.1989 02.12.1989 |
+| 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, (d. : 59/8 >> 59/11) 59/8, 59/9, 59/10; n.t. : 15/2, 36, 42, 59/2, 77/2 | 05.10.1989 02.12.1989 |
 | 4. n.t. : 145/4 | 25.01.1990 24.03.1990 |
 | 5. n.t. : dénomination du département (105) | 25.01.1990 24.03.1990 |
 | 6. n.t. : 150 | 09.04.1992 13.06.1992 |
 | 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c, 42 (note), 59/7 | 18.09.1992 14.11.1992 |
-| 8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III (119A- 119C), section 2 du chap. II du titre III (119D-119H), section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119 | 09.04.1992 01.01.1993 |
+| 8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III, 119A, 119B, 119C, section 2 du chap. II du titre III, 119D, 119E, 119F, 119G, 119H, section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119 | 09.04.1992 01.01.1993 |
 | 9. n.t. : 109 | 16.10.1992 12.12.1992 |
 | 10. n.t. : 10/4 | 29.04.1993 26.06.1993 |
 | 11. n.t. : 118/1, 119B/4, 119B/7 | 27.01.1994 26.03.1994 |
 | 12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123) | 28.04.1994 25.06.1994 |
 | 13. n.t. : chap. VII du titre II, 80 | 21.10.1994 17.12.1994 |
-| 14. n. : section 2B du chap. IX du titre II (93A-93B) | 21.10.1994 01.04.1995 |
+| 14. n. : section 2B du chap. IX du titre II, 93A, 93B | 21.10.1994 01.04.1995 |
 | 15. n.t. : 59/4b, 75/1, 75/3 | 17.11.1994 14.01.1995 |
 | 16. n. : 3/7 | 18.11.1994 14.01.1995 |
 | 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 | 24.03.1995 20.05.1995 |
-| 18. n. : 12A-12C | 14.12.1995 10.02.1996 |
+| 18. n. : 12A, 12B, 12C | 14.12.1995 10.02.1996 |
 | 19. n.t. : 145/4 | 25.01.1996 23.03.1996 |
 | 20. n. : titre IIIA, 118A | 25.04.1997 21.06.1997 |
 | 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 | 12.06.1997 09.08.1997 |
@@ -1535,11 +1537,11 @@ Modifications :
 | 24. n.t. : 4/5 phr. 1, 4/8 | 30.04.1999 26.06.1999 |
 | 25. n.t. : 128/1 | 20.05.1999 05.08.1999 |
 | 26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 149/1 | 11.06.1999 01.01.2000 |
-| 27. a. : titre III A, 118A | 23.03.2001 19.05.2001 |
+| 27. a. : titre IIIA, 118A | 23.03.2001 19.05.2001 |
 | 28. n.t. : 118/1, 119B/4, 119/7 | 14.02.2001 01.07.2001 |
 | 29. n. : 3A | 17.05.2001 10.11.2001 |
-| 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI; a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I | 05.10.2001 01.12.2001 |
-| 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 | 30.05.2002 27.07.2002 |
+| 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI; a. : chap. I du titre III, 117, 118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A, 119B, 119C, section 2 du chap. II du titre III, 119D, 119E, 119F, 119G, 119H, section 3 du chap. II du titre III, 119I | 05.10.2001 01.12.2001 |
+| 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3, 1/4 | 30.05.2002 27.07.2002 |
 | 32. n. : 82/2 | 28.03.2003 24.05.2003 |
 | 33. n. : (d. : 1/5 >> 1/6) 1/5 | 02.05.2003 28.06.2003 |
 | 34. n.t. : 5/4 | 01.04.2004 29.05.2004 |
@@ -1556,12 +1558,8 @@ Modifications :
 | 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 18.05.2010 |
 | 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) | 18.05.2010 18.05.2010 |
 | 47. n.t. : 143 | 26.09.2010 01.01.2011 |
-| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, | 01.01.2011 01.01.2011 |
-
-145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
-
+| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) | 01.01.2011 01.01.2011 |
 | 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 | 28.01.2011 29.03.2011 |
-|---|---|
 | 50. a. : 144 | 27.05.2011 27.09.2011 |
 | 51. n. : 17/2 | 23.06.2011 30.08.2011 |
 | 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) | 03.09.2012 03.09.2012 |
@@ -1593,4 +1591,4 @@ Modifications :
 | 78. n. : 2/5 | 12.05.2023 08.07.2023 |
 | 79. n.t. : rectification selon 7C/1, B 2 05 | 29.08.2023 29.08.2023 |
 
-(123)
+(123) 80. n.t. : 3/10, 4/3 25.01.2024 23.03.2024
