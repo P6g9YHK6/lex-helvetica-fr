@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2023-11-18"
+version_date: "2024-03-23"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -45,7 +45,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - g)  fixer les impôts;<sup>(113)</sup>
 - h)  accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98 de la constitution est réservé;<sup>(110)</sup>
 - i)   approuver les états financiers individuels et consolidés de l’Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation, selon les modalités définies par l’article 58, lettres h et i, de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;<sup>(116)</sup>
-- j)   statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
+- j)   statuer sur les propositions du Conseil d’Etat en matière de traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;<sup>(150)</sup>
 - k)  créer ou dissoudre des fondations de droit public;
 - l)   élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;<sup>(109)</sup>
 - m) recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes;<sup>(58)</sup>
@@ -296,7 +296,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 <sup>2</sup> Toutefois, ils ne peuvent être :
 
-- a)  membre du bureau du Grand Conseil;
+- a)  membre ou membre suppléant du Bureau du Grand Conseil;<sup>(151)</sup>
 - b)  membre de la commission de grâce;
 - c)  scrutateur;
 - d)  membre du bureau d’une commission;
@@ -321,6 +321,8 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 <sup>2</sup> Le sautier et son adjoint assistent aux séances du bureau avec voix consultative.
 
+<sup>3</sup> Chaque groupe dispose d’un membre suppléant au Bureau.<sup>(151)</sup>
+
 #### Art. 29A<sup>(22)</sup> Registre des liens d’intérêts <a id="art-29a"></a>
 
 <sup>1</sup> Le bureau du Grand Conseil établit un registre des liens d’intérêts des députés, registre que chacun peut consulter sur les fiches signalétiques des députés publiées sur le site Internet du Grand Conseil.<sup>(93)</sup>
@@ -341,9 +343,9 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 L’élection du bureau a lieu chaque année pour une période de 12 mois. La première élection intervient au début de la législature.
 
-#### Art. 31 Siège vacant <a id="art-31"></a>
+#### Art. 31<sup>(151)</sup> Siège vacant <a id="art-31"></a>
 
-Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d’un titulaire dont les fonctions expirent en même temps que celles des autres membres du bureau.
+Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d’un titulaire dont les fonctions expirent en même temps que celles des autres membres du Bureau. Il en va de même pour les membres suppléants du Bureau.
 
 #### Art. 32 Attributions <a id="art-32"></a>
 
@@ -454,7 +456,7 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 
 ##### Art. 40<sup>(26)</sup> Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux <sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
+<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
 
 #### Budget
 
@@ -1126,7 +1128,7 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 107A<sup>(19)</sup> Cas particuliers <a id="art-107a"></a>
 
-<sup>1</sup> Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.<sup>(114)</sup>
+<sup>1</sup> Pour l’élection des membres du Bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. Pour l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables.<sup>(151)</sup>
 
 <sup>2</sup> Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas applicables.<sup>(122)</sup>
 
@@ -1325,7 +1327,9 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 <sup>1</sup> Les auteurs d’un projet de loi peuvent en tout temps le retirer.
 
-<sup>2</sup> Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.
+<sup>2</sup> Lorsque plus aucun auteur du projet de loi n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
+
+<sup>3</sup> Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.<sup>(149)</sup>
 
 #### [Art. 128, 129]<sup>(110)</sup> <a id="art-128"></a> <a id="art-129"></a>
 
@@ -1469,7 +1473,9 @@ La proposition de motion, signée et accompagnée d’un exposé des motifs, doi
 
 <sup>1</sup> Les auteurs d’une proposition de motion peuvent en tout temps la retirer.
 
-<sup>2</sup> La proposition de motion peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(19)</sup>
+<sup>2</sup> Lorsque plus aucun auteur de la proposition de motion n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
+
+<sup>3</sup> La proposition de motion peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(149)</sup>
 
 #### Art. 147<sup>(65)</sup> Procédure applicable à une motion<sup>(52)</sup> <a id="art-147"></a>
 
@@ -1511,7 +1517,9 @@ La proposition de résolution, signée, doit être remise au sautier qui l’enr
 
 <sup>1</sup> Les auteurs d’une proposition de résolution peuvent en tout temps la retirer.
 
-<sup>2</sup> La proposition de résolution peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(19)</sup>
+<sup>2</sup> Lorsque plus aucun auteur de la proposition de résolution n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
+
+<sup>3</sup> La proposition de résolution peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(149)</sup>
 
 #### Art. 154<sup>(65)</sup> Procédure applicable à une résolution <a id="art-154"></a>
 
@@ -1549,7 +1557,9 @@ Le postulat est inscrit à l’ordre du jour de la première session qui suit le
 
 ##### Art. 160<sup>(105)</sup> Retrait <a id="art-160"></a>
 
-L’auteur d’un postulat peut en tout temps le retirer.
+<sup>1</sup> Les auteurs d’un postulat peuvent en tout temps le retirer.<sup>(149)</sup>
+
+<sup>2</sup> Lorsque plus aucun auteur du postulat n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
 
 ##### Art. 161<sup>(105)</sup> Procédure <a id="art-161"></a>
 
@@ -2698,14 +2708,8 @@ Modifications :
 | 16. n.t. : 207/1 | 12.11.1992 16.01.1993 |
 | 17. n. : 119A, 119B, 122A, 122B, 123A, 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 | 01.04.1993 22.05.1993 |
 | 18. n. : 179/4 | 25.06.1993 04.11.1993 |
-| 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; | 03.12.1993 29.01.1994 |
-
-n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
-
-- a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215
-
+| 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1; a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215 | 03.12.1993 29.01.1994 |
 | 20. a. : 173/2i | 18.11.1994 01.01.1995 |
-|---|---|
 | 21. n.t. : 198 | 08.12.1994 04.02.1995 |
 | 22. n. : 29A | 30.03.1995 01.01.1997 |
 | 23. n.t. : 13 | 08.06.1995 29.07.1995 |
@@ -2750,8 +2754,14 @@ n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1,
 | 62. n.t. : 200A/2 | 07.04.2006 01.09.2006 |
 | 63. n.t. : 21/1e | 19.05.2006 23.11.2006 |
 | 64. n.t. : section 7 du chap. II du titre IV, 212 | 22.09.2006 28.11.2006 |
-| 65. n. : 72A, 72B, 72C, 72D, 72E; n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174; a. : 68, 73, 74, 77 | 12.10.2006 12.12.2006 |
+| 65. n. : 72A, 72B, 72C, 72D, 72E; n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, | 12.10.2006 12.12.2006 |
+
+134/3, 147, 154, 174;
+
+- a. : 68, 73, 74, 77
+
 | 66. n.t. : 206/1 | 17.11.2006 27.01.2007 |
+|---|---|
 | 67. n.t. : 200B/2b | 22.03.2007 19.06.2007 |
 | 68. n. : (d. : 119B >> 120A) 120A; n.t. : 119; a. : 119A, 119B | 14.06.2007 28.08.2007 |
 | 69. n. : 230A/2c, 230A/4, 230A/5; n.t. : 230A/3 | 12.10.2007 11.12.2007 |
@@ -2834,3 +2844,6 @@ n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1,
 | 146.  n.t. : 107B | 24.11.2022 13.05.2023 |
 | 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 | 03.03.2023 29.04.2023 |
 | 148.  n. : section 11 du chap. II du titre IV, 218 | 21.09.2023 18.11.2023 |
+| 149.  n. : (d. : 127/2 >> 127/3) 127/2, (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 | 25.01.2024 23.03.2024 |
+| 150.  n.t. : 2/j | 25.01.2024 23.03.2024 |
+| 151.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 | 22.03.2024 22.03.2024 |
