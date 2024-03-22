@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2023-11-18"
+version_date: "2024-03-23"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -45,7 +45,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - g)  fixer les impôts;<sup>(113)</sup>
 - h)  accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98 de la constitution est réservé;<sup>(110)</sup>
 - i)   approuver les états financiers individuels et consolidés de l’Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation, selon les modalités définies par l’article 58, lettres h et i, de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;<sup>(116)</sup>
-- j)   statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
+- j)   statuer sur les propositions du Conseil d’Etat en matière de traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;<sup>(150)</sup>
 - k)  créer ou dissoudre des fondations de droit public;
 - l)   élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;<sup>(109)</sup>
 - m) recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes;<sup>(58)</sup>
@@ -293,7 +293,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 <sup>2</sup> Toutefois, ils ne peuvent être :
 
-- a)  membre du bureau du Grand Conseil;
+- a)  membre ou membre suppléant du Bureau du Grand Conseil;<sup>(151)</sup>
 - b)  membre de la commission de grâce;
 - c)  scrutateur;
 - d)  membre du bureau d’une commission;
@@ -318,6 +318,8 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 <sup>2</sup> Le sautier et son adjoint assistent aux séances du bureau avec voix consultative.
 
+<sup>3</sup> Chaque groupe dispose d’un membre suppléant au Bureau.<sup>(151)</sup>
+
 ### Art. 29A<sup>(22)</sup> Registre des liens d’intérêts <a id="art-29a"></a>
 
 <sup>1</sup> Le bureau du Grand Conseil établit un registre des liens d’intérêts des députés, registre que chacun peut consulter sur les fiches signalétiques des députés publiées sur le site Internet du Grand Conseil.<sup>(93)</sup>
@@ -338,9 +340,9 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 L’élection du bureau a lieu chaque année pour une période de 12 mois. La première élection intervient au début de la législature.
 
-### Art. 31 Siège vacant <a id="art-31"></a>
+### Art. 31<sup>(151)</sup> Siège vacant <a id="art-31"></a>
 
-Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d’un titulaire dont les fonctions expirent en même temps que celles des autres membres du bureau.
+Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d’un titulaire dont les fonctions expirent en même temps que celles des autres membres du Bureau. Il en va de même pour les membres suppléants du Bureau.
 
 ### Art. 32 Attributions <a id="art-32"></a>
 
@@ -451,7 +453,7 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 
 ### Art. 40<sup>(26)</sup> Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux <sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
+<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
 
 ## Budget
 
@@ -1123,7 +1125,7 @@ Les élections ont lieu au scrutin secret.
 
 ### Art. 107A<sup>(19)</sup> Cas particuliers <a id="art-107a"></a>
 
-<sup>1</sup> Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.<sup>(114)</sup>
+<sup>1</sup> Pour l’élection des membres du Bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. Pour l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables.<sup>(151)</sup>
 
 <sup>2</sup> Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas applicables.<sup>(122)</sup>
 
@@ -1322,7 +1324,9 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 <sup>1</sup> Les auteurs d’un projet de loi peuvent en tout temps le retirer.
 
-<sup>2</sup> Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.
+<sup>2</sup> Lorsque plus aucun auteur du projet de loi n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
+
+<sup>3</sup> Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.<sup>(149)</sup>
 
 ## [Art. 128, 129]<sup>(110)</sup>
 
@@ -1466,7 +1470,9 @@ La proposition de motion, signée et accompagnée d’un exposé des motifs, doi
 
 <sup>1</sup> Les auteurs d’une proposition de motion peuvent en tout temps la retirer.
 
-<sup>2</sup> La proposition de motion peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(19)</sup>
+<sup>2</sup> Lorsque plus aucun auteur de la proposition de motion n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
+
+<sup>3</sup> La proposition de motion peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(149)</sup>
 
 ### Art. 147<sup>(65)</sup> Procédure applicable à une motion<sup>(52)</sup> <a id="art-147"></a>
 
@@ -1508,7 +1514,9 @@ La proposition de résolution, signée, doit être remise au sautier qui l’enr
 
 <sup>1</sup> Les auteurs d’une proposition de résolution peuvent en tout temps la retirer.
 
-<sup>2</sup> La proposition de résolution peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(19)</sup>
+<sup>2</sup> Lorsque plus aucun auteur de la proposition de résolution n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
+
+<sup>3</sup> La proposition de résolution peut toutefois être reprise immédiatement, dans l’état où elle se trouve, par un député.<sup>(149)</sup>
 
 ### Art. 154<sup>(65)</sup> Procédure applicable à une résolution <a id="art-154"></a>
 
@@ -1546,7 +1554,9 @@ Le postulat est inscrit à l’ordre du jour de la première session qui suit le
 
 ### Art. 160<sup>(105)</sup> Retrait <a id="art-160"></a>
 
-L’auteur d’un postulat peut en tout temps le retirer.
+<sup>1</sup> Les auteurs d’un postulat peuvent en tout temps le retirer.<sup>(149)</sup>
+
+<sup>2</sup> Lorsque plus aucun auteur du postulat n’est membre du Grand Conseil, son retrait est annoncé en session plénière.<sup>(149)</sup>
 
 ### Art. 161<sup>(105)</sup> Procédure <a id="art-161"></a>
 
@@ -1828,9 +1838,7 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 
 <sup>2</sup> Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève<sup>(103)</sup>.
 
-## Titre IV Commissions
-
-## Chapitre I Règles générales
+## Titre IV Commissions Chapitre I Règles générales 
 
 ### Art. 179 Nomination <a id="art-179"></a>
 
@@ -2681,14 +2689,7 @@ Modifications :
 - 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
 - 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
 - 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991
-- 12. n.t. : 200B/2 16.02.1992 10.03.1992
-- 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
-- 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1
-- 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224
-- 16. n.t. : 207/1 12.11.1992 16.01.1993
-- 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2
-- 18. n. : 179/4 25.06.1993 04.11.1993
-- 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+- 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215 20. a. : 173/2i 18.11.1994 01.01.1995 21. n.t. : 198 08.12.1994 04.02.1995 22. n. : 29A 30.03.1995 01.01.1997 23. n.t. : 13 08.06.1995 29.07.1995 24. n.t. : 8/2 15.09.1995 09.11.1995 25. a. : 186/2a 23.05.1996 20.07.1996 26. n. : chap. XI A du titre I (45A, 45B), 02.05.1997 06.11.1997 173A; n.t. : 29/1, chap. IX du titre I, 40, 41 27. n.t. : 223/2 23.04.1998 27.06.1998 28. n. : 190/3, 190/4, section 20 du chap. II 14.05.1998 11.07.1998 du titre IV, 230C; n.t. : 186/1, 186/2, 198/1, 198/2, 200B/2c, section 18 du chap. II du titre IV, 230A;
 - a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 (d. : 222/4 >> 222/3), 230B/3 29. n.t. : 29A/2b, 29A/5 05.11.1998 31.12.1998 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 05.11.1998 31.12.1998 31. n. : section 4A du chap. II du titre IV 26.03.1999 22.05.1999 (201A, 201B, 201C); n.t. : 201 32. n. : 162E; n.t. : 162A, 162B, 162C, 162D 25.06.1999 21.08.1999 33. n. : 177A, 177B, 177C, 177D, 177E, 25.06.1999 21.08.1999 177F; n.t. : 177 34. n. : 228A, 228B, 230/3; 21.09.2000 18.11.2000 n.t. : 203/7, 225/1, 225/2, 227, 228, 229/1, 229/3 35. n. : section 21 du chap. II du titre IV, 21.09.2000 18.11.2000 230D 36. n. : section 4B du chap. II du titre IV, 26.10.2000 23.12.2000 201D, 201E 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 26.10.2000 23.12.2000 230E, 230F, 230G, 230H, 230I, 230J 38. n.t. : 58 23.03.2001 19.05.2001 39. n.t. : 14/3b, 14/3c, 21, 26/1b, 40/1, 114/2, 06.04.2001 02.06.2001 156/1 40. n.t. : 84, 85, 86 06.04.2001 24.01.2002 41. n.t. : 200A/2 11.05.2001 01.09.2001 42. n. : 230A/3 14.06.2001 11.08.2001 43. n. : 147A; n.t. : 143 phr. 1, 147 (note) 28.06.2001 15.11.2001 44. n. : 95/1a ch. 14; n.t. : 201D/2c 21.09.2001 17.11.2001 45. n. : 201A/7, 201A/8, 201A/9, 201A/10, 04.10.2001 01.12.2001 201A/11 46. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 05.10.2001 01.03.2002 phr. 2, 216/5 phr. 2, 216/6; n.t. : 25/2 phr. 3, 56, 94/1, 189, 195/1 47. n. : préambule, 2/p, 2/q, 42/4, 78A, 29.11.2001 26.01.2002 162C/2, 162D/2, 186/2c; n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1, 8/2, 8/3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3;
 - a. : 76, 131 48. n.t. : 189/5, 189/6, 195/1 26.04.2002 01.03.2002 49. a. : 32B 20.09.2002 16.11.2002 50. n.t. : 206/1c 20.09.2002 16.11.2002 51. n. : 230C/3 28.02.2003 26.04.2003 52. n.t. : 143 phr. 1, 147 (note); 02.05.2003 20.09.2003 a. : 147A 53. a. : 201/2b (d. : 201/2c-d >> 201/2b-c), 01.10.2003 01.01.2004 201A/5c (d. : 201A/5d >> 201A/5c) 54. n. : 126 (note), 126/2, 126/3, 126/4; 23.10.2003 15.01.2004 a. : 130 55. n.t. : 162A, 162B, 162D, 162E; a. : 162C 24.10.2003 30.12.2003 56. n. : 189A 24.10.2003 30.12.2003 57. n. : 95/3, (d. : 97/3 >> 97/4) 97/3 03.12.2004 05.02.2005 58. n. : 2/s, 21/1f, 201/2d, 201A/5d; 10.06.2005 26.01.2006 n.t. : 2/m, 201A/7 59. n. : 216A; n.t. : 135/1 23.06.2005 30.08.2005 60. n. : 171/4, (d. : 172/2-4 >> 172/3-5) 02.09.2005 01.12.2005 172/2; n.t. : 171/3, 172/1 61. n.t. : 203/4, 203/6, 203/7 16.09.2005 22.11.2005 62. n.t. : 200A/2 07.04.2006 01.09.2006 63. n.t. : 21/1e 19.05.2006 23.11.2006 64. n.t. : section 7 du chap. II du titre IV, 212 22.09.2006 28.11.2006 65. n. : 72A, 72B, 72C, 72D, 72E; 12.10.2006 12.12.2006 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174;
@@ -2701,4 +2702,4 @@ Modifications :
 - a. : 95/1a ch. 9 lettre h, 143/a 3°, 162 106.  n. : (d. : 97/3-6 >> 97/4-7) 97/3 28.06.2013 05.10.2013 107.  n.t. : 230C/2, 230C/3 29.08.2013 01.04.2014 108.  n.t. : rectification selon 216A/3a, B 1 01 20.09.2013 20.09.2013 (123A) 109.  n. : (d. : 107A/2 >> 107A/3) 107A/2, 20.09.2013 16.11.2013 115A; n.t. : 2/l 110.  n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 04.10.2013 01.01.2014 201, 223/2, 223/3;
 - a. : 67/d, 95/1a ch. 16, 128, 129 111.  n.t. : 2/s, 201A/5, 201A/7 13.03.2014 01.06.2014 112.  n. : 107A/4; n.t. : 107A/2 17.04.2015 13.06.2015 113.  n. : 24/2, 24/3, 65A, (d. : 121/3-4 >> 04.06.2015 29.08.2015 121/6-7) 121/3, 121/4, 121/5, (d. : 123A/3 >> 123A/4) 123A/3, 134/5; n.t. : 2/g, 66, 96, 106/2, 121/2, 142, 203/1, 203/4;
 - a. : 2/e, 173A, 203/7, 208/2 114.  n. : 106/5, (d. : 107/2-4 >> 107/3-5) 05.06.2015 29.08.2015 107/2, (d. : 108/1-2 >> 108/2-3) 108/1; n.t. : 106/2, 107A/1, 109/1, 115 115.  n. : 145/2, 145/3, 145/4, 145/5, 234/4; 29.01.2016 30.03.2016 n.t. : 145 (note) 116.  n.t. : 2/i 22.04.2016 18.06.2016 117.  n.t. : 26/2 phr. 1; a. : 26/2b 22.04.2016 01.01.2017 118.  n.t. : 3 phr. 1 02.06.2016 27.08.2016 119.  n.t. : 97/6 03.06.2016 27.08.2016 120.  n. : (d. : 45/2-3 >> 45/3-4) 45/2; 03.11.2016 14.01.2017 n.t. : 45/1 121.  n.t. : rectification selon 7C/1, B 2 05 20.11.2016 20.11.2016 (58/2) 122.  n. : (d. : 107A/2-4 >> 107A/3-5) 25.11.2016 28.01.2017 107A/2; n.t. : 107A/3 123.  n. : 45B/3; n.t. : 45 17.03.2017 13.05.2017 124.  n. : 152/2, 152/3, 152/4, 152/5, 234/5; 07.04.2017 03.06.2017 n.t. : 152 (note) 125.  n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (228A/7, 228A/8) 126.  a. : 173/2f (d. : 173/2g-h >> 173/2f-g) 22.09.2017 18.11.2017 127.  n. : (d. : 107/4-5 >> 107/5-6) 107/4, 22.09.2017 01.05.2018 107B 128.  n.t. : 96, 106/2, 118, 134/4, 136, 137, 13.10.2017 09.12.2017 225/3;
-- a. : 4 129.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218
+- a. : 4 129.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 149.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 150.  n.t. : 2/j 25.01.2024 23.03.2024 151.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024
