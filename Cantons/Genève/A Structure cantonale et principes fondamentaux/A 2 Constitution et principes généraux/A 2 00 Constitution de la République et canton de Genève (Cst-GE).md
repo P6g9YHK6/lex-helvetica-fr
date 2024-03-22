@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2023-07-08"
+version_date: "2024-03-23"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -63,6 +63,10 @@ La loi règle l’acquisition et la perte de la nationalité genevoise.
 <sup>1</sup> Les armoiries de la République et canton de Genève représentent la réunion de l’aigle noire à tête couronnée sur fond jaune et de la clé d’or sur fond rouge. Le cimier représente un soleil apparaissant sur le bord supérieur et portant le trigramme IHS en lettres grecques.
 
 <sup>2</sup> La devise est « Post tenebras lux ».
+
+### Art. 7A<sup>(19)</sup> Hymne <a id="art-7a"></a>
+
+L’hymne officiel de la République et canton de Genève est le « Cé qu’è lainô » en arpitan genevois.
 
 ### Art. 8 Buts <a id="art-8"></a>
 
@@ -419,7 +423,7 @@ Le corps électoral communal élit :
 
 #### Art. 56 Initiative constitutionnelle <a id="art-56"></a>
 
-<sup>1</sup> 3% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.<sup>(4)</sup>
+<sup>1</sup> 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.<sup>(18)</sup>
 
 <sup>2</sup> La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une initiative partiellement formulée est considérée comme non formulée.
 
@@ -427,7 +431,7 @@ Le corps électoral communal élit :
 
 #### Art. 57 Initiative législative <a id="art-57"></a>
 
-<sup>1</sup> 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.<sup>(4)</sup>
+<sup>1</sup> 1,5% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.<sup>(18)</sup>
 
 <sup>2</sup> L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
 
@@ -499,7 +503,7 @@ Si le corps électoral accepte une initiative non formulée, le Grand Conseil es
 
 #### Art. 67 Référendum facultatif <a id="art-67"></a>
 
-<sup>1</sup> Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 2% des titulaires des droits politiques.<sup>(4)</sup>
+<sup>1</sup> Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 1,5% des titulaires des droits politiques.<sup>(18)</sup>
 
 <sup>2</sup> Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits politiques :
 
@@ -512,7 +516,7 @@ Si le corps électoral accepte une initiative non formulée, le Grand Conseil es
 
 <sup>1</sup> Les signatures à l’appui d’une demande de référendum doivent être déposées dans un délai de 40 jours dès la publication de l’acte.
 
-<sup>2</sup> Ce délai est suspendu du 15 juillet au 15 août inclus et du 23 décembre au 3 janvier inclus.
+<sup>2</sup> Ce délai est suspendu jusqu'au 15<sup>e</sup> jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23 décembre au 3 janvier inclus.<sup>(17)</sup>
 
 #### Art. 69 Budget <a id="art-69"></a>
 
@@ -530,9 +534,9 @@ Le référendum est exclu contre la loi annuelle sur les dépenses et les recett
 
 <sup>1</sup> Peuvent demander au conseil municipal de délibérer sur un objet déterminé :
 
-- a)  16% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-- b)  8% des titulaires des droits politiques, mais au moins 800 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  4% des titulaires des droits politiques, mais au moins 2 400 et au plus 3 200 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(4)</sup>
+- a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+- b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(18)</sup>
 
 <sup>2</sup> La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 
@@ -582,9 +586,9 @@ Si le corps électoral accepte une initiative ou un contreprojet non formulé, l
 
 <sup>1</sup> Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
 
-- a)  16% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-- b)  8% des titulaires des droits politiques, mais au moins 800 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  4% des titulaires des droits politiques, mais au moins 2 400 et au plus 3 200 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(4)</sup>
+- a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+- b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(18)</sup>
 
 <sup>2</sup> L’article 68 est applicable.
 
@@ -1819,3 +1823,6 @@ IV, 115A, 115B; n.t. : 65
 |---|---|---|
 | 15. n. : 21A | 18.06.2023 | 08.07.2023 |
 | 16. n.t. : 205 | 18.06.2023 | 08.07.2023 |
+| 17. n.t. : 68/2 | 03.03.2024 | 23.03.2024 |
+| 18. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 03.03.2024 | 23.03.2024 |
+| 19. n. : 7A | 03.03.2024 | 23.03.2024 |
