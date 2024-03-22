@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2019-02-18"
+version_date: "2024-03-23"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -183,7 +183,7 @@ Les propriétaires, usufruitiers et locataires sont tenus de laisser les détent
 
 <sup>1</sup> Les dégâts aux cultures, à la forêt et aux animaux de rente font l’objet d’un dédommagement, pour autant que :
 
-- a)  le dommage soit le fait d’une espèce de gibier au sens de la loi fédérale, du castor et du lynx;
+- a)  le dommage soit le fait d’une espèce de gibier au sens de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, ou d’une espèce désignée par le Conseil d’Etat;<sup>(18)</sup>
 - b)  le dommage ait été dûment constaté par un agent officiel;
 - c)  les mesures préventives aient été correctement prises;
 - d)  la personne lésée tire un revenu des produits de ses cultures, de ses installations, de ses élevages ou de sa forêt.
@@ -208,11 +208,11 @@ Les conducteurs de véhicules doivent prendre toutes précautions utiles pour ne
 
 <sup>2</sup> Les agents de la force publique peuvent être requis.
 
-### Art. 29 Contrôle <a id="art-29"></a>
+### Art. 29<sup>(18)</sup> Contrôle <a id="art-29"></a>
 
-<sup>1</sup> Les propriétaires, usufruitiers ou locataires sont tenus de laisser les agents accéder à leurs terrains pour y effectuer les interventions requises et de leur fournir tous renseignements utiles.
+<sup>1</sup> Les personnes propriétaires, usufruitières ou locataires sont tenues de laisser les agentes et agents accéder à leurs terrains pour y effectuer les interventions requises et de leur fournir tous renseignements utiles.
 
-<sup>2</sup> Toute personne suspectée d’infraction à la présente loi a l’obligation de laisser les agents examiner le contenu de son sac ou du véhicule qu’elle utilise.
+<sup>2</sup> Toute personne suspectée d’infraction à la présente loi et à son règlement d’application est tenue de faciliter l’exercice de leur mandat aux agentes et agents chargés de la surveillance; elle doit notamment répondre sans délai à toute demande de renseignement, se conformer aux ordres donnés par les agentes et agents chargés de la surveillance et les laisser examiner le contenu de son sac ou du véhicule qu’elle utilise.
 
 ### Art. 30 Armes et engins prohibés <a id="art-30"></a>
 
@@ -311,7 +311,7 @@ La loi sur la faune, du 14 mars 1975, est abrogée.
 M 5 05     L sur la faune 07.10.1993 04.12.1993 Modifications :
 
 - 1. n.t. : dénomination du département (5/2) 28.04.1994 25.06.1994
-- 2. n.t. : 5/2, 21, 34, 37/3, 38/1; a. : 35-36 20.05.1999 01.01.2000
+- 2. n.t. : 5/2, 21, 34, 37/3, 38/1; a. : 35, 36 20.05.1999 01.01.2000
 - 3. n.t. : chap. IX; a. : 44 11.06.1999 01.01.2000
 - 4. n.t. : rectification selon 7C/1, B 2 05 (5/2) 28.02.2006 28.02.2006
 - 5. n.t. : rectification selon 7C/1, B 2 05 (21, 30.05.2006 30.05.2006 28/1, 37/3)
@@ -327,3 +327,4 @@ M 5 05     L sur la faune 07.10.1993 04.12.1993 Modifications :
 - 15. n.t. : rectification selon 7C/1, B 2 05 (21) 20.11.2016 20.11.2016
 - 16. n.t. : rectification selon 7C/1, B 2 05 (5/2) 04.09.2018 04.09.2018
 - 17. n.t. : rectification selon 7C/1, B 2 05 (21, 18.02.2019 18.02.2019 28/1, 37/3)
+- 18. n.t. : 25/1a, 29 26.01.2024 23.03.2024
