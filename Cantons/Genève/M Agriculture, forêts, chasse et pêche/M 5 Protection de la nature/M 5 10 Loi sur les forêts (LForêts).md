@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2023-11-04"
+version_date: "2024-03-23"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -78,7 +78,7 @@ La politique forestière genevoise repose sur les principes suivants :
 <sup>2</sup> Il appartient à l’inspecteur rattaché au département compétent (ci-après : département) de procéder à la constatation de la nature forestière afin de déterminer si un bien-fonds doit être considéré comme forêt, de façon :<sup>(18)</sup> a)  à dresser le cadastre des forêts;<sup>(18)</sup>
 
 - b)  à permettre à l'autorité compétente de délimiter la zone des bois et forêts;<sup>(18)</sup>
-- c)  à délimiter les forêts lors de l'édiction et de la révision des plans d'affectation au sens de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 : 1°  là où des zones â bâtir confinent ou confineront à la forêt, 2°  là où, en dehors des zones à bâtir, le canton veut empêcher une croissance de la surface forestière.<sup>(18)</sup>
+- c)  à délimiter les forêts lors de l'édiction et de la révision des plans d'affectation au sens de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 : 1° là où des zones â bâtir confinent ou confineront à la forêt, 2° là où, en dehors des zones à bâtir, le canton veut empêcher une croissance de la surface forestière.<sup>(18)</sup>
 
 <sup>3</sup> Les nouveaux peuplements à l’extérieur des limites de forêts visées à l’alinéa 2, lettres b et c, ne sont pas considérés comme forêt.<sup>(18)</sup>
 
@@ -535,6 +535,14 @@ En cas d'inobservation des dispositions de la présente loi et de son règlement
 - d)  la suppression d'une installation ou d'une chose;
 - e)  la remise en état des lieux.
 
+### Art. 59A<sup>(20)</sup> Surveillance et accès <a id="art-59a"></a>
+
+<sup>1</sup> Les personnes propriétaires, usufruitières ou locataires sont tenues de laisser les agentes et agents et gardes assermentés chargés de l’application de la présente loi et de son règlement d’application accéder à leurs terrains pour y effectuer les interventions requises et de leur fournir tous renseignements utiles.
+
+<sup>2</sup> Les usagères et usagers doivent se conformer aux mesures ordonnées par l’autorité compétente.
+
+<sup>3</sup> Toute personne suspectée d’infraction à la présente loi et à son règlement d’application est tenue de faciliter l’exercice de leur mandat aux agentes et agents et gardes assermentés chargés de la surveillance; elle doit notamment répondre sans délai à toute demande de renseignement, se conformer aux ordres donnés par les agentes et agents et gardes et les laisser examiner le contenu de son sac ou du véhicule qu’elle utilise.
+
 ### Art. 60 Exécution d'office <a id="art-60"></a>
 
 Lorsque les mesures ordonnées en application de l'article 59 de la présente loi ne sont pas exécutées, le département y pourvoit d'office, aux frais des responsables.
@@ -589,7 +597,7 @@ La commission cantonale consultative des forêts reste en fonction jusqu'au 31 d
 |---|---|
 | Modifications : |  |
 | 1. n.t. : 11/2 phr. 1, 47 | 20.05.1999 01.01.2000 |
-| 2. n.t. : 63-64 | 11.06.1999 01.01.2000 |
+| 2. n.t. : 63, 64 | 11.06.1999 01.01.2000 |
 | 3. n. : 11/4; n.t. : 11/2c | 28.04.2005 28.06.2005 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (11/2 phr. 1) | 28.02.2006 28.02.2006 |
 | 5. n.t. : 62/4; a. : 65 | 17.11.2006 27.01.2007 |
@@ -606,6 +614,5 @@ La commission cantonale consultative des forêts reste en fonction jusqu'au 31 d
 | 16. n. : (d. : 11/3-4 >> 11/5-6) 11/3, 11/4; n.t. : 11/2 phr. 1 | 22.09.2017 18.11.2017 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 11/2 phr. 1) | 04.09.2018 04.09.2018 |
 | 18. n. : 25A, 25B; n.t. : 4/2 phr. 1, 4/3, 4/7, 8, 9, 11/5, 19/1, 25, 56/1, 58/1, 58/2, 63/3; a. : 4/2a (d. : 4/2b-d >> 4/2a-c) | 24.01.2019 01.10.2019 |
-| 19. n.t. : 11/3; | 01.09.2023 04.11.2023 |
-
-- a. : 11/4 (d. : 11/5-6 >> 11/4-5)
+| 19. n.t. : 11/3; a. : 11/4 (d. : 11/5-6 >> 11/4-5) | 01.09.2023 04.11.2023 |
+| 20. n. : 59A | 26.01.2024 23.03.2024 |
