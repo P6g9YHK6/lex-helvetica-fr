@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2023-03-25 |
+| [L 1 07](L%201%2007%20Loi%20sur%20l%E2%80%99arborisation%2C%20la%20v%C3%A9g%C3%A9talisation%2C%20la%20mobilit%C3%A9%20douce%20et%20les%20transports%20publics%20dans%E2%80%A6%20%28LAVMT%29.md) | Loi sur l’arborisation, la végétalisation, la mobilité douce et les transports publics dans l’aire urbaine | LAVMT | 2024-04-03 | 2024-04-03 |
 | [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2023-08-29 |
 | [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 2012-08-29 |
 | [L 1 10.04](L%201%2010.04%20R%C3%A8glement%20portant%20sur%20l%27organisation%20du%20r%C3%A9seau%20routier%20%28RORR%29.md) | Règlement portant sur l'organisation du réseau routier | RORR | 2004-10-23 | 2023-08-29 |
