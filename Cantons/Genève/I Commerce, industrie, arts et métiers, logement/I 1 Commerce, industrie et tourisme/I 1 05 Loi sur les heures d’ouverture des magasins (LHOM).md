@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2019-09-03"
+version_date: "2024-05-07"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ La présente loi s’applique à tous les magasins sis sur le territoire du cant
 
 ### Art. 2<sup>(23)</sup> Autorités compétentes <a id="art-2"></a>
 
-Le département chargé de la régulation du commerce, soit pour lui le service de police du commerce et de lutte contre le travail au noir (ci-après : service) est chargé de l’application de la présente loi.
+Le département chargé de la régulation du commerce, soit pour lui la direction de la police du commerce et de lutte contre le travail au noir<sup>(25)</sup> (ci-après : la direction<sup>(25)</sup>), est chargé de l’application de la présente loi.
 
 ### Art. 3<sup>(7)</sup> Définitions En général  <a id="art-3"></a>
 
@@ -46,7 +46,7 @@ Le département chargé de la régulation du commerce, soit pour lui le service 
 
 ### Art. 3A<sup>(7)</sup> Contestation sur le régime applicable <a id="art-3a"></a>
 
-En cas de contestation sur le régime applicable à un magasin, en raison notamment de la diversité des articles vendus par lui, le service<sup>(23)</sup> statue en se référant au caractère dominant des ventes de ce magasin.
+En cas de contestation sur le régime applicable à un magasin, en raison notamment de la diversité des articles vendus par lui, la direction<sup>(25)</sup> statue en se référant au caractère dominant des ventes de ce magasin.
 
 ### Art. 3B<sup>(7)</sup> Prise de commandes <a id="art-3b"></a>
 
@@ -59,7 +59,7 @@ La prise de commandes au détail par toute personne, assujettie ou non à la loi
 Ne sont pas assujettis :
 
 - a)  les kiosques et entreprises de services aux voyageurs qui sont au bénéfice des dispositions dérogatoires découlant de l’article 26 de l’ordonnance 2 relative à la loi sur le travail, du 10 mai 2000;<sup>(12)</sup>
-- b)  les magasins, à condition qu'ils n'occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu'au-delà des heures de fermeture normales des magasins; ne sont pas considérés comme du personnel au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer au service<sup>(23)</sup>;
+- b)  les magasins, à condition qu'ils n'occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu'au-delà des heures de fermeture normales des magasins; ne sont pas considérés comme du personnel au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer à la direction<sup>(25)</sup>;
 - c)  les entreprises régies par la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015.<sup>(20)</sup> En dehors des heures d’ouverture prescrites aux magasins d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration rapide »;<sup>(7)</sup>
 - d)  les bureaux de change, agences de voyages, galeries d’art, ateliers de garages et stations-service;
 - e)  les éventaires et échoppes de forains, marchands de marrons, camelots;<sup>(7)</sup>
@@ -79,13 +79,13 @@ Sauf dérogation prévue à l’article 7, les expositions commerciales, ainsi q
 
 ### Art. 7<sup>(7)</sup> Dérogations <a id="art-7"></a>
 
-<sup>1</sup> Le service<sup>(23)</sup> peut accorder des dérogations aux dispositions de la présente loi, lorsqu’un intérêt commercial ou touristique évident le justifie, pendant les périodes comprises entre le 10 décembre et le 3 janvier et entre le 1<sup>er</sup> juin et le 30 septembre ou, en dehors de ces dates, à l’occasion de manifestations spéciales. Le service<sup>(23)</sup> prend l’avis des associations professionnelles intéressées.
+<sup>1</sup> La direction<sup>(25)</sup> peut accorder des dérogations aux dispositions de la présente loi, lorsqu’un intérêt commercial ou touristique évident le justifie, pendant les périodes comprises entre le 10 décembre et le 3 janvier et entre le 1<sup>er</sup> juin et le 30 septembre ou, en dehors de ces dates, à l’occasion de manifestations spéciales. La direction<sup>(25)</sup> prend l’avis des associations professionnelles intéressées.
 
-<sup>2</sup> Lorsqu’une exposition commerciale présente un intérêt culturel, artistique ou documentaire évident ou qu’elle est, de toute évidence, une manifestation collective d’une ou plusieurs branches de l’économie nationale ou cantonale, le service<sup>(23)</sup> peut, sur requête des organisateurs ou des exposants, accorder une dérogation aux dispositions de la présente loi, pour une durée maximum de 2 semaines.
+<sup>2</sup> Lorsqu’une exposition commerciale présente un intérêt culturel, artistique ou documentaire évident ou qu’elle est, de toute évidence, une manifestation collective d’une ou plusieurs branches de l’économie nationale ou cantonale, la direction<sup>(25)</sup> peut, sur requête des organisateurs ou des exposants, accorder une dérogation aux dispositions de la présente loi, pour une durée maximum de 2 semaines.
 
 ### Art. 8<sup>(7)</sup> Autorisations spéciales <a id="art-8"></a>
 
-Sur requête, le service<sup>(23)</sup> peut autoriser à être ouverts en dehors des heures d’ouverture des magasins de la spécialité :
+Sur requête, la direction<sup>(25)</sup> peut autoriser à être ouverts en dehors des heures d’ouverture des magasins de la spécialité :
 
 ## Hôtels
 
@@ -147,7 +147,7 @@ Pendant la période du 10 décembre au 3 janvier, les magasins peuvent rester ou
 
 ##### Art. 15<sup>(12)</sup> Désignation des soirs <a id="art-15"></a>
 
-Le service<sup>(23)</sup>, après avoir pris l’avis des associations professionnelles intéressées, désigne chaque année le jour de la semaine retenu pour la fermeture retardée hebdomadaire. Il procède de la même manière pour la fermeture retardée en décembre selon l’article 14A.
+La direction<sup>(25)</sup>, après avoir pris l’avis des associations professionnelles intéressées, désigne chaque année le jour de la semaine retenu pour la fermeture retardée hebdomadaire. Elle procède de la même manière pour la fermeture retardée en décembre selon l’article 14A.
 
 ## Chapitre III Fermeture le dimanche et les jours fériés légaux
 
@@ -169,7 +169,7 @@ Le 31 décembre, les commerces sont autorisés à ouvrir au public jusqu’à 17
 
 <sup>1</sup> En application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le personnel peut être employé sans autorisation et les commerces peuvent ouvrir au public 3 dimanches par an jusqu’à 17 h lorsqu’il existe une convention collective de travail étendue au sens des articles 1, 1a et 2 de la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, dans la branche du commerce de détail du canton de Genève.
 
-<sup>2</sup> Après consultation des partenaires sociaux, le service<sup>(23)</sup> fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
+<sup>2</sup> Après consultation des partenaires sociaux, la direction<sup>(25)</sup> fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
 
 ### Section 2 Régimes particuliers
 
@@ -207,7 +207,7 @@ La règle de l’article 24 ne s’applique pas aux magasins suivants : boulange
 
 <sup>1</sup> Les magasins dont le personnel, en vertu d’une convention collective ou d’un contrat individuel, est au bénéfice de la semaine de 5 jours de travail, peuvent être dispensés de l’obligation d’être fermés une demi-journée en plus du dimanche.
 
-<sup>2</sup> Ils doivent apporter au service<sup>(23)</sup> tous justificatifs probants pour permettre à ce dernier de prendre acte de l’application de la semaine de 5 jours de travail et d’accorder la dispense sollicitée.
+<sup>2</sup> Ils doivent apporter à la direction<sup>(25)</sup> tous justificatifs probants pour permettre à cette dernière de prendre acte de l’application de la semaine de 5 jours de travail et d’accorder la dispense sollicitée.
 
 ### Art. 26<sup>(7)</sup> <a id="art-26"></a>
 
@@ -223,13 +223,13 @@ Les magasins assujettis à l’obligation de fermer tout ou partie d’un jour o
 
 ### Art. 29<sup>(7)</sup> Obligation de renseigner <a id="art-29"></a>
 
-L’exploitant du magasin est tenu de fournir au service<sup>(23)</sup> tous les renseignements dont ce dernier a besoin pour prendre sa décision. La production de la comptabilité du magasin peut être exigée.
+L’exploitant du magasin est tenu de fournir à la direction<sup>(25)</sup> tous les renseignements dont cette dernière a besoin pour prendre sa décision. La production de la comptabilité du magasin peut être exigée.
 
 ### Art. 30 Contrôle <a id="art-30"></a>
 
-<sup>1</sup> Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de son règlement, au service<sup>(23)</sup> ou aux agents désignés par lui à cet effet.
+<sup>1</sup> Tout exploitant, gérant ou mandataire responsable d’un magasin est tenu de fournir en tout temps, sur demande, tous renseignements utiles pour l’exécution de la présente loi et de son règlement, à la direction<sup>(25)</sup> ou aux agents désignés par elle à cet effet.
 
-<sup>2</sup> Les travailleurs exerçant une fonction dirigeante élevée au sens de l'article 3, lettre d, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, visés par l'article 4, lettre b, de la présente loi, sont tenus de s'annoncer au service<sup>(23)</sup>.
+<sup>2</sup> Les travailleurs exerçant une fonction dirigeante élevée au sens de l'article 3, lettre d, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, visés par l'article 4, lettre b, de la présente loi, sont tenus de s'annoncer à la direction<sup>(25)</sup>.
 
 ### Art. 31 Collaboration <a id="art-31"></a>
 
@@ -241,13 +241,13 @@ Demeurent réservées les dispositions de la loi fédérale sur le travail dans 
 
 ### Art. 32<sup>(21)</sup> Mesures administratives <a id="art-32"></a>
 
-<sup>1</sup> En cas d’infraction à la présente loi ou à ses dispositions d’exécution, le service<sup>(23)</sup> peut ordonner, en tenant compte de la gravité de l’infraction ou de sa réitération, la fermeture du commerce ou le retrait de l’autorisation pour une durée d’un mois au plus.
+<sup>1</sup> En cas d’infraction à la présente loi ou à ses dispositions d’exécution, la direction<sup>(25)</sup> peut ordonner, en tenant compte de la gravité de l’infraction ou de sa réitération, la fermeture du commerce ou le retrait de l’autorisation pour une durée d’un mois au plus.
 
-<sup>2</sup> Lorsque l’infraction porte sur les articles 18 et 18A, alinéa 1, le service ordonne l’interdiction d’ouvrir le jour férié, le ou les dimanches suivants.<sup>(23)</sup>
+<sup>2</sup> Lorsque l’infraction porte sur les articles 18 et 18A, alinéa 1, la direction<sup>(25)</sup> ordonne l’interdiction d’ouvrir le jour férié, le ou les dimanches suivants.<sup>(23)</sup>
 
 ### Art. 33<sup>(21)</sup> Amendes administratives <a id="art-33"></a>
 
-En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le service<sup>(23)</sup> peut infliger une amende administrative de 300 francs à 60 000 francs en sus du prononcé des mesures prévues à l'article 32, respectivement à la place de celles-ci.
+En cas d'infraction à la présente loi ou à ses dispositions d'exécution, la direction<sup>(25)</sup> peut infliger une amende administrative de 300 francs à 60 000 francs en sus du prononcé des mesures prévues à l'article 32, respectivement à la place de celles-ci.
 
 ### Art. 34<sup>(21)</sup> <a id="art-34"></a>
 
@@ -290,9 +290,9 @@ Modifications :
 | 2. n.t. : 33 | 29.05.1970 21.06.1971 |
 | 3. n.t. : dénomination du département (2) | 21.03.1974 04.05.1974 |
 | 4. n. : 14/2, 18/2 | 04.12.1980 13.12.1980 |
-| 5. n. : (d. : 4/f-g >> 4/g-h) 4/f, 31A; n.t. : 4/e, 8/1, 12, 14, 16, 18-19, 22/2, 24 | 26.06.1981 01.09.1981 |
+| 5. n. : (d. : 4/f-g >> 4/g-h) 4/f, 31A; n.t. : 4/e, 8/1, 12, 14, 16, 18, 19, 22/2, 24 | 26.06.1981 01.09.1981 |
 | 6. n.t. : 4/e | 24.06.1983 01.01.1984 |
-| 7. n. : section 1 du chap. I, 3A-3B, section 2 du chap. I, 25A, 38; n.t. : chap. I, 3, 4/b-c, 4/e-h, 5, 7-8, 18, 20, 25, 27, 29, 32/1, 34/3; a. : 6, 15/2, 16/2, 26 | 07.11.1991 11.01.1992 |
+| 7. n. : section 1 du chap. I, 3A, 3B, section 2 du chap. I, 25A, 38; n.t. : chap. I, 3, 4/b, 4/c, 4/e, 4/f, 4/g, 4/h, 5, 7, 8, 18, 20, 25, 27, 29, 32/1, 34/3; a. : 6, 15/2, 16/2, 26 | 07.11.1991 11.01.1992 |
 | 8. n.t. : dénomination du département (12, 19) | 28.04.1994 25.06.1994 |
 | 9. n. : 14A; n.t. : 9/1, section 3 du chap. II, 14, 15 | 16.09.1994 24.12.1994 |
 | 10. n.t. : 4/h | 22.09.1995 18.11.1995 |
@@ -310,3 +310,4 @@ Modifications :
 | 22. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 04.09.2018 04.09.2018 |
 | 23. n. : 38/2, 38/3, 38/4, 38/5; n.t. : 2, 32/2; n.t. : Remplacement de « département » par « service » : 3A, 4/b, 7/1, 7/2, 8, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33 | 21.09.2018 15.06.2019 |
 | 24. n.t. : rectification selon 7C/1, B 2 05 (12, 19) | 03.09.2019 03.09.2019 |
+| 25. n.t. : rectification selon 7C/1, B 2 05 (2, 3A, 4/b, 7/1, 7/2, 8 phr. 1, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33) | 07.05.2024 07.05.2024 |
