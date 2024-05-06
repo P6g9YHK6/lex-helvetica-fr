@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2023-08-29"
+version_date: "2024-05-07"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -129,7 +129,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 ### Communication
 
-<sup>2</sup> Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, à la chambre administrative de la Cour de justice<sup>(19)</sup> et au service de police du commerce et de lutte contre le travail au noir<sup>(29)</sup>.
+<sup>2</sup> Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, à la chambre administrative de la Cour de justice<sup>(19)</sup> et à la direction de la police du commerce et de lutte contre le travail au noir<sup>(39)</sup>.
 
 <sup>3</sup> Dans ce dernier cas, la demande doit être signée par le chef du service ou son remplaçant.
 
@@ -203,7 +203,7 @@ Modifications :
 
 | 1. n.t. : 1, 2/2 | 17.12.1981 01.02.1983 |
 |---|---|
-| 2. n. : 1A-1B, 3A-3C, (d. : 4/2 >> 4/3) 4/2, 6/3-4; n.t. : 1 | 16.12.1988 11.02.1989 |
+| 2. n. : 1A, 1B, 3A, 3B, 3C, (d. : 4/2 >> 4/3) 4/2, 6/3, 6/4; n.t. : 1 | 16.12.1988 11.02.1989 |
 | 3. n.t. : 10/1b, 11/2, 12/1, 13 | 16.12.1988 11.02.1989 |
 | 4. n.t. : 2/2 | 28.11.1991 25.01.1992 |
 | 5. n.t. : 4/1c | 24.02.1993 25.05.1993 |
@@ -240,3 +240,4 @@ Modifications :
 | 36. n.t. : rectification selon 7C/1, B 2 05 (4/1b) | 03.09.2019 03.09.2019 |
 | 37. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 31.08.2021 31.08.2021 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 29.08.2023 29.08.2023 |
+| 39. n.t. : rectification selon 7C/1, B 2 05 (7/2) | 07.05.2024 07.05.2024 |
