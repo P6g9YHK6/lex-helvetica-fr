@@ -4,7 +4,7 @@ nr: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 short: "LDévEco"
 link: "https://www.lexfind.ch/fe/de/tol/31223"
-version_date: "2021-08-31"
+version_date: "2024-05-07"
 type: "Loi"
 in_force_since: "2005-03-01"
 source_format: "pdf"
@@ -105,7 +105,7 @@ La présente loi ne confère aucun droit automatique à une aide financière, à
 - b)  4 représentants issus de l’Université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 - c)  7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
 
-<sup>3</sup> Le directeur de la direction générale du développement économique, de la recherche et de l’innovation<sup>(11)</sup> et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde.<sup>(8)</sup>
+<sup>3</sup> Le directeur de l’office cantonal de l’économie et de l’innovation<sup>(16)</sup> et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde.<sup>(8)</sup>
 
 ### Périodicité
 
@@ -197,3 +197,4 @@ Modifications :
 | 13. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/3 phr. 1, 6/4) | 15.11.2018 15.11.2018 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/3 phr. 1, 6/4) | 18.02.2019 18.02.2019 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/3 phr. 1, 6/4) | 31.08.2021 31.08.2021 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (6/3) | 07.05.2024 07.05.2024 |
