@@ -4,15 +4,13 @@ nr: "K 5 02"
 title: "Loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels"
 short: "LaLDAl"
 link: "https://www.lexfind.ch/fe/de/tol/31532"
-version_date: "2020-02-13"
+version_date: "2024-05-07"
 type: "Loi"
 in_force_since: "2000-02-10"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels (LaLDAl) 
+# Loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels (LaLDAl) 
 
 du 13 septembre 2019
 
@@ -56,7 +54,7 @@ Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l�
 
 <sup>2</sup> L’office cantonal de l’inspection et des relations du travail, soit pour lui :
 
-- a)  le service de police du commerce et de lutte contre le travail au noir informe le service de toute autorisation d’exploiter délivrée ou radiée en application de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et de la loi sur la vente à l’emporter des boissons alcooliques, du 22 janvier 2004, dans un délai de 30 jours;
+- a)  la direction de la police du commerce et de lutte contre le travail au noir<sup>(1)</sup> informe le service de toute autorisation d’exploiter délivrée ou radiée en application de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et de la loi sur la vente à l’emporter des boissons alcooliques, du 22 janvier 2004, dans un délai de 30 jours;
 - b)  le répertoire des entreprises du canton de Genève informe le service de toute création ou radiation d’entreprises relevant de la législation sur les denrées alimentaires. Il fournit également en temps utile, et sur demande du service, toute information sur un établissement spécifique.
 
 <sup>3</sup> Le service et les Services industriels de Genève s’informent mutuellement et immédiatement de tout dysfonctionnement grave en lien avec la potabilité de l’eau du réseau du canton. En outre, les Services industriels de Genève transmettent des relevés mensuels indiquant les non-conformités relevées dans le cadre de leur autocontrôle.
@@ -123,7 +121,7 @@ Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l�
 
 <sup>1</sup> Dans les cas graves et répétés d’infractions :
 
-- a)  à la législation sur les denrées alimentaires, le chimiste cantonal peut en informer le service de police du commerce et de lutte contre le travail au noir, les polices cantonales et communales ou toute autre institution délivrant l’autorisation d’exploiter;
+- a)  à la législation sur les denrées alimentaires, le chimiste cantonal peut en informer la direction de la police du commerce et de lutte contre le travail au noir<sup>(1)</sup>, les polices cantonales et communales ou toute autre institution délivrant l’autorisation d’exploiter;
 - b)  à la législation sur les denrées alimentaires en lien avec des produits issus de l’agriculture genevoise, le chimiste cantonal peut en informer l’office cantonal de l’agriculture et de la nature si la non-conformité peut remettre en cause la marque de garantie Genève Région – Terre Avenir (GRTA) et l’Association suisse des AOP-IGP s’agissant des labels AOP et IGP.
 
 <sup>2</sup> Le service exploite en réseau un système de gestion des données avec ses homologues romands.
@@ -168,3 +166,9 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 ### Art. 19 Délai transitoire <a id="art-19"></a>
 
 Un délai transitoire d’un an à compter de l’entrée en vigueur de la présente loi s’applique à l’obligation de formation de base suffisante telle que définie à l’article 9.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur K 5 02 L d’application de la législation 13.09.2019 13.02.2020 fédérale sur les denrées alimentaires et les objets usuels 
+
+Modifications :
+
+- 1. n.t. : rectification selon 7C/1, B 2 05 07.05.2024 07.05.2024 (5/2a, 12/1a)
