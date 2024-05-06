@@ -4,7 +4,7 @@ nr: "A 2 65"
 title: "Loi sur les relations et le développement de la Genève internationale"
 short: "LGI"
 link: "https://www.lexfind.ch/fe/de/tol/31421"
-version_date: "2017-01-01"
+version_date: "2024-05-07"
 type: "Loi"
 in_force_since: "2005-03-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Buts <a id="art-1"></a>
 
-<sup>1</sup> La présente loi a pour but  de pérenniser et de renforcer le rôle de la Genève internationale, notamment envers
+<sup>1</sup> La présente loi a pour but de pérenniser et de renforcer le rôle de la Genève internationale, notamment envers
 
 | les | organisations | internationales | gouvernementales | (OIG), | les | organisations | internationales | non |
 |---|---|---|---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Pour mettre en œuvre les buts de la présente loi, le Conseil d’Etat s’appu
 
 ### Art. 3 Nomination et tâches <a id="art-3"></a>
 
-<sup>1</sup> Le délégué, nommé par le Conseil d’Etat et placé sous son autorité, est chargé de traiter toutes les questions relatives à l’accueil et aux activités locales des organisations internationales, ainsi que leurs collaborateurs, y compris leurs familles. Il coordonne son activité avec celle des structures d’accueil existantes, notamment le Centre d’accueil de la Genève internationale, la FIPOI et la direction générale du développement économique, de la recherche et de l’innovation<sup>(3)</sup>. Il reçoit les demandes et critiques, en assure le suivi et veille à ce qu’une réponse adéquate leur soit apportée dans les meilleurs délais.
+<sup>1</sup> Le délégué, nommé par le Conseil d’Etat et placé sous son autorité, est chargé de traiter toutes les questions relatives à l’accueil et aux activités locales des organisations internationales, ainsi que leurs collaborateurs, y compris leurs familles. Il coordonne son activité avec celle des structures d’accueil existantes, notamment le Centre d’accueil de la Genève internationale, la FIPOI et l’office cantonal de l’économie et de l’innovation<sup>(4)</sup>. Il reçoit les demandes et critiques, en assure le suivi et veille à ce qu’une réponse adéquate leur soit apportée dans les meilleurs délais.
 
 <sup>2</sup> Il examine en permanence la qualité de la mise en œuvre de l’accueil des organisations internationales et suggère toute mesure destinée à l’améliorer; il intervient en tant que de besoin auprès du président du Conseil d’Etat et des chefs de département concernés.
 
@@ -73,3 +73,4 @@ Modifications :
 - 2. n.t. : 2, 3/6; 15.10.2015 19.12.2015 a. : 4/2, chap. III, chap. IV (d. : chap. V >> chap. III), 5, 6, 7, 8, 9, 10 (d. : 11 >>
 - 5)
 - 3. n.t. : rectification selon 7C/1, B 2 05 (3/1) 01.01.2017 01.01.2017
+- 4. n.t. : rectification selon 7C/1, B 2 05 (3/1) 07.05.2024 07.05.2024
