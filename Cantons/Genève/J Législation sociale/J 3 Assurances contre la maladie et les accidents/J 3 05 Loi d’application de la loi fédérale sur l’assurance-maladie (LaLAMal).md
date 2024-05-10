@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2024-01-20"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -304,14 +304,14 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 <sup>1</sup> Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les montants suivants :
 
-- a)  Groupe 1 : 1°  assuré seul, sans charge légale : 30 000 francs, 2°  couple, sans charge légale : 45 000 francs;
-- b)  Groupe 2 : 1°  assuré seul, sans charge légale : 35 000 francs, 2°  couple, sans charge légale : 55 000 francs;
-- c)  Groupe 3 : 1°  assuré seul, sans charge légale : 37 500 francs, 2°  couple, sans charge légale : 65 000 francs;
-- d)  Groupe 4 : 1°  assuré seul, sans charge légale : 40 000 francs, 2°  couple, sans charge légale : 75 000 francs;
-- e)  Groupe 5 : 1°  assuré seul, sans charge légale : 42 500 francs, 2°  couple, sans charge légale : 85 000 francs;
-- f)   Groupe 6 : 1°  assuré seul, sans charge légale : 45 000 francs, 2°  couple, sans charge légale : 95 000 francs;
-- g)  Groupe 7 : 1°  assuré seul, sans charge légale : 47 500 francs, 2°  couple, sans charge légale : 105 000 francs;
-- h)  Groupe 8 : 1°  assuré seul, sans charge légale : 50 000 francs, 2°  couple, sans charge légale : 115 000 francs.
+- a)  Groupe 1 : 1° assuré seul, sans charge légale : 30 000 francs, 2° couple, sans charge légale : 45 000 francs;
+- b)  Groupe 2 : 1° assuré seul, sans charge légale : 35 000 francs, 2° couple, sans charge légale : 55 000 francs;
+- c)  Groupe 3 : 1° assuré seul, sans charge légale : 37 500 francs, 2° couple, sans charge légale : 65 000 francs;
+- d)  Groupe 4 : 1° assuré seul, sans charge légale : 40 000 francs, 2° couple, sans charge légale : 75 000 francs;
+- e)  Groupe 5 : 1° assuré seul, sans charge légale : 42 500 francs, 2° couple, sans charge légale : 85 000 francs;
+- f)   Groupe 6 : 1° assuré seul, sans charge légale : 45 000 francs, 2° couple, sans charge légale : 95 000 francs;
+- g)  Groupe 7 : 1° assuré seul, sans charge légale : 47 500 francs, 2° couple, sans charge légale : 105 000 francs;
+- h)  Groupe 8 : 1° assuré seul, sans charge légale : 50 000 francs, 2° couple, sans charge légale : 115 000 francs.
 
 <sup>2</sup> Ces limites sont majorées de 6 000 francs par charge légale.
 
@@ -501,79 +501,51 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 ### Section 3 Tribunal arbitral
 
-#### Art. 39 Compétences, nominations <a id="art-39"></a>
+#### Art. 39<sup>(41)</sup> Compétences <a id="art-39"></a>
 
-<sup>1</sup> Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 27bis de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de l'article 89 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, de l'article 57 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et de l'article 27 de la loi fédérale sur l'assurance militaire, du 19 juin 1992, de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 5 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.<sup>(31)</sup>
+<sup>1</sup> La chambre des assurances sociales de la Cour de justice, lorsqu’elle exerce les compétences visées à l’article 134A de la loi sur l’organisation judiciaire, du 26 septembre 2010, constitue le Tribunal arbitral instauré par le droit fédéral (ci-après : tribunal).
 
-<sup>2</sup> La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
+<sup>2</sup> Le tribunal connaît des litiges opposant assureurs et fournisseurs de prestations. Sa compétence s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 2, al. 2, de la loi fédérale sur la surveillance de l’assurance-maladie sociale, du 26 septembre 2014).
 
-#### Art. 40 Membres <a id="art-40"></a>
+#### Art. 40<sup>(41)</sup> <a id="art-40"></a>
 
-<sup>1</sup> Le tribunal comprend :
+#### Art. 41<sup>(41)</sup> Conciliation <a id="art-41"></a>
 
-- a)  un président et 1 à 3 suppléants qui sont choisis parmi les juges et les juges suppléants de la chambre des assurances sociales de la Cour de justice;<sup>(24)</sup>
-- b)  3 représentants de la Caisse nationale suisse d’assurance en cas d’accidents (SUVA);
-- c)  3 représentants des assureurs-maladie;
-- d)  3 représentants des médecins;
-- e)  3 représentants des pharmaciens;
-- f)   3 représentants des dentistes;
-- g)  3 représentants des chiropraticiens;
-- h)  3 représentantes des sages-femmes;
-- i)   3 représentants des infirmières et infirmiers;
-- j)   3 représentants des physiothérapeutes;
-- k)  3 représentants des laboratoires;
-- l)   3 représentants des établissements hospitaliers publics;
-- m) 3 représentants des cliniques privées;
-- n)  3 représentants des établissements médico-sociaux;
-- o)  3 représentants des autres assureurs au sens de l’article 13 LAMal et de l’article 68 de la loi fédérale sur l’assurance-accidents;
-- p)  3 représentants des organisations d’aide et de soins à domicile;
-- q)  3 représentants des organisations d’ergothérapie;
-- r)   3 représentants des logopédistes-orthophonistes;
-- s)  3 représentants de l'assurance-invalidité;<sup>(28)</sup>
-- t)   3 représentants des techniciens ou d'autres professionnels des métiers du domaine médical en fonction des besoins de la cause;<sup>(28)</sup>
-- u)  3 représentants de l'assurance militaire.<sup>(28)</sup>
+Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation par un juge de la chambre des assurances sociales de la Cour de justice.
 
-<sup>2</sup> Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève.<sup>(23)</sup>
+#### Art. 42<sup>(41)</sup> Composition <a id="art-42"></a>
 
-#### Art. 41 Conciliation <a id="art-41"></a>
+Le tribunal siège dans la composition d’un juge de la chambre des assurances sociales de la Cour de justice, qui le préside, et de 2 arbitres représentant l’un les assureurs et l’autre les fournisseurs de prestations désignés, de cas en cas, par les parties.
 
-Le tribunal ne peut entrer en matière avant que le cas ait été soumis à un organisme de conciliation prévu par convention ou à une tentative de conciliation conformément aux dispositions de l’article 45.
+#### Art. 43<sup>(41)</sup> Désignation des arbitres <a id="art-43"></a>
 
-#### Art. 42 Composition <a id="art-42"></a>
+<sup>1</sup> Si la tentative de conciliation n’aboutit pas, le président invite chacune des parties à désigner son arbitre.
 
-Le tribunal siège au nombre de 3 juges, y compris le président.
+<sup>2</sup> Si l’une des parties n’a pas fait son choix dans le délai imparti, la désignation est faite par le président.
 
-#### Art. 43 Désignation des juges appelés à siéger <a id="art-43"></a>
+<sup>3</sup> Les arbitres doivent être de nationalité suisse et ne pas avoir atteint l’âge de 72 ans. Ils ne doivent pas avoir fait l’objet d’une condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 
-<sup>1</sup> Sitôt la cause introduite, le président invite chacune des parties à choisir, dans un délai déterminé, parmi les juges de son groupe, celui qui est appelé à siéger.
-
-<sup>2</sup> Lorsque l’assuré lui-même est partie, il choisit un juge parmi les représentants des caisses-maladie.
-
-<sup>3</sup> Si une des parties n’a pas fait son choix dans le délai imparti, la désignation est faite par le président du tribunal.
-
-#### Art. 44 Audiences <a id="art-44"></a>
-
-Le président fixe la date et le lieu des audiences du tribunal et désigne un greffier ad hoc parmi le personnel des tribunaux.
+#### Art. 44<sup>(41)</sup> <a id="art-44"></a>
 
 #### Art. 45 Procédure <a id="art-45"></a>
 
 <sup>1</sup> Le tribunal est saisi par une requête adressée au greffe.<sup>(24)</sup>
 
-<sup>2</sup> Si le cas n’a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente de concilier les parties.
+<sup>2</sup> Le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un échange d’écritures, et après avoir procédé à toute mesure probatoire utile.<sup>(41)</sup>
 
-<sup>3</sup> En cas d’échec, le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un échange de mémoires si la nécessité s’en fait sentir, et après avoir procédé à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves.
-
-<sup>4</sup> Les règles générales de procédure de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des membres du tribunal et l’établissement des faits.
-
-<sup>5</sup> Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’Office fédéral des assurances sociales, avec indication des voies de recours prévues à l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
+<sup>3</sup> Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent.<sup>(41)</sup>
 
 #### Art. 46 Frais <a id="art-46"></a>
 
-<sup>1</sup> Les frais du tribunal et de son greffe sont à la charge des parties. Ils comprennent les débours divers (notamment indemnités de témoins, frais d’expertise, port, émoluments d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 francs.<sup>(21)</sup>
+<sup>1</sup> Les frais du tribunal sont à la charge des parties. Ils comprennent les débours divers (notamment les indemnités des arbitres, des témoins, et les frais d’expertise), ainsi qu’un émolument n’excédant pas 50 000 francs.<sup>(41)</sup>
 
 <sup>2</sup> Dans le jugement ou dans le procès-verbal de conciliation, le tribunal fixe le montant des frais et décide quelle partie doit les supporter.
 
 <sup>3</sup> Lorsque le tribunal est saisi d’un litige, il peut ordonner aux parties de faire les avances de frais nécessaires.
+
+#### Art. 46A<sup>(41)</sup> Indemnisation <a id="art-46a"></a>
+
+Les indemnités allouées aux arbitres sont fixées par voie réglementaire.
 
 ## Chapitre VIII Sanctions
 
@@ -634,7 +606,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>8</sup> Pour les personnes qui sont au bénéfice de prestations complémentaires à l’AVS/AI au moment de l’entrée en vigueur de la modification du 22 mars 2019 de la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI, du 6 octobre 2006 (Réforme des PC), le montant de la prestation complémentaire doit être calculé selon l’ancien et le nouveau droit pendant la période transitoire de 3 ans. Pour effectuer le calcul selon l’ancien droit, les dépenses reconnues comprennent le montant forfaitaire annuel pour l’assurance obligatoire des soins, à concurrence du montant de la prime moyenne cantonale.<sup>(38)</sup>
 
-### Modification du 27 janvier 2023 – Dérogation relative au montant des subsides pour l’année
+### Modification du 27 janvier 2023 – Dérogation relative au montant des subsides pour l’année 2023 
 
 <sup>9</sup> En dérogation à l’article 22, alinéa 1, le montant des subsides pour l’année 2023 est de : –   Groupe 1 : 320 francs par mois; –   Groupe 2 : 270 francs par mois; –   Groupe 3 : 220 francs par mois; –   Groupe 4 : 180 francs par mois; –   Groupe 5 : 150 francs par mois; –   Groupe 6 : 110 francs par mois; –   Groupe 7 : 80 francs par mois; –   Groupe 8 : 50 francs par mois.<sup>(39)</sup>
 
@@ -646,33 +618,23 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>12</sup> Les alinéas 9 à 11 du présent article s’appliquent au montant des subsides pour l’année 2024.<sup>(40)</sup>
 
+### Modification du 1<sup>er</sup> mars 2024
+
+<sup>13</sup> Pour les procédures pendantes au moment de l’entrée en vigueur des modifications du 1<sup>er</sup> mars 2024, le Tribunal arbitral siège dans la composition prévue à l’article 42 dans sa teneur jusqu’au 11 mai 2024. Toutefois, si les arbitres n’ont pas encore été désignés, ils le sont selon l’article 43 dans sa nouvelle teneur.<sup>(41)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 3 05 L d’application de la loi fédérale 29.05.1997 01.01.1998 sur l’assurance-maladie 
 
 Modifications :
 
-- 1. n. : 23A; n.t. : 29/1; a. : 29/2-3 25.09.1998 01.01.1999
+- 1. n. : 23A; n.t. : 29/1; a. : 29/2, 29/3 25.09.1998 01.01.1999
 - 2. n.t. : 21/4, 27/a 22.09.2000 01.01.2001
-- 3. n.t. : 23/6 04.10.2001 01.01.2002
-- 4. n.t. : 39/1 20.09.2002 01.08.2003
-- 5. n.t. : 35-36, 40/1a, 45/1; 14.11.2002 01.08.2003 a. : section 2 du chap. VII, 37-38
-- 6. n.t. : 7 23.01.2004 20.03.2004
-- 7. n. : 20/2, 29/2, 51/2-3; 23.01.2004 01.07.2004 n.t. : 10/3-4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
-- a. : 21/2 (d. : 21/3 >> 21/2), 21/4, 26, 30
-- 8. n. : 24A; 13.02.2004 15.04.2004 n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
-- 9. n. : 4/4, (d. : 10/3-6 >> 10/4-7) 10/3, 24.06.2004 01.10.2004 (d. : 35/2 >> 35/4) 35/2-3, 36/2, 36A, section 2 du chap. VII, 37-38; n.t. : 4/2, section 1 du chap. VII, 51/2
-- 10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6), 17.12.2004 01.01.2005 28/1-3, 51/4; n.t. : 21/1, 23/2, 23/5
-- 11. n.t. : 20/1, 22/6, 23A 19.05.2005 01.07.2006
-- 12. n.t. : 47/4 07.04.2006 01.09.2006
-- 13. n. : (d. : 21/2 >> 21/3) 21/2 19.05.2005 01.01.2007
-- 14. n.t. : 23/2, 33; a. : 28 12.10.2006 01.01.2007
-- 15. n.t. : 9/1, 19 25.05.2007 01.01.2008
-- 16. n.t. : 21/3, 27/a 24.01.2008 01.07.2008
-- 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b; 25.01.2008 01.01.2009 n.t. : 20/3, 23/6, 23/7, 37/c
-- 18. n. : 21/4; n.t. : 22/4 10.10.2008 01.01.2009
-- 19. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
-- 20. n.t. : 27/a 27.09.2009 01.01.2010 21. n.t. : 40/1a, 46/1 19.03.2010 18.05.2010 22. a. : 3/2b 07.05.2010 06.07.2010 23. a. : 40/2 phr. 2 02.07.2010 31.08.2010 24. n.t. : 36, 38/3, 40/1a, 45/1 26.09.2010 01.01.2011 25. n. : (d. : 22/7 >> 22/8) 22/7; 11.02.2011 01.11.2012 n.t. : 20/1b, 22/6, 23A
+- 3. n.t. : 23/6 04.10.2001 01.01.2002 4. n.t. : 39/1 20.09.2002 01.08.2003 5. n.t. : 35, 36, 40/1a, 45/1; 14.11.2002 01.08.2003 a. : section 2 du chap. VII, 37, 38
 
-26\. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 23.09.2011 01.01.2012 16F, 16G, 16H, 51/5, 51/6 27. n. : 10A, 19/3, 33/3, 51/7; 15.12.2011 15.02.2012 n.t. : section 5 du chap. III, 10, 11, 31;
+6\. n.t. : 7 23.01.2004 20.03.2004 7. n. : 20/2, 29/2, 51/2, 51/3; 23.01.2004 01.07.2004 n.t. : 10/3, 10/4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
+
+- a. : 21/2 (d. : 21/3 >> 21/2), 21/4, 26, 30
+
+8\. n. : 24A; 13.02.2004 15.04.2004 n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c 9. n. : 4/4, (d. : 10/3-6 >> 10/4-7) 10/3, 24.06.2004 01.10.2004 (d. : 35/2 >> 35/4) 35/2, 35/3, 36/2, 36A, section 2 du chap. VII, 37, 38; n.t. : 4/2, section 1 du chap. VII, 51/2 10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6), 17.12.2004 01.01.2005 28/1, 28/2, 28/3, 51/4; n.t. : 21/1, 23/2, 23/5 11. n.t. : 20/1, 22/6, 23A 19.05.2005 01.07.2006 12. n.t. : 47/4 07.04.2006 01.09.2006 13. n. : (d. : 21/2 >> 21/3) 21/2 19.05.2005 01.01.2007 14. n.t. : 23/2, 33; a. : 28 12.10.2006 01.01.2007 15. n.t. : 9/1, 19 25.05.2007 01.01.2008 16. n.t. : 21/3, 27/a 24.01.2008 01.07.2008 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b; 25.01.2008 01.01.2009 n.t. : 20/3, 23/6, 23/7, 37/c 18. n. : 21/4; n.t. : 22/4 10.10.2008 01.01.2009 19. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/1b, 22/6, 23A (note), 23A/1, 33/2) 20. n.t. : 27/a 27.09.2009 01.01.2010 21. n.t. : 40/1a, 46/1 19.03.2010 18.05.2010 22. a. : 3/2b 07.05.2010 06.07.2010 23. a. : 40/2 phr. 2 02.07.2010 31.08.2010 24. n.t. : 36, 38/3, 40/1a, 45/1 26.09.2010 01.01.2011 25. n. : (d. : 22/7 >> 22/8) 22/7; 11.02.2011 01.11.2012 n.t. : 20/1b, 22/6, 23A 26. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 23.09.2011 01.01.2012 16F, 16G, 16H, 51/5, 51/6 27. n. : 10A, 19/3, 33/3, 51/7; 15.12.2011 15.02.2012 n.t. : section 5 du chap. III, 10, 11, 31;
 
 - a. : 23A/5
 
@@ -680,4 +642,6 @@ Modifications :
 
 - a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
 
-37\. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 28.08.2020 31.10.2020 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 29.01.2021 01.04.2021 39. n. : 51/9, 51/10, 51/11 27.01.2023 25.03.2023 40. n. : 51/12 17.11.2023 20.01.2024
+37\. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 28.08.2020 31.10.2020 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 29.01.2021 01.04.2021 39. n. : 51/9, 51/10, 51/11 27.01.2023 25.03.2023 40. n. : 51/12 17.11.2023 20.01.2024 41. n. : 46A, 51/13; 01.03.2024 11.05.2024 n.t. : 39, 41, 42, 43, 45/2, 45/3, 46/1;
+
+- a. : 40, 44, 45/4, 45/5

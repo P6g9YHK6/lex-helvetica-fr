@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2024-01-01"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -112,7 +112,7 @@ L’avocat nommé d’office ne peut refuser son ministère ou mettre unilatéra
 
 <sup>2</sup> Sans en avoir l’obligation, l’avocat peut toutefois révéler un secret si l’intéressé y consent.
 
-<sup>3</sup> Il en est de même si l’avocat obtient l’autorisation écrite de la commission du barreau. Cette autorisation peut être donnée par le bureau de la commission. En cas de refus, l’avocat peut demander que sa requête soit soumise à la commission plénière qui statue par une décision non susceptible d’un recours. Dans ce dernier cas, les membres du bureau participent également à la délibération.
+<sup>3</sup> Il en est de même si l’avocat obtient l’autorisation écrite de la commission du barreau. Cette autorisation peut être donnée par le bureau de la commission. En cas de refus, l’avocat peut demander que sa requête soit soumise à la commission plénière. Dans ce dernier cas, les membres du bureau participent également à la délibération.<sup>(21)</sup>
 
 <sup>4</sup> L’autorisation n’est délivrée que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
 
@@ -211,14 +211,16 @@ Pour obtenir le brevet d'avocat, il faut remplir les conditions cumulatives suiv
 
 #### Art. 25<sup>(2)</sup> Conditions d'admission à la formation <a id="art-25"></a>
 
-Pour être admis à la formation approfondie, il faut remplir les conditions cumulatives suivantes :
+<sup>1</sup> Pour être admis à la formation approfondie, il faut remplir les conditions cumulatives suivantes :
 
 - a)  être de nationalité suisse ou ressortissant d'un Etat membre de l'Union européenne ou de l'Association européenne de libre échange; à défaut, être titulaire d'un permis de séjour (permis B), d'établissement (permis C) ou lié au statut de fonctionnaire international (permis Ci) et résider en Suisse depuis 5 ans au moins;
 - b)  avoir une connaissance suffisante de la langue française;
 - c)  avoir l'exercice des droits civils;
 - d)  ne pas avoir fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la profession, à moins que cette condamnation ne figure plus sur l'extrait privé du casier judiciaire;
 - e)  ne pas faire l'objet d'un acte de défaut de biens;
-- f)   être titulaire d’une licence en droit suisse, d’un bachelor en droit suisse délivré par une université suisse ou avoir obtenu 180 crédits ECTS en droit, dont 120 crédits ECTS en droit suisse, ces derniers ayant été délivrés par une université suisse et acquis dans le cadre de la formation de base.
+- f)   être titulaire d’une licence en droit suisse ou d’un baccalauréat en droit suisse délivré par une université suisse.<sup>(21)</sup>
+
+<sup>2</sup> Les étudiants qui ont obtenu 180 crédits ECTS, dont 120 crédits ECTS en droit suisse, avec un baccalauréat universitaire en relations internationales (BARI) mention droit délivré par l’Université de Genève, complété par la réussite d’un programme de mise à niveau en droit (passerelle) à l’Université de Genève, sont dispensés de remplir la condition fixée à l’alinéa 1, lettre f.<sup>(21)</sup>
 
 #### Art. 26<sup>(2)</sup> Conditions d'admission au stage <a id="art-26"></a>
 
@@ -412,7 +414,7 @@ La commission peut ordonner des mesures probatoires et charger de l’instructio
 
 <sup>1</sup> Les décisions de la commission sont motivées et notifiées par pli recommandé à l’intéressé.
 
-<sup>2</sup> Aucune sanction en peut être prononcée sans que l’avocat ou l’avocat stagiaire en cause, qui peut se faire assister par un autre avocat, ait été entendu ou dûment convoqué.
+<sup>2</sup> Aucune sanction ne peut être prononcée sans que l’avocat ou l’avocat stagiaire en cause, qui peut se faire assister par un autre avocat, ait été entendu ou dûment convoqué.
 
 ### Art. 47 Publication <a id="art-47"></a>
 
@@ -539,4 +541,4 @@ Modifications : 1. n.t. : 42/3, 51 17.11.2006 27.01.2007 2. n. : 43/3; n.t. : 9/
 
 - a. : 33/2, 38, 41
 
-9\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (23/1, 30A/2) 10. n. : ch. 94 (liste des infractions) 13.12.2012 01.01.2013 11. n. : (d. : 8A/2-4 >> 8A/3-5) 8A/2; 28.03.2014 01.10.2014 n.t. : 41A 12. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (23/1, 30A/2) 13. n.t. : 16/1 15.10.2015 19.12.2015 14. n.t. : 7/a 25.11.2016 01.01.2018 15. n.t. : liste des infractions 09.01.2017 09.01.2017 16. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (23/1, 30A/2) 17. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (23/1, 30A/2) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (23/1, 30A/2) 19. n. : 1/3; n.t. : 30/1 27.01.2023 01.01.2024 20. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (23/1, 30A/2)
+9\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (23/1, 30A/2) 10. n. : ch. 94 (liste des infractions) 13.12.2012 01.01.2013 11. n. : (d. : 8A/2-4 >> 8A/3-5) 8A/2; 28.03.2014 01.10.2014 n.t. : 41A 12. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (23/1, 30A/2) 13. n.t. : 16/1 15.10.2015 19.12.2015 14. n.t. : 7/a 25.11.2016 01.01.2018 15. n.t. : liste des infractions 09.01.2017 09.01.2017 16. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (23/1, 30A/2) 17. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (23/1, 30A/2) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (23/1, 30A/2) 19. n. : 1/3; n.t. : 30/1 27.01.2023 01.01.2024 20. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (23/1, 30A/2) 21. n. : 25/2; n.t. : 12/3, 25/1f 01.03.2024 11.05.2024
