@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2023-07-01"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -263,6 +263,18 @@ Nul ne peut être licencié pour activité syndicale.
 
 <sup>3</sup> L'autorité compétente peut résilier les rapports de service du fonctionnaire pour un motif fondé. Elle motive sa décision. Elle est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein de l'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont fixées par règlement.
 
+##### Art. 21A<sup>(35)</sup> Convention de départ <a id="art-21a"></a>
+
+<sup>1</sup> L’autorité compétente et le fonctionnaire peuvent convenir par accord écrit de la fin des rapports de service lorsque leur continuation n’est plus compatible avec le bon fonctionnement de l’administration.
+
+<sup>2</sup> Une indemnité de départ, qui tiendra notamment compte du traitement de base, des années de service et des évaluations, peut être convenue.
+
+<sup>3</sup> Le montant de l’indemnité de départ ne peut pas dépasser l’indemnité fixée à l’article 23, alinéa 4, de la présente loi.
+
+<sup>4</sup> Les parties peuvent renoncer au délai de résiliation.
+
+<sup>5</sup> L’accord écrit doit être validé par l’office du personnel de l’Etat.
+
 ##### Art. 22<sup>(9)</sup> Motif fondé <a id="art-22"></a>
 
 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration, soit notamment en raison de :
@@ -357,9 +369,9 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 <sup>1</sup> Peut recourir à la chambre administrative de la Cour de justice<sup>(21)</sup> pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
 
-<sup>2</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration.<sup>(27)</sup>
+<sup>2</sup> <sup>(35)</sup>
 
-<sup>3</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.<sup>(27)</sup>
+<sup>3</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.<sup>(35)</sup>
 
 <sup>4</sup> En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l’exclusion de tout autre élément de rémunération; concernant un employé, l’indemnité ne peut être supérieure à 6 mois.<sup>(27)</sup>
 
@@ -407,16 +419,8 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 <sup>3</sup> Jusqu’au 30 juin 2008, la limitation de la durée de la relation de service prévue à l’article 7, alinéa 2, ne s’applique pas à l’auxiliaire occupant une fonction de conseiller en personnel au sein de l’office cantonal de l’emploi, sanctionnée par une formation spécifique, et dont le poste est financé par la Confédération.<sup>(7)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur B 5 05 L générale relative au personnel 04.12.1997 01.03.1998 de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux 
+### Date Entrée en RSG Intitulé d'adoption vigueur B 5 05 L générale relative au personnel 04.12.1997 01.03.1998 de l’administration cantonale, du pouvoir judiciaire et des 
 
-Modifications :
+### établissements publics médicaux 
 
-- 1. n. : 31A 11.06.1999 01.01.2000
-- 2. n. : 2A 29.06.2001 16.08.2001
-- 3. n. : 2A, 2B, 2C; n.t. : 2 04.10.2001 01.12.2001
-- 4. n. : 9A 05.10.2001 01.03.2002
-- 5. n. : (d. : 1/3 >> 1/4) 1/3 20.09.2002 01.08.2003
-- 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b 17.03.2006 16.05.2006
-- 7. n. : 36/3 09.06.2006 29.08.2006 8. n.t. : 15 01.12.2006 30.01.2007 9. n. : 17/4, 17/5, (d. : 20/4 >> 20/5) 20/4, 23.03.2007 31.05.2007 27/7, 33/2; n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3
-
-10\. n.t. : 1/4b 13.06.2008 17.03.2009 11. n. : (d. : 3/4 >> 3/6) 3/4, 3/5 25.06.2009 25.08.2009 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, (d. : 2/3-4 >> 26.06.2009 01.06.2010 2/4-5) 2/3, (d. : 9A/5b >> 9A/5c) 9A/5b, (d. : 11/3-4 >> 11/4-5) 11/3, (d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1 13. n.t. : 9A/4 27.08.2009 01.01.2011 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010 15. n.t. : 1 18.03.2010 01.06.2010 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1) 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2) 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022 34. n.t. : 2A/1a 23.03.2023 01.07.2023
+Modifications : 1. n. : 31A 11.06.1999 01.01.2000 2. n. : 2A 29.06.2001 16.08.2001 3. n. : 2A, 2B, 2C; n.t. : 2 04.10.2001 01.12.2001 4. n. : 9A 05.10.2001 01.03.2002 5. n. : (d. : 1/3 >> 1/4) 1/3 20.09.2002 01.08.2003 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b 17.03.2006 16.05.2006 7. n. : 36/3 09.06.2006 29.08.2006 8. n.t. : 15 01.12.2006 30.01.2007 9. n. : 17/4, 17/5, (d. : 20/4 >> 20/5) 20/4, 23.03.2007 31.05.2007 27/7, 33/2; n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3 10. n.t. : 1/4b 13.06.2008 17.03.2009 11. n. : (d. : 3/4 >> 3/6) 3/4, 3/5 25.06.2009 25.08.2009 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, (d. : 2/3-4 >> 26.06.2009 01.06.2010 2/4-5) 2/3, (d. : 9A/5b >> 9A/5c) 9A/5b, (d. : 11/3-4 >> 11/4-5) 11/3, (d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1 13. n.t. : 9A/4 27.08.2009 01.01.2011 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010 15. n.t. : 1 18.03.2010 01.06.2010 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1) 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2) 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022 34. n.t. : 2A/1a 23.03.2023 01.07.2023 35. n. : 21A; n.t. : 31/3; a. : 31/2 26.01.2024 11.05.2024

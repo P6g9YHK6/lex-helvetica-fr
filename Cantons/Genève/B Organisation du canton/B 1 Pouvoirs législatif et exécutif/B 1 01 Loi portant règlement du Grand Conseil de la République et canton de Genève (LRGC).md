@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2024-03-23"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - o)  se prononcer sur les pétitions;
 - p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
 - s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion;<sup>(111)</sup>
 - t)   se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance; revêtant un caractère politique prépondérant et étant adoptées par le Grand Conseil, avant d’être soumises au référendum obligatoire, les résolutions de destitution pour perte de confiance ne sont pas sujettes à recours cantonal;<sup>(143)</sup>
 - u)  se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction; les résolutions de destitution pour incapacité durable d’exercer la fonction sont sujettes à recours cantonal.<sup>(143)</sup>
@@ -296,7 +296,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 <sup>2</sup> Toutefois, ils ne peuvent être :
 
-- a)  membre ou membre suppléant du Bureau du Grand Conseil;<sup>(151)</sup>
+- a)  membre ou membre suppléant du Bureau du Grand Conseil;<sup>(152)</sup>
 - b)  membre de la commission de grâce;
 - c)  scrutateur;
 - d)  membre du bureau d’une commission;
@@ -321,7 +321,7 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 <sup>2</sup> Le sautier et son adjoint assistent aux séances du bureau avec voix consultative.
 
-<sup>3</sup> Chaque groupe dispose d’un membre suppléant au Bureau.<sup>(151)</sup>
+<sup>3</sup> Chaque groupe dispose d’un membre suppléant au Bureau.<sup>(152)</sup>
 
 #### Art. 29A<sup>(22)</sup> Registre des liens d’intérêts <a id="art-29a"></a>
 
@@ -343,7 +343,7 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 L’élection du bureau a lieu chaque année pour une période de 12 mois. La première élection intervient au début de la législature.
 
-#### Art. 31<sup>(151)</sup> Siège vacant <a id="art-31"></a>
+#### Art. 31<sup>(152)</sup> Siège vacant <a id="art-31"></a>
 
 Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d’un titulaire dont les fonctions expirent en même temps que celles des autres membres du Bureau. Il en va de même pour les membres suppléants du Bureau.
 
@@ -772,7 +772,7 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans prise de parole.<sup>(147)</sup>
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans prise de parole.<sup>(147)</sup>
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -1128,21 +1128,24 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 107A<sup>(19)</sup> Cas particuliers <a id="art-107a"></a>
 
-<sup>1</sup> Pour l’élection des membres du Bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. Pour l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables.<sup>(151)</sup>
+<sup>1</sup> Pour l’élection des membres du Bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. Pour l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables.<sup>(152)</sup>
 
 <sup>2</sup> Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas applicables.<sup>(122)</sup>
 
-<sup>3</sup> Pour l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de son suppléant, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.<sup>(122)</sup>
+<sup>3</sup> Pour l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur), les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.<sup>(151)</sup>
 
 <sup>4</sup> Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.<sup>(122)</sup>
 
-<sup>5</sup> L'élection du médiateur et de son suppléant est préparée de la manière suivante :
+<sup>5</sup> L’élection du médiateur est préparée de la manière suivante :
 
-- a)  l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
+- a)  l’inscription est ouverte au moins 120 jours avant la session du Grand Conseil prévue pour l’élection et fait l’objet de deux publications dans la Feuille d’avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
 - b)  le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
-- c)  à l'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilité et de compatibilité prévues aux articles 6 et 7 de la loi sur la médiation administrative, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;<sup>(129)</sup>
-- d)  le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
-- e)  les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.<sup>(122)</sup>
+- c)  à l’échéance du délai d’inscription, le bureau vérifie que les candidatures répondent aux conditions d’éligibilité et de compatibilité prévues aux articles 6 et 7 de la loi sur la médiation administrative, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;
+- d)  le bureau constitue un comité de sélection ad hoc composé de 2 personnes nommées sur proposition du bureau et de 2 personnes désignées par le Conseil d’Etat. Le comité auditionne les candidats et établit un rapport d’évaluation à l’intention de la commission législative;
+- e)  la commission législative transmet au Conseil d’Etat le rapport d’évaluation pour préavis;
+- f)   après réception du préavis, la commission législative établit un classement des candidatures en indiquant les critères pertinents retenus;
+- g)  seule la candidature du premier au classement, accompagnée du préavis du Conseil d’Etat, est proposée par la commission législative à l’élection du Grand Conseil par l’intermédiaire du bureau;
+- h)  le dossier de candidature est remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l’élection en question.<sup>(151)</sup>
 
 #### Art. 107B<sup>(146)</sup> Elections des représentants du Grand Conseil dans les institutions de droit public <a id="art-107b"></a>
 
@@ -1221,6 +1224,12 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 <sup>2</sup> Est élu le candidat proposé par le Conseil d’Etat qui obtient la majorité des suffrages exprimés, les bulletins blancs et nuls étant comptés dans le calcul de cette majorité.
 
 <sup>3</sup> Si le candidat n’obtient pas la majorité prévue à l’alinéa précédent, le Conseil d’Etat présente une nouvelle candidature.
+
+##### Art. 115B<sup>(151)</sup> Election du médiateur <a id="art-115b"></a>
+
+<sup>1</sup> Est élue la personne candidate proposée par la commission législative qui obtient la majorité des suffrages exprimés, les bulletins blancs et nuls étant comptés dans le calcul de cette majorité.
+
+<sup>2</sup> Si la personne candidate n’obtient pas la majorité prévue à l’alinéa 1, la commission législative présente une nouvelle candidature.
 
 ##### Art. 116 Egalité entre candidats <a id="art-116"></a>
 
@@ -1449,9 +1458,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -2696,13 +2705,9 @@ Modifications :
 - 5. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A
 - 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1, 198/2
 - 7. n.t. : 214 26.01.1990 24.03.1990
-- 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222
-- 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
-- 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
-- 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991
-- 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
+- 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
 
-14\. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+10\. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215
 
@@ -2751,4 +2756,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 149.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 150.  n.t. : 2/j 25.01.2024 23.03.2024 151.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 149.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 150.  n.t. : 2/j 25.01.2024 23.03.2024 151.  n. : 115B; n.t. : 107A/3, 107A/5 29.02.2024 11.05.2024 152.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024

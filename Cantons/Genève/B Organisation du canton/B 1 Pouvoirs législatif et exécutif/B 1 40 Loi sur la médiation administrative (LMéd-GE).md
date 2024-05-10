@@ -4,7 +4,7 @@ nr: "B 1 40"
 title: "Loi sur la médiation administrative"
 short: "LMéd-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31987"
-version_date: "2023-03-25"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2015-06-13"
 source_format: "pdf"
@@ -58,13 +58,15 @@ Il est institué un bureau de médiation administrative (ci-après : bureau) aya
 
 ### Art. 5 Election <a id="art-5"></a>
 
-<sup>1</sup> Le médiateur et son suppléant sont élus au système majoritaire pour une durée de 5 ans par le Grand Conseil après consultation du Conseil d'Etat.
+<sup>1</sup> La médiatrice ou le médiateur est élu au système majoritaire pour une durée de 5 ans par le Grand Conseil, après consultation du Conseil d’Etat.<sup>(4)</sup>
 
 <sup>2</sup> L’article 107A et les dispositions relatives aux élections de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, sont applicables.
 
-<sup>3</sup> Le médiateur et son suppléant entrent en fonction le 1<sup>er</sup> décembre de l’année du renouvellement du Grand Conseil.<sup>(1)</sup>
+<sup>3</sup> La médiatrice ou le médiateur entre en fonction le 1<sup>er</sup> décembre de l’année du renouvellement du Grand Conseil.<sup>(4)</sup>
 
 <sup>4</sup> En cas de vacance, une élection complémentaire est organisée dans les plus brefs délais pour la fin de la période de 5 ans.
+
+<sup>5</sup> En cas d’empêchement durable de la médiatrice ou du médiateur, le bureau du Grand Conseil peut désigner une personne pour occuper cette fonction par intérim.<sup>(4)</sup>
 
 ### Art. 6 Eligibilité <a id="art-6"></a>
 
@@ -73,24 +75,21 @@ Est éligible toute personne qui, cumulativement :
 - a)  a l’exercice des droits civils;
 - b)  est de nationalité suisse;
 - c)  est domiciliée dans le canton de Genève;
-- d)  dispose d’une connaissance approfondie de l’administration publique, d’une formation certifiée en médiation généraliste et d’une expérience professionnelle en matière de prévention et de règlement des conflits;<sup>(1)</sup>
+- d)  dispose d’une connaissance approfondie de l’administration publique, d’une formation certifiée en médiation généraliste reconnue par la Fédération suisse médiation (FSM) et d’une expérience professionnelle en matière de prévention et de règlement des conflits;<sup>(4)</sup>
 - e)  ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 
 ### Art. 7 Incompatibilités <a id="art-7"></a>
 
-<sup>1</sup> Le mandat de médiateur est incompatible avec :
+<sup>1</sup> Le mandat de médiatrice ou de médiateur est incompatible avec :<sup>(4)</sup> a)  tout mandat public électif;
 
-- a)  tout mandat public électif;
 - b)  toute autre activité lucrative;
 - c)  toute fonction dirigeante dans un parti politique.
 
 <sup>2</sup> Le Grand Conseil peut autoriser des dérogations à cette règle.
 
-<sup>3</sup> Le présent article ne s’applique pas au suppléant.
-
 ### Art. 8 Serment <a id="art-8"></a>
 
-Avant d'entrer en fonction, le médiateur et son suppléant prêtent le serment suivant devant le Grand Conseil : « Je jure ou je promets solennellement : d'exercer ma mission dans le respect des lois, avec honneur, compétence et humanité; de sauvegarder l'indépendance inhérente à ma mission; de n'exercer aucune pression sur les parties en litige afin d'obtenir leur adhésion à une entente qui ne serait pas librement négociée; de veiller à ce que les parties en litige concluent une entente libre et réfléchie; de ne plus intervenir d'aucune manière une fois ma mission achevée; de préserver le caractère secret de la médiation. »
+Avant d’entrer en fonction, la médiatrice ou le médiateur prête le serment suivant devant le Grand Conseil :<sup>(4)</sup> « Je jure ou je promets solennellement : d'exercer ma mission dans le respect des lois, avec honneur, compétence et humanité; de sauvegarder l'indépendance inhérente à ma mission; de n'exercer aucune pression sur les parties en litige afin d'obtenir leur adhésion à une entente qui ne serait pas librement négociée; de veiller à ce que les parties en litige concluent une entente libre et réfléchie; de ne plus intervenir d'aucune manière une fois ma mission achevée; de préserver le caractère secret de la médiation. »
 
 ### Art. 9 Statut <a id="art-9"></a>
 
@@ -98,11 +97,11 @@ Avant d'entrer en fonction, le médiateur et son suppléant prêtent le serment 
 
 <sup>2</sup> Le bureau est rattaché administrativement à la chancellerie d’Etat qui lui attribue un budget de fonctionnement.<sup>(2)</sup>
 
-<sup>3</sup> Le Conseil d’Etat fixe la rémunération du médiateur et de son suppléant.
+<sup>3</sup> Le Conseil d’Etat fixe la rémunération de la médiatrice ou du médiateur.<sup>(4)</sup>
 
-<sup>4</sup> Le médiateur est soumis au statut de la fonction publique.<sup>(1)</sup>
+<sup>4</sup> La médiatrice ou le médiateur relève du statut de la fonction publique.<sup>(4)</sup>
 
-<sup>5</sup> Le médiateur a la compétence d’engager le personnel du bureau, lequel est soumis au statut de la fonction publique.<sup>(1)</sup>
+<sup>5</sup> La médiatrice ou le médiateur a la compétence d’engager le personnel du bureau, lequel relève du statut de la fonction publique.<sup>(4)</sup>
 
 ### Art. 10 Tâches du médiateur <a id="art-10"></a>
 
@@ -203,7 +202,15 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Art. 21<sup>(3)</sup> Dispositions transitoires Modification du 27 janvier 2023  <a id="art-21"></a>
 
-Les mandats des personnes nommées à partir du 1<sup>er</sup> décembre 2018 sont prolongés jusqu’au 30 novembre 2024.
+<sup>1</sup> Les mandats des personnes nommées à partir du 1<sup>er</sup> décembre 2018 sont prolongés jusqu’au 30 novembre 2024.
+
+### Modification du 29 février 2024
+
+<sup>2</sup> Le mandat de la médiatrice ou du médiateur entré en fonction à partir du 1<sup>er</sup> décembre 2024 prend fin le 30 novembre 2028.<sup>(4)</sup>
+
+<sup>3</sup> La nouvelle fixation de la rémunération de la médiatrice ou du médiateur, après l’entrée en vigueur de la modification du 29 février 2024, prend effet lors du mandat débutant le 1<sup>er</sup> décembre 2024.<sup>(4)</sup>
+
+<sup>4</sup> La rémunération de la médiatrice ou du médiateur, suite à la nouvelle fixation au sens de l’alinéa 3, peut être inférieure à celle du médiateur en poste à la date de l’entrée en vigueur du présent alinéa.<sup>(4)</sup>
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur B 1 40 L sur la médiation administrative 17.04.2015 13.06.2015 
 
@@ -213,3 +220,5 @@ Modifications :
 - a. : 21
 - 2. n.t. : 9/2 21.11.2019 17.10.2020
 - 3. n. : 21 27.01.2023 25.03.2023
+- 4. n. : 5/5, 21/2, 21/3, 21/4; 29.02.2024 11.05.2024 n.t. : 5/1, 5/3, 6/d, 7/1 phr. 1, 8 phr. 1, 9/3, 9/4, 9/5;
+- a. : 7/3
