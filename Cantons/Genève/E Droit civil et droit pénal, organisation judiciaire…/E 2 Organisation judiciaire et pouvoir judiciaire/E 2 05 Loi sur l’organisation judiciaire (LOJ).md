@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2024-01-26"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -27,15 +27,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Dans la République et canton de Genève, le pouvoir judiciaire est exercé par :
 
 - a)  le Ministère public;
-- b)  le Tribunal civil, comprenant : 1°  le Tribunal de première instance, 2°  le Tribunal des baux et loyers, 3°  la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
-- c)  le Tribunal pénal, comprenant : 1°  le Tribunal des mesures de contrainte, 2°  le Tribunal de police, 3°  le Tribunal correctionnel, 4°  le Tribunal criminel, 5°  le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
+- b)  le Tribunal civil, comprenant : 1° le Tribunal de première instance, 2° le Tribunal des baux et loyers, 3° la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
+- c)  le Tribunal pénal, comprenant : 1° le Tribunal des mesures de contrainte, 2° le Tribunal de police, 3° le Tribunal correctionnel, 4° le Tribunal criminel, 5° le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
 - d)  le Tribunal de protection de l’adulte et de l’enfant;<sup>(12)</sup>
 - e)  le Tribunal des prud’hommes;
 - f)   le Tribunal des mineurs;
 - g)  le Tribunal administratif de première instance;
-- h)  la Cour de justice, comprenant : 1°  la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
+- h)  la Cour de justice, comprenant : 1° la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
 
-2°  la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3°  la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
+2° la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3° la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
 
 - i)   la Cour d’appel du pouvoir judiciaire.
 
@@ -898,7 +898,7 @@ Le Ministère public est doté :
 
 ##### Art. 83 Dotation <a id="art-83"></a>
 
-<sup>1</sup> Le Tribunal civil est doté de 25 postes de juge titulaire.<sup>(6)</sup>
+<sup>1</sup> Le Tribunal civil est composé de 27 postes de juge titulaire.<sup>(47)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal civil.
 
@@ -1180,7 +1180,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 ##### Art. 117 Dotation <a id="art-117"></a>
 
-<sup>1</sup> La Cour de justice est dotée de 37 postes de juge titulaire.<sup>(39)</sup>
+<sup>1</sup> La Cour de justice est dotée de 38 postes de juge titulaire.<sup>(48)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 
@@ -1431,9 +1431,9 @@ La chambre des prud’hommes connaît :
 
 <sup>1</sup> La chambre des assurances sociales connaît en instance cantonale unique :
 
-- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1°  la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2°  la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3°  la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
+- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4°  la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5°  la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6°  la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7°  la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8°  la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9°  la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
+4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1448,6 +1448,12 @@ La chambre des prud’hommes connaît :
 - d) <sup>(9)</sup>
 - e)  des contestations prévues à l’article 38A de la loi sur les allocations familiales, du 1<sup>er</sup> mars 1996;
 - f)   des contestations prévues à l’article 20 de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005.
+
+###### Art. 134A<sup>(48)</sup> Tribunal arbitral <a id="art-134a"></a>
+
+<sup>1</sup> La chambre des assurances sociales exerce en outre les compétences du Tribunal arbitral prévu par l’article 27quinquies de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, de l’article 89 de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de l’article 57 de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et de l’article 27 de la loi fédérale sur l’assurance militaire, du 19 juin 1992.
+
+<sup>2</sup> Sa composition et son fonctionnement sont alors régis par la loi d’application de la loi fédérale sur l’assurancemaladie, du 29 mai 1997.
 
 ### Titre IX Cour d’appel du pouvoir judiciaire
 
@@ -1647,10 +1653,9 @@ Modifications et commentaire :
 - 11. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 27.05.2011 27.09.2011 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
 - a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
 - 12. n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
-- 13. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a)
-- 14. n.t. : 4/a, 41/1k 11.10.2012 01.01.2013
-- 15. n.t. : 76/b 21.03.2013 18.05.2013
-- 16. n.t. : 83/3 22.09.2013 02.11.2013 17. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
+
+13\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a) 14. n.t. : 4/a, 41/1k 11.10.2012 01.01.2013 15. n.t. : 76/b 21.03.2013 18.05.2013 16. n.t. : 83/3 22.09.2013 02.11.2013 17. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
+
 - a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
 18\. n.t. : 91/1, 117/1 14.02.2014 26.04.2014 19. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (56/2, 68/1a) 20. n. : titre VA de la 1<sup>re</sup> partie, 56A, 56B, 13.03.2014 01.06.2014 56C, 56D, 56E, 56F, 56G; n.t. : 41/1f 21. n. : (d. : sections 1-2 du chap. IV du 11.04.2014 14.06.2014 titre VIII de la 2<sup>e</sup> partie >> sections 2-3 du chap. IV du titre VIII de la 2<sup>e</sup> partie) section 1 du chap. IV du titre VIII de la 2<sup>e</sup> partie, 130A, 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2 22. n. : 116/4 09.09.2014 01.05.2016 23. a. : rectification selon 216A/3a, B 1 01 13.11.2014 13.11.2014 (131/2b (d. : 131/2c-e >> 131/2b-d)) 24. n.t. : 91/3 12.03.2015 09.05.2015 25. n. : 145/6 02.06.2016 27.08.2016 26. n. : 127/2, 129/4; 23.09.2016 01.01.2017 n.t. : 101/2, 129/2, 129/3 27. n. : 17A, 17B, 17C; 24.11.2016 10.02.2017 n.t. : chap. III du titre III de la 1<sup>re</sup> partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2;
@@ -1661,4 +1666,4 @@ Modifications et commentaire :
 
 - a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3)
 
-41\. n.t. : 134/1a 7° 24.11.2022 01.02.2023 42. n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43. n.t. : titre IX de la 1<sup>re</sup> partie, 66, 67, 68; 27.01.2023 01.01.2024 a. : 69, 70, 71, 72, 73, 74, 75 44. n.t. : 5/5 24.03.2023 20.05.2023 45. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a) 46. n.t. : 96/1, 96/3, 101/2 26.01.2024 26.01.2024
+41\. n.t. : 134/1a 7° 24.11.2022 01.02.2023 42. n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43. n.t. : titre IX de la 1<sup>re</sup> partie, 66, 67, 68; 27.01.2023 01.01.2024 a. : 69, 70, 71, 72, 73, 74, 75 44. n.t. : 5/5 24.03.2023 20.05.2023 45. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a) 46. n.t. : 96/1, 96/3, 101/2 26.01.2024 26.01.2024 47. n.t. : 83/1 01.03.2024 11.05.2024 48. n. : 134A; n.t. : 117/1 01.03.2024 11.05.2024

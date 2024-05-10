@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2023-07-01"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -1299,6 +1299,18 @@ Afin de conserver la collaboration d’un membre de son personnel enseignant dif
 
 <sup>5</sup> Lorsque l’intérêt des élèves l’exige, le conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat peut prendre des mesures provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
 
+#### Art. 141A<sup>(18)</sup> Convention de départ <a id="art-141a"></a>
+
+<sup>1</sup> L’autorité compétente et le membre du corps enseignant nommé peuvent convenir par accord écrit de la fin des rapports de service lorsque leur continuation n’est plus compatible avec le bon fonctionnement de l’institution.
+
+<sup>2</sup> Une indemnité de départ, qui tiendra notamment compte du traitement de base, des années de service et des évaluations, peut être convenue.
+
+<sup>3</sup> Le montant de l’indemnité de départ ne peut pas dépasser l’indemnité fixée à l’article 140, alinéa 4, de la présente loi.
+
+<sup>4</sup> Les parties peuvent renoncer au délai de résiliation.
+
+<sup>5</sup> L’accord écrit doit être validé par l’office du personnel de l’Etat.
+
 #### Art. 142 Sanctions disciplinaires <a id="art-142"></a>
 
 <sup>1</sup> Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l’objet des sanctions suivantes dans l’ordre croissant de gravité :
@@ -1349,9 +1361,9 @@ Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les 
 
 #### Art. 147<sup>(1)</sup> Proposition de réintégration par la chambre administrative de la Cour de justice et réintégration  <a id="art-147"></a>
 
-<sup>1</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le nonrenouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration.
+<sup>1</sup> <sup>(18)</sup>
 
-<sup>2</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le nonrenouvellement est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.
+<sup>2</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le nonrenouvellement ne repose pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.<sup>(18)</sup>
 
 <sup>3</sup> En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est non nommé, l’indemnité ne peut être supérieure à 6 mois.
 
@@ -1376,8 +1388,24 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur C 1 10 L sur l’instruction publique 17.09.2015 01.01.2016 
 
-Modifications : 1. n.t. : 147 16.10.2015 19.12.2015 2. n. : 111/4; n.t. : 111/1, 113 18.03.2016 01.01.2017 3. n.t. : 112/4 03.06.2016 01.01.2018 4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4 24.02.2017 01.08.2018 5. n.t. : rectification selon 7C/1, B 2 05 15.11.2017 15.11.2017 (131/1) 6. n. : 33/4; n.t. : 8/2 01.03.2018 19.05.2018 7. n.t. : rectification selon 7C/1, B 2 05 (5, 18.02.2019 18.02.2019 104/2, 116/3) 8. n. : 8/10; 22.03.2019 01.07.2019 n.t. : 8/6b;
+Modifications :
 
+- 1. n.t. : 147 16.10.2015 19.12.2015
+- 2. n. : 111/4; n.t. : 111/1, 113 18.03.2016 01.01.2017
+- 3. n.t. : 112/4 03.06.2016 01.01.2018
+- 4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4 24.02.2017 01.08.2018
+- 5. n.t. : rectification selon 7C/1, B 2 05 15.11.2017 15.11.2017 (131/1)
+- 6. n. : 33/4; n.t. : 8/2 01.03.2018 19.05.2018
+- 7. n.t. : rectification selon 7C/1, B 2 05 (5, 18.02.2019 18.02.2019 104/2, 116/3)
+- 8. n. : 8/10; 22.03.2019 01.07.2019 n.t. : 8/6b;
 - a. : chap. XVI, 108, 109, 110, 111, 112, 113
-
-9\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2) 10. n.t. : 12 15.05.2019 20.07.2019 11. a. : 59 27.02.2020 04.07.2020 12. n.t. : 63/1 28.02.2020 04.07.2020 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5) 14. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (104/2) 15. n.t. : 53/3 25.02.2022 30.04.2022 16. n.t. : 12/1 23.03.2023 01.07.2023 17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3 24.03.2023 20.05.2023
+- 9. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2)
+- 10. n.t. : 12 15.05.2019 20.07.2019
+- 11. a. : 59 27.02.2020 04.07.2020
+- 12. n.t. : 63/1 28.02.2020 04.07.2020
+- 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5)
+- 14. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (104/2)
+- 15. n.t. : 53/3 25.02.2022 30.04.2022
+- 16. n.t. : 12/1 23.03.2023 01.07.2023
+- 17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3 24.03.2023 20.05.2023
+- 18. n. : 141A; n.t. : 147/2; a. : 147/1 26.01.2024 11.05.2024
