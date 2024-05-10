@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2022-04-30"
+version_date: "2024-05-11"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -61,6 +61,12 @@ Sont protégés conformément à la présente loi :
 #### Art. 6 Droit de visite <a id="art-6"></a>
 
 Les représentants de l’autorité compétente peuvent visiter et examiner, moyennant un avertissement préalable donné en temps utile, tout immeuble visé à l’article 4.
+
+#### Art. 6A<sup>(46)</sup> Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse (ISOS) <a id="art-6a"></a>
+
+<sup>1</sup> L’avis du canton, requis conformément à l’article 5 de la loi fédérale sur la protection de la nature et du paysage, du 1<sup>er</sup> juillet 1966, est donné après consultation des communes, de la commission des monuments, de la nature et des sites et des associations d’importance cantonale concernées.
+
+<sup>2</sup> L’Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse est pris en compte dans la planification, au sens de l’article 11 de l’ordonnance fédérale concernant l’Inventaire fédéral des sites construits à protéger en Suisse, du 13 novembre 2019.
 
 ### Section 2 Inventaire
 
@@ -391,9 +397,9 @@ Le Conseil d’Etat tient compte, dans l’application de la présente loi, des 
 
 <sup>4</sup> Le Conseil d’Etat est également tenu d’engager la procédure prévue à l’article 40, lorsqu’il est saisi d’un avant-projet joint à une demande émanant du Grand Conseil.
 
-#### Art. 39A<sup>(27)</sup> <a id="art-39a"></a>
+#### Art. 40<sup>(13)</sup> Procédure d’adoption <a id="art-40"></a>
 
-#### Art. 40<sup>(13)</sup> Procédure d’adoption Enquête publique  <a id="art-40"></a>
+#### Enquête publique
 
 <sup>1</sup> Le projet de plan de site est soumis à une enquête publique d’au moins 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Des avis personnels sont envoyés sous pli recommandé aux propriétaires des terrains compris dans le périmètre lorsque le nombre des communications individuelles n’excède pas 50.
 
@@ -795,19 +801,19 @@ Modifications et commentaires :
 | 7. n.t. : 40 | 18.09.1987 26.11.1987 |
 | 8. n.t. : 35/3 | 14.04.1988 11.06.1988 |
 | 9. n.t. : 40/6 | 06.05.1988 02.07.1988 |
-| 10. n.t. : 62/4 phr. 1, 62/4a-b | 09.04.1992 13.06.1992 |
+| 10. n.t. : 62/4 phr. 1, 62/4a, 62/4b | 09.04.1992 13.06.1992 |
 | 11. n.t. : 24, 62/4b | 11.02.1993 17.04.1993 |
-| 12. n. : 39A, (d. : 40/8-11 >> 40/9-12) 40/8; n.t. : 40/1, 40/6-7 | 29.04.1993 26.06.1993 |
+| 12. n. : 39A, (d. : 40/8-11 >> 40/9-12) 40/8; n.t. : 40/1, 40/6, 40/7 | 29.04.1993 26.06.1993 |
 | 13. n.t. : 40 | 23.01.1998 21.03.1998 |
 | 14. n. : 56/4 | 05.11.1998 31.12.1998 |
 | 15. n.t. : 46/2c | 17.12.1998 27.02.1999 |
-| 16. n.t. : 40/6, 62-63 | 11.06.1999 01.01.2000 |
-| 17. n. : (d. : 7/2-4 >> 7/4-6) 7/2-3, 7/7-8, (d. : 9/1-4 >> 9/2-5) 9/1, (d. : 38/3 >> 38/4) 38/3, 68/2; n.t. : 1/b, 4 | 16.03.2000 13.03.2000 |
+| 16. n.t. : 40/6, 62, 63 | 11.06.1999 01.01.2000 |
+| 17. n. : (d. : 7/2-4 >> 7/4-6) 7/2, 7/3, 7/7, 7/8, (d. : 9/1-4 >> 9/2-5) 9/1, (d. : 38/3 >> 38/4) 38/3, 68/2; n.t. : 1/b, 4 | 16.03.2000 13.03.2000 |
 | 18. n. : 39A/4; n.t. : 39A/1, 7/1 | 19.05.2000 20.07.2000 |
 | 19. a. : 36/2f | 09.06.2000 20.10.2000 |
 | 20. n. : 15/4; n.t. : 15/1, 15/3, 17/1 | 06.04.2001 02.06.2001 |
-| 21. n. : 10/3, 12/5, chap. XI, 70-77; n.t. : 5/2, 7/3-5, 9/4-5, 12/4, 13/1; a. : 68 | 17.05.2001 14.07.2001 |
-| 22. n. : section 1 du chap. VI, section 2 du chap. VI, 42A-42H | 02.05.2002 29.06.2002 |
+| 21. n. : 10/3, 12/5, chap. XI, 70, 71, 72, 73, 74, 75, 76, 77; n.t. : 5/2, 7/3, 7/4, 7/5, 9/4, 9/5, 12/4, 13/1; a. : 68 | 17.05.2001 14.07.2001 |
+| 22. n. : section 1 du chap. VI, section 2 du chap. VI, 42A, 42B, 42C, 42D, 42E, 42F, 42G, 42H | 02.05.2002 29.06.2002 |
 | 23. n. : (d. : 7/2-8 >> 7/3-9) 7/2; n.t. : 10/3, 13/1 | 23.01.2004 20.03.2004 |
 | 24. a. : 39 | 01.04.2004 29.05.2004 |
 | 25. n.t. : 46/2c | 21.10.2004 01.01.2005 |
@@ -831,3 +837,4 @@ Modifications et commentaires :
 | 43. n.t. : rectification selon 7C/1, B 2 05 (24/2, 24/4, 24/5) | 03.09.2019 03.09.2019 |
 | 44. n. : chap. VA, section 1 du chap. VA, 41A, 41B, 41C, 41D, section 2 du chap. VA, 41E, 41F, 41G, section 3 du chap. VA, 41H, 41I, 41J; n.t. : 1/a | 13.03.2020 18.07.2020 |
 | 45. n. : 38/5 | 25.02.2022 30.04.2022 |
+| 46. n. : 6A | 01.03.2024 11.05.2024 |
