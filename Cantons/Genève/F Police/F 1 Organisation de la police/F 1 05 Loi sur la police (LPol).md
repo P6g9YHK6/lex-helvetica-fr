@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2023-08-29"
+version_date: "2024-05-29"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -506,7 +506,7 @@ La compétence d’ordonner ou d’exécuter les mesures de contrainte qui peuve
 
 ### Art. 62 Organe de médiation <a id="art-62"></a>
 
-<sup>1</sup> L’organe de médiation de la police se compose du médiateur principal et de ses adjoints.
+<sup>1</sup> L’organe de médiation indépendante entre la population et la police<sup>(10)</sup> se compose du médiateur principal et de ses adjoints.
 
 <sup>2</sup> Il est chargé :
 
@@ -515,7 +515,7 @@ La compétence d’ordonner ou d’exécuter les mesures de contrainte qui peuve
 - c)  de procéder à des tentatives de médiation;
 - d)  d’assurer une bonne compréhension par le public du travail de la police.
 
-<sup>3</sup> La confidentialité préside aux activités de l’organe de médiation, qui peut faire part de recommandations adressées au commandant et rend compte de son activité au chef du département.
+<sup>3</sup> La confidentialité préside aux activités de l’organe de médiation indépendante entre la population et la police<sup>(10)</sup>, qui peut faire part de recommandations adressées au commandant et rend compte de son activité au chef du département.
 
 ### Art. 63 Inspection générale des services <a id="art-63"></a>
 
@@ -579,3 +579,4 @@ F 1 05      L sur la police 09.09.2014 01.05.2016 Modifications et commentaire :
 - a. : 13, 14, 15, 22
 - 8. n.t. : 49/3 23.03.2023 01.07.2023
 - 9. n.t. : rectification selon 7C/1, B 2 05 (2/1) 29.08.2023 29.08.2023
+- 10. n.t. : rectification selon 7C/1, B 2 05 29.05.2024 29.05.2024 (62/1, 62/3)
