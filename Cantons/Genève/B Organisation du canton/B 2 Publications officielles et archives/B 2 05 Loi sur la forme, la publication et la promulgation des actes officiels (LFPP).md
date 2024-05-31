@@ -4,7 +4,7 @@ nr: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 short: "LFPP"
 link: "https://www.lexfind.ch/fe/de/tol/31612"
-version_date: "2023-06-01"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -137,7 +137,7 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 <sup>1</sup> Les initiatives populaires, les contreprojets, les lois constitutionnelles et les lois sont transmis par la présidence du Grand Conseil au Conseil d’Etat pour être publiés.<sup>(16)</sup>
 
-<sup>2</sup> La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié.<sup>(5)</sup>
+<sup>2</sup> La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.<sup>(18)</sup>
 
 <sup>3</sup> Lors de la publication de la loi, le Conseil d'Etat détermine le type de référendum applicable au sens de l'article 67 de la constitution de la République et canton de Genève, du 14 octobre 2012, en se fondant cas échéant sur les critères figurant à l'article 85A, alinéas 2 et 3, de la loi sur l'exercice des droits politiques, du 15 octobre 1982.<sup>(15)</sup>
 
@@ -165,7 +165,7 @@ Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constituti
 
 <sup>1</sup> Les lois constitutionnelles et les lois acceptées par le corps électoral sont promulguées dans le plus bref délai après la validation des opérations électorales.
 
-<sup>2</sup> Les lois soumises au référendum sont promulguées dans le plus bref délai après l’échéance fixée pour l’exercice de ce droit. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.
+<sup>2</sup> Les lois soumises au référendum sont promulguées dans le plus bref délai après l’échéance fixée pour l’exercice de ce droit.<sup>(18)</sup>
 
 <sup>3</sup> Les lois munies de la clause d’urgence sont promulguées dans le plus bref délai après leur adoption par le Grand Conseil. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.
 
@@ -259,6 +259,4 @@ Les règles de l’article 20A s’appliquent aux textes adoptés après l’ent
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur B 2 05 L sur la forme, la publication et 08.12.1956 20.01.1957 la promulgation des actes officiels 
 
-Modifications :
-
-1\. n.t. : 4/1 préambule 15.11.1958 01.04.1959 Création du rs/GE 2. n.t. : 3/1 préambule, 4/1, 11, 12/1, 12/2, 25.03.1960 06.05.1960 12/3, 14/1, 17/a 3. n. : (d. : 8/3 >> 8/4) 8/3; n.t. : 13/1 15.07.1960 26.08.1960 4. n.t. : 5, 6, 8/1 12.09.1964 23.10.1964 5. n. : 14A; n.t. : 8/2; a. : 2 18.12.1980 31.01.1981 6. n. : 20A 18.09.1987 14.11.1987 7. n. : 6A, 6B; n.t. : 1, 3/2, 4/2, 5, 6 01.04.1993 22.05.1993 8. n. : 7A, 7B, 7C, 7D, (d. : 8/4 >> 8/5) 8/4 23.06.2005 30.08.2005 9. n.t. : 7A phr. 1, 7B/1 phr. 1, 7B/2 phr. 1 26.06.2008 02.09.2008 10. n.t. : 19/1 phr. 1 26.09.2010 01.01.2011 11. n.t. : Remplacement de « en Conseil 23.01.2015 21.03.2015 général » par « par le corps électoral » : 3/1, 3/2, 4/2c; n.t. : 5, 8/4, 11, 12 12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 21.03.2015 21.03.2015 4/1) 13. n.t. : rectification selon 7C/1, B 2 05 01.09.2015 01.09.2015 (19/1 phr. 1) 14. n.t. : 7B/1 phr. 1, 7B/2, 7B/3 phr. 1, 29.01.2016 01.05.2016 8 (note), 13 (note), 13/3 15. n. : (d. : 8/3-5 >> 8/5-7) 8/3, 8/4 01.09.2016 05.11.2016 16. n. : 20B, 23; 26.03.2021 22.05.2021 n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1, 6/1c, 6/2c, 6A/1c, 6A/2c, 6B/1c, 6B/2c, 8/1, 20A 17. n. : 6C 28.01.2022 01.06.2023
+Modifications : 1. n.t. : 4/1 préambule 15.11.1958 01.04.1959 Création du rs/GE 2. n.t. : 3/1 préambule, 4/1, 11, 12/1, 12/2, 25.03.1960 06.05.1960 12/3, 14/1, 17/a 3. n. : (d. : 8/3 >> 8/4) 8/3; n.t. : 13/1 15.07.1960 26.08.1960 4. n.t. : 5, 6, 8/1 12.09.1964 23.10.1964 5. n. : 14A; n.t. : 8/2; a. : 2 18.12.1980 31.01.1981 6. n. : 20A 18.09.1987 14.11.1987 7. n. : 6A, 6B; n.t. : 1, 3/2, 4/2, 5, 6 01.04.1993 22.05.1993 8. n. : 7A, 7B, 7C, 7D, (d. : 8/4 >> 8/5) 8/4 23.06.2005 30.08.2005 9. n.t. : 7A phr. 1, 7B/1 phr. 1, 7B/2 phr. 1 26.06.2008 02.09.2008 10. n.t. : 19/1 phr. 1 26.09.2010 01.01.2011 11. n.t. : Remplacement de « en Conseil 23.01.2015 21.03.2015 général » par « par le corps électoral » : 3/1, 3/2, 4/2c; n.t. : 5, 8/4, 11, 12 12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 21.03.2015 21.03.2015 4/1) 13. n.t. : rectification selon 7C/1, B 2 05 01.09.2015 01.09.2015 (19/1 phr. 1) 14. n.t. : 7B/1 phr. 1, 7B/2, 7B/3 phr. 1, 29.01.2016 01.05.2016 8 (note), 13 (note), 13/3 15. n. : (d. : 8/3-5 >> 8/5-7) 8/3, 8/4 01.09.2016 05.11.2016 16. n. : 20B, 23; 26.03.2021 22.05.2021 n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1, 6/1c, 6/2c, 6A/1c, 6A/2c, 6B/1c, 6B/2c, 8/1, 20A 17. n. : 6C 28.01.2022 01.06.2023 18. n.t. : 8/2, 12/2 21.03.2024 01.06.2024
