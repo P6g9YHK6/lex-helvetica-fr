@@ -4,7 +4,7 @@ nr: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 short: "LFPP"
 link: "https://www.lexfind.ch/fe/de/tol/31612"
-version_date: "2023-06-01"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -137,7 +137,7 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 <sup>1</sup> Les initiatives populaires, les contreprojets, les lois constitutionnelles et les lois sont transmis par la présidence du Grand Conseil au Conseil d’Etat pour être publiés.<sup>(16)</sup>
 
-<sup>2</sup> La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié.<sup>(5)</sup>
+<sup>2</sup> La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.<sup>(18)</sup>
 
 <sup>3</sup> Lors de la publication de la loi, le Conseil d'Etat détermine le type de référendum applicable au sens de l'article 67 de la constitution de la République et canton de Genève, du 14 octobre 2012, en se fondant cas échéant sur les critères figurant à l'article 85A, alinéas 2 et 3, de la loi sur l'exercice des droits politiques, du 15 octobre 1982.<sup>(15)</sup>
 
@@ -165,7 +165,7 @@ Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constituti
 
 <sup>1</sup> Les lois constitutionnelles et les lois acceptées par le corps électoral sont promulguées dans le plus bref délai après la validation des opérations électorales.
 
-<sup>2</sup> Les lois soumises au référendum sont promulguées dans le plus bref délai après l’échéance fixée pour l’exercice de ce droit. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.
+<sup>2</sup> Les lois soumises au référendum sont promulguées dans le plus bref délai après l’échéance fixée pour l’exercice de ce droit.<sup>(18)</sup>
 
 <sup>3</sup> Les lois munies de la clause d’urgence sont promulguées dans le plus bref délai après leur adoption par le Grand Conseil. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.
 
@@ -279,3 +279,4 @@ Modifications :
 | 15. n. : (d. : 8/3-5 >> 8/5-7) 8/3, 8/4 | 01.09.2016 05.11.2016 |
 | 16. n. : 20B, 23; n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1, 6/1c, 6/2c, 6A/1c, 6A/2c, 6B/1c, 6B/2c, 8/1, 20A | 26.03.2021 22.05.2021 |
 | 17. n. : 6C | 28.01.2022 01.06.2023 |
+| 18. n.t. : 8/2, 12/2 | 21.03.2024 01.06.2024 |
