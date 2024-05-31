@@ -4,7 +4,7 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2023-01-28"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ La loi s’applique à la production, à l’approvisionnement, au stockage, au 
 
 ### Art. 4 Rapport avec le droit fédéral et cantonal <a id="art-4"></a>
 
-<sup>1</sup> Les dispositions du droit fédéral sont réservées.
+<sup>1</sup> Les dispositions du droit fédéral sont réservées. L’Etat coordonne sa politique énergétique avec celle de la Confédération et collabore avec les institutions et autorités publiques fédérales, intercantonales et communales.<sup>(17)</sup>
 
 <sup>2</sup> La présente loi s’applique sans préjudice des dispositions sur l’énergie figurant dans d’autres textes légaux et réglementaires cantonaux.<sup>(7)</sup>
 
@@ -128,7 +128,22 @@ En collaboration avec les établissements et fondations de droit public, notamme
 
 <sup>18</sup> Par écologie industrielle, on entend la prise en compte de synergies possibles entre activités économiques en termes de flux énergétiques et de matières en vue de minimiser leur impact sur l'environnement.
 
-#### Art. 6A<sup>(7)</sup> Procédure d’autorisation énergétique <a id="art-6a"></a>
+#### Art. 6A<sup>(17)</sup> Proportionnalité et dérogations <a id="art-6a"></a>
+
+<sup>1</sup> Les mesures prévues par la présente loi et son règlement d’application ne peuvent être imposées que si elles sont techniquement réalisables et économiquement supportables.
+
+<sup>2</sup> L’autorité compétente pour délivrer l’autorisation énergétique ou l’autorisation de construire peut accorder des dérogations aux exigences prévues par la présente loi et son règlement d’application si l’une des conditions suivantes est remplie :
+
+- a)  la dérogation permet de ne pas porter atteinte à un intérêt privé ou public prépondérant;
+- b)  la dérogation est justifiée par des circonstances particulières, telles que des obstacles techniques, des coûts ou moyens de mise en œuvre disproportionnés pour le propriétaire.
+
+<sup>3</sup> Il n’existe pas de droit à la dérogation.
+
+<sup>4</sup> La dérogation peut être assortie de charges ou conditions.
+
+<sup>5</sup> Le règlement d’application précise les conditions spécifiques d’octroi de dérogations aux exigences prévues par la présente loi.
+
+#### Art. 6B<sup>(17)</sup> Procédure d’autorisation énergétique <a id="art-6b"></a>
 
 <sup>1</sup> L’article 3 de la loi sur les constructions et les installations diverses, du 14 avril 1988, s’applique par analogie à la procédure en vue d’une décision prévue par la présente loi.
 
@@ -312,25 +327,37 @@ Sur la base d'études, et à titre de recommandation, l'autorité compétente d�
 
 <sup>4</sup> Les bâtiments dont l'indice de dépense de chaleur pour le chauffage et la production d'eau chaude sanitaire dépasse le seuil fixé par le règlement sont soumis à un audit énergétique thermique aux frais de leurs propriétaires. A l'issue de cet audit, des mesures d'amélioration sont réalisées à leurs frais. En cas de dépassement significatif dudit seuil, l’autorité compétente peut leur ordonner de procéder à leurs frais à l'exécution de travaux permettant de baisser l'indice de dépense de chaleur pour le chauffage et la production d'eau chaude sanitaire en dessous d'une valeur maximale définie par le règlement.
 
-<sup>5</sup> Les propriétaires de bâtiments ou d'installations et les consommateurs qui doivent prendre des mesures d'optimisation visées à l'alinéa 4 du présent article peuvent notamment bénéficier des mesures d'encouragement prévues par la loi instituant deux fonds pour le développement des énergies renouvelables et les économies d'énergie, du 20 novembre 1998.
+<sup>5</sup> Le règlement prévoit des dispenses à l’exécution des mesures et/ou des travaux mentionnés à l’alinéa 4, notamment pour des bâtiments présentant un intérêt sur le plan de la protection du patrimoine et pour les propriétaires qui justifient être dans l’incapacité d’établir un plan de leur financement. Cette dispense fait l’objet d’une réévaluation périodique.<sup>(17)</sup>
 
-<sup>6</sup> Le règlement prévoit des dispenses à l'exécution des mesures et/ou des travaux mentionnés à l'alinéa 4, notamment pour des bâtiments présentant un intérêt sur le plan de la protection du patrimoine et pour les propriétaires qui justifient être dans l'incapacité d'établir un plan de leur financement. Cette dispense fait l'objet d'une réévaluation périodique.
+<sup>6</sup> Une subvention est octroyée à la personne propriétaire pour financer des travaux générant des économies d’énergies, aux conditions et dans les limites des financements votées par le Grand Conseil.<sup>(17)</sup>
+
+<sup>7</sup> Des subventions et des aides complémentaires peuvent également être accordées, notamment :
+
+- a)  aux propriétaires de bâtiments d’habitation qui occupent leur logement;
+- b)  aux propriétaires démontrant être dans l’incapacité de financer entièrement l’assainissement énergétique de leurs bâtiments;
+- c)  en cas de disproportion économique démontrée.<sup>(17)</sup>
+
+<sup>8</sup> L’octroi des subventions visées aux alinéas 6 et 7 exclut l’application de l’article 15, alinéas 12 et 13, de la présente loi ainsi que le supplément de hausse de loyer prévu à l’article 6, alinéa 3, paragraphes 6 et 7, et à l’article 9, alinéa 6, paragraphes 2 et 3, de la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996, qui traitent de la répercussion du coût des travaux sur les loyers.<sup>(17)</sup>
+
+<sup>9</sup> Le Conseil d’Etat propose au Grand Conseil un mécanisme permettant d’allouer un montant de 550 000 000 francs au versement des subventions et aides complémentaires prévues aux alinéas 6 et 7.<sup>(17)</sup>
+
+<sup>10</sup> Peuvent demander une subvention ou une aide complémentaire les propriétaires personnes physiques ou morales, les communes et les établissements de droit public autonomes, dont le bâtiment faisant l’objet de la requête de subvention est situé sur le territoire du canton.<sup>(17)</sup>
 
 ### Electricité – Objectif
 
-<sup>7</sup> Le Conseil d'Etat établit un concept de détermination et d'utilisation d'un indice de dépense d'électricité. Cet indice devrait permettre :
+<sup>11</sup> Le Conseil d'Etat établit un concept de détermination et d'utilisation d'un indice de dépense d'électricité. Cet indice devrait permettre :
 
 - a)  une évaluation de la consommation et de l'utilisation de l'énergie électrique pour les bâtiments existants;
 - b)  d'éviter pour les bâtiments existants que le non-assujettissement au décompte conduise à une augmentation à cette fin de la consommation d'électricité;
-- c)  de fixer des objectifs pour les bâtiments à construire.
+- c)  de fixer des objectifs pour les bâtiments à construire.<sup>(17)</sup>
 
-<sup>8</sup> Chaque fois que cela est possible, les autorités compétentes fixent, par voie législative ou réglementaire, pour les divers types de bâtiments, neufs ou déjà construits, les indices de dépense d'électricité, ainsi que leur modalité d'application, notamment en ce qui concerne les communs d'immeuble.
+<sup>12</sup> Chaque fois que cela est possible, les autorités compétentes fixent, par voie législative ou réglementaire, pour les divers types de bâtiments, neufs ou déjà construits, les indices de dépense d'électricité, ainsi que leur modalité d'application, notamment en ce qui concerne les communs d'immeuble.<sup>(17)</sup>
 
 ### Certificats énergétiques
 
-<sup>9</sup> Lors d'un projet de rénovation, de construction ou d'extension de bâtiments conformes à un standard de haute performance énergétique, le requérant en autorisation de construire remet à l'autorité compétente avant l'ouverture des travaux un certificat énergétique calculé. Ce dernier est actualisé et remis à l'autorité compétente lors de la réception de l'ouvrage et des installations.
+<sup>13</sup> Lors d'un projet de rénovation, de construction ou d'extension de bâtiments conformes à un standard de haute performance énergétique, le requérant en autorisation de construire remet à l'autorité compétente avant l'ouverture des travaux un certificat énergétique calculé. Ce dernier est actualisé et remis à l'autorité compétente lors de la réception de l'ouvrage et des installations.<sup>(17)</sup>
 
-<sup>10</sup> Pour les bâtiments et installations ayant fait l'objet d'un contrôle conformément à l'article 14, alinéa 3, de la présente loi, un certificat énergétique mesuré est établi aux frais du propriétaire et est fourni à l'autorité compétente en même temps que les documents permettant à cette dernière de contrôler le respect des prescriptions énergétiques applicables.
+<sup>14</sup> Pour les bâtiments et installations ayant fait l'objet d'un contrôle conformément à l'article 14, alinéa 3, de la présente loi, un certificat énergétique mesuré est établi aux frais du propriétaire et est fourni à l'autorité compétente en même temps que les documents permettant à cette dernière de contrôler le respect des prescriptions énergétiques applicables.<sup>(17)</sup>
 
 #### Art. 15D<sup>(10)</sup> Installation productrice d’électricité <a id="art-15d"></a>
 
@@ -472,7 +499,9 @@ Le canton et les communes encouragent une consommation d’énergie économe, ra
 
 <sup>2</sup> L’autorité compétente peut accorder des dérogations si le requérant justifie d’un besoin impératif, d’un intérêt public ou de mesures visant à la conservation de l’énergie.
 
-#### Art. 22B<sup>(10)</sup> Climatisation Autorisation  <a id="art-22b"></a>
+#### Art. 22B<sup>(10)</sup> Climatisation <a id="art-22b"></a>
+
+### Autorisation
 
 <sup>1</sup> Le montage, la modification ou le renouvellement d'installations de climatisation de confort sont soumis à autorisation de l'autorité compétente.
 
@@ -629,9 +658,5 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 - 9. a. : 21A 10.10.2008 01.01.2009
 - 10. n. : 3/2, 15D, 22/3, 22/4, 26; 07.03.2010 05.08.2010 n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. V;
 - a. : 6A/3, 6A/4, 22I/2
-- 11. n.t. : rectification selon 7C/1, B 2 05 (9) 31.08.2010 31.08.2010
-- 12. n.t. : 6A/2 24.01.2014 04.02.2015
-- 13. n.t. : 1/2, 5, 14/2, 16/4, 19 23.01.2015 21.03.2015
-- 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2; 28.02.2020 04.07.2020 n.t. : 16 (note), 16/1, 16/6 phr. 1
-- 15. n. : 16A, 16B 11.11.2021 05.03.2022
-- 16. n. : 17A 25.11.2022 28.01.2023
+
+11\. n.t. : rectification selon 7C/1, B 2 05 (9) 31.08.2010 31.08.2010 12. n.t. : 6A/2 24.01.2014 04.02.2015 13. n.t. : 1/2, 5, 14/2, 16/4, 19 23.01.2015 21.03.2015 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2; 28.02.2020 04.07.2020 n.t. : 16 (note), 16/1, 16/6 phr. 1 15. n. : 16A, 16B 11.11.2021 05.03.2022 16. n. : 17A 25.11.2022 28.01.2023 17. n. : (d. : 6A >> 6B) 6A, (d. : 15C/7-10 >> 21.03.2024 01.06.2024 15C/11-14) 15C/7, 15C/8, 15C/9, 15C/10; n.t. : 4/1, 15C/5, 15C/6

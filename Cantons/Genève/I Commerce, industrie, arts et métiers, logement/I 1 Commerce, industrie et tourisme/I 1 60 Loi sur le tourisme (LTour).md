@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2024-01-01"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -95,7 +95,7 @@ Les ressources gérées par la fondation sont constituées par :
 
 <sup>1</sup> Il est constitué une commission consultative de 11 à 19 membres.
 
-<sup>2</sup> Ses membres sont nommés par le Conseil d’Etat pour une législature, renouvelable une fois.
+<sup>2</sup> Ses membres sont nommés par le Conseil d’Etat.<sup>(19)</sup>
 
 <sup>3</sup> Elle est présidée par un membre du conseil de fondation, à l'exclusion du président.
 
@@ -351,10 +351,9 @@ I 1 60       L sur le tourisme 24.06.1993 01.01.1994 Modifications :
 - a. : 17/1a, 17/1b, 17/1c, chap. II du titre III, 20, 21, chap. III du titre III, 22, 23, 24, titre V (d. : titre VI >> titre V)
 - 6. n.t. : 35 17.11.2006 27.01.2007
 - 7. n.t. : 32/1, 32/2, 32/3 26.06.2008 01.01.2009
-- 8. n.t. : 10/a 27.09.2009 01.01.2010 9. n.t. : rectification selon 7C/1, B 2 05 (2/b, 31.08.2010 31.08.2010 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3)
-
-10\. n.t. : rectification selon 7C/1, B 2 05 (36) 01.01.2011 01.01.2011 11. n. : (d. : 3/5 >> 3/7) 3/5, 3/6, 4/1e, 4/1f, 29.06.2012 01.01.2013 4/1g, 4/1h, 4/1i, 4/3, 5/1e, 7A; n.t. : 2, chap. II du titre I, 3/1, 3/3, 3/4, 4/1c, 4/1d, 4/2, chap. III du titre I, 6, 7, 18;
-
+- 8. n.t. : 10/a 27.09.2009 01.01.2010
+- 9. n.t. : rectification selon 7C/1, B 2 05 (2/b, 31.08.2010 31.08.2010 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3)
+- 10. n.t. : rectification selon 7C/1, B 2 05 (36) 01.01.2011 01.01.2011 11. n. : (d. : 3/5 >> 3/7) 3/5, 3/6, 4/1e, 4/1f, 29.06.2012 01.01.2013 4/1g, 4/1h, 4/1i, 4/3, 5/1e, 7A; n.t. : 2, chap. II du titre I, 3/1, 3/3, 3/4, 4/1c, 4/1d, 4/2, chap. III du titre I, 6, 7, 18;
 - a. : titre I (d. : titres II-V >> chap. IV-VIII), 5/2, chap. I du titre III (d. : chap. IV du titre III >> chap. VI)
 
-12\. n.t. : rectification selon 7C/1, B 2 05 (2/b, 12.11.2012 12.11.2012 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) 13. n.t. : 3/5 13.03.2014 01.06.2014 14. n.t. : 30/2 19.03.2015 01.01.2016 15. n.t. : 25A/1 19.03.2015 01.01.2016 16. n. : 4/4, 4A, (d. : 12/2 >> 12/3) 12/2, 22.11.2019 01.01.2020 (d. : 15/3 >> 15/4) 15/3; n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1, 15/2, 16/1, 16/4, 18 17. n. : 25A/5, 25A/6, 25C 29.01.2021 01.01.2021 18. a. : 28/2 11.05.2023 01.01.2024
+12\. n.t. : rectification selon 7C/1, B 2 05 (2/b, 12.11.2012 12.11.2012 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) 13. n.t. : 3/5 13.03.2014 01.06.2014 14. n.t. : 30/2 19.03.2015 01.01.2016 15. n.t. : 25A/1 19.03.2015 01.01.2016 16. n. : 4/4, 4A, (d. : 12/2 >> 12/3) 12/2, 22.11.2019 01.01.2020 (d. : 15/3 >> 15/4) 15/3; n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1, 15/2, 16/1, 16/4, 18 17. n. : 25A/5, 25A/6, 25C 29.01.2021 01.01.2021 18. a. : 28/2 11.05.2023 01.01.2024 19. n.t. : 6/2 22.03.2024 01.06.2024
