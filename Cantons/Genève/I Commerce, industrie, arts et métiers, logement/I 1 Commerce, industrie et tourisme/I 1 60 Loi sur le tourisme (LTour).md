@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2024-01-01"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -95,7 +95,7 @@ Les ressources gérées par la fondation sont constituées par :
 
 <sup>1</sup> Il est constitué une commission consultative de 11 à 19 membres.
 
-<sup>2</sup> Ses membres sont nommés par le Conseil d’Etat pour une législature, renouvelable une fois.
+<sup>2</sup> Ses membres sont nommés par le Conseil d’Etat.<sup>(19)</sup>
 
 <sup>3</sup> Elle est présidée par un membre du conseil de fondation, à l'exclusion du président.
 
@@ -362,3 +362,4 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1994.
 | 16. n. : 4/4, 4A, (d. : 12/2 >> 12/3) 12/2, (d. : 15/3 >> 15/4) 15/3; n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1, 15/2, 16/1, 16/4, 18 | 22.11.2019 01.01.2020 |
 | 17. n. : 25A/5, 25A/6, 25C | 29.01.2021 01.01.2021 |
 | 18. a. : 28/2 | 11.05.2023 01.01.2024 |
+| 19. n.t. : 6/2 | 22.03.2024 01.06.2024 |
