@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2023-05-24"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -289,9 +289,9 @@ L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis
 
 <sup>16</sup> Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat.<sup>(45)</sup>
 
-### Art. 6A<sup>(14)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
+### Art. 6A<sup>(54)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
 
-Afin d’éviter les effets de servitudes de restriction à bâtir, le Grand Conseil peut déclarer d’utilité publique la réalisation d’un plan localisé de quartier pour autant qu’au moins 60% des surfaces de plancher, réalisables selon ce plan, soient destinées à l’édification de logements d’utilité publique au sens des articles 15 et suivants de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
+L’édification de logements au sens des articles 4A ou 4B de la présente loi ou en zone de développement 4B est déclarée d’utilité publique au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
 
 ### Art. 7<sup>(43)</sup> Recours <a id="art-7"></a>
 
@@ -351,45 +351,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur L 1 35 L générale sur les zones de 29.06.1957 09.08.1957 développement 
 
-Modifications et commentaire :
-
-- 1. n.t. : 1, 7 23.06.1961 07.05.1961
-- 2. n. : 8-10; n.t. : 5 16.11.1962 30.12.1962
-- 3. n.t. : intitulé de la loi, 1-2, 6 12.12.1964 22.01.1965
-- 4. n.t. : 7 29.05.1970 21.06.1971
-- 5. n.t. : 5 25.02.1972 08.04.1972
-- 6. n.t. : 6/1 25.04.1974 01.07.1974
-- 7. n. : 5/3; n.t. : 5/2 04.12.1977 01.01.1978
-- 8. n. : 11; n.t. : intitulé de la loi, 1-3, 6 19.05.1978 01.07.1978
-- 9. n.t. : 3, 6/4 24.02.1983 23.04.1983
-- 10. n. : 2A; n.t. : 1-2, 3-5, 6 18.09.1987 26.11.1987
-- 11. n.t. : 7, 11/2 14.04.1988 11.06.1988
-- 12. n.t. : 6/7 06.05.1988 02.07.1988
-- 13. n. : 5A 15.09.1989 11.11.1989
-- 14. n. : (d. : 5A >> 6A) 5A, 29.04.1993 26.06.1993 (d. : 6/9-12 >> 6/10-13) 6/9; n.t. : 6/1-4, 6/7-8, 6/10
-- 15. n.t. : dénomination du département 28.04.1994 25.06.1994 (2A/1, 5/2, 7)
-- 16. n.t. : 2A/2, 6 23.01.1998 21.03.1998
-- 17. n.t. : 6/6 11.06.1999 01.01.2000
-- 18. n. : 3/3c; n.t. : 3/3a 16.03.2000 13.05.2000
-- 19. n.t. : 2 06.04.2001 02.06.2001
-- 20. n. : 12; n.t. : 3, 4/4 30.08.2001 27.10.2001
-- 21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15); 27.06.2003 23.08.2003 n.t. : (d. : 6/11 >> 6/13), 6/4-12
-- 22. n.t. : 2/2, 6/13; a. : 2A 01.04.2004 29.05.2004
-- 23. n.t. : 3/4 01.04.2004 29.05.2004
-- 24. n. : (d. : 3/5-11 >> 3/6-12) 3/5, 27.08.2004 26.10.2004 (d. : 12/1 >> 12/2) 12/1; n.t. : 3/3, 3/11-12
-- 25. n.t. : rectification selon 7C/1, B 2 05 (3, 30.05.2006 30.05.2006 5A, 7)
-- 26. n. : 4A 24.05.2007 31.07.2007
-- 27. n. : 2/3, 12/3; n.t. : 2/2 18.09.2009 24.11.2009
-- 28. n. : 3/1f; n.t. : 3/5 07.03.2010 05.08.2010
-- 29. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
-- 30. n.t. : 2/1b 19.11.2010 18.01.2011
-- 31. n. : 2/4, 4B 23.06.2011 30.08.2011
-- 32. n.t. : rectification selon 7C/1, B 2 05 (3/6) 15.05.2012 15.05.2012
-- 33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 03.09.2012 03.09.2012 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
-- 34. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (11/2)
-- 35. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5 16.05.2013 15.03.2014 36. n.t. : rectification selon 7C/1, B 2 05 11.11.2013 11.11.2013 (12/2)
-
-37\. n. : 9/2, 9/3, 9/4, 12/4; 14.03.2014 14.03.2014 n.t. : 5/1b, 9 (note), 12 (note) 38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 15.05.2014 15.05.2014 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) 39. n.t. : rectification selon 7C/1, B 2 05 (5/2) 01.09.2014 01.09.2014 a.   annulation de la loi 11141 15.01.2015 15.01.2015 (ad 5/1b, 9 (note), 9/2, 9/3, 9/4, 12 (note), 12/4) (Arrêt TF 1C_223/2014, 1C_225/2014, 1C_289/2014) 40. n. : 3/1g, (d. : 3/2-12 >> 3/3-13) 3/2, 23.01.2015 21.03.2015 (d. : 3/7-13 >> 3/8-14) 3/7, 4/5, 12/5; n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 5A/2, 12/2;
+Modifications et commentaire : 1. n.t. : 1, 7 23.06.1961 07.05.1961 2. n. : 8-10; n.t. : 5 16.11.1962 30.12.1962 3. n.t. : intitulé de la loi, 1-2, 6 12.12.1964 22.01.1965 4. n.t. : 7 29.05.1970 21.06.1971 5. n.t. : 5 25.02.1972 08.04.1972 6. n.t. : 6/1 25.04.1974 01.07.1974 7. n. : 5/3; n.t. : 5/2 04.12.1977 01.01.1978 8. n. : 11; n.t. : intitulé de la loi, 1-3, 6 19.05.1978 01.07.1978 9. n.t. : 3, 6/4 24.02.1983 23.04.1983 10. n. : 2A; n.t. : 1-2, 3-5, 6 18.09.1987 26.11.1987 11. n.t. : 7, 11/2 14.04.1988 11.06.1988 12. n.t. : 6/7 06.05.1988 02.07.1988 13. n. : 5A 15.09.1989 11.11.1989 14. n. : (d. : 5A >> 6A) 5A, 29.04.1993 26.06.1993 (d. : 6/9-12 >> 6/10-13) 6/9; n.t. : 6/1-4, 6/7-8, 6/10 15. n.t. : dénomination du département 28.04.1994 25.06.1994 (2A/1, 5/2, 7) 16. n.t. : 2A/2, 6 23.01.1998 21.03.1998 17. n.t. : 6/6 11.06.1999 01.01.2000 18. n. : 3/3c; n.t. : 3/3a 16.03.2000 13.05.2000 19. n.t. : 2 06.04.2001 02.06.2001 20. n. : 12; n.t. : 3, 4/4 30.08.2001 27.10.2001 21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15); 27.06.2003 23.08.2003 n.t. : (d. : 6/11 >> 6/13), 6/4-12 22. n.t. : 2/2, 6/13; a. : 2A 01.04.2004 29.05.2004 23. n.t. : 3/4 01.04.2004 29.05.2004 24. n. : (d. : 3/5-11 >> 3/6-12) 3/5, 27.08.2004 26.10.2004 (d. : 12/1 >> 12/2) 12/1; n.t. : 3/3, 3/11-12 25. n.t. : rectification selon 7C/1, B 2 05 (3, 30.05.2006 30.05.2006 5A, 7) 26. n. : 4A 24.05.2007 31.07.2007 27. n. : 2/3, 12/3; n.t. : 2/2 18.09.2009 24.11.2009 28. n. : 3/1f; n.t. : 3/5 07.03.2010 05.08.2010 29. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12) 30. n.t. : 2/1b 19.11.2010 18.01.2011 31. n. : 2/4, 4B 23.06.2011 30.08.2011 32. n.t. : rectification selon 7C/1, B 2 05 (3/6) 15.05.2012 15.05.2012 33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 03.09.2012 03.09.2012 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) 34. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (11/2) 35. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5 16.05.2013 15.03.2014 36. n.t. : rectification selon 7C/1, B 2 05 11.11.2013 11.11.2013 (12/2) 37. n. : 9/2, 9/3, 9/4, 12/4; 14.03.2014 14.03.2014 n.t. : 5/1b, 9 (note), 12 (note) 38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 15.05.2014 15.05.2014 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) 39. n.t. : rectification selon 7C/1, B 2 05 (5/2) 01.09.2014 01.09.2014 a.   annulation de la loi 11141 15.01.2015 15.01.2015 (ad 5/1b, 9 (note), 9/2, 9/3, 9/4, 12 (note), 12/4) (Arrêt TF 1C_223/2014, 1C_225/2014, 1C_289/2014) 40. n. : 3/1g, (d. : 3/2-12 >> 3/3-13) 3/2, 23.01.2015 21.03.2015 (d. : 3/7-13 >> 3/8-14) 3/7, 4/5, 12/5; n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 5A/2, 12/2;
 
 - a. : 12/1
 
@@ -397,4 +359,4 @@ Modifications et commentaire :
 
 - a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c (d. : 4/1b, 4/1d >> 4/1a-b), 4/3 (d. : 4/4-5 >> 4/3-4)
 
-44\. n. : 8A; n.t. : 5/1b, 9 22.09.2016 19.11.2016 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2; 23.09.2016 19.11.2016 n.t. : 6/4, 6/5, 6/6, 6/11 46. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (6/10 phr. 1, 6/10a, 6/10c) 47. n.t. : 4A/4 12.05.2017 29.07.2017 48. n.t. : 4B 10.06.2018 30.06.2018 49. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7) 50. n. : 12/8; n.t. : 4A 28.08.2020 01.01.2021 51. n. : 12/9; n.t. : 2/1b 01.10.2020 28.11.2020 52. n.t. : 4A/2 20.05.2022 20.08.2022 53. n.t. : rectification selon 7C/1, B 2 05 (3/7) 24.05.2023 24.05.2023
+44\. n. : 8A; n.t. : 5/1b, 9 22.09.2016 19.11.2016 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2; 23.09.2016 19.11.2016 n.t. : 6/4, 6/5, 6/6, 6/11 46. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (6/10 phr. 1, 6/10a, 6/10c) 47. n.t. : 4A/4 12.05.2017 29.07.2017 48. n.t. : 4B 10.06.2018 30.06.2018 49. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7) 50. n. : 12/8; n.t. : 4A 28.08.2020 01.01.2021 51. n. : 12/9; n.t. : 2/1b 01.10.2020 28.11.2020 52. n.t. : 4A/2 20.05.2022 20.08.2022 53. n.t. : rectification selon 7C/1, B 2 05 (3/7) 24.05.2023 24.05.2023 54. n.t. : 6A 21.03.2024 01.06.2024
