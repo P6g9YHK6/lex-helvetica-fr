@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2023-08-01 |
-| [173.111](173.111%20Ordonnance%20sur%20le%20personnel%20de%20l%27Etat%20%28OPer%29.md) | Ordonnance sur le personnel de l'Etat | OPer | 2012-01-01 | 2024-04-01 |
+| [173.111](173.111%20Ordonnance%20sur%20le%20personnel%20de%20l%27Etat%20%28OPer%29.md) | Ordonnance sur le personnel de l'Etat | OPer | 2012-01-01 | 2024-06-01 |
 | [173.113.2](173.113.2%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20I%E2%80%99Economie%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de I’Economie et de la Coopération concernant l’engagement d’employés de I’Etat financé totalement par le Fonds de I’assurance-chômage |  | 1997-02-19 | 1997-02-19 |
 | [173.113.3](173.113.3%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20l%E2%80%99Education%20concernant%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de l’Education concernant l’engagement d’employés de l’Etat, rattachés à la section d’archéologie et de paléontologie de l’Office cantonal de la culture, dont le financement est assuré par la Confédération dans le cadre du projet A16 |  | 2006-01-01 | 2006-01-01 |
 | [173.21](173.21%20Ordonnance%20concernant%20l%27occupation%20de%20logements%20de%20fonction.md) | Ordonnance concernant l'occupation de logements de fonction |  | 2005-01-01 | 2016-08-01 |
@@ -32,4 +32,4 @@
 | [173.462](173.462%20Ordonnance%20relative%20aux%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20employ%C3%A9s%20de%20l%27Etat%20pour%20inconv%C3%A9nients%20particuliers.md) | Ordonnance relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers |  | 2016-08-01 | 2016-08-01 |
 | [173.471](173.471%20Ordonnance%20concernant%20le%20versement%20du%20traitement%20au%20personnel%20de%20I%E2%80%99Etat%20en%20cas%20de%20service%20militaire.md) | Ordonnance concernant le versement du traitement au personnel de I’Etat en cas de service militaire |  | 1979-01-01 | 1979-01-01 |
 | [173.51](173.51%20Loi%20sur%20la%20Caisse%20de%20pensions%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%28LCPJU%29.md) | Loi sur la Caisse de pensions de la République et Canton du Jura | LCPJU | 2004-01-01 | 2020-01-01 |
-| [173.52](173.52%20Loi%20concernant%20la%20pr%C3%A9voyance%20des%20membres%20du%20Gouvernement.md) | Loi concernant la prévoyance des membres du Gouvernement |  | 1979-01-01 | 2018-02-01 |
+| [173.52](173.52%20Loi%20concernant%20la%20pr%C3%A9voyance%20des%20membres%20du%20Gouvernement.md) | Loi concernant la prévoyance des membres du Gouvernement |  | 1979-01-01 | 2024-06-01 |
