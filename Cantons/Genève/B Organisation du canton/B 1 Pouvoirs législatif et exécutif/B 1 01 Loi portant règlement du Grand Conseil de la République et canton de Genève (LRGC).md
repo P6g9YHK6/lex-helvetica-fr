@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2024-05-11"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -296,7 +296,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 <sup>2</sup> Toutefois, ils ne peuvent être :
 
-- a)  membre ou membre suppléant du Bureau du Grand Conseil;<sup>(152)</sup>
+- a)  membre ou membre suppléant du Bureau du Grand Conseil;<sup>(153)</sup>
 - b)  membre de la commission de grâce;
 - c)  scrutateur;
 - d)  membre du bureau d’une commission;
@@ -321,7 +321,7 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 <sup>2</sup> Le sautier et son adjoint assistent aux séances du bureau avec voix consultative.
 
-<sup>3</sup> Chaque groupe dispose d’un membre suppléant au Bureau.<sup>(152)</sup>
+<sup>3</sup> Chaque groupe dispose d’un membre suppléant au Bureau.<sup>(153)</sup>
 
 #### Art. 29A<sup>(22)</sup> Registre des liens d’intérêts <a id="art-29a"></a>
 
@@ -343,7 +343,7 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 L’élection du bureau a lieu chaque année pour une période de 12 mois. La première élection intervient au début de la législature.
 
-#### Art. 31<sup>(152)</sup> Siège vacant <a id="art-31"></a>
+#### Art. 31<sup>(153)</sup> Siège vacant <a id="art-31"></a>
 
 Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d’un titulaire dont les fonctions expirent en même temps que celles des autres membres du Bureau. Il en va de même pour les membres suppléants du Bureau.
 
@@ -1128,7 +1128,7 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 107A<sup>(19)</sup> Cas particuliers <a id="art-107a"></a>
 
-<sup>1</sup> Pour l’élection des membres du Bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. Pour l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables.<sup>(152)</sup>
+<sup>1</sup> Pour l’élection des membres du Bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. Pour l’élection des membres suppléants du Bureau, les articles 106 et 107 ne sont pas applicables.<sup>(153)</sup>
 
 <sup>2</sup> Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas applicables.<sup>(122)</sup>
 
@@ -1438,15 +1438,15 @@ Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement
 
 #### Section 3 Projet préparé sans l’intermédiaire du Conseil d’Etat
 
-##### Art. 140 Délibération <a id="art-140"></a>
+##### Art. 140<sup>(152)</sup> Délibération <a id="art-140"></a>
 
-Lorsque le Grand Conseil fait préparer un projet de loi par une commission, sans l’intermédiaire du Conseil d’Etat, ce projet est délibéré suivant les formes ordinaires et, s’il est adopté par l’assemblée, il est transmis au Conseil d’Etat pour être promulgué comme loi.
+Lorsque le Grand Conseil prépare un projet de loi sans l’intermédiaire du Conseil d’Etat, ce projet est délibéré suivant les formes ordinaires et, s’il est adopté par l’assemblée, il est transmis au Conseil d’Etat pour être publié puis promulgué comme loi.
 
-##### Art. 141 Nouvel examen <a id="art-141"></a>
+##### Art. 141<sup>(152)</sup> Nouvel examen <a id="art-141"></a>
 
-<sup>1</sup> Dans le cas prévu par l’article 140, le Conseil d’Etat peut, avant de promulguer le projet de loi, le représenter au Grand Conseil avec ses observations, dans le délai de 6 mois.
+<sup>1</sup> Dans le cas prévu par l’article 140, le Conseil d’Etat peut, avant de publier la loi, la représenter au Grand Conseil avec ses observations, dans le délai de 6 mois dès son adoption, en application de l’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
-<sup>2</sup> Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le projet élaboré précédemment, le Conseil d’Etat promulgue la loi ainsi votée et la rend exécutoire sans nouveau délai.
+<sup>2</sup> Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le projet élaboré précédemment, le Conseil d’Etat publie puis promulgue la loi ainsi votée et la rend exécutoire sans nouveau délai.
 
 #### Section 4 Clause d’urgence
 
@@ -1538,7 +1538,9 @@ A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil 
 
 Le bureau achemine la résolution adoptée par le Grand Conseil à son destinataire.
 
-#### Art. 156 Initiative en matière fédérale Compétence  <a id="art-156"></a>
+#### Art. 156 Initiative en matière fédérale <a id="art-156"></a>
+
+#### Compétence
 
 <sup>1</sup> Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la Constitution fédérale, du 18 avril 1999.<sup>(39)</sup>
 
@@ -2850,4 +2852,5 @@ Modifications :
 | 149.  n. : (d. : 127/2 >> 127/3) 127/2, (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 | 25.01.2024 23.03.2024 |
 | 150.  n.t. : 2/j | 25.01.2024 23.03.2024 |
 | 151.  n. : 115B; n.t. : 107A/3, 107A/5 | 29.02.2024 11.05.2024 |
-| 152.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 | 22.03.2024 22.03.2024 |
+| 152.  n.t. : 140, 141 | 21.03.2024 01.06.2024 |
+| 153.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 | 22.03.2024 22.03.2024 |

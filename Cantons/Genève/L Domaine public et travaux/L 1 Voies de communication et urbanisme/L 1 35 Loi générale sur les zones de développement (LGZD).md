@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2023-05-24"
+version_date: "2024-06-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -289,9 +289,9 @@ L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis
 
 <sup>16</sup> Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat.<sup>(45)</sup>
 
-### Art. 6A<sup>(14)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
+### Art. 6A<sup>(54)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
 
-Afin d’éviter les effets de servitudes de restriction à bâtir, le Grand Conseil peut déclarer d’utilité publique la réalisation d’un plan localisé de quartier pour autant qu’au moins 60% des surfaces de plancher, réalisables selon ce plan, soient destinées à l’édification de logements d’utilité publique au sens des articles 15 et suivants de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
+L’édification de logements au sens des articles 4A ou 4B de la présente loi ou en zone de développement 4B est déclarée d’utilité publique au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
 
 ### Art. 7<sup>(43)</sup> Recours <a id="art-7"></a>
 
@@ -408,3 +408,4 @@ Modifications et commentaire :
 | 51. n. : 12/9; n.t. : 2/1b | 01.10.2020 28.11.2020 |
 | 52. n.t. : 4A/2 | 20.05.2022 20.08.2022 |
 | 53. n.t. : rectification selon 7C/1, B 2 05 (3/7) | 24.05.2023 24.05.2023 |
+| 54. n.t. : 6A | 21.03.2024 01.06.2024 |
