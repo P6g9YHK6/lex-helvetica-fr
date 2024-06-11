@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2024-02-01"
+version_date: "2024-06-12"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -2397,6 +2397,34 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133p-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
+### Chapitre 5[^chapitre_5169-1]
+
+[^chapitre_5169-1]: Introduit par L du 23 avril 2024 (FO 2024 N° 20) avec effet au 12 juin 2024
+
+### Liens d’intérêts des candidat-e-s à l’élection au Conseil d’Etat et au Conseil des Etats 
+
+#### Art. 133q[^art_133q-1] <a id="art-133q"></a>
+
+<sup>1</sup> Au plus tard au moment du dépôt des listes, les candidat-e-s au Conseil d’Etat et au Conseil des Etats annoncent à la chancellerie d’Etat leurs liens d’intérêts suivants:
+
+- a) les activités professionnelles, salariées ou indépendantes, en précisant leur fonction et, le cas échéant, leur employeur;
+- b) les fonctions occupées au sein d’organes de direction, de surveillance, de conseil ou autres dans des sociétés, établissements ou fondations suisses ou étrangers, de droit privé ou de droit public;
+- c) les fonctions de conseil ou d’expert exercées pour le compte de collectivités publiques;
+- d) les fonctions permanentes de direction ou de conseil exercées pour le compte de groupes d’intérêts suisses ou étrangers;
+- e) les fonctions exercées au sein de commissions ou d’autres organes émanant de collectivités publiques.
+
+<sup>2</sup> Pour chacun des liens d’intérêts listés à l’alinéa 1, lettres b à e, il est précisé si les montants annuels perçus représentent une somme:
+
+- a) entre 5'000 et 25'000 francs;
+- b) entre 25'001 et 75'000 francs;
+- c) supérieure à 75'000 francs.
+
+Les défraiements ne sont pas pris en compte.
+
+<sup>3</sup> La chancellerie d’Etat publie ces informations dans la Feuille officielle au plus tard le vendredi de la cinquième semaine qui précède l’élection.
+
+[^art_133q-1]: Introduit par L du 23 avril 2024 (FO 2024 N° 20) avec effet au 12 juin 2024
+
 ## Titre V Voies de droit 
 
 ### Objet et autorités
@@ -2466,8 +2494,8 @@ Sont applicables les articles 279 à 283 du code pénal suisse et 53 à 55 du co
 <sup>1</sup> La personne qui, intentionnellement ou par négligence, notamment:
 
 - a) aura accepté des dons anonymes ou sous pseudonymes;
-- b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de dons;
-- c) n'aura pas respecté le délai d'annonce des dons;
+- b) n’aura pas annoncé à la chancellerie d’Etat les liens d’intérêts, les dons ou les promesses de don;
+- c) n’aura pas respecté le délai d'annonce des liens d’intérêts ou des dons;
 - d) aura organisé ou fait organiser une récolte de signatures contre rémunération pour une initiative ou un référendum communal, cantonal ou fédéral;
 - e) ou aura, de n’importe quelle manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution;
 
@@ -2475,7 +2503,7 @@ sera passible de l'amende jusqu'à 40.000 francs.
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-[^art_138a-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er septembre 2021 
+[^art_138a-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015, modifié par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er septembre 2021 et L du 23 avril 2024 (FO 2024 N° 20) avec effet au 12 juin 2024  
 
 ### Confiscation
 
@@ -2509,8 +2537,6 @@ Le code pénal neuchâtelois, du 20 novembre 1940[^art_139-1], est modifié comm
 ##### Art. 141[^art_141-1] <a id="art-141"></a>
 
 [^art_141-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
-
-#### Loi sur les communes
 
 ##### Art. 142 <a id="art-142"></a>
 
@@ -2716,7 +2742,7 @@ Principe et objet 128 Publication 129 Annonce préalable 129a Délai pour la dem
 
 Principe et objet 132 Renvoi 133
 
-## Titre IV A Transparence du financement des partis politiques, des campagnes électorales et des votations 
+## Titre IV A Transparence du financement des partis 133q politiques, des campagnes électorales et des votations 
 
 ### Chapitre 1 Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
@@ -2740,6 +2766,8 @@ Principe et définition 133k Droit applicable à ces groupements de personnes 13
 ### Chapitre 4 Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
 Dons à un candidat ou à une candidate à une élection 1. Principe de l'annonce 133m 2. Délai d'annonce et publication 133n Dons à des comités d'initiative et à des référendaires 1. Principe de l'annonce 133o 2. Délai d'annonce et publication 133p
+
+### Chapitre 4 Liens d’intérêts des candidat-e-s à l’élection au Conseil d’Etat et au Conseil des Etats 
 
 ## Titre V Voies de droit
 
