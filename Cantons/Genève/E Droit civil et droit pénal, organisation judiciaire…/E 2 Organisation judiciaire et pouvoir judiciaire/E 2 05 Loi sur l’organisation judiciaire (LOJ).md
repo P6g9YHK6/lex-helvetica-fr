@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2024-05-11"
+version_date: "2024-06-21"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -363,14 +363,14 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 
 <sup>1</sup> Les fonctions suivantes doivent être exercées à pleine charge :
 
-- a)  magistrat du Ministère public;
+- a)  procureur général et premier procureur;<sup>(50)</sup>
 - b)  président et vice-président des tribunaux.
 
 <sup>2</sup> A concurrence de 20% de la dotation de la juridiction, les autres fonctions peuvent être exercées à demi-charge.
 
-<sup>3</sup> Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président du tribunal concerné et de la commission de gestion du pouvoir judiciaire, le conseil supérieur de la magistrature peut autoriser les juges titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à laquelle cette réduction prend effet si cela s’avère nécessaire pour assurer le bon fonctionnement du tribunal.
+<sup>3</sup> Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président de la juridiction concernée et de la commission de gestion du pouvoir judiciaire, le conseil supérieur de la magistrature peut autoriser les magistrats titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à laquelle cette réduction prend effet si cela s’avère nécessaire pour assurer le bon fonctionnement de la juridiction.<sup>(50)</sup>
 
-<sup>4</sup> En cas de vacance au sein d’un tribunal, les juges titulaires y exerçant une demi-charge peuvent, dans l’ordre de leur rang, revendiquer un poste à pleine charge.
+<sup>4</sup> En cas de vacance dans une juridiction, les magistrats titulaires y exerçant une demi-charge peuvent, dans l’ordre de leur rang, revendiquer un poste à pleine charge.<sup>(50)</sup>
 
 ##### Art. 29 Présidence et vice-présidence des tribunaux <a id="art-29"></a>
 
@@ -812,7 +812,7 @@ Le pouvoir judiciaire tient des statistiques relatives à la conciliation et aux
 Le Ministère public est doté :
 
 - a)  d’un poste de procureur général;
-- b)  de 43 postes de procureur;<sup>(15)</sup>
+- b)  de 48 postes de procureur;<sup>(50)</sup>
 - c)  de 4 procureurs extraordinaires.<sup>(38)</sup>
 
 #### Art. 77 Compétence <a id="art-77"></a>
@@ -969,7 +969,7 @@ Le Tribunal des baux et loyers siège dans la composition d’un juge, qui le pr
 
 ##### Art. 91 Dotation <a id="art-91"></a>
 
-<sup>1</sup> Le Tribunal pénal est doté de 24 postes de juge titulaire.<sup>(39)</sup>
+<sup>1</sup> Le Tribunal pénal est doté de 25 postes de juge titulaire.<sup>(50)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
 
@@ -1058,7 +1058,7 @@ Le Tribunal d’application des peines et des mesures exerce les compétences qu
 
 ###### Art. 103<sup>(12)</sup> Dotation <a id="art-103"></a>
 
-<sup>1</sup> Le Tribunal de protection de l’adulte et de l’enfant est doté de 9 postes de juge titulaire.<sup>(32)</sup>
+<sup>1</sup> Le Tribunal de protection de l’adulte et de l’enfant est doté de 11 postes de juge titulaire.<sup>(49)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant.
 
@@ -1180,7 +1180,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 ##### Art. 117 Dotation <a id="art-117"></a>
 
-<sup>1</sup> La Cour de justice est dotée de 38 postes de juge titulaire.<sup>(48)</sup>
+<sup>1</sup> La Cour de justice est dotée de 39 postes de juge titulaire.<sup>(50)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 
@@ -1692,3 +1692,5 @@ titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
 | 46. n.t. : 96/1, 96/3, 101/2 | 26.01.2024 26.01.2024 |
 | 47. n.t. : 83/1 | 01.03.2024 11.05.2024 |
 | 48. n. : 134A; n.t. : 117/1 | 01.03.2024 11.05.2024 |
+| 49. n.t. : 103/1 | 21.06.2024 21.06.2024 |
+| 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1 | 21.06.2024 21.06.2024 |
