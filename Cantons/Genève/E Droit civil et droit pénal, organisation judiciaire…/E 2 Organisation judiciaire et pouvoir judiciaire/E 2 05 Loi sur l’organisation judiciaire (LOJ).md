@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2024-05-11"
+version_date: "2024-06-21"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -358,14 +358,14 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 
 <sup>1</sup> Les fonctions suivantes doivent être exercées à pleine charge :
 
-- a)  magistrat du Ministère public;
+- a)  procureur général et premier procureur;<sup>(50)</sup>
 - b)  président et vice-président des tribunaux.
 
 <sup>2</sup> A concurrence de 20% de la dotation de la juridiction, les autres fonctions peuvent être exercées à demicharge.
 
-<sup>3</sup> Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président du tribunal concerné et de la commission de gestion du pouvoir judiciaire, le conseil supérieur de la magistrature peut autoriser les juges titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à laquelle cette réduction prend effet si cela s’avère nécessaire pour assurer le bon fonctionnement du tribunal.
+<sup>3</sup> Dans les limites fixées à l’alinéa 2 et après avoir recueilli le préavis du président de la juridiction concernée et de la commission de gestion du pouvoir judiciaire, le conseil supérieur de la magistrature peut autoriser les magistrats titulaires exerçant une pleine charge à réduire leur taux d’activité de moitié. Il détermine la date à laquelle cette réduction prend effet si cela s’avère nécessaire pour assurer le bon fonctionnement de la juridiction.<sup>(50)</sup>
 
-<sup>4</sup> En cas de vacance au sein d’un tribunal, les juges titulaires y exerçant une demi-charge peuvent, dans l’ordre de leur rang, revendiquer un poste à pleine charge.
+<sup>4</sup> En cas de vacance dans une juridiction, les magistrats titulaires y exerçant une demi-charge peuvent, dans l’ordre de leur rang, revendiquer un poste à pleine charge.<sup>(50)</sup>
 
 ### Art. 29 Présidence et vice-présidence des tribunaux <a id="art-29"></a>
 
@@ -807,7 +807,7 @@ Le pouvoir judiciaire tient des statistiques relatives à la conciliation et aux
 Le Ministère public est doté :
 
 - a)  d’un poste de procureur général;
-- b)  de 43 postes de procureur;<sup>(15)</sup>
+- b)  de 48 postes de procureur;<sup>(50)</sup>
 - c)  de 4 procureurs extraordinaires.<sup>(38)</sup>
 
 ### Art. 77 Compétence <a id="art-77"></a>
@@ -962,7 +962,7 @@ Le Tribunal des baux et loyers siège dans la composition d’un juge, qui le pr
 
 ### Art. 91 Dotation <a id="art-91"></a>
 
-<sup>1</sup> Le Tribunal pénal est doté de 24 postes de juge titulaire.<sup>(39)</sup>
+<sup>1</sup> Le Tribunal pénal est doté de 25 postes de juge titulaire.<sup>(50)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
 
@@ -1051,7 +1051,7 @@ Le Tribunal d’application des peines et des mesures exerce les compétences qu
 
 ### Art. 103<sup>(12)</sup> Dotation <a id="art-103"></a>
 
-<sup>1</sup> Le Tribunal de protection de l’adulte et de l’enfant est doté de 9 postes de juge titulaire.<sup>(32)</sup>
+<sup>1</sup> Le Tribunal de protection de l’adulte et de l’enfant est doté de 11 postes de juge titulaire.<sup>(49)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant.
 
@@ -1171,7 +1171,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 ### Art. 117 Dotation <a id="art-117"></a>
 
-<sup>1</sup> La Cour de justice est dotée de 38 postes de juge titulaire.<sup>(48)</sup>
+<sup>1</sup> La Cour de justice est dotée de 39 postes de juge titulaire.<sup>(50)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 
@@ -1641,4 +1641,4 @@ Modifications et commentaire :
 - 12. n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3 13. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a) 14. n.t. : 4/a, 41/1k 11.10.2012 01.01.2013 15. n.t. : 76/b 21.03.2013 18.05.2013 16. n.t. : 83/3 22.09.2013 02.11.2013 17. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
 - a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6) 18. n.t. : 91/1, 117/1 14.02.2014 26.04.2014 19. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (56/2, 68/1a) 20. n. : titre VA de la 1<sup>re</sup> partie, 56A, 56B, 13.03.2014 01.06.2014 56C, 56D, 56E, 56F, 56G; n.t. : 41/1f 21. n. : (d. : sections 1-2 du chap. IV du 11.04.2014 14.06.2014 titre VIII de la 2<sup>e</sup> partie >> sections 2-3 du chap. IV du titre VIII de la 2<sup>e</sup> partie) section 1 du chap. IV du titre VIII de la 2<sup>e</sup> partie, 130A, 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2 22. n. : 116/4 09.09.2014 01.05.2016 23. a. : rectification selon 216A/3a, B 1 01 13.11.2014 13.11.2014 (131/2b (d. : 131/2c-e >> 131/2b-d)) 24. n.t. : 91/3 12.03.2015 09.05.2015 25. n. : 145/6 02.06.2016 27.08.2016 26. n. : 127/2, 129/4; 23.09.2016 01.01.2017 n.t. : 101/2, 129/2, 129/3 27. n. : 17A, 17B, 17C; 24.11.2016 10.02.2017 n.t. : chap. III du titre III de la 1<sup>re</sup> partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2;
 - a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g 28. n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; n.t. : 124/b 01.01.2018 29. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30. n.t. : 91/1 02.06.2017 01.09.2017 31. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32. n.t. : 103/1 12.10.2018 08.12.2018 33. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34. n.t. : 134/1a 10° 12.05.2020 01.08.2020 35. n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37. n. : 134/1a 11° 12.11.2021 01.02.2022 38. n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 20.05.2022 20.08.2022 145/7 39. n.t. : 91/1, 111/1, 117/1 20.05.2022 20.08.2022 40. n. : 144/11, 144/12, 144/13 03.11.2022 14.01.2023 n. : 5A, 5B; 01.01.2024 n.t. : 5 (note), 117/4, 123/1, 123/3;
-- a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3) 41. n.t. : 134/1a 7° 24.11.2022 01.02.2023 42. n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43. n.t. : titre IX de la 1<sup>re</sup> partie, 66, 67, 68; 27.01.2023 01.01.2024 a. : 69, 70, 71, 72, 73, 74, 75 44. n.t. : 5/5 24.03.2023 20.05.2023 45. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a) 46. n.t. : 96/1, 96/3, 101/2 26.01.2024 26.01.2024 47. n.t. : 83/1 01.03.2024 11.05.2024 48. n. : 134A; n.t. : 117/1 01.03.2024 11.05.2024
+- a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3) 41. n.t. : 134/1a 7° 24.11.2022 01.02.2023 42. n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43. n.t. : titre IX de la 1<sup>re</sup> partie, 66, 67, 68; 27.01.2023 01.01.2024 a. : 69, 70, 71, 72, 73, 74, 75 44. n.t. : 5/5 24.03.2023 20.05.2023 45. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a) 46. n.t. : 96/1, 96/3, 101/2 26.01.2024 26.01.2024 47. n.t. : 83/1 01.03.2024 11.05.2024 48. n. : 134A; n.t. : 117/1 01.03.2024 11.05.2024 49. n.t. : 103/1 21.06.2024 21.06.2024 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1 21.06.2024 21.06.2024
