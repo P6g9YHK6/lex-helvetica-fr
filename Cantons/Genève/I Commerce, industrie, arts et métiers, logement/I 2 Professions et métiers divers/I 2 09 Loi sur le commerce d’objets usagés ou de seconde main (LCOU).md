@@ -4,7 +4,7 @@ nr: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 short: "LCOU"
 link: "https://www.lexfind.ch/fe/de/tol/31152"
-version_date: "2021-08-31"
+version_date: "2024-06-29"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -75,7 +75,7 @@ Le département statue sur la demande d’autorisation dans un délai d’un moi
 
 ### Art. 8 Interdiction d’aliénation et d’altération <a id="art-8"></a>
 
-<sup>1</sup> Les objets ne peuvent être détruits ou mis en vente avant l’expiration d’un délai de 15 jours, sauf avis donné à temps à la police.
+<sup>1</sup> Les objets ne peuvent être détruits ou mis en vente avant l’expiration d’un délai de 30 jours, sauf avis donné à temps par la police.<sup>(11)</sup>
 
 <sup>2</sup> Il est interdit au marchand d’effacer ou d’altérer les marques, poinçons ou numéros d’identification des objets.
 
@@ -87,7 +87,7 @@ Le département statue sur la demande d’autorisation dans un délai d’un moi
 - b)  les objets auxquels se rapportent ces opérations, ainsi que leur prix;
 - c)  l’identité et le domicile des fournisseurs.
 
-<sup>2</sup> Les acquisitions dans les ventes aux enchères publiques échappent à cette obligation.
+<sup>2</sup> Les acquisitions dans les ventes aux enchères publiques échappent à cette obligation, néanmoins la preuve de l’acquisition par une vente aux enchères doit pouvoir être démontrée.<sup>(11)</sup>
 
 <sup>3</sup> Le marchand peut également être tenu de remplir les fiches descriptives établies par les services de police, puis de les leur transmettre immédiatement.
 
@@ -114,9 +114,8 @@ Le registre, ainsi que la marchandise, doivent être présentés aux services de
 
 <sup>1</sup> En cas d’infraction grave ou réitérée à la loi ou à ses dispositions d’application, le département peut prononcer les sanctions suivantes à l’encontre du marchand :
 
-- a)  l’avertissement;
-- b)  la suspension de l’autorisation pour 1 à 6 mois;
-- c)  le retrait de l’autorisation.
+- a)  la suspension de l’autorisation pour 1 à 6 mois;<sup>(11)</sup>
+- b)  le retrait de l’autorisation.<sup>(11)</sup>
 
 <sup>2</sup> Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 francs à 20 000 francs à toute personne qui enfreint la loi ou ses dispositions d’application.
 
@@ -144,13 +143,15 @@ Le Conseil d’Etat fixe la date de l’entrée en vigueur de la loi.
 
 Modifications :
 
-- 1. n.t. : 13/4 04.12.1992 01.09.1993
-- 2. n.t. : dénomination du département (4/1) 28.04.1994 25.06.1994
-- 3. a. : 14 11.06.1999 01.01.2000
-- 4. n.t. : rectification selon 7C/1, B 2 05 (4) 30.05.2006 30.05.2006
-- 5. a. : 13/3 17.11.2006 27.01.2007
-- 6. n.t. : rectification selon 7C/1, B 2 05 (4/1) 18.05.2010 18.05.2010
-- 7. n.t. : rectification selon 7C/1, B 2 05 (4/1) 15.05.2014 15.05.2014
-- 8. n.t. : rectification selon 7C/1, B 2 05 (4/1) 04.09.2018 04.09.2018
-- 9. n.t. : rectification selon 7C/1, B 2 05 (4/1) 14.05.2019 14.05.2019
-- 10. n.t. : rectification selon 7C/1, B 2 05 (4/1) 31.08.2021 31.08.2021
+| 1. n.t. : 13/4 | 04.12.1992 01.09.1993 |
+|---|---|
+| 2. n.t. : dénomination du département (4/1) | 28.04.1994 25.06.1994 |
+| 3. a. : 14 | 11.06.1999 01.01.2000 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 30.05.2006 |
+| 5. a. : 13/3 | 17.11.2006 27.01.2007 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 18.05.2010 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 15.05.2014 15.05.2014 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 04.09.2018 04.09.2018 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 14.05.2019 14.05.2019 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 31.08.2021 31.08.2021 |
+| 11. n.t. : 8/1, 9/2; a. : 13/1a (d. : 13/1b-c >> 13/1a-b) | 03.05.2024 29.06.2024 |
