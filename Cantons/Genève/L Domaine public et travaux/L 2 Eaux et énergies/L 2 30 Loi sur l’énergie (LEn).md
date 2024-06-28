@@ -4,7 +4,7 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2024-06-01"
+version_date: "2024-06-29"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -104,13 +104,9 @@ En collaboration avec les établissements et fondations de droit public, notamme
 - c)  développer des infrastructures et des équipements efficaces pour la production et la distribution de l'énergie;
 - d)  utiliser le potentiel énergétique local renouvelable et les rejets thermiques.
 
-### Installation de climatisation
+<sup>13</sup> <sup>(18)</sup>
 
-<sup>13</sup> On entend par installation de climatisation une installation utilisée pour évacuer des charges thermiques comprenant des machines frigorifiques à compression de vapeur ou à sorption.
-
-### Installation de climatisation de confort
-
-<sup>14</sup> On entend par installation de climatisation de confort une installation qui sert à améliorer le confort thermique.
+<sup>14</sup> <sup>(18)</sup>
 
 ### Grand consommateur
 
@@ -127,6 +123,24 @@ En collaboration avec les établissements et fondations de droit public, notamme
 ### Ecologie industrielle
 
 <sup>18</sup> Par écologie industrielle, on entend la prise en compte de synergies possibles entre activités économiques en termes de flux énergétiques et de matières en vue de minimiser leur impact sur l'environnement.
+
+### Confort thermique estival
+
+<sup>19</sup> On entend par installation de rafraîchissement toute installation ou procédé permettant l’évacuation des charges thermiques internes d’une manière naturelle, y compris la valorisation des rejets thermiques froids.<sup>(18)</sup>
+
+<sup>20</sup> On entend par installation de rafraîchissement géosourcée toute installation de rafraîchissement alimentée par des sources géothermiques, telles que les réseaux de froid à distance alimentés par les eaux superficielles ou les eaux souterraines au sens de la loi sur les eaux, du 5 juillet 1961, et les installations utilisant un échange thermique terrestre, en principe sans recours à un mécanisme de compression.<sup>(18)</sup>
+
+<sup>21</sup> On entend par installation de climatisation toute installation frigorifique à compression ou sorption permettant l’évacuation des charges thermiques internes.<sup>(18)</sup>
+
+<sup>22</sup> On entend par installation de climatisation à eau perdue toute installation de climatisation dont le refroidissement du condenseur s’effectue à l’eau courante selon la technique de la condensation à eau.<sup>(18)</sup>
+
+<sup>23</sup> On entend par installation de climatisation mobile toute installation de climatisation composée d’une seule unité (monobloc de climatisation).<sup>(18)</sup>
+
+### Froid de procédé et froid commercial
+
+<sup>24</sup> On entend par installation de froid de procédé ou froid industriel toute installation qui vise à maintenir un niveau de température et hygrométrie nécessaire pour le bon fonctionnement d’un processus industriel ou artisanal. Le refroidissement des serveurs informatiques est considéré comme froid de procédé.<sup>(18)</sup>
+
+<sup>25</sup> On entend par installation de froid commercial toute installation ou ensemble d’installations (équipements et meubles) qui permettent de maintenir la chaîne de froid en vue de la conservation des denrées alimentaires.<sup>(18)</sup>
 
 #### Art. 6A<sup>(17)</sup> Proportionnalité et dérogations <a id="art-6a"></a>
 
@@ -475,8 +489,6 @@ Le canton et les communes encouragent une consommation d’énergie économe, ra
 
 <sup>6</sup> Lorsqu'une autorisation n'est pas requise, le propriétaire de l'installation remet à l'autorité compétente avant le début des travaux une déclaration attestant sa conformité aux prescriptions fixées par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi.
 
-#### Art. 21A<sup>(9)</sup> <a id="art-21a"></a>
-
 #### Art. 22 Réseaux énergétiques et raccordement<sup>(10)</sup> <a id="art-22"></a>
 
 <sup>1</sup> Le Conseil d’Etat peut prescrire, conformément au plan directeur des énergies de réseau et aux concepts énergétiques territoriaux issus de la coordination des planifications cantonales, la création d'un réseau de distribution d'énergie thermique alimentant :
@@ -499,32 +511,61 @@ Le canton et les communes encouragent une consommation d’énergie économe, ra
 
 <sup>2</sup> L’autorité compétente peut accorder des dérogations si le requérant justifie d’un besoin impératif, d’un intérêt public ou de mesures visant à la conservation de l’énergie.
 
-#### Art. 22B<sup>(10)</sup> Climatisation <a id="art-22b"></a>
+#### Art. 22B<sup>(18)</sup> Confort thermique estival et froid de procédé et commercial <a id="art-22b"></a>
 
-### Autorisation
+<sup>1</sup> Le présent article traite des principes applicables en matière de confort estival des bâtiments, toutes affectations confondues, et des installations de climatisation pour le froid de procédé et commercial.
 
-<sup>1</sup> Le montage, la modification ou le renouvellement d'installations de climatisation de confort sont soumis à autorisation de l'autorité compétente.
+<sup>2</sup> Ne sont pas concernées les installations de climatisation mobiles visées à l’article 6, alinéa 23.
 
-<sup>2</sup> L'autorisation peut être accordée si les conditions suivantes sont réunies :
+### Prescriptions architecturales et techniques
 
-- a)  le besoin de climatisation est démontré conformément à l'alinéa 3 ci-dessous;
-- b)  une partie des rejets de chaleur est valorisée conformément à l'article 22C de la présente loi;
-- c)  l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable;
-- d)  l'installation respecte les prescriptions énergétiques définies par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi.
-
-<sup>3</sup> Le besoin de climatiser est établi si, malgré le respect des prescriptions énergétiques définies par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi, des conditions de confort thermique ne sont pas garanties.
-
-<sup>4</sup> L'autorisation peut également être accordée dans des cas fixés par le règlement pour les bâtiments conformes à un standard de haute performance énergétique, ainsi que pour les installations dont les rejets de chaleur sont valorisés pour l'essentiel.
+<sup>3</sup> Les bâtiments doivent être conçus de manière à assurer le confort estival par le biais de mesures architecturales et techniques.
 
 ### Déclaration de conformité
 
-<sup>5</sup> Le propriétaire d'une installation de climatisation non soumise à autorisation remet à l'autorité compétente avant le début des travaux une déclaration attestant la conformité de l'installation aux prescriptions fixées par l'article 22C ainsi que par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi.
+<sup>4</sup> Sont soumises au régime de déclaration de conformité :
 
-#### Art. 22C<sup>(7)</sup> Rejets de chaleur <a id="art-22c"></a>
+- a)  les installations de rafraîchissement au sens de l’article 6, alinéas 19 et 20;
+- b)  la valorisation des rejets thermiques froids des installations productrices de chaleur, notamment les pompes à chaleur;
+- c)  les installations de froid de procédé et commercial au sens de l’article 6, alinéas 24 et 25.
 
-<sup>1</sup> Les installations ou équipements faisant partie intégrante d’une construction qui produisent des rejets de chaleur doivent être équipés d’un système de récupération de chaleur, agréé par l’autorité compétente.
+<sup>5</sup> Lors du montage, de la modification ou du renouvellement d’une installation soumise à déclaration de conformité, la personne propriétaire remet à l’autorité compétente avant le début des travaux une déclaration attestant la conformité de l’installation aux prescriptions applicables.
 
-<sup>2</sup> L’autorité compétente peut renoncer à imposer cet équipement pour toutes installations produisant des rejets de chaleur de peu d’importance ou non récupérables.
+### Autorisation
+
+<sup>6</sup> Sont soumises au régime d’autorisation de l’autorité compétente :
+
+- a)  les installations de climatisation au sens de l’article 6, alinéas 21 et 22;
+- b)  les pompes à chaleur réversibles utilisées pour assurer le confort thermique estival dans le bâtiment.
+
+<sup>7</sup> L’autorisation est accordée si, malgré le respect des prescriptions visées à l’alinéa 3, le confort ne peut être assuré et que les conditions suivantes sont réunies :
+
+- a)  le besoin de climatisation est démontré selon les modalités prévues par voie réglementaire;
+- b)  l’installation de climatisation démontre un haut degré d’efficacité exergétique;
+- c)  les rejets thermiques sont valorisés sur place ou dans l’environnement bâti;
+- d)  l’installation de climatisation s’intègre dans une vision globale du bâtiment et tient compte de l’évolution de l’ensemble des besoins thermiques de l’environnement bâti, notamment en limitant la multiplication des installations.
+
+<sup>8</sup> Les installations de climatisation à eau perdue peuvent être autorisées à titre exceptionnel en cas d’infaisabilité d’autres solutions techniques, aux conditions de l’alinéa 7 et moyennant la valorisation de l’eau de refroidissement à la sortie.
+
+<sup>9</sup> Sur requête dûment justifiée, le département peut déroger aux conditions visées à l’alinéa 7, notamment pour les installations nécessaires pour raisons médicales, et les installations de puissance électrique inférieure au seuil fixé par le règlement.
+
+### Règlement d’application
+
+<sup>10</sup> Le Conseil d’Etat précise par voie réglementaire notamment les prescriptions architecturales et techniques applicables, les modalités de raccordement, de dimensionnement et de suivi des consommations énergétiques, ainsi que les cas de dérogations. Les milieux techniques, professionnels et immobiliers sont préalablement consultés.
+
+#### Art. 22C<sup>(18)</sup> Rejets de chaleur des installations techniques <a id="art-22c"></a>
+
+<sup>1</sup> Les installations ou équipements techniques servant à la production de chaleur, de froid et de l’électricité qui produisent des rejets de chaleur doivent être équipés d’un système permettant une récupération efficace des rejets de chaleur.
+
+<sup>2</sup> Les rejets thermiques récupérés sont valorisés sur place ou dans l’environnement bâti, notamment par le biais d’un réseau thermique.
+
+<sup>3</sup> En cas d’injection des rejets thermiques dans un réseau thermique, l’exploitant du réseau est chargé de la récupération des rejets, de leur acheminement, de leur exploitation et du raccordement des bâtiments pour leur valorisation.
+
+<sup>4</sup> Pour le chauffage et la production d’eau chaude sanitaire d’un bâtiment, l’énergie issue des rejets thermiques est assimilée à une énergie renouvelable.
+
+<sup>5</sup> Sur requête dûment justifiée, le département peut déroger à la valorisation des rejets de chaleur, notamment en cas de disproportion économique ou d’infaisabilité technique.
+
+<sup>6</sup> Le règlement précise les modalités de récupération des rejets de chaleur et les cas d’exceptions.
 
 ### Chapitre IIIA<sup>(7)</sup> Répartition de la consommation d’énergie de chauffage et d’eau chaude sanitaire 
 
@@ -651,10 +692,10 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 | 2. n.t. : 4/2 | 14.04.1988 11.06.1988 |
 |---|---|
 | 3. n. : 15A; a. : 15/3 | 23.06.1989 16.09.1989 |
-| 4. n. : 15B, 21A; n.t. : 1, 6, 10-11, 16; a. : 21/2 | 09.04.1992 01.01.1993 |
+| 4. n. : 15B, 21A; n.t. : 1, 6, 10, 11, 16; a. : 21/2 | 09.04.1992 01.01.1993 |
 | 5. n.t. : 15B/3 | 27.01.1994 26.03.1994 |
 | 6. n.t. : 24/1; a. : 24/3 | 11.06.1999 01.01.2000 |
-| 7. n. : 6A, 15C, 22A-22C, chap. IIIA, section 1 du chap. IIIA, 22D-22G, section 2 du chap. IIIA, 22H-22L, section 3 du chap. IIIA, 22M; n.t. : 4/2, 6/3, 15B/2-3, 21A, 24 | 05.10.2001 01.12.2001 |
+| 7. n. : 6A, 15C, 22A, 22B, 22C, chap. IIIA, section 1 du chap. IIIA, 22D, 22E, 22F, 22G, section 2 du chap. IIIA, 22H, 22I, 22J, 22K, 22L, section 3 du chap. IIIA, 22M; n.t. : 4/2, 6/3, 15B/2, 15B/3, 21A, 24 | 05.10.2001 01.12.2001 |
 | 8. n.t. : 9 | 05.10.2001 01.03.2002 |
 | 9. a. : 21A | 10.10.2008 01.01.2009 |
 | 10. n. : 3/2, 15D, 22/3, 22/4, 26; n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. V; a. : 6A/3, 6A/4, 22I/2 | 07.03.2010 05.08.2010 |
@@ -665,3 +706,6 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 | 15. n. : 16A, 16B | 11.11.2021 05.03.2022 |
 | 16. n. : 17A | 25.11.2022 28.01.2023 |
 | 17. n. : (d. : 6A >> 6B) 6A, (d. : 15C/7-10 >> 15C/11-14) 15C/7, 15C/8, 15C/9, 15C/10; n.t. : 4/1, 15C/5, 15C/6 | 21.03.2024 01.06.2024 |
+| 18. n. : 6/19, 6/20, 6/21, 6/22, 6/23, 6/24, 6/25; | 03.05.2024 29.06.2024 |
+
+n.t. : 22B, 22C; a. : 6/13, 6/14
