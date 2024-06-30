@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -10,10 +10,9 @@
 |---|---|---|---|---|
 | [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2022-05-01 |
 | [152.510.0](152.510.0%20Loi%20d%27encouragement%20temporaire%20%C3%A0%20la%20retraite%20anticip%C3%A9e%20pour%20le%20personnel%20soumis%20au%20statut%E2%80%A6.md) | Loi d'encouragement temporaire à la retraite anticipée pour le personnel soumis au statut de la fonction publique |  | 2007-01-01 | 2007-01-01 |
-| [152.511](152.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28RSt%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique | RSt | 2006-01-01 | 2022-05-01 |
+| [152.511](152.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28RSt%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique | RSt | 2006-01-01 | 2024-07-01 |
 | [152.511.10](152.511.10%20R%C3%A8glement%20concernant%20les%20traitements%20de%20la%20fonction%20publique%20%28RTFP%29.md) | Règlement concernant les traitements de la fonction publique | RTFP | 2005-01-01 | 2024-03-01 |
 | [152.511.100](152.511.100%20Arr%C3%AAt%C3%A9%20adoptant%20le%20tableau%20des%20fonctions%20des%20diff%C3%A9rents%20services%20de%20l%27administration%20cantonale.md) | Arrêté adoptant le tableau des fonctions des différents services de l'administration cantonale |  | 2005-04-20 | 2021-05-25 |
-| [152.511.101](152.511.101%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20et%20les%20modalit%C3%A9s%20de%20remplacement%20de%20personnel%20et%20de%20cr%C3%A9ation%E2%80%A6.md) | Arrêté fixant les conditions et les modalités de remplacement de personnel et de création de nouveaux postes au sein de l'Etat |  | 2006-03-08 | 2024-03-01 |
 | [152.511.102](152.511.102%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20les%20modalit%C3%A9s%20de%20validation%20et%20de%20r%C3%A9mun%C3%A9ration%20du%20service%20de%20piquet%20dans%E2%80%A6.md) | Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale |  | 2010-01-01 | 2021-05-25 |
 | [152.511.103](152.511.103%20R%C3%A8glement%20sur%20la%20fixation%20et%20l%27%C3%A9volution%20des%20traitements%20du%20personnel%20policier%20et%20administratif%E2%80%A6.md) | Règlement sur la fixation et l'évolution des traitements du personnel policier et administratif transféré à la Police neuchâteloise |  | 2014-01-01 | 2014-01-01 |
 | [152.511.104](152.511.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2015-01-01 | 2024-03-01 |
