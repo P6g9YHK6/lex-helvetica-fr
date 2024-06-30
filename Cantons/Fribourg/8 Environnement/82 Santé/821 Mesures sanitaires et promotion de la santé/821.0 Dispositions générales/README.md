@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [821.0.18](821.0.18%20Ordonnance%20concernant%20les%20mesures%20sanitaires%20d%27urgence%20en%20cas%20de%20catastrophe%20restreinte%20%28ORCAF%E2%80%A6.md) | Ordonnance concernant les mesures sanitaires d'urgence en cas de catastrophe restreinte (ORCAF restreinte) à appliquer dans le cadre des hôpitaux du canton de Fribourg |  | 2002-06-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [821.0.19](821.0.19%20Ordonnance%20concernant%20l%27obligation%20d%27annoncer%20les%20d%C3%A9fibrillateurs%20externes%20automatiques.md) | Ordonnance concernant l'obligation d'annoncer les défibrillateurs externes automatiques |  | 2016-04-01 | 2016-04-01 ([FR 2016_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4495/pdf_file)) |
 | [821.0.31](821.0.31%20Ordonnance%20sur%20l%27Organe%20de%20conduite%20sanitaire.md) | Ordonnance sur l'Organe de conduite sanitaire |  | 2013-09-01 | 2013-09-01 ([FR 2013_116](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3849/pdf_file)) |
+| [821.0.32](821.0.32%20Ordonnance%20sur%20le%20groupe%20d%27intervention%20sanitaire%20%28OGISP%29.md) | Ordonnance sur le groupe d'intervention sanitaire | OGISP | 2024-07-01 | 2024-07-01 ([FR 2024_046](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9473/pdf_file)) |
 | [821.0.41](821.0.41%20Ordonnance%20sur%20la%20Centrale%20144%20d%27appels%20d%27urgence%20sanitaire.md) | Ordonnance sur la Centrale 144 d'appels d'urgence sanitaire |  | 2016-01-01 | 2017-07-01 ([FR 2017_048](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4917/pdf_file)) |
 | [821.0.51](821.0.51%20Ordonnance%20concernant%20la%20mise%20en%20service%20d%27%C3%A9quipements%20techniques%20lourds%20et%20d%27autres%20%C3%A9quipements%E2%80%A6.md) | Ordonnance concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe |  | 2016-03-14 | 2021-12-07 ([FR 2021_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7097/pdf_file)) |
 | [821.0.61](821.0.61%20Ordonnance%20fixant%20le%20tarif%20des%20%C3%A9moluments%20relatifs%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20sant%C3%A9.md) | Ordonnance fixant le tarif des émoluments relatifs à l'application de la loi sur la santé |  | 2011-07-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
