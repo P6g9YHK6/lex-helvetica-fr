@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [111.11](111.11%20Ordonnance%20relative%20%C3%A0%20la%20population%20dite%20l%C3%A9gale.md) | Ordonnance relative à la population dite légale |  | 1980-09-09 | 2017-10-01 ([FR 2017_079](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4985/pdf_file)) |
+| [111.11](111.11%20Ordonnance%20relative%20%C3%A0%20la%20population%20dite%20l%C3%A9gale.md) | Ordonnance relative à la population dite légale |  | 1980-09-09 | 2024-07-01 ([FR 2024_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9479/pdf_file)) |
 | [111.13](111.13%20Ordonnance%20indiquant%20les%20effectifs%20au%2031%20d%C3%A9cembre%202022%20de%20la%20population%20dite%20l%C3%A9gale%20des%20communes%E2%80%A6.md) | Ordonnance indiquant les effectifs au 31 décembre 2022 de la population dite légale des communes du canton de Fribourg |  | 2005-10-01 | 2023-09-04 ([FR 2023_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9149/pdf_file)) |
