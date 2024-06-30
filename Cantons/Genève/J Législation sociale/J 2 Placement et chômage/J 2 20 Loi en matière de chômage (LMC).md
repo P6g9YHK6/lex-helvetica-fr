@@ -4,7 +4,7 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2021-08-31"
+version_date: "2024-07-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -64,9 +64,7 @@ En plus des 3 jours désignés par l’article 19 de la loi fédérale, sont con
 
 Le tribunal des prud’hommes est compétent pour statuer sur l’action intentée à l’employeur par la caisse subrogée dans les droits de l’assuré en vertu de l’article 29 de la loi fédérale.
 
-## Titre II<sup>(12)</sup> Placement et autres mesures<sup>(12)</sup>
-
-## Chapitre I<sup>(12)</sup> Placement des chômeurs
+## Titre II<sup>(12)</sup> Placement et autres mesures<sup>(12)</sup> Chapitre I<sup>(12)</sup> Placement des chômeurs 
 
 ### Art. 6A<sup>(12)</sup> Objet et champ d’application <a id="art-6a"></a>
 
@@ -181,18 +179,13 @@ Peuvent bénéficier des prestations en cas d’incapacité passagère de travai
 
 <sup>1</sup> Sont assurés à titre obligatoire contre le risque de perte de gain en cas de maladie ou d'accident, les chômeurs qui sont indemnisés par une caisse de chômage en vertu de la loi fédérale et qui sont domiciliés dans le canton de Genève.
 
-<sup>2</sup> Les étrangers doivent justifier, en sus, d'un domicile sans interruption dans le canton de Genève, depuis une année au moins à dater du jour de la demande d'indemnité de chômage fédérale et être titulaires d'un permis B, C, F ou N, sauf s'ils sont visés :
+<sup>2</sup> En dérogation à l'obligation de domicile stipulée à l'alinéa 1, sont également assurés obligatoirement les chômeurs qui, quoique domiciliés à l'extérieur du canton font valoir leurs droits en matière de chômage dans celui-ci, en vertu de dispositions particulières découlant de l’accord entre la Confédération suisse, d’une part, et la Communauté européenne, d’autre part, sur la libre circulation des personnes, du 21 juin 1999 (ci-après : l’accord sur la libre circulation des personnes), ou de la convention instituant l'Association européenne de libreéchange (AELE), en particulier son annexe K, du 4 janvier 1960 (ci-après : la convention AELE).<sup>(26)</sup>
 
-- a)  par l'Accord entre la Communauté européenne et ses Etats membres, d'une part, et la Confédération suisse, d'autre part, sur la libre circulation des personnes, du 21 juin 1999, dans la version du protocole du 26 octobre 2004 relatif à l'extension de l'Accord sur la libre circulation des personnes aux nouveaux Etats membres de la Communauté européenne (ci-après : Accord sur la libre circulation des personnes);<sup>(12)</sup>
-- b)  par l'Accord du 21 juin 2001 amendant la Convention instituant l'Association européenne de libre-échange, son annexe K et l'appendice 2 de l'annexe K (ci-après : Convention AELE).<sup>(12)</sup>
+<sup>3</sup> Le chômeur est assuré pour toute la durée du délai-cadre d'indemnisation fédérale, sous réserve de sa sortie du régime d'assurance-chômage.<sup>(26)</sup>
 
-<sup>3</sup> En dérogation à l'obligation de domicile stipulée à l'alinéa 1, sont également assurés obligatoirement les chômeurs qui, quoique domiciliés à l'extérieur du canton font valoir leurs droits en matière de chômage dans celui-ci, en vertu de dispositions particulières découlant de l'Accord sur la libre circulation des personnes ou de la Convention AELE.
+<sup>4</sup> L'épuisement du droit aux indemnités fédérales est assimilé à la sortie de l'assurance-chômage.<sup>(26)</sup>
 
-<sup>4</sup> Le chômeur est assuré pour toute la durée du délai-cadre d'indemnisation fédérale, sous réserve de sa sortie du régime d'assurance-chômage.
-
-<sup>5</sup> L'épuisement du droit aux indemnités fédérales est assimilé à la sortie de l'assurance-chômage.
-
-<sup>6</sup> Sont dispensés de l'obligation d'assurance les chômeurs qui, au moment de leur affiliation à l'assurance-chômage, sont en mesure de prouver à l'autorité compétente qu'ils disposent déjà d'une assurance perte de gain en cas de maladie ou d'accident offrant des prestations au moins équivalentes, en qualité et en durée, et que cette couverture va perdurer.
+<sup>5</sup> Sont dispensés de l'obligation d'assurance les chômeurs qui, au moment de leur affiliation à l'assurance-chômage, sont en mesure de prouver à l'autorité compétente qu'ils disposent déjà d'une assurance perte de gain en cas de maladie ou d'accident offrant des prestations au moins équivalentes, en qualité et en durée, et que cette couverture va perdurer.<sup>(26)</sup>
 
 ##### Art. 10<sup>(7)</sup> Cotisations <a id="art-10"></a>
 
@@ -206,9 +199,9 @@ Peuvent bénéficier des prestations en cas d’incapacité passagère de travai
 
 ##### Art. 10A<sup>(7)</sup> Calcul des cotisations <a id="art-10a"></a>
 
-<sup>1</sup> La cotisation est calculée au début de l’assurance sous la forme d’un pourcentage, fixé par le Conseil d’Etat, applicable au montant de l’indemnité de chômage à laquelle l’assuré a normalement droit.<sup>(18)</sup>
+<sup>1</sup> La cotisation est calculée au début de l’assurance sous la forme d’un pourcentage, fixé par le Conseil d’Etat, applicable au montant de l’indemnité de chômage brute à laquelle l’assuré a normalement droit.<sup>(26)</sup>
 
-<sup>2</sup> Si l'assuré ne perçoit pas d'indemnité de chômage ou perçoit une indemnité partielle durant une certaine période, en raison, notamment, de jours de suspension ou de réalisation d'un gain intermédiaire, la cotisation est néanmoins calculée sur la base du montant de l'indemnité de chômage à laquelle l'assuré a normalement droit.
+<sup>2</sup> La cotisation reste calculée sur la base du montant de l’indemnité de chômage à laquelle l’assuré a normalement droit, indépendamment de l’indemnité effectivement versée.<sup>(26)</sup>
 
 <sup>3</sup> Si le montant de l'indemnité versée est inférieur au montant de la cotisation à prélever, et ne permet de ce fait pas le prélèvement direct intégral par la caisse de chômage, l'assuré doit acquitter le solde du montant de la cotisation. Demeurent réservés les cas de rigueur. Le Conseil d’Etat règle la procédure.
 
@@ -234,13 +227,11 @@ Peuvent bénéficier des prestations en cas d’incapacité passagère de travai
 
 Le versement de prestations est exclu dans le cas où il peut être déterminé par l’autorité compétente que les causes de l’incapacité de travail sont intervenues avant l’affiliation à l’assurance, pour autant qu’elles aient été connues de l’assuré. Les cas de rigueur demeurent réservés.
 
-##### Art. 14<sup>(7)</sup> Annonce et délai d'attente <a id="art-14"></a>
+##### Art. 14<sup>(26)</sup> Annonce <a id="art-14"></a>
 
-<sup>1</sup> La demande de prestations, accompagnée du certificat médical, doit être introduite par écrit auprès de la caisse de chômage de l’assuré dans un délai de 5 jours ouvrables à compter du début de l’inaptitude au placement et après épuisement du droit aux indemnités journalières au sens de l’article 28 de la loi fédérale. Le Conseil d’Etat règle les conséquences de l’inobservation des délais. Il règle également les délais et modalités d’information, notamment dans les cas où l’incapacité est la prolongation directe d’une incapacité indemnisée selon l’article 28 de la loi fédérale.
+<sup>1</sup> La demande de prestations, accompagnée du certificat médical, doit être introduite par écrit auprès de l’autorité compétente dans un délai de 10 jours ouvrables après épuisement du droit aux indemnités journalières au sens de l’article 28 de la loi fédérale.
 
-<sup>2</sup> Un délai d’attente est applicable lors de chaque demande de prestations.<sup>(22)</sup>
-
-<sup>3</sup> Le Conseil d’Etat détermine la durée du délai d’attente qui ne peut excéder 5 jours.<sup>(22)</sup>
+<sup>2</sup> Le Conseil d’Etat règle la procédure ainsi que les conséquences de l’inobservation des délais.
 
 ##### Art. 14A<sup>(18)</sup> Collaboration à l’établissement des faits et certificat médical <a id="art-14a"></a>
 
@@ -248,17 +239,17 @@ Le versement de prestations est exclu dans le cas où il peut être déterminé 
 
 <sup>2</sup> Il est notamment tenu d’autoriser dans des cas particuliers toutes les personnes ou institutions, notamment les employeurs, les médecins, les assurances et organes officiels, à fournir des renseignements, pour autant que ceux-ci soient nécessaires pour établir le droit aux prestations. Les renseignements de nature médicale ne peuvent être transmis qu’aux médecins conseil.
 
-<sup>3</sup> Il doit apporter la preuve de son incapacité de travail en produisant, chaque mois, un certificat médical original à l’autorité compétente au plus tard le 5 du mois suivant ou le premier jour ouvrable qui suit cette date.
+<sup>3</sup> Il doit apporter la preuve de son incapacité de travail en produisant un certificat médical à l’autorité compétente. Celle-ci peut en tout temps ordonner un examen médical par un médecin-conseil, aux frais du fonds de compensation visé à l’article 21A de la loi.<sup>(26)</sup>
 
 <sup>4</sup> La production tardive, et sans motif valable, du certificat médical entraîne la perte du droit aux prestations pour la période considérée.
 
 <sup>5</sup> Si l’assuré refuse de collaborer dans la mesure prévue aux alinéas 1 à 2, l’autorité compétente peut se prononcer en l’état du dossier. Au préalable, elle doit avoir adressé à l’assuré une mise en demeure écrite l’avertissant des conséquences.
 
-##### Art. 15 Durée <a id="art-15"></a>
+##### Art. 15<sup>(26)</sup> Durée <a id="art-15"></a>
 
-<sup>1</sup> Les prestations sont servies au bénéficiaire dès la fin du droit aux indemnités au sens de l’article 28 de la loi fédérale jusqu’à concurrence de 270 indemnités journalières cumulées dans le délai-cadre d’indemnisation fédérale.
+<sup>1</sup> Les prestations sont versées au bénéficiaire dès la fin du droit aux indemnités au sens de l’article 28 de la loi fédérale jusqu’à concurrence de 270 indemnités journalières cumulées dans le délai-cadre d’indemnisation fédérale.
 
-<sup>2</sup> Elles ne peuvent en outre dépasser le nombre des indemnités de chômage auquel le bénéficiaire peut prétendre en vertu de l’article 27 de la loi fédérale.<sup>(18)</sup>
+<sup>2</sup> Elles ne peuvent toutefois pas dépasser le nombre des indemnités de chômage auquel le bénéficiaire peut prétendre en vertu de l’article 27 de la loi fédérale.
 
 ##### Art. 16<sup>(18)</sup> Grossesse <a id="art-16"></a>
 
@@ -278,7 +269,7 @@ Pendant la grossesse, les incapacités de travail sont assimilées à la maladie
 
 ##### Art. 18A<sup>(7)</sup> Compensation des prestations des assurances sociales <a id="art-18a"></a>
 
-<sup>1</sup> Lorsque l'autorité compétente verse des prestations au sens de l'article 11 et qu'ultérieurement une autre assurance sociale fournisse, pour la même période, des prestations qui entraînent une surindemnisation, l'autorité compétente en exige le versement à elle-même en vertu du principe de la compensation, en s'adressant à l'assureur compétent.
+<sup>1</sup> Lorsque l’autorité compétente verse des prestations au sens de l’article 11 et qu’ultérieurement une autre assurance sociale fournit, pour la même période, des prestations qui entraînent une surindemnisation, l’autorité compétente en exige le versement à elle-même en vertu du principe de la compensation, en s’adressant à l’assureur compétent.<sup>(26)</sup>
 
 <sup>2</sup> Le Conseil d'Etat règle les modalités de transfert des informations.
 
@@ -300,9 +291,17 @@ Pendant la grossesse, les incapacités de travail sont assimilées à la maladie
 
 ##### Art. 21 Couverture financière <a id="art-21"></a>
 
-<sup>1</sup> Le Conseil d’Etat fixe le taux de cotisation à charge du chômeur, au sens de l’article 10 de la présente loi. Il ne peut être supérieur à 5%.<sup>(7)</sup>
+<sup>1</sup> Le Conseil d’Etat fixe le taux de cotisation à charge du chômeur, au sens de l’article 10 de la présente loi. Il ne peut être supérieur à 4%.<sup>(26)</sup>
 
 <sup>2</sup> L’Etat assure le complément financier nécessaire en vue de garantir le versement des prestations selon les conditions de la présente loi.<sup>(1)</sup>
+
+##### Art. 21A<sup>(26)</sup> Fonds de compensation <a id="art-21a"></a>
+
+<sup>1</sup> Il est constitué un fonds de compensation relatif aux prestations complémentaires cantonales de chômage en cas d’incapacité passagère de travail, totale ou partielle (ci-après : fonds), ayant pour but d’assurer l’équilibre financier de ces dernières.
+
+<sup>2</sup> Le fonds est alimenté notamment par les cotisations d’assurance perte de gain prélevées sur les indemnités de chômage.
+
+<sup>3</sup> Le fonds est utilisé pour couvrir les prestations pour incapacité de travail versées aux bénéficiaires. Il ne peut pas être utilisé pour couvrir les coûts de fonctionnement du service chargé de délivrer les prestations.
 
 ##### Chapitre III<sup>(12)</sup>
 
@@ -334,7 +333,7 @@ Pendant la grossesse, les incapacités de travail sont assimilées à la maladie
 
 <sup>1</sup> Peuvent bénéficier d'une allocation de retour en emploi, les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit.
 
-<sup>2</sup> Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F.
+<sup>2</sup> Les étrangers non visés par l'accord sur la libre circulation des personnes ou la convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F.
 
 <sup>3</sup> Le transfert du domicile hors du canton entraîne la fin de la mesure.
 
@@ -454,7 +453,7 @@ Le contenu du stage de requalification cantonal comprend les mêmes éléments q
 
 <sup>1</sup> Peuvent bénéficier d’un stage de requalification cantonal les chômeurs domiciliés dans le canton de Genève au moment de l’ouverture du droit.<sup>(18)</sup>
 
-<sup>2</sup> Les étrangers non visés par l’Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d’un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l’ouverture du droit et être titulaires d’un permis B, C ou F.
+<sup>2</sup> Les étrangers non visés par l’accord sur la libre circulation des personnes ou la convention AELE doivent justifier, en sus, d’un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l’ouverture du droit et être titulaires d’un permis B, C ou F.
 
 <sup>3</sup> Le transfert du domicile hors du canton entraîne la fin de la mesure.
 
@@ -506,15 +505,13 @@ La charge financière des stages de requalification cantonaux est assumée par l
 
 <sup>2</sup> Ils sont destinés aux personnes qui ont épuisé leurs droits à l’assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses.<sup>(19)</sup>
 
-<sup>3</sup> <sup>(18)</sup>
-
 <sup>4</sup> Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée.<sup>(15)</sup>
 
 ###### Art. 45E<sup>(18)</sup> Conditions particulières <a id="art-45e"></a>
 
 <sup>1</sup> Peuvent bénéficier d’un emploi de solidarité les chômeurs domiciliés dans le canton de Genève au moment de l’octroi de la mesure. A la même condition de domicile, peuvent également bénéficier d’un emploi de solidarité les personnes à la recherche d’un emploi après avoir exercé une activité indépendante et qui se sont inscrites auprès de l’office cantonal de l’emploi.
 
-<sup>2</sup> Les étrangers non visés par l’Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d’un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l’ouverture du droit et être titulaires d’un permis B, C ou F.
+<sup>2</sup> Les étrangers non visés par l’accord sur la libre circulation des personnes ou la convention AELE doivent justifier, en sus, d’un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l’ouverture du droit et être titulaires d’un permis B, C ou F.
 
 <sup>3</sup> Le transfert du domicile hors du canton entraîne la fin de la mesure.
 
@@ -699,19 +696,19 @@ Modifications :
 
 | 1. n.t. : 7/d, 21/2; a. : 21/3, 27/c | 18.11.1994 01.01.1995 |
 |---|---|
-| 2. n.t. : 3/3, 9, 10/1, 20/1, 35, 41; a. : 36-38 | 25.04.1996 22.06.1996 |
-| 3. Restructuration partielle de la loi; n. : 7/e, (d. : 32-35 >> 46-49 et 39-42 >> 50-53 et 43-46 >> 55-58) 32-45 et 54; n.t. : 7/b-d, 8-9, 22-31 | 06.06.1997 05.08.1997 |
+| 2. n.t. : 3/3, 9, 10/1, 20/1, 35, 41; a. : 36, 37, 38 | 25.04.1996 22.06.1996 |
+| 3. Restructuration partielle de la loi; n. : 7/e, (d. : 32-35 >> 46-49 et 39-42 >> 50-53 et 43-46 >> 55-58) 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 54; n.t. : 7/b, 7/c, 7/d, 8, 9, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31 | 06.06.1997 05.08.1997 |
 | 4. a. : 42/2 | 28.05.1998 18.07.1998 |
-| 5. n. : 32/3, 42/2, 55A; n.t. : 30/1, 32/2b-c, 42/1c | 30.04.1999 26.06.1999 |
+| 5. n. : 32/3, 42/2, 55A; n.t. : 30/1, 32/2b, 32/2c, 42/1c | 30.04.1999 26.06.1999 |
 | 6. n.t. : 8; a. : 16/1 | 14.12.2000 01.07.2001 |
-| 7. n. : 10A, 11/3, 12/3-4, 17/2, 18A, 21/1 phr. 2; n.t. : 9-10, 11/1-2, 12/2, 13-14, 17/1, 18 | 25.01.2002 01.02.2003 |
+| 7. n. : 10A, 11/3, 12/3, 12/4, 17/2, 18A, 21/1 phr. 2; n.t. : 9, 10, 11/1, 11/2, 12/2, 13, 14, 17/1, 18 | 25.01.2002 01.02.2003 |
 | 8. n.t. : titre V, 49 | 14.11.2002 01.08.2003 |
 | 9. n.t. : 9, 12/2 phr. 1, 23, 31, 41, 44/2, 47 | 04.04.2003 31.05.2003 |
 | 10. n. : 39/5 phr. 2 | 18.12.2004 01.01.2005 |
 | 11. n.t. : 46, 47, 48 | 17.11.2006 27.01.2007 |
-| 12. n. : 1/c, 1/d, 1/e, chap. I du titre II, 6A, 6B, 6C, 6D, 6E, chap. II du titre II, 6F, 6G, 6H, 6I, 45A, 45B, 45C, chap. VA du titre III, 45D, 45E, 45F, 45G, 48A, 48B, 55A/2, 55A/3; n.t. : titre I (1-6), 1/b, 3/1, 3/3, 4, titre II (note, 6A-6I), 7/b, 7/c, 7/d, 9/2a, 9/2b, | 28.06.2007 01.02.2008 |
+| 12. n. : 1/c, 1/d, 1/e, chap. I du titre II, 6A, 6B, 6C, 6D, 6E, chap. II du titre II, 6F, 6G, 6H, 6I, 45A, 45B, 45C, chap. VA du titre III, 45D, 45E, 45F, 45G, 48A, 48B, 55A/2, 55A/3; n.t. : titre I, 1/b, 3/1, 3/3, 4, titre II, 7/b, 7/c, 7/d, 9/2a, 9/2b, 19/3, 32, 33, 34, 35/1, 35/2, 36/4, 37/2, chap. V du titre III, | 28.06.2007 01.02.2008 |
 
-19/3, 32, 33, 34, 35/1, 35/2, 36/4, 37/2, chap. V du titre III, 39, 40, 41, 42, 43, 44, 45, titre IV (note), 54/1, 54/2, 58;
+39, 40, 41, 42, 43, 44, 45, titre IV (note), 54/1, 54/2, 58;
 
 - a. : 7/e, chap. III du titre III, 22, 23, 24, 25, 26, 27, 28, 29, 35/3, section I du chap. V du titre III, section II du chap. V du titre III, section III du chap. V du titre III, 49/4
 
@@ -729,3 +726,4 @@ Modifications :
 | 23. n.t. : rectification selon 7C/1, B 2 05 (45F/1) | 04.09.2018 04.09.2018 |
 | 24. n.t. : rectification selon 7C/1, B 2 05 (45F/1) | 14.05.2019 14.05.2019 |
 | 25. n.t. : rectification selon 7C/1, B 2 05 (45F/1) | 31.08.2021 31.08.2021 |
+| 26. n. : 21A; n.t. : 10A/1, 10A/2, 14, 14A/3, 15, 18A/1, 21/1; a. : 9/2 (d. : 9/3-6 >> 9/2-5) | 03.05.2024 01.07.2024 |
