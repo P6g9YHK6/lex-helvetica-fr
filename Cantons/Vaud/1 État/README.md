@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 186](https://img.shields.io/badge/Actes-186-A3261F)
+![Actes: 185](https://img.shields.io/badge/Actes-185-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [10](10%20Constitution%20et%20Textes%20Fondamentaux/) | Constitution et Textes Fondamentaux | <details><summary>3 actes, voir le contenu</summary>📂 <a href="10%20Constitution%20et%20Textes%20Fondamentaux/101%20Constitution/">101</a> Constitution (1)<br>📂 <a href="10%20Constitution%20et%20Textes%20Fondamentaux/105%20Armoiries%20et%20si%C3%A8ge/">105</a> Armoiries et siège (2)</details> |
-| [11](11%20%C3%89tat/) | État | <details><summary>26 actes, voir le contenu</summary>📂 <a href="11%20%C3%89tat/111%20%C3%89tat/">111</a> État (6)<br>📂 <a href="11%20%C3%89tat/120%20S%C3%BBret%C3%A9%20int%C3%A9rieure/">120</a> Sûreté intérieure (4)<br>📂 <a href="11%20%C3%89tat/132%20Territoire/">132</a> Territoire (2)<br>📂 <a href="11%20%C3%89tat/133%20Ordre%20et%20s%C3%A9curit%C3%A9/">133</a> Ordre et sécurité (14)</details> |
+| [11](11%20%C3%89tat/) | État | <details><summary>25 actes, voir le contenu</summary>📂 <a href="11%20%C3%89tat/111%20%C3%89tat/">111</a> État (6)<br>📂 <a href="11%20%C3%89tat/120%20S%C3%BBret%C3%A9%20int%C3%A9rieure/">120</a> Sûreté intérieure (3)<br>📂 <a href="11%20%C3%89tat/132%20Territoire/">132</a> Territoire (2)<br>📂 <a href="11%20%C3%89tat/133%20Ordre%20et%20s%C3%A9curit%C3%A9/">133</a> Ordre et sécurité (14)</details> |
 | [14](14%20Droit%20de%20Cit%C3%A9/) | Droit de Cité - Établissement - Séjour | <details><summary>15 actes, voir le contenu</summary>📂 <a href="14%20Droit%20de%20Cit%C3%A9/141%20Droit%20de%20cit%C3%A9/">141</a> Droit de cité (3)<br>📂 <a href="14%20Droit%20de%20Cit%C3%A9/142%20%C3%89tablissement%20et%20s%C3%A9jour/">142</a> Établissement et séjour (12)</details> |
 | [16](16%20Droits%20Politiques/) | Droits Politiques | <details><summary>4 actes, voir le contenu</summary>📂 <a href="16%20Droits%20Politiques/160%20Exercice%20des%20droits%20politiques/">160</a> Exercice des droits politiques (4)</details> |
 | [17](17%20Autorit%C3%A9s/) | Autorités | <details><summary>128 actes, voir le contenu</summary>📂 <a href="17%20Autorit%C3%A9s/170%20Autorit%C3%A9s%20en%20g%C3%A9n%C3%A9ral/">170</a> Autorités en général (10)<br>📂 <a href="17%20Autorit%C3%A9s/171%20Parlement/">171</a> Parlement (6)<br>📂 <a href="17%20Autorit%C3%A9s/172.1%20Gouvernement/">172.1</a> Gouvernement (8)<br>📂 <a href="17%20Autorit%C3%A9s/172.2%20Administration/">172.2</a> Administration (48)<br>📂 <a href="17%20Autorit%C3%A9s/173%20Tribunaux/">173</a> Tribunaux (35)<br>📂 <a href="17%20Autorit%C3%A9s/175%20Communes/">175</a> Communes (11)<br>📂 <a href="17%20Autorit%C3%A9s/176%20Professions%20Juridiques/">176</a> Professions Juridiques (10)</details> |
