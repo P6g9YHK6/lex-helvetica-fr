@@ -13,4 +13,4 @@
 | [822.22](822.22%20Ordonnance%20sur%20la%20dur%C3%A9e%20du%20travail%20et%20du%20repos%20des%20conducteurs%20professionnels%20de%20v%C3%A9hicules%E2%80%A6.md) | Ordonnance sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles |  | 1979-01-01 | 2017-06-01 |
 | [822.31](822.31%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20travail%20%C3%A0%20domicile.md) | Ordonnance portant exécution de la loi fédérale du 20 mars 1981 sur le travail à domicile |  | 1983-09-15 | 1983-09-15 |
 | [822.41](822.41%20Loi%20sur%20le%20salaire%20minimum%20cantonal.md) | Loi sur le salaire minimum cantonal |  | 2018-02-01 | 2018-02-01 |
-| [822.411](822.411%20Ordonnance%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20le%20salaire%20minimum%20cantonal.md) | Ordonnance d’exécution de la loi sur le salaire minimum cantonal |  | 2022-07-01 | 2022-07-01 |
+| [822.411](822.411%20Ordonnance%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20le%20salaire%20minimum%20cantonal.md) | Ordonnance d’exécution de la loi sur le salaire minimum cantonal |  | 2022-07-01 | 2024-07-01 |
