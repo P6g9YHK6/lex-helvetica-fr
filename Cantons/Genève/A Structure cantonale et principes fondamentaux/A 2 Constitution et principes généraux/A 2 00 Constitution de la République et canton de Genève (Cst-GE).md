@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2024-03-23"
+version_date: "2024-07-06"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -1600,6 +1600,12 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 <sup>2</sup> Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 
+##### Art. 210A<sup>(20)</sup> Lutte contre les discriminations et la haine <a id="art-210a"></a>
+
+<sup>1</sup> L’Etat met en œuvre une politique de lutte contre les discriminations et la haine.
+
+<sup>2</sup> L’exhibition ou le port de symboles, d’emblèmes et de tout autre objet de haine, notamment nazi, est interdit dans les espaces publics. La loi règle les exceptions et prévoit des sanctions.
+
 ##### Art. 211 Associations et bénévolat <a id="art-211"></a>
 
 <sup>1</sup> L’Etat reconnaît et soutient le rôle des associations et du bénévolat dans la vie collective.
@@ -1791,7 +1797,7 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur A 2 00 Constitution de la République 14.10.2012 01.06.2013 et canton de Genève 
 
-Modifications et commentaire :
+Bulletin officiel de l’Assemblée constituante genevoise (tomes I à XXVIII) Modifications et commentaire :
 
 | a. ad 229/2, 231 : (autre date d’entrée en | 14.10.2012 | 14.10.2012 |
 |---|---|---|
@@ -1826,3 +1832,4 @@ IV, 115A, 115B; n.t. : 65
 | 17. n.t. : 68/2 | 03.03.2024 | 23.03.2024 |
 | 18. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 03.03.2024 | 23.03.2024 |
 | 19. n. : 7A | 03.03.2024 | 23.03.2024 |
+| 20. n. : 210A | 09.06.2024 | 06.07.2024 |
