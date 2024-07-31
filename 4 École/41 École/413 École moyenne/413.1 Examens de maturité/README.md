@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [413.17](413.17%20Ordonnance%20relative%20%C3%A0%20l%27organisation%20de%20l%27examen%20suisse%20de%20maturit%C3%A9%20en%202020%20dans%20le%20contexte%E2%80%A6.md) | Ordonnance du 13 mai 2020 relative à l'organisation de l'examen suisse de maturité en 2020 dans le contexte de la pandémie de coronavirus (Ordonnance COVID-19 examen suisse de maturité) |  | 2020-05-14 | 2020-05-14 ([RO 2020 1581](https://fedlex.data.admin.ch/eli/oc/2020/321)) |
 | [413.17](413.17%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99examen%20suisse%20de%20maturit%C3%A9%20en%202021%20dans%20le%20contexte%20de%20l%E2%80%99%C3%A9pid%C3%A9mie%20de%20COVID-19%E2%80%A6.md) | Ordonnance du 12 mars 2021 relative à l’examen suisse de maturité en 2021 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen suisse de maturité 2021) |  | 2021-04-01 | 2021-04-01 ([RO 2021 160](https://fedlex.data.admin.ch/eli/oc/2021/160)) |
 | [413.17](413.17%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99examen%20suisse%20de%20maturit%C3%A9%20en%202022%20dans%20le%20contexte%20de%20l%E2%80%99%C3%A9pid%C3%A9mie%20de%20COVID-19%E2%80%A6.md) | Ordonnance du 18 mars 2022 relative à l’examen suisse de maturité en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen suisse de maturité 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 196](https://fedlex.data.admin.ch/eli/oc/2022/196)) |
+| [413.18](413.18%20Convention%20administrative%20avec%20la%20Conf%C3%A9rence%20des%20directrices%20et%20directeurs%20cantonaux%E2%80%A6.md) | Convention administrative du 28 juin 2023 entre le Conseil fédéral suisse et la Conférence des directrices et directeurs cantonaux de l’instruction publique sur la coopération dans le domaine de la maturité gymnasiale |  | 2024-08-01 | 2024-08-01 ([RO 2023 378](https://fedlex.data.admin.ch/eli/oc/2023/378)) |
