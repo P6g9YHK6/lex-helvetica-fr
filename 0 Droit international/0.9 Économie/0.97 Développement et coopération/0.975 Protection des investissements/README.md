@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 101](https://img.shields.io/badge/Actes-101-A3261F)
+![Actes: 102](https://img.shields.io/badge/Actes-102-A3261F)
 
 ## Actes
 
@@ -46,6 +46,7 @@
 | [0.975.241.4](0.975.241.4%20Accord%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%20des%20investissements%20avec%E2%80%A6%20%281993%29.md) | Accord du 14 octobre 1993 concernant la promotion et la protection réciproque des investissements entre la Confédération suisse et la République du Honduras |  | 1998-08-31 | 1998-08-31 ([RO 2004 4117](https://fedlex.data.admin.ch/eli/oc/2004/605)) |
 | [0.975.241.6](0.975.241.6%20Accord%20avec%20le%20Gouvernement%20de%20Hong%20Kong%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281994%29.md) | Accord du 22 septembre 1994 entre le Conseil fédéral suisse et le Gouvernement de Hong Kong concernant la promotion et la protection réciproque des investissements |  | 1994-10-22 | 1994-10-22 ([RO 1999 2104](https://fedlex.data.admin.ch/eli/oc/1999/328)) |
 | [0.975.241.8](0.975.241.8%20Accord%20avec%20la%20R%C3%A9publique%20Populaire%20Hongroise%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 5 octobre 1988 entre la Confédération suisse et la République Populaire Hongroise concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 1989-05-16 | 1989-05-16 ([RO 1989 1376](https://fedlex.data.admin.ch/eli/oc/1989/1376_1376_1376)) |
+| [0.975.242.7](0.975.242.7%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%E2%80%99Indon%C3%A9sie%20concernant%20la%20promotion%E2%80%A6%20%282022%29.md) | Accord du 24 mai 2022 entre le Conseil fédéral suisse et le Gouvernement de la République d’Indonésie concernant la promotion et la protection réciproque des investissements |  | 2024-08-01 | 2024-08-01 ([RO 2024 444](https://fedlex.data.admin.ch/eli/oc/2024/444)) |
 | [0.975.243.6](0.975.243.6%20Accord%20avec%20la%20R%C3%A9publique%20islamique%20d%27Iran%20concernant%20la%20promotion%20et%20la%20protection%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 8 mars 1998 entre la Confédération suisse et la République islamique d'Iran concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 2001-11-01 | 2001-11-01 ([RO 2010 1635](https://fedlex.data.admin.ch/eli/oc/2010/241)) |
 | [0.975.245.8](0.975.245.8%20Accord%20avec%20le%20Gouvernement%20de%20la%20Jama%C3%AFque%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%281990%29.md) | Accord du 11 décembre 1990 entre la Confédération suisse et le Gouvernement de la Jamaïque concernant la promotion et la protection réciproques des investissements |  | 1991-11-21 | 1991-11-21 ([RO 1999 2142](https://fedlex.data.admin.ch/eli/oc/1999/334)) |
 | [0.975.246.7](0.975.246.7%20Accord%20avec%20le%20Royaume%20hach%C3%A9mite%20de%20Jordanie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%282001%29.md) | Accord du 25 février 2001 entre la Confédération suisse et le Royaume hachémite de Jordanie concernant la promotion et la protection réciproque des investissements |  | 2001-12-11 | 2001-12-11 ([RO 2006 3221](https://fedlex.data.admin.ch/eli/oc/2006/486)) |
