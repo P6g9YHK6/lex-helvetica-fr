@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [400.050](400.050%20R%C3%A8glement%20concernant%20le%20compte%20de%20financement%20sp%C3%A9cial%20Centrale%20cantonale%20des%20moyens%E2%80%A6%20%28CECAME%29.md) | Règlement concernant le compte de financement spécial Centrale cantonale des moyens d'enseignement | CECAME | 2013-07-05 | 2013-07-05 |
 | [400.1](400.1%20Loi%20sur%20l%27instruction%20publique%20%28LIP%29.md) | Loi sur l'instruction publique | LIP | 1997-07-01 | 2021-08-01 ([VS 2021-111](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1536/pdf_file)) |
-| [400.100](400.100%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20diverses%20en%20vertu%20de%20la%20loi%20sur%20l%27instruction%20publique.md) | Règlement concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique |  | 1988-01-01 | 2021-08-01 ([VS 2021-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1562/pdf_file)) |
+| [400.100](400.100%20R%C3%A8glement%20concernant%20l%27octroi%20de%20subventions%20diverses%20en%20vertu%20de%20la%20loi%20sur%20l%27instruction%20publique.md) | Règlement concernant l'octroi de subventions diverses en vertu de la loi sur l'instruction publique |  | 1988-01-01 | 2024-08-01 ([VS RO/AGS 2024-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2572/pdf_file)) |
 | [400.101](400.101%20R%C3%A8glement%20concernant%20la%20prise%20en%20charge%20des%20frais%20pour%20les%20fournitures%20scolaires%20et%20les%20activit%C3%A9s%E2%80%A6.md) | Règlement concernant la prise en charge des frais pour les fournitures scolaires et les activités culturelles et sportives relatifs à la scolarité obligatoire |  | 2019-08-01 | 2021-08-01 ([VS 2021-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1562/pdf_file)) |
 | [400.102](400.102%20R%C3%A8glement%20concernant%20l%27%C3%A9ducation%20physique%20%C3%A0%20l%27%C3%A9cole.md) | Règlement concernant l'éducation physique à l'école |  | 1977-04-27 | 2015-08-01 |
 | [400.103](400.103%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9ducation%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Arrêté concernant l'éducation routière à l'école |  | 2000-07-07 | 2015-08-01 |
@@ -19,6 +19,7 @@
 | [400.106](400.106%20R%C3%A8glement%20concernant%20la%20reconnaissance%20d%27une%20%C3%A9cole%20secondaire%20priv%C3%A9e.md) | Règlement concernant la reconnaissance d'une école secondaire privée |  | 1965-11-01 | 1965-11-01 |
 | [400.107](400.107%20R%C3%A8glement%20concernant%20l%27inspection%20des%20%C3%A9coles%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%E2%80%A6.md) | Règlement concernant l'inspection des écoles de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré |  | 2005-01-01 | 2015-08-01 |
 | [400.109](400.109%20R%C3%A8glement%20concernant%20le%20Conseil%20de%20l%27instruction%20publique.md) | Règlement concernant le Conseil de l'instruction publique |  | 1985-12-27 | 2008-08-15 |
+| [400.110](400.110%20R%C3%A8glement%20concernant%20la%20prise%20en%20charge%20des%20frais%20pour%20les%20ressources%20p%C3%A9dagogiques%20relatives%E2%80%A6%20%28RFRP%29.md) | Règlement concernant la prise en charge des frais pour les ressources pédagogiques relatives à la scolarité obligatoire | RFRP | 2024-08-01 | 2024-08-01 ([VS RO/AGS 2024-113](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2572/pdf_file)) |
 | [400.120](400.120%20R%C3%A8glement%20concernant%20les%20modalit%C3%A9s%20de%20prise%20en%20charge%20des%20frais%20de%20d%C3%A9placement%20en%20transport%E2%80%A6%20%28RMFTP%29.md) | Règlement concernant les modalités de prise en charge des frais de déplacement en transport public pour les apprentis et étudiants du secondaire du deuxième degré général | RMFTP | 2012-09-01 | 2024-07-01 ([VS RO/AGS 2024-099](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2526/pdf_file)) |
 | [400.2](400.2%20Loi%20sur%20le%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%20secondaire%20du%20deuxi%C3%A8me%E2%80%A6%20%28LPSO%29.md) | Loi sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel | LPSO | 2012-09-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [400.20](400.20%20Ordonnance%20sur%20le%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%20secondaire%E2%80%A6%20%28OPSO%29.md) | Ordonnance sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel | OPSO | 2012-09-01 | 2022-11-01 ([VS RO/AGS 2022-078](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1887/pdf_file)) |
