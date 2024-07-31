@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [413.101](413.101%20Ordonnance%20concernant%20les%20directions%20des%20%C3%A9coles%20cantonales%20du%20degr%C3%A9%20secondaire%20II%20g%C3%A9n%C3%A9ral.md) | Ordonnance concernant les directions des écoles cantonales du degré secondaire II général |  | 1974-09-01 | 2012-09-01 |
 | [413.105](413.105%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%20orientation%20p%C3%A9dagogie%20du%20canton%20du%20Valais%20%28RMSOP%29.md) | Règlement de la maturité spécialisée orientation pédagogie du canton du Valais | RMSOP | 2011-08-01 | 2013-09-01 |
 | [413.106](413.106%20R%C3%A8glement%20des%20%C3%A9coles%20des%20m%C3%A9tiers%20du%20commerce%20%28REC%29.md) | Règlement des écoles des métiers du commerce | REC | 1991-08-01 | 2023-08-01 ([VS RO/AGS 2023-047](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2098/pdf_file)) |
-| [413.107](413.107%20R%C3%A8glement%20de%20l%27%C3%A9cole%20des%20m%C3%A9tiers%20sant%C3%A9%20et%20social.md) | Règlement de l'école des métiers santé et social |  | 2018-09-01 | 2018-09-01 |
 | [413.108](413.108%20R%C3%A8glement%20de%20l%27%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Règlement de l'école de culture générale |  | 2002-01-30 | 2021-08-01 ([VS 2021-110](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1534/pdf_file)) |
 | [413.109](413.109%20R%C3%A8glement%20des%20%C3%A9coles%20pr%C3%A9professionnelles%20du%20canton%20du%20Valais.md) | Règlement des écoles préprofessionnelles du canton du Valais |  | 2006-08-21 | 2007-09-01 |
 | [413.110](413.110%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20gymnasiales%20et%20les%20examens%20de%20maturit%C3%A9.md) | Règlement concernant les études gymnasiales et les examens de maturité |  | 2001-08-01 | 2017-08-01 |
