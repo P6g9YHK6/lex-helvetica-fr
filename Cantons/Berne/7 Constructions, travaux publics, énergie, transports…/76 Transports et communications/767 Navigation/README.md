@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [767.1](767.1%20Loi%20sur%20la%20navigation%20et%20l%27imposition%20des%20bateaux.md) | Loi sur la navigation et l'imposition des bateaux | Loi sur la navigation | 2005-07-01 | 2021-04-01 ([BE 21-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3837/pdf_file)) |
+| [767.1](767.1%20Loi%20sur%20la%20navigation%20et%20l%27imposition%20des%20bateaux.md) | Loi sur la navigation et l'imposition des bateaux | Loi sur la navigation | 2005-07-01 | 2024-08-01 ([BE 24-036](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4635/pdf_file)) |
 | [767.11](767.11%20D%C3%A9cret%20sur%20les%20restrictions%20de%20la%20navigation%20%28D%C3%A9cret%20sur%20la%20navigation%29.md) | Décret sur les restrictions de la navigation | Décret sur la navigation | 1992-01-01 | 1992-01-01 |
 | [767.2](767.2%20D%C3%A9cret%20sur%20l%27imposition%20des%20bateaux%20%28DIB%29.md) | Décret sur l'imposition des bateaux | DIB | 1991-01-01 | 2021-04-01 ([BE 21-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3837/pdf_file)) |
 | [767.21](767.21%20Ordonnance%20fixant%20les%20exon%C3%A9rations%20de%20l%27imp%C3%B4t%20sur%20les%20bateaux%20%28OEIB%29.md) | Ordonnance fixant les exonérations de l'impôt sur les bateaux | OEIB | 1991-01-01 | 2021-04-01 ([BE 21-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3837/pdf_file)) |
