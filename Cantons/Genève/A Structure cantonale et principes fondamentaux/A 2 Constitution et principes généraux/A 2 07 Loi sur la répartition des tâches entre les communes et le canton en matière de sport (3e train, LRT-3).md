@@ -4,7 +4,7 @@ nr: "A 2 07"
 title: "Loi sur la répartition des tâches entre les communes et le canton en matière de sport (3e train)"
 short: "LRT-3"
 link: "https://www.lexfind.ch/fe/de/tol/32039"
-version_date: "2019-05-14"
+version_date: "2024-08-24"
 type: "Loi"
 in_force_since: "2018-01-01"
 source_format: "pdf"
@@ -62,7 +62,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 207 et 
 
 <sup>2</sup> Le canton et les communes se coordonnent pour la mise à disposition d’infrastructures sportives pour le public, les associations et l’élite sportives.
 
-<sup>3</sup> La Ville de Genève et le canton collaborent pour les relations avec les associations faîtières cantonales.
+<sup>3</sup> La Ville de Genève et le canton soutiennent les associations faîtières cantonales.<sup>(2)</sup>
 
 ### Art. 5 Compétences complémentaires <a id="art-5"></a>
 
@@ -71,7 +71,7 @@ Le canton et les communes peuvent soutenir des initiatives dans les domaines sui
 - a)  l’accueil et l’organisation de manifestations régionales, nationales et internationales;
 - b)  la valorisation du bénévolat;
 - c)  les mesures en faveur de populations à besoins spécifiques;
-- d)  les mesures en faveur de l’éthique, de la santé et de la sécurité dans le sport, en particulier pour les mineurs.
+- d)  les mesures en faveur de l’éthique, de la santé, de l’insertion, de l’intégration, de la formation et de la sécurité dans le sport, en particulier pour les mineurs.<sup>(2)</sup>
 
 ### Art. 6 Gratuités <a id="art-6"></a>
 
@@ -94,6 +94,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 2 07 L sur la répartition des tâches 31.08.2017 01.01.2018 entre les communes et le canton en matière de sport (3<sup>e</sup> train) 
 
-Modification :
+Modifications :
 
 - 1. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (chap. I)
+- 2. n.t. : 4/3, 5/d 31.05.2024 24.08.2024
