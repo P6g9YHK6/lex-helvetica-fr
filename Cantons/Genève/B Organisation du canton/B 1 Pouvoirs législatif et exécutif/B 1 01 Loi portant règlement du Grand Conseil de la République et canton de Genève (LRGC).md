@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2024-06-01"
+version_date: "2024-08-24"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -178,15 +178,18 @@ Le député dont l’élection est contestée ne participe pas aux travaux du Gr
 
 En cas d’invalidation des élections, la séance est levée et le Conseil d’Etat fait procéder à une nouvelle élection à bref délai.
 
-#### Art. 18 Ordre du jour Séance d’ouverture de la législature  <a id="art-18"></a>
+#### Art. 18<sup>(154)</sup> Ordre du jour Séance d’ouverture de la législature  <a id="art-18"></a>
 
 L’ordre du jour de la séance d’ouverture de la législature comprend notamment les points suivants :
 
-- a)  validation de l’élection du Grand Conseil sur rapport du bureau provisoire;
-- b)  appel nominal;
-- c)  prestation de serment des députés;
-- d)  élection du bureau;
-- e)  prestation de serment du doyen d’âge.
+- a)  appel nominal;
+- b)  validation de l'élection du Grand Conseil sur rapport du Bureau provisoire;
+- c)  prestation de serment des députées et des députés;
+- d)  allocution de la doyenne ou du doyen d’âge;
+- e)  allocution de la benjamine ou du benjamin;
+- f)   élection du Bureau;
+- g)  prestation de serment de la doyenne ou du doyen d’âge;
+- h)  allocution de la présidence.
 
 #### Art. 19 Séance d’installation du Conseil d’Etat <a id="art-19"></a>
 
@@ -456,7 +459,7 @@ Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d�
 
 ##### Art. 40<sup>(26)</sup> Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
+<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux <sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
 
 #### Budget
 
@@ -2854,3 +2857,4 @@ Modifications :
 | 151.  n. : 115B; n.t. : 107A/3, 107A/5 | 29.02.2024 11.05.2024 |
 | 152.  n.t. : 140, 141 | 21.03.2024 01.06.2024 |
 | 153.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 | 22.03.2024 22.03.2024 |
+| 154.  n.t. : 18 | 30.05.2024 24.08.2024 |
