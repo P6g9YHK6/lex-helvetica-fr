@@ -4,7 +4,7 @@ nr: "C 1 50"
 title: "Loi sur le sport"
 short: "LSport"
 link: "https://www.lexfind.ch/fe/de/tol/31974"
-version_date: "2022-04-30"
+version_date: "2024-08-24"
 type: "Loi"
 in_force_since: "2014-10-04"
 source_format: "pdf"
@@ -65,7 +65,7 @@ La présente loi a pour but de définir le rôle et les tâches du canton en mat
 - c)  encourager la promotion de la relève et contribuer à la mise en place de conditions cadres favorables à la pratique du sport d'élite;
 - d)  favoriser l'accueil et l'organisation de manifestations sportives régionales, nationales et internationales;
 - e)  soutenir les mesures en faveur du sport handicap;
-- f)   soutenir les mesures en faveur de l’éthique, de la santé et de la sécurité dans le sport, en particulier pour les mineurs.
+- f)   soutenir les mesures en faveur de l’éthique, de la santé, de l’insertion, de l’intégration, de la formation et de la sécurité dans le sport, en particulier pour les mineurs.<sup>(5)</sup>
 
 <sup>3</sup> La collaboration avec les communes visée aux articles 3 et 11 à 20 de la présente loi s’effectue selon les dispositions de la loi sur la répartition des tâches entre les communes et le canton en matière de sport (3<sup>e</sup> train), du 31 août 2017.<sup>(2)</sup>
 
@@ -224,3 +224,4 @@ C 1 50     L sur le sport 14.03.2014 04.10.2014 Modifications :
 - 2. n.t. : 4/2, 5/3, 15 31.08.2017 01.01.2018
 - 3. n.t. : rectification selon 7C/1, B 2 05 (25) 04.09.2018 04.09.2018
 - 4. n.t. : 10/2e 25.02.2022 30.04.2022
+- 5. n.t. : 5/2f 31.05.2024 24.08.2024
