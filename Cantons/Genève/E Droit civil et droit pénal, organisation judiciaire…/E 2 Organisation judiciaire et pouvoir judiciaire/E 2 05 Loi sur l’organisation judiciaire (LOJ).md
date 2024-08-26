@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2024-06-21"
+version_date: "2024-08-27"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -1226,7 +1226,7 @@ La chambre civile siège dans la composition de 3 juges.
 
 <sup>2</sup> La chambre civile connaît en outre des appels et des recours dirigés contre les décisions de la Justice de paix.
 
-<sup>3</sup> La chambre civile est par ailleurs l’autorité de recours contre les décisions du service état civil, naturalisations et légalisations en matière d’adoption.<sup>(42)</sup>
+<sup>3</sup> La chambre civile est par ailleurs l’autorité de recours contre les décisions du service état civil et légalisations<sup>(51)</sup> en matière d’adoption.<sup>(42)</sup>
 
 ##### Section 2 Chambre des baux et loyers
 
@@ -1652,9 +1652,8 @@ Modifications et commentaire :
 - 10. n.t. : 134/3a 11.02.2011 01.11.2012
 - 11. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 27.05.2011 27.09.2011 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
 - a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
-- 12. n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
 
-13\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a) 14. n.t. : 4/a, 41/1k 11.10.2012 01.01.2013 15. n.t. : 76/b 21.03.2013 18.05.2013 16. n.t. : 83/3 22.09.2013 02.11.2013 17. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
+12\. n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3 13. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a) 14. n.t. : 4/a, 41/1k 11.10.2012 01.01.2013 15. n.t. : 76/b 21.03.2013 18.05.2013 16. n.t. : 83/3 22.09.2013 02.11.2013 17. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
 
 - a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
@@ -1666,4 +1665,4 @@ Modifications et commentaire :
 
 - a. : 5/2, 5/3, 5/4 (d. : 5/5-6 >> 5/2-3)
 
-41\. n.t. : 134/1a 7° 24.11.2022 01.02.2023 42. n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43. n.t. : titre IX de la 1<sup>re</sup> partie, 66, 67, 68; 27.01.2023 01.01.2024 a. : 69, 70, 71, 72, 73, 74, 75 44. n.t. : 5/5 24.03.2023 20.05.2023 45. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a) 46. n.t. : 96/1, 96/3, 101/2 26.01.2024 26.01.2024 47. n.t. : 83/1 01.03.2024 11.05.2024 48. n. : 134A; n.t. : 117/1 01.03.2024 11.05.2024 49. n.t. : 103/1 21.06.2024 21.06.2024 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1 21.06.2024 21.06.2024
+41\. n.t. : 134/1a 7° 24.11.2022 01.02.2023 42. n. : 120/3; a. : 120/1c 27.01.2023 01.09.2023 43. n.t. : titre IX de la 1<sup>re</sup> partie, 66, 67, 68; 27.01.2023 01.01.2024 a. : 69, 70, 71, 72, 73, 74, 75 44. n.t. : 5/5 24.03.2023 20.05.2023 45. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (56/2, 68/1a) 46. n.t. : 96/1, 96/3, 101/2 26.01.2024 26.01.2024 47. n.t. : 83/1 01.03.2024 11.05.2024 48. n. : 134A; n.t. : 117/1 01.03.2024 11.05.2024 49. n.t. : 103/1 21.06.2024 21.06.2024 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1 21.06.2024 21.06.2024 51. n.t. : rectification selon 7C/1, B 2 05 27.08.2024 27.08.2024 (120/3)

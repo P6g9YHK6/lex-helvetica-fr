@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2023-09-01"
+version_date: "2024-08-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -82,9 +82,9 @@ Le Conseil d’Etat édicte le règlement d’exécution en matière d’état c
 
 #### Art. 10A<sup>(21)</sup> Autorité compétente <a id="art-10a"></a>
 
-<sup>1</sup> Le service état civil, naturalisations et légalisations est l’autorité compétente pour prononcer l’adoption (art. 268, al. 1, CC).
+<sup>1</sup> Le service état civil et légalisations<sup>(23)</sup> est l’autorité compétente pour prononcer l’adoption (art. 268, al. 1, CC).
 
-<sup>2</sup> La compétence du service état civil, naturalisations et légalisations en matière d’adoption s’étend aux adoptions devant être prononcées en Suisse, conformément à la Convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
+<sup>2</sup> La compétence du service état civil et légalisations<sup>(23)</sup> en matière d’adoption s’étend aux adoptions devant être prononcées en Suisse, conformément à la Convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
 
 #### Art. 10B<sup>(21)</sup> Dispositions d’application <a id="art-10b"></a>
 
@@ -149,3 +149,4 @@ E 1 13      L sur l’état civil 19.12.1953 01.01.1954 Modifications :
 - 20. n.t. : rectification selon 7C/1, B 2 05 (9) 01.11.2022 01.11.2022
 - 21. n. : (d. : chap. II-III >> chap. III-IV) 27.01.2023 01.09.2023 chap. II, 10A, 10B; n.t. : cons.
 - 22. n.t. : rectification selon 7C/1, B 2 05 (5, 29.08.2023 29.08.2023 7 (note), 9)
+- 23. n.t. : rectification selon 7C/1, B 2 05 27.08.2024 27.08.2024 (10A/1, 10A/2)
