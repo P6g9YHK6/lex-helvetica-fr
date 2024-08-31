@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 short: "LHES-SO-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2023-07-01"
+version_date: "2024-09-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -205,7 +205,9 @@ La communauté de la HES-SO Genève est composée :
 
 <sup>3</sup> Les membres du personnel disposent d’un cahier des charges établi préalablement et revu régulièrement avec leur collaboration; les postes et leurs titulaires font l’objet d’évaluations régulières.
 
-<sup>4</sup> A titre exceptionnel et avec l’autorisation du Conseil d’Etat, la HES-SO Genève peut, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, procéder à un rachat de caisse de pension, autoriser un membre du personnel à dépasser l’âge de la retraite ou le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la collaboration d’une enseignante éminente ou d’un enseignant éminent.
+<sup>4</sup> A titre exceptionnel et avec l’autorisation du Conseil d’Etat, la HES-SO Genève peut, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, procéder à un rachat de caisse de pension ou dépasser le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la collaboration d’une enseignante éminente ou d’un enseignant éminent.<sup>(7)</sup>
+
+<sup>5</sup> Le règlement interne sur le personnel prévoit que la directrice générale ou le directeur général peut autoriser la cessation des rapports de service d’une ou d'un membre du personnel au-delà de l’âge limite, mais pas au-delà de 67 ans.<sup>(7)</sup>
 
 ### Art. 21 Activités accessoires et extérieures <a id="art-21"></a>
 
@@ -540,3 +542,4 @@ Modifications :
 | 4. n.t. : 18/2, 23/4, 23/5, 23/6, 38/9 | 23.11.2018 26.01.2019 |
 | 5. n. : 22/6, 22/7; n.t. : 22/5 | 10.04.2019 08.06.2019 |
 | 6. n.t. : 3/2 | 23.03.2023 01.07.2023 |
+| 7. n. : 20/5; n.t. : 20/4 | 23.11.2023 01.09.2024 |

@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2024-05-11"
+version_date: "2024-09-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -263,7 +263,7 @@ Nul ne peut être licencié pour activité syndicale.
 
 <sup>3</sup> L'autorité compétente peut résilier les rapports de service du fonctionnaire pour un motif fondé. Elle motive sa décision. Elle est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein de l'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont fixées par règlement.
 
-##### Art. 21A<sup>(35)</sup> Convention de départ <a id="art-21a"></a>
+##### Art. 21A<sup>(36)</sup> Convention de départ <a id="art-21a"></a>
 
 <sup>1</sup> L’autorité compétente et le fonctionnaire peuvent convenir par accord écrit de la fin des rapports de service lorsque leur continuation n’est plus compatible avec le bon fonctionnement de l’administration.
 
@@ -309,7 +309,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 <sup>1</sup> Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65<sup>e</sup> année.
 
-<sup>2</sup> Afin de conserver la collaboration d’un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d’Etat ou le conseil d’administration peut autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.<sup>(16)</sup>
+<sup>2</sup> Un membre du personnel peut, à sa demande, cesser ses rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans. Le Conseil d’Etat ou le conseil d’administration peuvent s’opposer à la cessation des rapports de service au-delà de l’âge limite.<sup>(35)</sup>
 
 <sup>3</sup> Le contrat conclu pour une durée indéterminée prend fin automatiquement.<sup>(16)</sup>
 
@@ -369,9 +369,9 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 <sup>1</sup> Peut recourir à la chambre administrative de la Cour de justice<sup>(21)</sup> pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
 
-<sup>2</sup> <sup>(35)</sup>
+<sup>2</sup> <sup>(36)</sup>
 
-<sup>3</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.<sup>(35)</sup>
+<sup>3</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.<sup>(36)</sup>
 
 <sup>4</sup> En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l’exclusion de tout autre élément de rémunération; concernant un employé, l’indemnité ne peut être supérieure à 6 mois.<sup>(27)</sup>
 
@@ -460,4 +460,5 @@ Modifications :
 | 32. n. : 2C | 29.01.2021 26.03.2022 |
 | 33. n. : 8A | 25.02.2022 30.04.2022 |
 | 34. n.t. : 2A/1a | 23.03.2023 01.07.2023 |
-| 35. n. : 21A; n.t. : 31/3; a. : 31/2 | 26.01.2024 11.05.2024 |
+| 35. n.t. : 25/2 | 23.11.2023 01.09.2024 |
+| 36. n. : 21A; n.t. : 31/3; a. : 31/2 | 26.01.2024 11.05.2024 |

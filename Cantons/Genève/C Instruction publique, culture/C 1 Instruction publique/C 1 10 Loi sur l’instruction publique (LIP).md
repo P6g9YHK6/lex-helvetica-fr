@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2024-05-11"
+version_date: "2024-09-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -1255,7 +1255,7 @@ Chaque membre du personnel enseignant fait l’objet d’une appréciation, sous
 
 <sup>1</sup> La limite d’âge est fixée à 65 ans pour les enseignants.
 
-<sup>2</sup> Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire.
+<sup>2</sup> Un membre du personnel peut, à sa demande, cesser ses rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans. Le Conseil d’Etat peut s’opposer à la cessation des rapports de service au-delà de l’âge limite.<sup>(18)</sup>
 
 #### Art. 138 Rapports de service au-delà de la limite d’âge <a id="art-138"></a>
 
@@ -1299,7 +1299,7 @@ Afin de conserver la collaboration d’un membre de son personnel enseignant dif
 
 <sup>5</sup> Lorsque l’intérêt des élèves l’exige, le conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat peut prendre des mesures provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
 
-#### Art. 141A<sup>(18)</sup> Convention de départ <a id="art-141a"></a>
+#### Art. 141A<sup>(19)</sup> Convention de départ <a id="art-141a"></a>
 
 <sup>1</sup> L’autorité compétente et le membre du corps enseignant nommé peuvent convenir par accord écrit de la fin des rapports de service lorsque leur continuation n’est plus compatible avec le bon fonctionnement de l’institution.
 
@@ -1361,9 +1361,9 @@ Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les 
 
 #### Art. 147<sup>(1)</sup> Proposition de réintégration par la chambre administrative de la Cour de justice et réintégration  <a id="art-147"></a>
 
-<sup>1</sup> <sup>(18)</sup>
+<sup>1</sup> <sup>(19)</sup>
 
-<sup>2</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.<sup>(18)</sup>
+<sup>2</sup> Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé ou est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.<sup>(19)</sup>
 
 <sup>3</sup> En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est non nommé, l’indemnité ne peut être supérieure à 6 mois.
 
@@ -1408,4 +1408,5 @@ Modifications :
 | 15. n.t. : 53/3 | 25.02.2022 30.04.2022 |
 | 16. n.t. : 12/1 | 23.03.2023 01.07.2023 |
 | 17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3 | 24.03.2023 20.05.2023 |
-| 18. n. : 141A; n.t. : 147/2; a. : 147/1 | 26.01.2024 11.05.2024 |
+| 18. n.t. : 137/2 | 23.11.2023 01.09.2024 |
+| 19. n. : 141A; n.t. : 147/2; a. : 147/1 | 26.01.2024 11.05.2024 |
