@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [641.811](641.811%20Ordonnance%20concernant%20une%20redevance%20sur%20le%20trafic%20des%20poids%20lourds%20li%C3%A9e%20aux%20prestations%20%28Ordonnance%E2%80%A6%20%282000%29.md) | Ordonnance du 6 mars 2000 concernant une redevance sur le trafic des poids lourds liée aux prestations (Ordonnance relative à une redevance sur le trafic des poids lourds, ORPL) | ORPL | 2001-01-01 | - |
 | [641.811.423](641.811.423%20Ordonnance%20du%20DFF%20sur%20la%20participation%20des%20prestataires%20du%20SET%20et%20des%20prestataires%20de%20cartes%E2%80%A6.md) | Ordonnance du DFF sur la participation des prestataires du SET et des prestataires de cartes de carburant à la perception de la redevance sur le trafic des poids lourds |  | 2020-03-01 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [641.811.424](641.811.424%20Ordonnance%20de%20l%E2%80%99OFDF%20sur%20les%20prescriptions%20techniques%20et%20op%C3%A9rationnelles%20destin%C3%A9es%20aux%20prestataires%E2%80%A6.md) | Ordonnance de l’OFDF du 16 juillet 2024 sur les prescriptions techniques et opérationnelles destinées aux prestataires du SET et du NETS en lien avec la redevance sur le trafic des poids lourds liée aux prestations (Ordonnance de l’OFDF sur les prestataires du SET et du NETS) |  | 2024-09-01 | 2024-09-01 ([RO 2024 389](https://fedlex.data.admin.ch/eli/oc/2024/389)) |
+| [641.811.425](641.811.425%20Ordonnance%20de%20l%E2%80%99OFDF%20sur%20la%20proc%C3%A9dure%20%C3%A9lectronique%20en%20lien%20avec%20la%20perception%20de%20la%20redevance%E2%80%A6.md) | Ordonnance de l’OFDF du 16 juillet 2024 sur la procédure électronique en lien avec la perception de la redevance sur le trafic des poids lourds |  | 2024-09-01 | 2024-09-01 ([RO 2024 390](https://fedlex.data.admin.ch/eli/oc/2024/390)) |
 | [641.811.911](641.811.911%20Ordonnance%20du%20DFF%20sur%20l%27indemnisation%20des%20autorit%C3%A9s%20cantonales%20pour%20l%27ex%C3%A9cution%20de%20la%20redevance%E2%80%A6.md) | Ordonnance du DFF du 5 mai 2000 sur l'indemnisation des autorités cantonales pour l'exécution de la redevance sur le trafic des poids lourds |  | 2001-01-01 | 2001-01-01 ([RO 2000 2535](https://fedlex.data.admin.ch/eli/oc/2000/403)) |
 | [641.811.912](641.811.912%20Ordonnance%20du%20DFF%20sur%20l%E2%80%99indemnisation%20de%20l%E2%80%99Office%20f%C3%A9d%C3%A9ral%20de%20la%20douane%20et%20de%20la%20s%C3%A9curit%C3%A9%E2%80%A6%20%282000%29.md) | Ordonnance du DFF du 5 mai 2000 sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds |  | 2001-01-01 | - |
 | [641.811.912](641.811.912%20Ordonnance%20du%20DFF%20sur%20l%E2%80%99indemnisation%20de%20l%E2%80%99Office%20f%C3%A9d%C3%A9ral%20de%20la%20douane%20et%20de%20la%20s%C3%A9curit%C3%A9%E2%80%A6.md) | Ordonnance du DFF du 12 mars 2024 sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds |  | 2024-01-01 | 2024-05-01 ([RO 2024 592](https://fedlex.data.admin.ch/eli/oc/2024/592)) |
