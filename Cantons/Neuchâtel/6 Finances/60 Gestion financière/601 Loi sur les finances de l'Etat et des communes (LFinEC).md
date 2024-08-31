@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2023-11-22"
+version_date: "2024-09-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -19,8 +19,6 @@ sur la proposition du Conseil d'Etat, du 28 août 2013,
 décrète:
 
 ## Titre premier Dispositions générales 
-
-### État au 22 novembre 2023
 
 ### Objet et but
 
@@ -1070,20 +1068,21 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 
 ### Recouvrement de créances
 
-#### Art. 76 <a id="art-76"></a>
+#### Art. 76[^art_76-1] <a id="art-76"></a>
 
 <sup>1</sup> L'organe cantonal compétent peut procéder au recouvrement, y compris par la voie de l'exécution forcée ou de la compensation de créance, pour les personnes physiques et morales:
 
 - a) des impôts communaux, cantonal et fédéral direct;
-- b) des amendes, frais judiciaires et toutes créances de tiers au sein de l'administration cantonale, ainsi que pour le compte des communes ou de toute entité parapublique sur la base d'un contrat de prestations ou d'une convention.
+- b) des amendes, frais judiciaires et toutes créances de tiers au sein de l'administration cantonale, ainsi que pour le compte des communes, des établissements autonomes de droit public ou de toute entité parapublique sur la base d’une convention.
 
-<sup>2</sup> Pour le recouvrement des créances de droit public, l'organe cantonal chargé des tâches d'encaissement et de recouvrement peut consulter et utiliser toutes données administratives, y compris les données fiscales, dans la mesure où celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les données fiscales portées à sa connaissance sont protégées par le secret de fonction selon l'article 20 de la loi sur le statut de la fonction publique, du 28 juin 1995[^art_76-1].
+<sup>2</sup> Pour le recouvrement des créances de droit public, l'organe cantonal chargé des tâches d'encaissement et de recouvrement peut consulter et utiliser toutes données administratives, y compris les données fiscales, dans la mesure où celles-ci sont nécessaires à l'accomplissement des tâches précitées. Les données fiscales portées à sa connaissance sont protégées par le secret de fonction selon l'article 20 de la loi sur le statut de la fonction publique, du 28 juin 1995[^art_76-2].
 
 <sup>3</sup> Le Conseil d'Etat édicte pour le surplus les règles concernant les procédures d'encaissement et de recouvrement de créances (facturation, rappel, sommation, poursuite, compensation, facilités de paiement, remises de dettes, intérêts moratoires, émoluments, suivi des actes de défaut de biens, etc.). Ces règles tiendront compte, dans une juste mesure, d'une part, de la situation et du comportement des débiteurs et, d'autre part, de l'intérêt public à une gestion rationnelle des créances de l'Etat.
 
 <sup>4</sup> Le Conseil communal fixe les dispositions applicables en matière de recouvrement pour la commune.
 
-[^art_76-1]: RSN 152.510
+[^art_76-1]: Teneur selon L du 25 juin 2024 (FO 2024 N° 28) avec effet au 1er septembre 2024
+[^art_76-2]: RSN 152.510
 
 ## Titre IX Dispositions transitoires 
 
@@ -1223,11 +1222,11 @@ La présente loi est soumise au référendum facultatif.
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202044-1]
+### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202045-1]
 
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30 septembre 2020.
 
-[^modification_temporaire_du_26_mai_202044-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
+[^modification_temporaire_du_26_mai_202045-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
 
 ### Modification temporaire du 29 septembre 2020[^modification_temporaire_du_29_septembre_-1]
 
