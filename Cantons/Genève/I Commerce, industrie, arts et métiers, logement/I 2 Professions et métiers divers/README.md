@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [I 2 03](I%202%2003%20Loi%20sur%20l%E2%80%99exercice%20des%20professions%20ou%20industries%20permanentes%2C%20ambulantes%20et%20temporaires%20%28LEP%29.md) | Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires | LEP | 2000-01-01 | 2023-08-29 |
+| [I 2 03](I%202%2003%20Loi%20sur%20l%E2%80%99exercice%20des%20professions%20ou%20industries%20permanentes%2C%20ambulantes%20et%20temporaires%20%28LEP%29.md) | Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires | LEP | 2000-01-01 | 2024-09-01 |
 | [I 2 03.04](I%202%2003.04%20R%C3%A8glement%20concernant%20l%E2%80%99installation%2C%20l%27exploitation%20et%20le%20contr%C3%B4le%20des%20appareils%20automatiques%20%28RIECA%29.md) | Règlement concernant l’installation, l'exploitation et le contrôle des appareils automatiques | RIECA | 1994-01-01 | 2024-05-07 |
 | [I 2 09](I%202%2009%20Loi%20sur%20le%20commerce%20d%E2%80%99objets%20usag%C3%A9s%20ou%20de%20seconde%20main%20%28LCOU%29.md) | Loi sur le commerce d’objets usagés ou de seconde main | LCOU | 2000-01-01 | 2024-06-29 |
 | [I 2 09.01](I%202%2009.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20le%20commerce%20d%E2%80%99objets%20usag%C3%A9s%20ou%20de%20seconde%20main%20%28RCOU%29.md) | Règlement d’exécution de la loi sur le commerce d’objets usagés ou de seconde main | RCOU | 1997-11-20 | 2024-05-07 |
