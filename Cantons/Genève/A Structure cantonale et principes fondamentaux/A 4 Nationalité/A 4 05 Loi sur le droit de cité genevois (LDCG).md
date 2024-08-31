@@ -4,497 +4,664 @@ nr: "A 4 05"
 title: "Loi sur le droit de cité genevois"
 short: "LDCG"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2023-08-29"
+version_date: "2024-09-01"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
 ---
 
-# Loi sur la nationalité genevoise (LNat) 
+# Refonte
 
-du 13 mars 1992
+## Loi sur le droit de cité genevois (LDCG) 
 
-(Entrée en vigueur : 21 juillet 1992)
+du 2 mars 2023
 
-Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
+(Entrée en vigueur : 1<sup>er</sup> septembre 2024)
 
-## Titre I Principe de la nationalité genevoise
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la nationalité suisse, du 20 juin 2014 (ci-après : la loi fédérale); vu l’ordonnance fédérale sur la nationalité suisse, du 17 juin 2016 (ci-après : l’ordonnance fédérale); vu les articles 6 et 210 de la constitution de la République et canton de Genève, du 14 octobre 2012, décrète ce qui suit :
 
-### Art. 1 Principe de l’acquisition et de la perte de la nationalité <a id="art-1"></a>
+## Titre I Dispositions générales
 
-<sup>1</sup> La nationalité genevoise et le droit de cité communal s’acquièrent et se perdent :
+### Art. 1 Objet <a id="art-1"></a>
 
-- a)  par un Confédéré ou un Genevois aux conditions fixées par la présente loi;
-- b)  par un étranger aux conditions fixées par le droit fédéral, plus particulièrement par la loi fédérale sur la nationalité suisse, du 20 juin 2014 (ci-après : la loi fédérale), et le code civil suisse, de même qu’à celles qui sont fixées dans la présente loi.<sup>(13)</sup>
+<sup>1</sup> La présente loi a pour objet l'application des normes prévues par le droit fédéral relatives à l'acquisition et à la perte de la nationalité suisse ainsi que les conditions d'acquisition et de perte du droit de cité cantonal et communal pour, respectivement, les personnes confédérées et les citoyennes et les citoyens genevois.
 
-### Modes d’acquisition
+<sup>2</sup> Elle détermine le champ de compétences du canton et des communes.
 
-<sup>2</sup> Ces droits s’acquièrent et se perdent selon les cas :
+### Art. 2 Définitions <a id="art-2"></a>
 
-- a)  par l’effet de la loi;
-- b)  par décision de l’autorité cantonale;
-- c)  par décision de l’autorité fédérale.
+<sup>1</sup> Le droit fédéral visé par la présente loi porte sur la loi fédérale, sur l’ordonnance fédérale ainsi que sur les directives d’application édictées par l’autorité fédérale.
 
-## Titre II Acquisition de la nationalité genevoise
+<sup>2</sup> La majorité est déterminée par l'article 14 du code civil suisse, du 10 décembre 1907 (ci-après : code civil suisse).
+
+<sup>3</sup> Les termes « personne confédérée » désignent tout ressortissante ou ressortissant suisse qui ne dispose pas du droit de cité genevois.
+
+<sup>4</sup> Les termes « personne étrangère » désignent toute personne qui ne dispose pas de la nationalité suisse.
+
+<sup>5</sup> Le terme « naturalisation » vise la procédure d'obtention de la nationalité suisse.
+
+<sup>6</sup> Le terme « droit de cité genevois » désigne le droit de cité cantonal.
+
+<sup>7</sup> Le terme « autorité compétente » désigne le département mentionné à l'article 5, alinéa 1, lettre a, et, le cas échéant, l'office qu'il a désigné conformément à l'article 5, alinéa 3.
+
+<sup>8</sup> Le terme « autorité fédérale » désigne l’autorité compétente au niveau fédéral pour appliquer la loi fédérale et l’ordonnance fédérale.
+
+### Art. 3 Intégration <a id="art-3"></a>
+
+<sup>1</sup> L’acquisition de la nationalité suisse constitue l’ultime étape administrative de l’intégration.
+
+<sup>2</sup> Une intégration est considérée comme réussie, par le canton de Genève, lorsque la personne requérante respecte la sécurité et l’ordre publics ainsi que les valeurs de la Constitution fédérale, du 18 avril 1999, et de la constitution de la République et canton de Genève, du 14 octobre 2012, lorsqu’elle est apte à communiquer en français et lorsqu’elle démontre sa volonté de participer à la vie économique ou d’acquérir une formation.
+
+<sup>3</sup> L’autorité compétente doit prendre en compte la situation spécifique de la personne requérante. Elle doit le cas échéant lui apporter son soutien afin qu'elle puisse acquérir les connaissances nécessaires pour justifier d’une intégration suffisante en vue de l’obtention de la nationalité suisse.
+
+<sup>4</sup> L'autorité compétente veille tout particulièrement à organiser des séances d'information à l'intégration en faveur des personnes visées par l'article 12, alinéa 2, de la loi fédérale. Elle peut déléguer cette tâche à des associations à but non lucratif œuvrant pour l'intégration des personnes étrangères dans le canton de Genève.
+
+### Art. 4 Modes d'acquisition et de perte du droit de cité genevois et de la nationalité suisse <a id="art-4"></a>
+
+Le droit de cité genevois et la nationalité suisse s'acquièrent et se perdent selon les cas :
+
+- a)  par le seul effet de la loi;
+- b)  par décision de l'autorité cantonale;
+- c)  par décision de l'autorité fédérale.
+
+### Art. 5 Autorités cantonales compétentes <a id="art-5"></a>
+
+<sup>1</sup> Le Conseil d'Etat est l'autorité compétente pour :
+
+- a)  désigner le département compétent en matière d'acquisition et de perte de la nationalité (ci-après : département);
+- b)  rendre la décision de naturalisation;
+- c)  se prononcer sur le préavis communal;
+- d)  rejeter la requête en naturalisation en raison de faits nouveaux survenus après l’octroi de l’autorisation fédérale;
+- e)  octroyer le droit de cité genevois et communal pour les personnes étrangères admises à la naturalisation;
+- f)   constater le droit de cité genevois et communal de l’enfant mineur trouvé;
+- g)  recevoir la prestation de serment des personnes étrangères ou des membres de leur famille admis à la naturalisation;
+- h)  se prononcer sur les demandes de réintégration ou de renonciation au droit de cité genevois;
+- i)   annuler le droit de cité genevois;
+- j)   constater la perte du droit de cité genevois et communal par reconnaissance de l’enfant trouvé;
+- k)  donner son assentiment au retrait de la nationalité suisse;
+- l)   proposer l'octroi de la bourgeoisie d'honneur.
+
+<sup>2</sup> Le Grand Conseil est l'autorité compétente pour décerner la bourgeoisie d'honneur.
+
+<sup>3</sup> Le département est l'autorité compétente, avec possibilité de délégation à l'un de ses offices, pour :
+
+- a)  enregistrer ou refuser d'enregistrer la demande de naturalisation ordinaire;
+- b)  déclarer irrecevable la demande de naturalisation ordinaire;
+- c)  suspendre la procédure de naturalisation ordinaire;
+- d)  classer la demande de naturalisation ordinaire;
+- e)  rendre toute décision qui ne relève pas expressément de la compétence d'une autre autorité en vertu de l'article 5;
+- f)   procéder aux instructions découlant de la présente loi ou de son règlement d'application (ci-après : règlement).
+
+<sup>4</sup> Les communes sont compétentes pour :
+
+- a)  préaviser positivement ou négativement la demande de naturalisation de la personne requérante domiciliée sur leur territoire;
+- b)  demander à la personne requérante des précisions complémentaires relatives à sa situation personnelle et à celle de sa famille;
+- c)  procéder, sur demande du département, à une vérification sommaire de la résidence effective et de l’intégration de la personne requérante;
+- d)  compléter l'offre de formation du canton sur les connaissances générales à maîtriser;
+- e)  décider de l'octroi du droit de cité communal;
+- f)   libérer une citoyenne ou un citoyen genevois du droit de cité communal.
+
+<sup>5</sup> La chambre administrative de la Cour de justice est compétente pour connaître des recours interjetés contre les décisions prises en vertu de la présente loi, à l’exception des décisions sur l’octroi de la bourgeoisie d’honneur et le préavis communal en matière de naturalisation ordinaire, qui ne sont pas sujettes à recours.
+
+### Art. 6 Devoir de collaboration de la personne requérante <a id="art-6"></a>
+
+<sup>1</sup> La personne requérante est tenue :
+
+- a)  de fournir des indications exactes et complètes sur les éléments déterminants pour l'application de la présente loi;
+- b)  de communiquer sans retard les moyens de preuve nécessaires et tout document demandé par l'autorité compétente;
+- c)  d'informer immédiatement l'autorité compétente de tout changement déterminant pour l'application de la présente loi, en particulier lorsque celui-ci concerne sa situation économique et familiale ou lorsque l’ouverture d’une enquête pénale est portée à sa connaissance pendant la procédure de naturalisation.
+
+<sup>2</sup> Pour faciliter l’enquête prévue, la personne requérante délie en outre toute administration du secret de fonction et du secret fiscal.
+
+<sup>3</sup> Si l'une des obligations mentionnées aux alinéas 1 et 2 n'est pas respectée, le département pourra statuer en l'état du dossier et, le cas échéant, déclarer la demande irrecevable.
+
+### Art. 7 Protection des données <a id="art-7"></a>
+
+<sup>1</sup> Pour l'accomplissement de ses tâches en vertu de la présente loi, l'autorité compétente peut traiter ou faire traiter les données personnelles nécessaires, y compris les données sensibles et les profils de personnalité.
+
+<sup>2</sup> Le règlement fixe les dispositions d'application.
+
+<sup>3</sup> La loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, ainsi que la loi sur les archives publiques, du 1<sup>er</sup> décembre 2000, sont applicables pour le surplus.
+
+### Art. 8 Entraide administrative <a id="art-8"></a>
+
+<sup>1</sup> L'autorité compétente peut échanger des informations avec les autorités concernées par l'exécution de la présente loi, notamment celles qui sont compétentes en matière de police des étrangers et d’état civil, à la condition que ces informations soient utiles à l’instruction de la demande de naturalisation ou à l’application de la loi fédérale sur les étrangers et l'intégration, du 16 décembre 2005. Sur demande, elles s’accordent le droit de consulter les dossiers.
+
+<sup>2</sup> Les autres autorités cantonales et communales, les autorités judiciaires cantonales, ainsi que celles chargées de l’assistance publique communiquent, gratuitement et sans délai, aux autorités chargées de l’application de la présente loi, sur demande de celles-ci, toutes les données qui sont nécessaires à l’accomplissement de leurs tâches légales.
+
+## Titre II Acquisition du droit de cité genevois et de la nationalité suisse
 
 ### Chapitre I Acquisition par le seul effet de la loi
 
-#### Art. 2<sup>(13)</sup> Enfant <a id="art-2"></a>
+#### Art. 9 Enfant <a id="art-9"></a>
 
-L’acquisition de la nationalité genevoise et de la nationalité suisse par le seul effet de la loi est régie par la loi fédérale et le code civil suisse, sous réserve de l’article 4 de la présente loi.
+L’acquisition du droit de cité genevois et de la nationalité suisse par le seul effet de la loi est régie par la loi fédérale et le code civil suisse, sous réserve de l’article 10, alinéa 1.
 
-#### Art. 3<sup>(13)</sup> <a id="art-3"></a>
+#### Art. 10 Enfant trouvé <a id="art-10"></a>
 
-#### Art. 4 Enfant trouvé <a id="art-4"></a>
+<sup>1</sup> L’enfant mineur de filiation inconnue trouvé sur le territoire du canton acquiert le droit de cité genevois et le droit de cité de la commune dans laquelle elle ou il a été trouvé, et par là même la nationalité suisse.
 
-<sup>1</sup> L’enfant de filiation inconnue trouvé sur le territoire du canton acquiert la nationalité genevoise et le droit de cité de la commune dans laquelle il a été trouvé.<sup>(13)</sup>
-
-<sup>2</sup> Après avis du conseil administratif ou du maire, le Conseil d’Etat constate, par arrêté, la nationalité genevoise de l’enfant et son droit de cité communal.
+<sup>2</sup> Après avis du conseil administratif ou de la ou du maire, le Conseil d’Etat accorde, par arrêté, le droit de cité genevois ainsi que le droit de cité communal.
 
 ### Chapitre II Acquisition par décision de l’autorité cantonale
 
-#### Section 1 Naturalisation de Confédérés
-
-##### Art. 5<sup>(6)</sup> Conditions <a id="art-5"></a>
-
-<sup>1</sup> Le Confédéré peut, à titre individuel ou avec son conjoint ou son partenaire enregistré, demander la qualité de citoyen genevois s’il a résidé d’une manière effective sur le territoire du canton pendant 2 ans, dont les 12 mois précédant le dépôt de sa requête.<sup>(7)</sup>
-
-<sup>2</sup> Il doit indiquer la commune dont il veut obtenir le droit de cité.
-
-<sup>3</sup> Il a le choix entre sa commune de domicile, l’une de celles où il a résidé précédemment ou la commune d’origine de son conjoint, respectivement de son partenaire enregistré, genevois.<sup>(7)</sup>
-
-##### Art. 6<sup>(6)</sup> Conjoint, partenaire enregistré et enfants<sup>(7)</sup> <a id="art-6"></a>
-
-<sup>1</sup> Lorsque la requête émane d’un Confédéré marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint, respectivement le partenaire enregistré, que si ce dernier y consent par écrit.<sup>(7)</sup>
-
-<sup>2</sup> Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité parentale.
-
-<sup>3</sup> Le Confédéré mineur qui présente une demande de nationalité genevoise à titre individuel doit produire l’assentiment de son ou de ses représentants légaux.
-
-##### Art. 7<sup>(6)</sup> Procédure et émolument <a id="art-7"></a>
-
-<sup>1</sup> Le candidat adresse sa demande au département chargé d’appliquer la présente loi sur une formule ad hoc.
-
-<sup>2</sup> Il doit verser un émolument destiné à couvrir les frais de procédure, dont le montant est fixé dans le règlement d’application de la présente loi.
-
-<sup>3</sup> Cet émolument est exigible au moment de l’introduction de la demande et reste acquis à l’Etat, quelle que soit la décision prise au sujet de la requête.
-
-##### Art. 8<sup>(6)</sup> Octroi de la nationalité genevoise <a id="art-8"></a>
-
-Le Conseil d’Etat examine la demande et statue par arrêté.
-
-##### Art. 9<sup>(6)</sup> Lettre d’engagement solennel <a id="art-9"></a>
-
-Après que la demande a été acceptée, le Confédéré majeur et son conjoint ou son partenaire enregistré, compris dans sa demande, signent la lettre d’engagement solennel dont la teneur est la suivante :<sup>(7)</sup> « Je m’engage solennellement : à être fidèle à la République et canton de Genève; à en observer scrupuleusement la constitution et les lois; à en respecter les traditions; à justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; à contribuer de tout mon pouvoir à la maintenir libre et prospère. »
-
-##### Art. 10 Effet de la naturalisation <a id="art-10"></a>
-
-L’acquisition de la nationalité genevoise prend effet :
-
-- a)  à la date de la signature de la lettre d’engagement solennel pour le Confédéré majeur;
-- b)  à la date de l’arrêté du Conseil d’Etat pour le Confédéré mineur.
-
-#### Section 2 Naturalisation d’étrangers
+#### Section 1 Acquisition du droit de cité genevois par les personnes confédérées
 
 ##### Art. 11 Conditions <a id="art-11"></a>
 
-<sup>1</sup> L’étranger qui remplit les conditions du droit fédéral peut demander la nationalité genevoise s’il a résidé 2 ans dans le canton d’une manière effective, dont les 12 mois précédant l’introduction de sa demande.
+<sup>1</sup> La personne confédérée peut, à titre individuel ou avec sa conjointe ou son conjoint ou sa ou son partenaire enregistré, demander le droit de cité genevois si elle a résidé d’une manière effective sur le territoire du canton pendant 2 ans, dont les 12 mois précédant le dépôt de sa requête.
 
-<sup>2</sup> Il peut présenter une demande de naturalisation s’il est titulaire d’une autorisation d’établissement.<sup>(13)</sup>
+<sup>2</sup> Elle doit indiquer la commune dont elle veut obtenir le droit de cité.
 
-<sup>3</sup> Il doit en outre résider effectivement en Suisse et être au bénéfice de l’autorisation d’établissement en cours de validité pendant toute la durée de la procédure.<sup>(13)</sup>
+<sup>3</sup> Elle a le choix entre sa commune de domicile, l'une de celles où elle a résidé précédemment ou la commune d'origine de sa conjointe ou de son conjoint, respectivement de sa ou son partenaire enregistré, genevois.
 
-<sup>4</sup> Il doit s’acquitter de l’émolument prévu à l’article 22 de la présente loi.
+##### Art. 12 La conjointe ou le conjoint, la ou le partenaire enregistré et les enfants <a id="art-12"></a>
 
-##### Art. 12 Aptitudes <a id="art-12"></a>
+<sup>1</sup> La requête émanant d’une personne confédérée mariée ou liée par un partenariat enregistré n’inclut la conjointe ou le conjoint, respectivement la ou le partenaire enregistré, que si cette dernière ou ce dernier y consent par écrit.
 
-Le candidat étranger doit en outre remplir les conditions suivantes :
+<sup>2</sup> Les enfants mineurs de la personne requérante sont compris dans sa requête. Ceux-ci doivent toutefois y consentir par écrit s’ils ont plus de 16 ans. Le consentement de l’autre parent est nécessaire si la personne requérante n'est pas titulaire de l’exercice exclusif de l’autorité parentale. Ce consentement est présumé si l’autre parent est compris dans la demande. Les décisions de l’autorité de protection de l’enfant sont réservées.
 
-- a)  avoir avec le canton des attaches qui témoignent de son adaptation au mode de vie genevois;
-- b)  respecter la sécurité et l’ordre publics;<sup>(13)</sup>
-- c)  jouir d’une bonne réputation;
-- d)  avoir une situation permettant de subvenir à ses besoins et à ceux des membres de sa famille dont il a la charge;
-- e)  ne pas être, par sa faute ou par abus, à la charge des organismes responsables de l’assistance publique;
-- f)   s’être intégré dans la communauté genevoise, et respecter les droits fondamentaux garantis par la constitution de la République et canton de Genève, du 14 octobre 2012.<sup>(11)</sup>
+<sup>3</sup> La personne confédérée mineure qui présente une demande de droit de cité genevois à titre individuel doit produire la preuve du consentement de ses deux parents, en cas d’autorité parentale conjointe. La réserve prévue à l’alinéa 2 est également applicable.
 
-##### Art. 13 Procédure <a id="art-13"></a>
+##### Art. 13 Procédure et émolument <a id="art-13"></a>
 
-<sup>1</sup> L’étranger adresse sa demande de naturalisation au Conseil d’Etat.
+<sup>1</sup> La personne requérante adresse sa demande au département sur une formule ad hoc.
 
-<sup>2</sup> Il doit indiquer la commune dont il veut obtenir le droit de cité.
+<sup>2</sup> Elle doit verser un émolument destiné à couvrir au plus les frais de procédure, dont le montant est fixé dans le règlement.
 
-<sup>3</sup> Il a le choix entre la commune où il réside ou l’une de celles où il a résidé.
+<sup>3</sup> L'émolument est exigible au moment du dépôt de la demande et reste acquis à l’administration cantonale, quelle que soit la décision prise au sujet de la requête.
 
-##### Art. 14 Enquête <a id="art-14"></a>
+##### Art. 14 Octroi du droit de cité genevois <a id="art-14"></a>
 
-<sup>1</sup> Le Conseil d’Etat délègue au département chargé d’appliquer la présente loi la compétence de procéder à une enquête sur la personnalité du candidat et sur celle des membres de sa famille; il s’assure notamment que les conditions fixées à l’article 12 de la présente loi sont remplies.
+Le département examine la demande et, suite à sa proposition, le Conseil d’Etat statue par arrêté.
 
-<sup>2</sup> Il peut déléguer cette tâche à la commune dans laquelle la demande de naturalisation est présentée si celleci le souhaite.
+##### Art. 15 Déclaration d’engagement solennel <a id="art-15"></a>
 
-<sup>3</sup> Il ne peut être effectué plus d’une enquête sur le même candidat, la commune n’étant habilitée à procéder à une enquête que dans la seule mesure où cette faculté lui est déléguée par le Conseil d’Etat.
+Après que la demande a été acceptée, la personne confédérée majeure et sa conjointe ou son conjoint ou sa ou son partenaire enregistré, compris dans sa demande, signent la déclaration d’engagement solennel dont la teneur est la suivante : « Je m’engage solennellement : à être fidèle à la République et canton de Genève; à en observer scrupuleusement la constitution et les lois; à en respecter les traditions; à justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; à contribuer de tout mon pouvoir à la maintenir libre et prospère. »
 
-##### Devoirs du candidat
+##### Art. 16 Effet de l’acquisition du droit de cité genevois <a id="art-16"></a>
 
-<sup>4</sup> Le candidat doit fournir les renseignements utiles sur les faits qui motivent sa demande et produire les pièces y relatives qui sont en sa possession.
+L’acquisition du droit de cité genevois prend effet :
 
-<sup>5</sup> A cet effet, et exclusivement pour faciliter l’enquête prévue, il délie toute administration du secret de fonction et du secret fiscal.
+- a)  à la date de la signature de la déclaration d’engagement solennel pour la personne confédérée majeure et ses enfants inclus dans la demande;
+- b)  à la date de l’arrêté du Conseil d’Etat pour la personne confédérée mineure ayant un dossier individuel.
 
-<sup>6</sup> Le candidat est tenu d’informer le service compétent de tout changement survenant dans sa situation économique et familiale pendant la procédure.
+#### Section 2 Naturalisation de personnes étrangères
 
-<sup>7</sup> Le Conseil d’Etat peut déclarer irrecevable une requête lorsque le candidat ne prête pas le concours nécessaire que l’on peut attendre de lui.
+##### Art. 17 Conditions formelles <a id="art-17"></a>
 
-###### Art. 15<sup>(8)</sup> Préavis du conseil administratif ou du maire <a id="art-15"></a>
+<sup>1</sup> Pour être admise à déposer une demande de naturalisation ordinaire dans le canton de Genève, la personne étrangère doit, au moment du dépôt de la demande :
 
-L'étranger âgé de moins de 25 ans doit obtenir, sous forme de préavis, le consentement du conseil administratif ou du maire de la commune qu'il a choisie. En cas de préavis négatif, celui-ci est motivé.
+- a)  remplir les conditions formelles prévues par la législation fédérale;
+- b)  avoir résidé 2 ans dans le canton d’une manière effective, dont les 12 mois précédant l’introduction de sa demande.
 
-###### Art. 16 Décision du conseil municipal <a id="art-16"></a>
+<sup>2</sup> La condition de résidence est réalisée, d’une part, lorsque la personne requérante étrangère est valablement inscrite dans le registre cantonal des habitants comme établie dans le canton de Genève, et, d’autre part, lorsqu’aucun indice ne donne à penser qu'elle a déplacé sa résidence principale à l’étranger.
 
-<sup>1</sup> L’étranger âgé de plus de 25 ans doit obtenir, sous forme de consentement, le préavis de la commune qu’il a choisie.<sup>(4)</sup>
+<sup>3</sup> Un transfert de domicile dans un autre canton ne remet pas en cause la procédure de naturalisation, à compter de l’avis du département concluant à la fin de l’examen des conditions des articles 11 et 12 de la loi fédérale. L'avis de clôture n’est délivré que sur demande de la personne requérante.
 
-<sup>2</sup> Ce préavis doit être donné par le conseil municipal ou, sur délégation, par le conseil administratif ou le maire, conformément à l’article 30, alinéa 1, lettre x, de la loi sur l’administration des communes, du 13 avril 1984.<sup>(4)</sup>
+<sup>4</sup> La personne requérante doit résider effectivement en Suisse et être au bénéfice de l'autorisation d'établissement en cours de validité pendant toute la durée de la procédure.
 
-<sup>3</sup> Le cas échéant, la délibération du conseil municipal a lieu à huis clos et en présence de la majorité des membres du conseil; chaque conseiller municipal doit être informé, au moins 5 jours ouvrables d’avance, des noms des candidats et de la date à laquelle la séance a lieu.<sup>(4)</sup>
+<sup>5</sup> Le calcul de la durée du séjour, la notion de non-interruption de séjour et celle de fin de séjour sont définis par le droit fédéral.
 
-<sup>4</sup> Le conseil municipal transmet au Conseil d’Etat le contenu de sa délibération. En cas de refus, il motive sa décision sur la base de l’article 12 de la présente loi et en informe le candidat.<sup>(4)</sup>
+<sup>6</sup> Le règlement mentionne l’ensemble des documents devant être présentés lors du dépôt de la demande de naturalisation ordinaire pour la vérification des conditions formelles, ainsi que les exceptions à la présentation de ceux-ci.
 
-###### Art. 17<sup>(8)</sup> <a id="art-17"></a>
+##### Art. 18 Enfants mineurs <a id="art-18"></a>
 
-###### Art. 18 Décision du Conseil d’Etat <a id="art-18"></a>
+<sup>1</sup> Les enfants mineurs qui vivent avec la personne requérante sont en principe compris dans la demande de naturalisation ordinaire. Le consentement de l’autre parent est nécessaire si la personne requérante n'est pas titulaire de l’exercice exclusif de l’autorité parentale. Ce consentement est présumé si l’autre parent est compris dans la demande. Les décisions de l’autorité de protection de l’enfant sont réservées.
 
-<sup>1</sup> Dans tous les cas, le Conseil d'Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée également à la commune concernée, est motivée en cas de refus.<sup>(8)</sup>
+<sup>2</sup> Dès 12 ans révolus, l’enfant doit remplir elle-même ou lui-même les conditions des articles 11 et 12 de la loi fédérale.
 
-<sup>2</sup> L’arrêté du Conseil d’Etat doit intervenir, au plus tard, dans un délai d’un an à compter de l’octroi de l’autorisation fédérale. En cas de dépassement du délai, le Conseil d’Etat rend un nouvel arrêté conformément à l’alinéa 1. Il est tenu compte, le cas échéant, des faits survenus après le prononcé de l’arrêté initial.<sup>(13)</sup>
+<sup>3</sup> Dès 16 ans révolus, l’enfant doit exprimer personnellement, par écrit, son intention d’acquérir la nationalité suisse.
 
-<sup>3</sup> S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive.
+##### Art. 19 Conditions matérielles <a id="art-19"></a>
 
-<sup>4</sup> S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive.<sup>(12)</sup>
+Les conditions matérielles à l’octroi d’une naturalisation ordinaire sont définies par le droit fédéral et sont complétées par les dispositions des articles 20 à 26.
 
-###### Art. 19<sup>(8)</sup> Recours de la commune <a id="art-19"></a>
+##### Art. 20 Respect de la sécurité et de l’ordre publics <a id="art-20"></a>
 
-La commune dont le préavis n'a pas été suivi par le Conseil d'Etat peut recourir contre sa décision.
+<sup>1</sup> Pour les personnes requérantes majeures, le département consulte, avant tout autre examen, le casier judiciaire informatisé VOSTRA.
 
-##### [Art. 20, 21]<sup>(8)</sup>
+<sup>2</sup> Pour les personnes requérantes âgées de 12 à 18 ans, le département consulte systématiquement la juridiction pénale des mineurs.
 
-###### Art. 22<sup>(12)</sup> Emoluments de naturalisation ordinaire <a id="art-22"></a>
+<sup>3</sup> Lorsque le département constate que la personne requérante ne remplit pas les critères d’intégration en raison d’une inscription figurant dans le casier judiciaire informatisé VOSTRA portant sur une sanction énumérée à l’article 4, alinéa 2, de l’ordonnance fédérale, il transmet son dossier au Conseil d’Etat pour décision.
 
-<sup>1</sup> L’étranger doit verser un émolument de naturalisation ordinaire destiné à couvrir les frais de procédure, dont le montant est fixé dans le règlement d’application de la présente loi.
+<sup>4</sup> Lorsqu’une procédure pénale est pendante, le département poursuit l’instruction des autres conditions formelles et matérielles de la naturalisation. Il suspend la procédure de naturalisation si, au terme de l’instruction, la clôture définitive de la procédure par la justice pénale n’est pas encore intervenue.
 
-<sup>2</sup> Cet émolument est exigible au moment de l’introduction de la demande et reste acquis à l’Etat quelle que soit la décision prise au sujet de la requête.
+<sup>5</sup> Le département peut suspendre la procédure de naturalisation, notamment lorsqu’il apparaît que la justice pénale a terminé l’instruction et qu’un jugement devrait être rendu dans un court délai.
 
-<sup>3</sup> Le règlement d’application de la présente loi fixe, conformément au principe de la couverture des frais générés par les différents types de procédure, un émolument pour les candidats de moins de 25 ans (procédure allégée), un émolument pour les candidats de plus de 25 ans (procédure individuelle) et un émolument pour les couples (procédure pour couple), ainsi qu’un émolument par enfant compris dans les différents types de procédure.
+<sup>6</sup> Le règlement définit les autres comportements pouvant également constituer, en vertu du droit fédéral, un obstacle à la naturalisation. Il précise en outre les modalités de la consultation et de l’utilisation des données obtenues auprès du casier judiciaire informatisé VOSTRA ainsi qu’auprès des autorités de poursuite pénale et des juridictions pénales.
 
-###### Art. 23<sup>(1)</sup> <a id="art-23"></a>
+##### Art. 21 Connaissances linguistiques <a id="art-21"></a>
 
-###### Art. 24 Prestation de serment <a id="art-24"></a>
+<sup>1</sup> La personne requérante doit justifier de connaissances orales et écrites en français. Sont fixés par le droit fédéral le niveau requis, les critères d'évaluation et les cas dans lesquels la preuve des compétences linguistiques doit être fournie.
 
-L’étranger majeur et, le cas échéant, son conjoint ou son partenaire enregistré admis à la naturalisation prêtent publiquement, devant le Conseil d’Etat, le serment suivant :<sup>(7)</sup> « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève comme à la Confédération suisse; d’en observer scrupuleusement la constitution et les lois; d’en respecter les traditions; de justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; de contribuer de tout mon pouvoir à la maintenir libre et prospère. »
+<sup>2</sup> Le département refuse d'enregistrer la demande de naturalisation ordinaire lorsque l'attestation de langue n'est pas conforme aux exigences prévues par l'alinéa 1.
 
-###### Art. 25 Effets <a id="art-25"></a>
+<sup>3</sup> Le règlement fixe les modalités de contrôle des connaissances linguistiques acquises par la personne requérante.
 
-<sup>1</sup> La naturalisation d’un étranger s’étend aux membres de sa famille qui bénéficient de l’autorisation fédérale.
+##### Art. 22 Connaissances générales sur les conditions de vie en Suisse et dans le canton de Genève <a id="art-22"></a>
 
-<sup>2</sup> Est toutefois exclu de la naturalisation l’enfant qui atteint sa majorité avant la date de naturalisation de ses parents.
+<sup>1</sup> Le département procède, au moyen d’un test écrit, au contrôle des connaissances générales de la personne requérante sur la géographie, l’histoire, la politique et les particularités sociales de la Suisse et du canton de Genève (ci-après : connaissances générales), et délivre une attestation en cas de réussite.
 
-<sup>3</sup> L’acquisition de la nationalité genevoise prend effet :
+<sup>2</sup> Le département refuse d'enregistrer la demande de naturalisation ordinaire lorsque la personne requérante a échoué au test visé à l'alinéa 1.
 
-- a)  à la date de la prestation de serment pour l’étranger majeur;
-- b)  à la date de l’arrêté du Conseil d’Etat pour l’étranger mineur.
+<sup>3</sup> Le règlement fixe les modalités de formation et de contrôle des connaissances générales acquises par la personne requérante.
 
-#### Section 3 Réintégration
+<sup>4</sup> La formation nécessaire à l’acquisition des connaissances générales est mise à disposition de toutes les personnes requérantes par le département.
 
-##### Art. 26 Conditions <a id="art-26"></a>
+<sup>5</sup> Les communes sont autorisées à compléter, au moyen de modules complémentaires, l’offre de formation du canton.
 
-<sup>1</sup> La Genevoise d’origine qui avait perdu la nationalité genevoise par mariage avec un Confédéré peut demander la réintégration dans son ancien droit de cité.
+##### Art. 23 Personnes étrangères et nées dans le canton de Genève et personnes étrangères de moins de 25 ans  <a id="art-23"></a>
 
-<sup>2</sup> Le Genevois qui a perdu sa nationalité genevoise par naturalisation dans un autre canton peut demander la réintégration dans son ancien droit de cité genevois.
+<sup>1</sup> Lorsqu’il constate qu’aucun indice ne laisse supposer une intégration insuffisante, le département peut dispenser la personne requérante des tests linguistiques et portant sur les connaissances générales, aux conditions alternatives suivantes :
+
+- a)  la personne requérante est née dans le canton de Genève, et y a séjourné sans interruption jusqu’au moment du dépôt de sa demande de naturalisation;
+- b)  la personne requérante est âgée de moins de 25 ans révolus et a accompli 5 ans de scolarité obligatoire dans le canton de Genève ou y a suivi une formation de degré secondaire II ou du degré tertiaire et y séjourne depuis lors.
+
+<sup>2</sup> La dispense des tests doit être communiquée à la personne requérante par écrit.
+
+<sup>3</sup> Le règlement énumère l’ensemble des documents devant être présentés pour évaluer la réalisation des conditions. Il précise également les indices qui laissent supposer une intégration insuffisante, ainsi que la procédure d'évaluation des personnes requérantes qui ne remplissent pas l'ensemble des critères fixés à l'alinéa 1.
+
+##### Art. 24 Participation à la vie économique ou acquisition d’une formation <a id="art-24"></a>
+
+<sup>1</sup> La personne requérante doit justifier d’une situation économique permettant de subvenir à ses besoins et à ceux des membres de sa famille dont elle a la charge.
+
+<sup>2</sup> L’intégration peut également être considérée comme réalisée lorsque la personne requérante apporte la preuve qu’elle suit ou vient d’achever une formation (contrat d’apprentissage ou diplôme).
+
+<sup>3</sup> La personne requérante ne doit pas avoir été à la charge de l’assistance publique dans les 3 ans précédant le dépôt de sa demande de naturalisation et pendant toute la durée de la procédure.
+
+<sup>4</sup> La personne requérante ne doit pas avoir fait l'objet de poursuites en force ou d'actes de défaut de biens dans les 5 dernières années et doit avoir intégralement acquitté ses impôts.
+
+<sup>5</sup> Le département peut refuser d'entrer en matière sur la demande de naturalisation ordinaire si la personne requérante ne remplit pas les conditions posées aux alinéas 3 et 4.
+
+<sup>6</sup> Le règlement fixe les modalités de vérification des critères portant sur la participation à la vie économique ou à l’acquisition d’une formation et précise les exceptions à l'alinéa 4.
+
+##### Art. 25 Encouragement de l’intégration des membres de la famille de nationalité étrangère <a id="art-25"></a>
+
+<sup>1</sup> La personne requérante encourage l'intégration dans la communauté genevoise de sa conjointe ou de son conjoint ou de sa ou son partenaire enregistré ou des enfants mineurs sur lesquels est exercée l'autorité parentale, en particulier par leur participation à la vie sociale, culturelle et économique.
+
+<sup>2</sup> En cas de doute, le département peut auditionner la conjointe ou le conjoint, la ou le partenaire enregistré ou les enfants mineurs sur lesquels est exercée l’autorité parentale, et procéder à des investigations supplémentaires.
+
+<sup>3</sup> Le règlement fixe les modalités de vérification de l'encouragement par la personne requérante de l'intégration de sa conjointe ou son conjoint, de sa ou son partenaire enregistré ou des enfants mineurs sur lesquels est exercée l'autorité parentale.
+
+##### Art. 26 Prise en compte des circonstances personnelles <a id="art-26"></a>
+
+<sup>1</sup> Le département tient compte de manière appropriée de la situation particulière de la personne requérante lors de l’appréciation des critères énumérés aux articles 21, 22 et 24 de la présente loi, lorsqu’il apparaît qu'elle est dans l’incapacité de satisfaire aux conditions précitées en raison des circonstances personnelles visées aux articles 12, alinéa 2, de la loi fédérale, et 9 de l’ordonnance fédérale.
+
+<sup>2</sup> Si une circonstance personnelle est reconnue, le département peut toutefois astreindre la personne requérante à suivre les séances d'information à l'intégration visées à l’article 3, alinéa 4, à la condition toutefois que sa situation personnelle ou médicale le permette.
+
+<sup>3</sup> Le règlement fixe la procédure d’examen des situations dans lesquelles la personne requérante pourrait se prévaloir de circonstances personnelles et détermine les modalités d’accès aux séances d’information à l’intégration.
 
 ##### Art. 27 Procédure <a id="art-27"></a>
 
-<sup>1</sup> La réintégration doit faire l’objet d’une demande au Conseil d’Etat.
+<sup>1</sup> La personne étrangère dépose sa demande de naturalisation auprès du département.
 
-<sup>2</sup> Elle est prononcée de droit dans les cas de l’article 26, alinéa 1.
+<sup>2</sup> Elle doit indiquer la commune dont elle veut obtenir le droit de cité.
 
-<sup>3</sup> La réintégration prévue à l’article 26, alinéa 2, et à l’article 47 doit se faire auprès de l’autorité compétente, désignée dans le règlement d’application.
+<sup>3</sup> Elle a le choix entre la commune où elle réside et l’une de celles où elle a résidé.
 
-##### Art. 28 Autorité compétente <a id="art-28"></a>
+<sup>4</sup> Les époux ayant déposé une demande collective gardent un dossier commun jusqu’à la fin de la procédure. Sous réserve de justes motifs, la naturalisation est accordée, suspendue ou refusée indivisément à toutes les personnes comprises dans la requête.
 
-La réintégration dans la nationalité genevoise est accordée gratuitement en tout temps par le Conseil d’Etat.
+##### Art. 28 Dépôt de la demande de naturalisation ordinaire <a id="art-28"></a>
 
-##### Art. 29 Effets de la réintégration Confédéré  <a id="art-29"></a>
+<sup>1</sup> La demande de naturalisation est considérée comme valablement déposée lorsque la formule officielle, complétée de toutes les annexes requises, est remise au département.
 
-<sup>1</sup> La réintégration dans la nationalité genevoise d’un Confédéré s’étend à ses enfants mineurs suisses s’ils sont soumis à son autorité parentale.
+<sup>2</sup> Si les conditions formelles ne sont pas réalisées, le département en informe par écrit la personne requérante et lui accorde un délai pour fournir les documents valables ou manquants ou, le cas échéant, présenter ses arguments. A l’échéance du délai, le département peut, selon les informations et les pièces communiquées par la personne requérante, refuser d'entrer en matière sur la demande de naturalisation, poursuivre l’instruction ou la suspendre.
 
-##### Etranger
+<sup>3</sup> Si le département refuse d'entrer en matière sur la demande de naturalisation, il rend une décision formelle de non-entrée en matière.
 
-<sup>2</sup> La réintégration dans la nationalité genevoise d’un étranger s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale.
+<sup>4</sup> Le règlement précise la procédure et fixe le contenu de la formule officielle ainsi que les annexes qui doivent l’accompagner.
 
-<sup>3</sup> L’acquisition de la nationalité genevoise prend effet :
+##### Art. 29 Enquête sur l’intégration et la résidence effective de la personne requérante et sur celles de sa famille  <a id="art-29"></a>
 
-- a)  à la date de l’arrêté du Conseil d’Etat pour les Confédérés réintégrés dans la nationalité genevoise;
-- b)  à la date de la décision d’admission de l’autorité fédérale pour les étrangers réintégrés selon la loi fédérale;
-- c)  à la date de la communication aux officiers d’état civil pour les réintégrations basées sur les articles 26, alinéa 2, et 47 de la présente loi.
+<sup>1</sup> Le département procède à une enquête sur l’intégration et la résidence effective de la personne requérante et sur celles des membres de sa famille faisant ménage commun avec elle.
+
+<sup>2</sup> Le contenu du rapport d’enquête cantonal et les délais de procédure qui relèvent de la compétence de la Confédération sont régis par le droit fédéral.
+
+<sup>3</sup> Il ne peut être rédigé qu’un seul rapport d’enquête par famille.
+
+<sup>4</sup> En cas de doute sur la résidence effective de la personne requérante ou sur son intégration sur le plan communal, le département peut demander à la commune compétente de procéder à une vérification sommaire. Les constatations de la commune sont retranscrites dans le rapport d’enquête.
+
+<sup>5</sup> Le rapport d’enquête est transmis à l'autorité fédérale compétente en vue de l’octroi de l’autorisation fédérale de naturalisation. Il est accompagné du préavis de la commune et, si celui-ci est négatif, de l’arrêté du Conseil d’Etat certifiant que les conditions de la naturalisation ordinaire sont remplies, ou, le cas échéant, de l’arrêt définitif de la chambre administrative de la Cour de justice. Le rapport d’enquête mentionne également expressément la clôture de l’examen cantonal de la demande de naturalisation.
+
+##### Art. 30 Préavis de la commune <a id="art-30"></a>
+
+<sup>1</sup> La personne étrangère doit obtenir, sous forme de préavis, le consentement de la commune qu'il a choisie.
+
+<sup>2</sup> Pour la personne étrangère de moins de 25 ans, le consentement est délivré par le Conseil administratif ou la ou le maire et communiqué au département.
+
+<sup>3</sup> Pour la personne étrangère de plus de 25 ans, le consentement est donné par le Conseil municipal ou, sur délégation, par le Conseil administratif ou la ou le maire, conformément à l’article 30, alinéa 1, lettre x, de la loi sur l’administration des communes, du 13 avril 1984.
+
+<sup>4</sup> Le cas échéant, le Conseil municipal se prononce à huis clos et en présence de la majorité des membres du Conseil; chaque membre du Conseil municipal doit être informé, au moins 5 jours ouvrables à l'avance, des noms des personnes requérantes et de la date à laquelle la séance a lieu. Le Conseil municipal transmet au département le contenu de son préavis.
+
+<sup>5</sup> Dans tous les cas, si un préavis négatif est rendu, la commune doit motiver sa décision sur la base de l’article 12 de la loi fédérale et en informer par écrit la personne requérante.
+
+##### Art. 31 Durée de la procédure <a id="art-31"></a>
+
+<sup>1</sup> La durée totale de la procédure de naturalisation ordinaire depuis le dépôt de la demande jusqu'au moment du préavis communal ne doit en principe pas dépasser 12 mois.
+
+<sup>2</sup> Lorsque les circonstances l’exigent, la durée totale de la procédure peut dépasser celle fixée à l’alinéa 1. Elle ne doit toutefois pas excéder 24 mois.
+
+<sup>3</sup> Dans des cas particuliers, le département peut suspendre la procédure de naturalisation ordinaire. La durée de suspension ne peut toutefois pas dépasser 36 mois.
+
+<sup>4</sup> Le département classe la procédure de naturalisation ordinaire si la suspension a duré plus de 36 mois.
+
+<sup>5</sup> Le règlement détermine les situations visées aux alinéas 2 et 3 et précise la procédure applicable. Il fixe en outre les modalités et les conditions de la suspension.
+
+##### Art. 32 Contrôles effectués après la notification de l’autorisation fédérale de naturalisation <a id="art-32"></a>
+
+<sup>1</sup> A réception de l’autorisation fédérale de naturalisation, le département consulte à nouveau le casier judiciaire informatisé VOSTRA.
+
+<sup>2</sup> Le département s’assure également que le critère relatif à la participation à la vie économique ou à l’acquisition d’une formation est toujours réalisé, si l’arrêté de naturalisation ne peut pas intervenir dans les 6 mois suivant l’octroi de l’autorisation fédérale de naturalisation. S’il parvient à sa connaissance que d’autres critères ne sont plus réalisés, le département en tient également compte.
+
+<sup>3</sup> Si le département constate que les conditions de la naturalisation suisse ne sont plus remplies, il en informe la personne requérante et lui accorde un délai de 30 jours pour exercer son droit d’être entendue.
+
+<sup>4</sup> Dès réception de la réponse de la personne requérante ou à l’échéance du délai pour exercer son droit d’être entendue, le département transmet le dossier au Conseil d’Etat afin que celui-ci se prononce sur la demande de naturalisation.
+
+##### Art. 33 Arrêté du Conseil d’Etat en matière de naturalisation ordinaire <a id="art-33"></a>
+
+<sup>1</sup> Dans tous les cas, le Conseil d'Etat examine le préavis de la commune. Il statue par un arrêté, qu'il transmet également à la commune concernée. Il motive l’arrêté en cas de refus ou s’il ne suit pas le préavis négatif de la commune.
+
+<sup>2</sup> L’arrêté du Conseil d’Etat doit intervenir, au plus tard, dans le délai d’un an à compter de l'octroi de l'autorisation fédérale de naturalisation. En cas de dépassement du délai, l'autorisation fédérale échoit et une nouvelle autorisation fédérale doit être demandée pour que le Conseil d’Etat puisse rendre un nouvel arrêté conformément à l’alinéa 1. Il est tenu compte, le cas échéant, des faits survenus après le prononcé de l’arrêté initial.
+
+<sup>3</sup> Le Conseil d’Etat rend un arrêté négatif de naturalisation dans les cas suivants :
+
+- a)  sur proposition du département, après que celui-ci a procédé à l’examen des conditions formelles et matérielles de la naturalisation ordinaire au sens des articles 17 à 26;
+- b)  suite au préavis négatif de la commune, lorsqu’il estime que celui-ci est justifié;
+- c)  lorsqu'après l’octroi de l’autorisation fédérale de naturalisation, le département découvre des faits nouveaux ou qui n’étaient pas connus de l’autorité compétente au moment de l’instruction de la demande de naturalisation, qui ne permettent plus de considérer comme remplies les conditions figurant aux articles 17 à 26.
+
+##### Art. 34 Recours de la commune <a id="art-34"></a>
+
+La commune dont le préavis n'a pas été suivi par le Conseil d'Etat peut recourir contre l’arrêté rendu par celuici.
+
+##### Art. 35 Recours des particuliers <a id="art-35"></a>
+
+Toute personne partie à la procédure de naturalisation peut recourir contre l’arrêté du Conseil d’Etat.
+
+##### Art. 36 Emoluments de naturalisation ordinaire <a id="art-36"></a>
+
+<sup>1</sup> La personne étrangère doit verser un émolument de naturalisation ordinaire destiné à couvrir au plus les frais de procédure. Son montant est fixé dans le règlement.
+
+<sup>2</sup> Cet émolument est exigible au moment du dépôt de la demande et reste acquis à l’administration cantonale, quelle que soit la décision prise au sujet de la requête.
+
+<sup>3</sup> Le règlement fixe, conformément au principe de la couverture des frais, un émolument spécifique pour chacune des catégories suivantes :
+
+- a)  les personnes requérantes de moins de 25 ans (procédure allégée);
+- b)  les personnes requérantes de plus de 25 ans (procédure individuelle);
+- c)  les couples mariés ou en partenariat enregistré (procédure pour couple);
+- d)  les enfants compris dans les différents types de procédure.
+
+##### Art. 37 Prestation de serment <a id="art-37"></a>
+
+La personne étrangère majeure et, le cas échéant, sa conjointe ou son conjoint ou sa ou son partenaire enregistré admis à la naturalisation prêtent publiquement, devant le Conseil d’Etat, le serment suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève comme à la Confédération suisse; d’en observer scrupuleusement la constitution et les lois; d’en respecter les traditions; de justifier par mes actes et mon comportement mon adhésion à la communauté genevoise; de contribuer de tout mon pouvoir à la maintenir libre et prospère. »
+
+##### Art. 38 Effets <a id="art-38"></a>
+
+<sup>1</sup> La naturalisation d’une personne étrangère s’étend aux membres de sa famille qui bénéficient de l’autorisation fédérale et qui sont inclus dans l’arrêté du Conseil d’Etat.
+
+<sup>2</sup> L’enfant qui atteint sa majorité avant la délivrance de l’arrêté de naturalisation du Conseil d’Etat à ses parents en obtient un à titre personnel. Elle ou il est en outre tenu de prêter serment à titre individuel.
+
+<sup>3</sup> L’acquisition du droit de cité genevois, respectivement de la nationalité suisse, prend effet :
+
+- a)  à la date de la prestation de serment pour la personne étrangère majeure et ses enfants inclus dans la demande;
+- b)  à la date de l’arrêté de naturalisation du Conseil d’Etat pour la personne étrangère mineure ayant un dossier individuel.
+
+<sup>4</sup> L'arrêté de naturalisation devient caduc lorsque la personne candidate, sans raison valable, ne se présente pas à la cérémonie de prestation de serment, ou lorsque les conditions de la naturalisation ordinaire ne sont plus remplies entre son prononcé et la prestation de serment.
+
+<sup>5</sup> Le règlement détermine la procédure applicable aux situations visées à l'alinéa 4.
+
+#### Section 3 Réintégration
+
+##### Art. 39 Conditions <a id="art-39"></a>
+
+<sup>1</sup> La citoyenne genevoise d’origine qui a perdu le droit de cité genevois par mariage avec une personne confédérée peut demander la réintégration dans son ancien droit de cité.
+
+<sup>2</sup> La citoyenne ou le citoyen genevois qui a acquis le droit de cité d’un autre canton peut demander la réintégration dans son ancien droit de cité genevois.
+
+##### Art. 40 Procédure <a id="art-40"></a>
+
+<sup>1</sup> La réintégration doit faire l’objet d’une demande au département.
+
+<sup>2</sup> Elle est prononcée de droit dans les cas mentionnés à l’article 39, alinéa 1.
+
+<sup>3</sup> La demande de réintégration prévue à l’article 61 doit être déposée auprès de l’autorité compétente, désignée dans le règlement d’application.
+
+##### Art. 41 Autorité compétente <a id="art-41"></a>
+
+La réintégration dans le droit de cité genevois est accordée gratuitement en tout temps par le Conseil d’Etat.
+
+##### Art. 42 Effets de la réintégration Personne confédérée  <a id="art-42"></a>
+
+<sup>1</sup> La réintégration dans le droit de cité genevois d’une personne confédérée s’étend à ses enfants mineurs suisses si elle détient sur ces derniers l’exercice exclusif de l’autorité parentale. En cas d’autorité parentale conjointe, le consentement de l’autre parent est nécessaire. Les décisions de l’autorité de protection de l’enfant sont réservées.
+
+##### Personne étrangère
+
+<sup>2</sup> La réintégration dans le droit de cité genevois d’une personne étrangère s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale.
+
+##### Effet
+
+<sup>3</sup> L’acquisition du droit de cité genevois prend effet :
+
+- a)  à la date de l’arrêté du Conseil d’Etat pour les personnes confédérées réintégrées dans le droit de cité genevois;
+- b)  à la date de l’entrée en force de la décision d’admission de l’autorité fédérale pour les personnes étrangères réintégrées selon la loi fédérale;
+- c)  à la date de l'ordonnance d'inscription dans le registre de l'état civil pour les réintégrations basées sur l'article 61.
 
 #### Section 4 Bourgeoisie d’honneur
 
-##### Art. 30 Bourgeoisie d’honneur <a id="art-30"></a>
+##### Art. 43 Bourgeoisie d’honneur <a id="art-43"></a>
 
-<sup>1</sup> Le Grand Conseil, sur proposition du Conseil d’Etat, peut décerner gratuitement la bourgeoisie d’honneur à un Confédéré ou à un étranger qui a rendu au canton ou à la Suisse des services importants ou qui s’est distingué par ses mérites.
+<sup>1</sup> Le Grand Conseil, sur proposition du Conseil d’Etat, peut décerner gratuitement la bourgeoisie d’honneur à une personne qui a rendu au canton ou à la Suisse des services importants ou qui s’est distinguée par ses mérites.
 
 <sup>2</sup> La bourgeoisie d’honneur est personnelle et intransmissible; elle n’a pas les effets d’une naturalisation et ne confère pas le droit de cité genevois.
 
-##### Effets
-
 <sup>3</sup> L’acquisition de la bourgeoisie d’honneur prend effet à la date de l’entrée en vigueur de la loi votée par le Grand Conseil.
 
-### Chapitre III Décision de l’autorité fédérale
+### Chapitre III Acquisition par décision de l’autorité fédérale
 
-#### Acquisition par décision de l’autorité fédérale
+#### Art. 44 Décision de l’autorité fédérale <a id="art-44"></a>
 
-##### Art. 31 Par l’autorité fédérale <a id="art-31"></a>
+<sup>1</sup> L’autorité fédérale est compétente pour statuer sur les demandes de naturalisation facilitée et sur les demandes de réintégration dans la nationalité suisse, conformément à la loi fédérale.
 
-<sup>1</sup> L’autorité fédérale statue sur les demandes de réintégration d’étrangers et sur les demandes de naturalisation facilitée après avoir consulté le canton.
+<sup>2</sup> Elle consulte le canton avant d’approuver la demande.
 
-#### Effets
+<sup>3</sup> En vue de la détermination de l’autorité fédérale, le département effectue l’enquête visée à l’article 34, alinéa 2, de la loi fédérale.
 
-<sup>2</sup> L’acquisition de la nationalité suisse et genevoise prend effet à la date de la décision d’admission de l’autorité fédérale.
+<sup>4</sup> L'acquisition de la nationalité suisse et du droit de cité genevois prend effet à la date d'entrée en force de la décision d'admission de l'autorité fédérale.
 
-## Titre III Perte de la nationalité genevoise
+## Titre III Perte du droit de cité genevois et de la nationalité suisse
 
 ### Chapitre I Perte par le seul effet de la loi
 
-#### Art. 32 Par changement d’état <a id="art-32"></a>
+#### Art. 45 Par acquisition d’un nouveau droit de cité cantonal <a id="art-45"></a>
 
-<sup>1</sup> L’enfant mineur d’une mère genevoise et d’un père confédéré qui ne sont pas mariés ensemble perd la nationalité genevoise par le mariage de ses père et mère.
+La citoyenne ou le citoyen genevois qui acquiert le droit de cité d’un autre canton garde son droit de cité genevois, à moins qu’elle ou il n’ait signé une déclaration de renonciation avant le prononcé de l’acquisition de son nouveau droit de cité.
 
-<sup>2</sup> L’enfant d’une personne qui perd la nationalité genevoise, en vertu de l’alinéa 1, perd cette nationalité avec elle.
+#### Art. 46 Par reconnaissance de l’enfant trouvé <a id="art-46"></a>
 
-<sup>3</sup> Le Genevois perd sa nationalité genevoise par l’acquisition du droit de cité par naturalisation d’un autre canton, sous réserve d’une déclaration expresse dans les 3 mois qui suivent auprès de l’autorité compétente.
-
-#### Par changement de commune
-
-<sup>4</sup> L’enfant mineur qui a obtenu la nationalité genevoise en vertu de l’article 2, alinéa 1, lettre a, perd son droit de cité communal et acquiert celui de son père si celui-ci en obtient un nouveau ou devient Confédéré pendant le mariage.
-
-#### Par adoption Confédéré 
-
-<sup>5</sup> Le mineur genevois adopté par un Confédéré perd la nationalité genevoise.
-
-#### Etranger
-
-<sup>6</sup> Le mineur genevois adopté par un étranger ne perd pas la nationalité genevoise lorsque l’adoption crée ou laisse subsister un lien de filiation également à l’égard d’une mère de nationalité genevoise.
-
-<sup>7</sup> Lorsque l’adoption est annulée, la perte de la nationalité genevoise est réputée non intervenue.
-
-#### Par reconnaissance de l’enfant trouvé
-
-<sup>8</sup> Lorsque la filiation est reconnue ultérieurement, l’enfant trouvé perd le droit de cité acquis conformément à l’article 4 de la présente loi, s’il est encore mineur et ne devient pas apatride. Le Conseil d’Etat constate cette perte par arrêté.
+Lorsque la filiation est reconnue ultérieurement, l’enfant trouvé perd le droit de cité acquis conformément à l’article 10, si elle ou il est encore mineur et ne devient pas apatride. Le Conseil d’Etat constate cette perte par arrêté.
 
 ### Chapitre II Perte par décision de l’autorité
 
 #### Section 1 Renonciation
 
-##### Art. 33 Conditions <a id="art-33"></a>
+##### Art. 47 Conditions <a id="art-47"></a>
 
-<sup>1</sup> Tout citoyen genevois peut demander à être libéré des liens de la nationalité genevoise :
+<sup>1</sup> Toute citoyenne et tout citoyen genevois peut demander à être libéré du droit de cité genevois :
 
-- a)  s’il est domicilié en dehors du canton et possède la nationalité d’un autre canton;
-- b)  s’il est domicilié à l’étranger et a une nationalité étrangère acquise ou assurée.
+- a)  si elle ou il est domicilié en dehors du canton et possède le droit de cité d’un autre canton;
+- b)  si elle ou il est domicilié à l’étranger et a une nationalité étrangère acquise ou assurée.
 
-##### Enfants mineurs
+<sup>2</sup> Toute citoyenne et tout citoyen genevois qui demande à être libéré de son droit de cité genevois dans les conditions mentionnées à l’alinéa 1, lettre b, perd la nationalité suisse, pour autant qu’elle ou il ne possède pas le droit de cité d’un autre canton.
 
-<sup>2</sup> Les enfants mineurs sous autorité parentale du requérant sont compris dans sa libération des liens de la nationalité genevoise, s’ils remplissent les conditions précitées sous réserve du droit fédéral.
+##### Personnes mineures
 
-<sup>3</sup> Le mineur qui présente une demande de libération à titre individuel doit produire l’assentiment de son représentant légal.
+<sup>3</sup> Sur demande expresse de la personne requérante, les enfants mineurs qui sont soumis à l'exercice exclusif de son autorité parentale sont compris dans sa libération des liens du droit de cité genevois s'ils remplissent les conditions énumérées à l'alinéa 1, sous réserve du droit fédéral. Le consentement de l'autre parent est nécessaire si la personne requérante ne bénéficie pas de l'exercice exclusif de l'autorité parentale. Les décisions de l'autorité de protection de l'enfant sont réservées.
 
-###### Art. 34 Procédure <a id="art-34"></a>
+<sup>4</sup> La personne mineure qui présente une demande de libération à titre individuel doit produire l’assentiment de la détentrice ou du détenteur exclusif de l’autorité parentale et, le cas échéant, celui de l’autre parent aux conditions fixées par l’alinéa 3.
 
-<sup>1</sup> La demande de libération des liens de la nationalité genevoise est adressée au Conseil d’Etat; ce dernier en donne connaissance à la commune d’origine du candidat.
+###### Art. 48 Procédure <a id="art-48"></a>
 
-<sup>2</sup> Si le Conseil d’Etat estime, après avoir fait procéder à une enquête, que la demande peut être acceptée, il établit un acte de libération des liens de la nationalité genevoise mentionnant toutes les personnes comprises dans sa décision.
+<sup>1</sup> La demande de libération des liens du droit de cité genevois est adressée au département; ce dernier en donne connaissance à la commune d’origine de la personne requérante.
 
-<sup>3</sup> Le Conseil d’Etat notifie sa décision :
+<sup>2</sup> Après avoir fait procéder à une enquête, le département communique son préavis au Conseil d’Etat.
 
-- a)  à l’intéressé, si la demande a été présentée en vertu de l’article 33, alinéa 1<sup>(14)</sup>, lettre a, de la présente loi;
-- b)  au Département fédéral de justice et police si la demande a été présentée en vertu de l’article 33, alinéa 1<sup>(14)</sup>, lettre b, de la présente loi.
+<sup>3</sup> Si le Conseil d’Etat estime que la demande peut être acceptée, il établit un acte de libération des liens du droit de cité genevois mentionnant toutes les personnes comprises dans sa décision.
+
+<sup>4</sup> Le Conseil d’Etat notifie sa décision :
+
+- a)  à la personne intéressée, si la demande a été présentée en vertu de l’article 47, alinéa 1, lettre a;
+- b)  à l’autorité fédérale si la demande a été présentée en vertu de l’article 47, alinéa 1, lettre b.
 
 ##### Emolument
 
-<sup>4</sup> Le Conseil d’Etat perçoit un émolument de chancellerie pour la libération.
+<sup>5</sup> Un émolument est perçu pour la libération.
 
-#### Section 2 Annulation et retrait par décision de l’autorité cantonale
+#### Section 2 Annulation par décision de l’autorité cantonale
 
-##### Art. 35<sup>(13)</sup> Annulation par l’autorité <a id="art-35"></a>
+##### Art. 49 Annulation par décision du Conseil d’Etat <a id="art-49"></a>
 
-<sup>1</sup> Le Conseil d’Etat peut annuler la naturalisation genevoise ou la réintégration dans la nationalité genevoise obtenue par des déclarations mensongères ou par la dissimulation de faits essentiels.
+<sup>1</sup> Le Conseil d'Etat peut annuler le droit de cité genevois ou la réintégration dans le droit de cité genevois obtenus par des déclarations mensongères ou par la dissimulation de faits essentiels.
 
-<sup>2</sup> La naturalisation ou la réintégration peut être annulée dans un délai de 2 ans après que le Conseil d’Etat a eu connaissance de l’état de fait juridiquement pertinent, mais au plus tard 8 ans après l’octroi de la nationalité genevoise. Un nouveau délai de prescription de 2 ans commence à courir après tout acte d’instruction signalé à la personne naturalisée ou réintégrée. Les délais de prescription sont suspendus pendant la procédure de recours.
+<sup>2</sup> Le Conseil d'Etat peut annuler la naturalisation ou la réintégration dans un délai de 2 ans après qu'il a eu connaissance de l'état de fait juridiquement pertinent, mais au plus tard 8 ans après l'octroi du droit de cité genevois. Un nouveau délai de prescription de 2 ans commence à courir après tout acte d'instruction signalé à la personne naturalisée ou réintégrée. Les délais de prescription sont suspendus pendant la procédure de recours.
 
-##### Art. 36 Procédure <a id="art-36"></a>
+##### Art. 50 Procédure <a id="art-50"></a>
 
-<sup>1</sup> Le citoyen genevois qui fait l’objet d’une procédure d’annulation ou de retrait de la nationalité genevoise doit en être informé par le Conseil d’Etat et être invité à faire valoir ses moyens. Les membres de la famille également concernés par cette procédure sont avisés individuellement.
+<sup>1</sup> La citoyenne ou le citoyen genevois qui fait l’objet d’une procédure d’annulation du droit de cité genevois doit en être informé, par écrit, par le département qui doit l'inviter à exercer son droit d’être entendu. Les membres de la famille également concernés par cette procédure sont avisés individuellement.
 
-<sup>2</sup> Si le lieu de résidence de l’intéressé est inconnu, l’avis est publié dans la Feuille d’avis officielle.
+<sup>2</sup> Si le lieu de résidence de la personne intéressée est inconnu, l’avis est publié dans la Feuille d’avis officielle.
 
-##### Personnes comprises dans l’annulation de la nationalité
+##### Personnes comprises dans l’annulation du droit de cité genevois
 
-<sup>3</sup> L’annulation fait perdre la nationalité genevoise aux membres de la famille qui l’ont acquise en vertu de la décision annulée. Font exception les enfants qui, au moment où la décision d’annulation est prise, ont atteint l’âge de 16 ans et remplissent les conditions prévues aux articles 11 et 12.<sup>(13)</sup>
+<sup>3</sup> L'annulation fait perdre le droit de cité genevois aux membres de la famille qui l'ont acquis en vertu de la décision annulée. Font exception les enfants qui deviendraient apatrides ensuite de l’annulation ou ceux qui, au moment où la décision d'annulation est prise, ont atteint l'âge de 16 ans et remplissent les conditions prévues aux articles 17 à 26.
 
 ##### Publication
 
-<sup>4</sup> Le Conseil d’Etat fait publier dans la Feuille d’avis officielle le nom des personnes à qui la nationalité genevoise a été retirée.
+<sup>4</sup> Le Conseil d'Etat fait publier dans la Feuille d'avis officielle le nom des personnes dont le droit de cité genevois, respectivement la nationalité suisse, a été annulé.
 
 #### Section 3 Annulation et retrait par décision de l’autorité fédérale
 
-##### Art. 37<sup>(13)</sup> Annulation <a id="art-37"></a>
+##### Art. 51 Annulation <a id="art-51"></a>
 
-La naturalisation ou la réintégration accordée en application de la loi fédérale peut être annulée par l’autorité fédérale dans un délai de 2 ans après que le Conseil d’Etat a eu connaissance de l’état de fait juridiquement pertinent, mais au plus tard 8 ans après l’octroi de la nationalité genevoise. Un nouveau délai de prescription de 2 ans commence à courir après tout acte d’instruction signalé à la personne naturalisée ou réintégrée. Les délais de prescription sont suspendus pendant la procédure de recours.
+La naturalisation ou la réintégration accordée en application de la loi fédérale peut être annulée par l'autorité fédérale dans un délai de 2 ans après que le Conseil d'Etat a eu connaissance de l'état de fait juridiquement pertinent, mais au plus tard 8 ans après l'octroi du droit de cité genevois. Un nouveau délai de prescription de 2 ans commence à courir après tout acte d'instruction signalé à la personne naturalisée ou réintégrée. Les délais de prescription sont suspendus pendant la procédure de recours.
 
-##### Art. 38 Doubles nationaux <a id="art-38"></a>
+##### Art. 52 Retrait <a id="art-52"></a>
 
-L’autorité fédérale peut en tout temps, avec l’assentiment du Conseil d’Etat, retirer la nationalité suisse et genevoise à un double national, si sa conduite porte une grave atteinte aux intérêts ou au renom de la Suisse.
+<sup>1</sup> L’autorité fédérale peut en tout temps, avec l’assentiment du Conseil d’Etat, retirer la nationalité suisse et le droit de cité genevois à une personne double nationale, si sa conduite porte gravement atteinte aux intérêts ou au renom de la Suisse.
 
-#### Section 4 Effets de la perte de la nationalité genevoise
+<sup>2</sup> Lorsque l’intérêt de l’enfant mineur de la personne concernée s’y oppose, le Conseil d'Etat ne donne pas son consentement.
 
-##### Art. 39 Effets de la perte de la nationalité <a id="art-39"></a>
+#### Section 4 Effets de la perte du droit de cité genevois
 
-La perte de la nationalité genevoise prend effet :
+##### Art. 53 Effets <a id="art-53"></a>
 
-- a)  à la date de l’arrêté du Conseil d’Etat, pour le Confédéré libéré des liens de la nationalité genevoise;
-- b)  à la date de la notification ou, à défaut, de la publication dans la Feuille fédérale par l’autorité fédérale, pour l’étranger libéré des liens de la nationalité genevoise;
-- c)  à la date de l’arrêté du Conseil d’Etat, pour le Confédéré ou l’étranger dont la naturalisation genevoise a été annulée en vertu de l’article 35 de la présente loi;
-- d)  à la date de la décision de l’autorité fédérale, pour l’étranger à qui la nationalité genevoise a été retirée en vertu des articles 37 ou 38 de la présente loi.
+La perte du droit de cité genevois prend effet :
+
+- a)  à la date de l’arrêté du Conseil d’Etat, pour la personne confédérée libérée des liens du droit de cité genevois;
+- b)  à la date de la notification ou, à défaut, de la publication dans la Feuille fédérale par l’autorité fédérale, pour la personne étrangère libérée des liens du droit de cité genevois;
+- c)  à la date de l’entrée en force de l’arrêté du Conseil d’Etat, pour la personne confédérée ou étrangère dont le droit de cité genevois a été annulé en vertu de l’article 49;
+- d)  à la date de l’entrée en force de la décision de l’autorité fédérale, pour la personne étrangère dont le droit de cité genevois a été retiré ou annulé en vertu des articles 51 ou 52.
 
 ## Titre IV Acquisition et perte du droit de cité communal
 
 ### Chapitre I Acquisition d’un nouveau droit de cité communal
 
-#### Art. 40 Conditions <a id="art-40"></a>
+#### Art. 54 Conditions <a id="art-54"></a>
 
-Le citoyen genevois peut demander d’acquérir :
+La citoyenne ou le citoyen genevois peut demander d’acquérir :
 
-- a)  le droit de cité de sa commune de domicile s’il y a résidé d’une manière effective pendant 2 ans dont les 12 mois qui précèdent sa requête;
-- b)  le droit de cité de son conjoint ou de son partenaire enregistré lorsqu’il était célibataire.<sup>(7)</sup>
+- a)  le droit de cité de sa commune de domicile si elle ou il y a résidé d’une manière effective pendant 2 ans dont les 12 mois qui précèdent sa requête;
+- b)  le droit de cité de sa conjointe ou son conjoint ou de sa ou son partenaire enregistré lorsqu’elle ou il était célibataire.
 
-#### Art. 41 Conjoint, partenaire enregistré et enfants<sup>(7)</sup> <a id="art-41"></a>
+#### Art. 55 La conjointe ou le conjoint, la ou le partenaire enregistré et les enfants <a id="art-55"></a>
 
-<sup>1</sup> Lorsque la requête émane d’un citoyen marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint ou le partenaire enregistré que si ce dernier y consent par écrit.<sup>(7)</sup>
+<sup>1</sup> Lorsque la requête émane d’une personne mariée ou liée par un partenariat enregistré, elle n’inclut la conjointe ou le conjoint ou la ou le partenaire enregistré que si cette dernière ou ce dernier y consent par écrit.
 
-<sup>2</sup> Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité parentale.
+<sup>2</sup> Les enfants mineurs de la personne requérante sont compris dans sa requête. Ceux-ci doivent y consentir par écrit s’ils ont plus de 16 ans. Le consentement de l’autre parent est en outre nécessaire si la personne requérante n'est pas titulaire de l’exercice exclusif de l’autorité parentale. Les décisions de l’autorité de protection de l’enfant sont réservées.
 
-<sup>3</sup> Le mineur genevois qui présente une demande de droit de cité communal à titre individuel doit produire l’assentiment de son représentant légal.
+<sup>3</sup> La personne mineure genevoise qui présente une demande de droit de cité communal à titre individuel doit apporter la preuve du consentement de ses deux parents, en cas d’autorité parentale conjointe. La réserve prévue à l’alinéa 2 est également applicable.
 
-#### Art. 42 Procédure <a id="art-42"></a>
+#### Art. 56 Procédure <a id="art-56"></a>
 
-Le candidat présente sa requête sur une formule ad hoc auprès du conseil administratif ou du maire de la commune concernée.
+La personne requérante présente sa requête auprès du Conseil administratif ou de la ou du maire de la commune concernée.
 
-#### Art. 43 Octroi du droit de cité communal <a id="art-43"></a>
+#### Art. 57 Octroi du droit de cité communal <a id="art-57"></a>
 
-Le conseil administratif ou le maire examine si le candidat remplit les conditions prévues à l’article 40 et décide de l’octroi au requérant du droit de cité communal.
+Le Conseil administratif ou la ou le maire examine si la personne requérante remplit les conditions prévues à l’article 54 et décide de l’octroi du droit de cité communal.
 
-#### Art. 44 Emolument <a id="art-44"></a>
+#### Art. 58 Emolument <a id="art-58"></a>
 
 <sup>1</sup> Un émolument n’excédant pas 100 francs peut être perçu.
 
-<sup>2</sup> Toutefois, aucun émolument ne peut être exigé du citoyen genevois qui est domicilié sur le territoire de la commune et y a vécu pendant au moins 10 ans.
+<sup>2</sup> Toutefois, aucun émolument ne peut être exigé de la citoyenne ou du citoyen genevois qui est domicilié sur le territoire de la commune et y a vécu pendant 10 ans au moins, dont les 5 dernières années de manière ininterrompue.
 
-#### Art. 45 Communication <a id="art-45"></a>
+#### Art. 59 Communication <a id="art-59"></a>
 
-La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations<sup>(18)</sup>.
+La décision de l’octroi du droit de cité communal est communiquée par le Conseil administratif ou la ou le maire au service état civil, naturalisations et légalisations.
 
-#### Art. 46 Refus <a id="art-46"></a>
+#### Art. 60 Refus <a id="art-60"></a>
 
-Le conseil administratif ou le maire qui refuse le droit de cité communique sa décision à l’intéressé.
+Le Conseil administratif ou la ou le maire qui refuse le droit de cité communal communique par écrit sa décision à la personne concernée.
 
-#### Art. 47 Réintégration <a id="art-47"></a>
+#### Art. 61 Réintégration <a id="art-61"></a>
 
-<sup>1</sup> La Genevoise qui a perdu son droit de cité par mariage avec un Genevois originaire d’une autre commune peut demander gratuitement sa réintégration dans son droit de cité de célibataire.
+<sup>1</sup> La citoyenne genevoise qui a perdu son droit de cité par mariage avec un citoyen genevois originaire d’une autre commune peut demander gratuitement sa réintégration dans son droit de cité de célibataire.
 
-<sup>2</sup> Le Genevois qui a perdu son droit de cité par acquisition de celui d’une autre commune peut demander sa réintégration dans son ancien droit de cité.
+<sup>2</sup> La citoyenne ou le citoyen genevois qui a perdu son droit de cité par acquisition de celui d’une autre commune peut demander sa réintégration dans son ancien droit de cité.
 
 ### Chapitre II Perte du droit de cité communal
 
-#### Art. 48 Par le seul effet de la loi <a id="art-48"></a>
+#### Art. 62 Par le seul effet de la loi <a id="art-62"></a>
 
-Le Genevois perd son droit de cité communal lorsqu’il acquiert le droit de cité d’une autre commune du canton, en application de l’article 40 de la présente loi, sous réserve d’une déclaration expresse dans les 3 mois qui suivent, auprès de l’autorité compétente.
+La citoyenne ou le citoyen genevois qui acquiert le droit de cité d’une autre commune du canton de Genève garde son droit de cité communal, en application de l’article 54, à moins qu’elle ou il n’ait signé une déclaration de renonciation avant le prononcé de l’acquisition de son nouveau droit de cité communal.
 
-#### Art. 49 Par décision de l’autorité <a id="art-49"></a>
+#### Art. 63 Par décision de l’autorité communale <a id="art-63"></a>
 
-Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, demander au conseil administratif ou au maire de la commune concernée d’être libéré du droit de cité communal, s’il est domicilié en dehors de la commune.
+<sup>1</sup> La citoyenne ou le citoyen genevois peut, si elle ou il conserve au moins un droit de cité communal, demander au Conseil administratif ou à la ou au maire de la commune concernée d’être libéré du droit de cité communal, si elle ou il est domicilié en dehors de la commune.
 
-#### Art. 50 Procédure <a id="art-50"></a>
+<sup>2</sup> Le Conseil administratif ou la ou le maire libère la personne requérante, de même que ses enfants mineurs et sa conjointe ou son conjoint ou sa ou son partenaire enregistré, sous réserve de leur accord formel, de son droit de cité communal.
 
-<sup>1</sup> Le candidat présente sa requête sur une formule ad hoc au conseil administratif ou au maire de la commune de laquelle il entend renoncer au droit de cité.
+<sup>3</sup> Aucune taxe n’est perçue.
 
-<sup>2</sup> Le citoyen genevois mineur qui présente une demande de libération de droit de cité communal doit produire l’assentiment de son représentant légal.
+#### Art. 64 Procédure <a id="art-64"></a>
 
-#### Art. 51 Décision <a id="art-51"></a>
+<sup>1</sup> La personne requérante présente sa requête au Conseil administratif ou à la ou au maire de la commune de laquelle elle entend renoncer au droit de cité.
 
-<sup>1</sup> Le conseil administratif ou le maire libère le requérant, de même que ses enfants mineurs et son conjoint ou son partenaire enregistré, sous réserve de l’accord formel de celui-ci, de son droit de cité communal.<sup>(7)</sup>
+<sup>2</sup> Sur demande expresse de la personne requérante, les enfants mineurs qui sont soumis à l’exercice exclusif de son autorité parentale sont compris dans sa libération s’ils remplissent les autres conditions légales. Le consentement de l’autre parent est nécessaire si la personne requérante ne bénéficie pas de l’exercice exclusif de l’autorité parentale. Les décisions de l’autorité de protection de l’enfant sont réservées.
 
-<sup>2</sup> Aucune taxe n’est perçue.
+<sup>3</sup> La citoyenne ou le citoyen genevois mineur qui présente une demande de libération du droit de cité communal doit apporter la preuve du consentement de ses deux parents, en cas d’autorité parentale conjointe. Les décisions de l’autorité de protection de l’enfant sont réservées.
 
-#### Art. 52 Communication et effets <a id="art-52"></a>
+#### Art. 65 Communication et effets <a id="art-65"></a>
 
-La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations<sup>(18)</sup> et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par le Conseil administratif ou la ou le maire de la commune concernée au service état civil, naturalisations et légalisations et prend effet à cette date.
 
-## Titre V Définitions<sup>(8)</sup>
+## Titre V Dispositions finales et transitoires
 
-### Art. 53 Termes <a id="art-53ter"></a>
-
-<sup>1</sup> Les termes « Confédéré », « étranger », « conjoint », « partenaire enregistré » « Genevois », « citoyen suisse », « citoyen genevois », « mineur », « candidat », désignent les personnes des deux sexes.<sup>(7)</sup>
-
-### Majorité et minorité
-
-<sup>2</sup> Dans la présente loi, la majorité et la minorité sont déterminées par l’article 14 du code civil.
-
-### Etranger
-
-<sup>3</sup> Dans la présente loi, le terme étranger désigne :
-
-- a)  la personne qui n’a pas la nationalité suisse mais possède une nationalité étrangère;
-- b)  la personne sans nationalité;
-- c)  la personne dont la nationalité est inconnue.
-
-### Titre VI<sup>(5)</sup> Dispositions finales et transitoires
-
-#### Art. 54 Règlement d’application <a id="art-54"></a>
+### Art. 66 Règlement d’application <a id="art-66"></a>
 
 <sup>1</sup> Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 
-<sup>2</sup> Le Conseil d’Etat désigne le département compétent en matière d’acquisition et de perte de la nationalité genevoise.
+<sup>2</sup> Le Conseil d’Etat désigne le département compétent en matière d’acquisition et de perte du droit de cité genevois.
 
-#### Art. 55 Clause abrogatoire <a id="art-55"></a>
+### Art. 67 Clause abrogatoire <a id="art-67"></a>
 
-La loi sur la nationalité genevoise, du 16 décembre 1955, est abrogée.
+La loi sur la nationalité genevoise, du 13 mars 1992, est abrogée.
 
-#### Art. 56 Entrée en vigueur <a id="art-56"></a>
+### Art. 68 Entrée en vigueur <a id="art-68"></a>
 
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-#### Art. 57 Dispositions transitoires <a id="art-57"></a>
+### Art. 69 Dispositions transitoires <a id="art-69"></a>
 
-<sup>1</sup> La présente loi s’applique à toutes les demandes pendantes lors de son entrée en vigueur.
+<sup>1</sup> Les articles 50 et 51 de la loi fédérale sont applicables à toutes les demandes d’octroi de la nationalité suisse pendantes lors de l'entrée en vigueur de la présente loi.
 
-<sup>2</sup> Elle n’est néanmoins pas applicable aux demandes de naturalisation dont le Grand Conseil est déjà saisi lors de son entrée en vigueur, lesquelles restent régies par l’ancien droit.
+<sup>2</sup> Les articles 50 et 51 de la loi fédérale sont applicables par analogie à toutes les demandes relatives au droit de cité genevois et au droit de cité communal pendantes lors de l'entrée en vigueur de la présente loi.
 
-#### Art. 58<sup>(15)</sup> Dérogation temporaire aux articles 24 et 25, alinéa 3 <a id="art-58"></a>
+### Art. 70 Dérogation temporaire aux articles 37 et 38, alinéa 3, lettre a <a id="art-70"></a>
 
-<sup>1</sup> En raison de la situation sanitaire et des prescriptions en matière d’hygiène et de distance sociale en vue de contenir et d’atténuer l’épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, il peut être dérogé, jusqu’au 30 juin 2022, à la prestation de serment publique, notamment en procédant par écrit à l’engagement solennel prévu à l’article 24.<sup>(16)</sup>
+<sup>1</sup> En raison de la situation sanitaire et des prescriptions en matière d’hygiène et de distance sociale en vue de contenir et d'atténuer l’épidémie du coronavirus à laquelle la Suisse est confrontée depuis le mois de mars 2020, il peut être dérogé, jusqu’au 30 juin 2022, à la prestation de serment publique, notamment en procédant par écrit à l’engagement solennel prévu à l’article 24.
 
-<sup>2</sup> En dérogation à l’article 25, alinéa 3, l’acquisition de la nationalité genevoise intervient à la date à laquelle le Conseil d’Etat prend acte de l’engagement écrit.
+<sup>2</sup> En dérogation à l’article 38, alinéa 3, lettre a, l’acquisition de la nationalité genevoise intervient à la date à laquelle le Conseil d’Etat prend acte de l’engagement écrit.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur A 4 05 L sur la nationalité genevoise 13.03.1992 21.07.1992 
+### Date Entrée en RSG Intitulé d'adoption vigueur A 4 05 L sur le droit de cité genevois 02.03.2023 01.09.2024 
 
-Modifications :
-
-- 1. a. : 23 16.12.1994 11.02.1995 2. n.t. : 22/3 18.12.1997 07.02.1998 3. n.t. : 6/3, 6/4, 9/1, 15, 16/3, 18/1, 19, 23.01.1998 21.03.1998 20/1, 21, 22/1;
-- a. : 16/4
-
-4\. n. : (d. : 16/2-4 >> 16/3-5) 16/2; 14.05.1998 11.07.1998 n.t. : 16/1, 16/3 5. n. : 53A, chap. II du titre V >> titre VI; 11.06.1999 01.01.2000 n.t. : titre V 6. n. : (d. : 8 >> 9) 8; 31.08.2000 28.10.2000 n.t. : 5, 6, 7, 11/2, 22;
-
-- a. : 9
-
-7\. n.t. : 5/1, 5/3, 6 (note), 6/1, 9 phr. 1, 24 24.01.2008 01.07.2008 phr. 1, 40/b, 41 (note), 41/1, 51/1, 53/1 8. n.t. : 15, 18/1, 19, titre V; 18.09.2008 01.01.2009 a. : 17, 20, 21, 46/2, chap. I du titre V, 53A 9. n.t. : 11/3 21.03.2013 18.05.2013 10. n.t. : rectification selon 7C/1, B 2 05 (45, 15.05.2014 15.05.2014 52) 11. n.t. : 12/f 23.01.2015 21.03.2015 12. n.t. : 18/4, 22; a. : 18/2 27.01.2017 01.06.2017 13. n. : 18/2; 24.11.2017 04.04.2018 n.t. : 1/1b, 2, 4/1, 11/2, 11/3, 12/b, 35, 36/3, 37;
-
-- a. : 3
-
-14\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3a, 34/3b, 45, 52) 15. n. : 58 12.05.2020 12.05.2020 16. n.t. : 58/1 29.04.2021 26.06.2021 17. n.t. : rectification selon 7C/1, B 2 05 (45, 01.11.2022 01.11.2022 52) 18. n.t. : rectification selon 7C/1, B 2 05 (45, 29.08.2023 29.08.2023 52)
+Modification :  néant
