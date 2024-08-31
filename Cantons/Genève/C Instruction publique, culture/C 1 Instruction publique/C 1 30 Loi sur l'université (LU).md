@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2023-07-01"
+version_date: "2024-09-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -109,7 +109,9 @@ L’expression des vues et intérêts des membres de la communauté universitair
 
 <sup>3</sup> Sauf dérogation prévue par le règlement sur le personnel de l’université, la procédure d’engagement de celuici s’ouvre par une inscription publique. Pour les postes renouvelables du corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche, à qualifications équivalentes, la préférence est donnée à la personne qui appartient au sexe sous-représenté.
 
-<sup>4</sup> Le règlement sur le personnel prévoit que, avec l’autorisation du Conseil d’Etat, l’université peut, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, procéder à un rachat de caisse de pension ou dépasser l’âge de la retraite ou le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
+<sup>4</sup> Le règlement sur le personnel prévoit que, avec l’autorisation du Conseil d’Etat, l’université peut, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, procéder à un rachat de caisse de pension ou dépasser le montant maximum du traitement pour la fonction afin de s’assurer ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.<sup>(13)</sup>
+
+<sup>5</sup> Le règlement interne sur le personnel prévoit que le rectorat peut autoriser la cessation des rapports de service d’une ou d'un membre du personnel au-delà de l’âge limite, mais pas au-delà de 67 ans.<sup>(13)</sup>
 
 ### Art. 14 Activités accessoires <a id="art-14"></a>
 
@@ -584,3 +586,4 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 | 10. n. : 43/5, 43/6, 43/7 | 10.04.2019 08.06.2019 |
 | 11. n. : 18A | 14.10.2022 10.12.2022 |
 | 12. n. : 3/3 | 23.03.2023 01.07.2023 |
+| 13. n. : 13/5; n.t. : 13/4 | 23.11.2023 01.09.2024 |

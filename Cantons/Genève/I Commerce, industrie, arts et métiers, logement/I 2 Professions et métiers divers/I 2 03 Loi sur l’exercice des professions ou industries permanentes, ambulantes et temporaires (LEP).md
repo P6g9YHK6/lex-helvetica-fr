@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2023-08-29"
+version_date: "2024-09-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 <a id="art-1"></a>
 
-<sup>1</sup> Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au département des finances, des ressources humaines et des affaires extérieures<sup>(21)</sup>. Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
+<sup>1</sup> Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au département des finances, des ressources humaines et des affaires extérieures<sup>(22)</sup>. Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
 
 <sup>2</sup> C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au registre du commerce dans les cas prévus par la loi.
 
@@ -252,7 +252,7 @@ Deuxième catégorie : quincaillerie, ustensiles neufs, miroiterie, poterie, cou
 | pour 1 semestre | 16 fr. |
 | pour 1 année | 25 fr. |
 
-<sup>2</sup> Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les personnes de nationalité genevoise, ainsi qu’aux étrangers au canton qui justifient, par la production de leur permis de séjour ou d’établissement, être domiciliés dans le canton depuis trois ans au moins lorsqu’ils sollicitent la patente.
+<sup>2</sup> Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les personnes de nationalité suisse, ainsi qu’aux personnes étrangères qui justifient, par la production de leur permis de séjour ou d’établissement, être domiciliées dans le canton depuis 3 ans au moins lorsqu’elles sollicitent la patente.<sup>(21)</sup>
 
 <sup>3</sup> Celle-ci ne peut être délivrée pour une durée autre que celles prévues au tableau ci-dessus.
 
@@ -395,4 +395,5 @@ Modifications :
 | 18. n.t. : rectification selon 7C/1, B 2 05 (4) | 14.05.2019 14.05.2019 |
 | 19. n. : 4/2; n.t. : 6/2b, 19 | 17.01.2020 04.07.2020 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 31.08.2021 31.08.2021 |
-| 21. n.t. : rectification selon 7C/1, B 2 05 (1/1) | 29.08.2023 29.08.2023 |
+| 21. n.t. : 20/2 | 02.03.2023 01.09.2024 |
+| 22. n.t. : rectification selon 7C/1, B 2 05 (1/1) | 29.08.2023 29.08.2023 |
