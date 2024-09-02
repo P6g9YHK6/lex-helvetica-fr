@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20%28maladie%E2%80%A6%20%282008%29.md) | Ordonnance de l'OVF du 23 mai 2008 concernant la vaccination contre la fièvre catarrhale du mouton (maladie de la langue bleue) en 2008 |  | 2008-06-01 | 2008-06-01 ([RO 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202009.md) | Ordonnance de l'OVF du 14 janvier 2009 concernant la vaccination contre la fièvre catarrhale du mouton en 2009 |  | 2009-02-01 | 2009-02-01 ([RO 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202010.md) | Ordonnance de l'OVF du 13 janvier 2010 concernant la vaccination contre la fièvre catarrhale du mouton en 2010 |  | 2010-02-01 | 2010-02-01 ([RO 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
+| [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%E2%80%99OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20la%20propagation%20de%20la%20fi%C3%A8vre%E2%80%A6.md) | Ordonnance de l’OSAV du 2 septembre 2024 instituant des mesures destinées à prévenir la propagation de la fièvre catarrhale du mouton |  | 2024-09-03 | 2024-09-03 ([RO 2024 473](https://fedlex.data.admin.ch/eli/oc/2024/473)) |
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6.md) | Ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public |  | 2012-01-01 | 2024-02-01 ([RO 2024 8](https://fedlex.data.admin.ch/eli/oc/2024/8)) |
 | [916.403](916.403%20Ordonnance%20sur%20l%27aide%20aux%20services%20de%20sant%C3%A9%20animale%20%28OSSAn%29.md) | Ordonnance du 7 octobre 2020 sur l'aide aux services de santé animale | OSSAn | 2020-12-01 | 2020-12-01 ([RO 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.403.1](916.403.1%20Ordonnance%20instituant%20des%20mesures%20pr%C3%A9ventives%20urgentes%20destin%C3%A9es%20%C3%A0%20emp%C3%AAcher%20l%27introduction%E2%80%A6%20%282005%29.md) | Ordonnance du 21 octobre 2005 instituant des mesures préventives urgentes destinées à empêcher l'introduction de la peste aviaire classique |  | 2005-10-25 | 2005-10-25 ([RO 2005 4845](https://fedlex.data.admin.ch/eli/oc/2005/655)) |
