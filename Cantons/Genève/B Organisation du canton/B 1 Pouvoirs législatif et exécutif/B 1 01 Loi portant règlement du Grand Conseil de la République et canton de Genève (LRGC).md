@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2024-08-24"
+version_date: "2024-09-14"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -2031,7 +2031,7 @@ Toute commission peut désigner dans son sein des sous-commissions.
 
 <sup>2</sup> Lorsqu’un fonctionnaire doit être entendu, le président de la commission en informe préalablement, par écrit, le chef du département intéressé.
 
-<sup>3</sup> Le Conseil d’Etat peut être représenté aux séances de commission. Toutefois, dans des situations particulières, la commission peut inviter préalablement le Conseil d’Etat à s’abstenir de se faire représenter aux séances.<sup>(19)</sup>
+<sup>3</sup> Le Conseil d’Etat peut être représenté aux séances de commission, sauf décision contraire de la commission communiquée préalablement.<sup>(155)</sup>
 
 <sup>4</sup> Toute la correspondance des commissions et sous-commissions est faite par le secrétariat général du Grand Conseil.<sup>(76)</sup>
 
@@ -2165,7 +2165,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 <sup>6</sup> Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique.
 
-<sup>7</sup> La commission peut procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu’elle juge utiles aux services et entités qu’elle est chargée de surveiller sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.<sup>(111)</sup>
+<sup>7</sup> La commission peut procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement, en dérogation à l’article 192, alinéa 2, de la présente loi, les renseignements et documents qu’elle juge utiles aux services et entités qu’elle est chargée de surveiller sans que le secret de fonction lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.<sup>(155)</sup>
 
 <sup>8</sup> La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d’Etat. Elle ne peut casser ou modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.<sup>(45)</sup>
 
@@ -2858,3 +2858,4 @@ Modifications :
 | 152.  n.t. : 140, 141 | 21.03.2024 01.06.2024 |
 | 153.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 | 22.03.2024 22.03.2024 |
 | 154.  n.t. : 18 | 30.05.2024 24.08.2024 |
+| 155.  n.t. : 192/3, 201A/7 | 21.06.2024 14.09.2024 |
