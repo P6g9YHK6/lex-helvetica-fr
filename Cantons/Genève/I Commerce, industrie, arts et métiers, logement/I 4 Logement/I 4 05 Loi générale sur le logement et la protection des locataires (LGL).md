@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2024-01-01"
+version_date: "2024-09-21"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -153,7 +153,7 @@ Dans le cas d’expropriation prévu à l’article 7, l’Etat et les communes 
 - g)  assumer toute autre tâche en matière d’acquisition, d’exploitation ou de mise en valeur d’immeubles ou de constructions d’utilité publique que le Conseil d’Etat ou d’autres collectivités publiques lui confient;
 - h)  favoriser la réalisation d’un programme de logements pour les personnes en formation.<sup>(29)</sup>
 
-<sup>3</sup> La Fondation est déclarée d’utilité publique. Elle est exonérée de tout impôt cantonal et communal sur le bénéfice, le capital, et la liquidation, ainsi que sur l’impôt immobilier complémentaire, de l’impôt sur les gains immobiliers et des droits d’enregistrement.<sup>(52)</sup>
+<sup>3</sup> La Fondation est déclarée d’utilité publique. Elle est exonérée de tout impôt cantonal et communal sur le bénéfice et le capital, de l’impôt immobilier complémentaire, de l’impôt sur les gains immobiliers, des droits d’enregistrement, des droits de succession et de la taxe sur la plus-value résultant d’une mesure d’aménagement du territoire.<sup>(53)</sup>
 
 <sup>4</sup> Son siège est dans le canton de Genève.
 
@@ -237,6 +237,8 @@ qui ont pour but principal la construction, l’acquisition et l’exploitation 
 <sup>3</sup> Chaque fondation présente un rapport d’activité annuel au Conseil d’Etat.
 
 <sup>4</sup> Les fondations immobilières visées aux alinéas 1 et 2 sont exonérées de l’impôt immobilier complémentaire.<sup>(53)</sup>
+
+<sup>5</sup> Les fondations immobilières visées aux alinéas 1 et 2 sont déclarées d’utilité publique. Elles sont exonérées de tout impôt cantonal et communal sur le bénéfice et le capital, de l’impôt sur les gains immobiliers, des droits d’enregistrement, des droits de succession et de la taxe sur la plus-value résultant d’une mesure d’aménagement du territoire.<sup>(53)</sup>
 
 ##### Art. 14B<sup>(28)</sup> Fortune <a id="art-14b"></a>
 
@@ -512,14 +514,11 @@ Les plans techniques et financiers, notamment les normes applicables à l’éta
 
 <sup>3</sup> Les taux d’effort sont les suivants :
 
-- a) pour l’occupation d’un logement d’une pièce de plus que
-
-| le nombre de personnes | 21% |
-|---|---|
-| b) pour une occupation supérieure à celle visée à la lettre a | 19% |
-| c) pour une occupation inférieure à celle visée à la lettre a | 23% |
-| d) en cas de sous-occupation au sens de l’article 31C | 29% |
-| e) lorsque le barème de sortie est atteint | 29%<sup>(43)</sup> |
+- a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes 21%
+- b) pour une occupation supérieure à celle visée à la lettre a 19%
+- c) pour une occupation inférieure à celle visée à la lettre a 23%
+- d) en cas de sous-occupation au sens de l’article 31C 29%
+- e) lorsque le barème de sortie est atteint 29%<sup>(43)</sup>
 
 #### Accès au logement
 
@@ -880,4 +879,5 @@ Modifications et commentaires:
 | 50. n.t. : 31B/3 | 02.07.2021 19.03.2022 |
 | 51. n.t. : 23B/4, 39A/4 | 12.11.2021 01.02.2022 |
 | 52. n.t. : 10/3 | 11.05.2023 01.01.2024 |
-| 53. n. : 14A/4 | 21.06.2024 01.01.2022 |
+| 53. n. : 14A/4; | 21.06.2024 01.01.2022 |
+| n. : 14A/5; n.t. : 10/3 phr. 2 | 21.09.2024 |
