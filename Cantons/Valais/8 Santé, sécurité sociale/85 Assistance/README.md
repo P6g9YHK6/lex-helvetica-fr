@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [850.1](850.1%20Loi%20sur%20l%27int%C3%A9gration%20et%20l%27aide%20sociale%20%28LIAS%29.md) | Loi sur l'intégration et l'aide sociale | LIAS | 2005-01-01 | 2022-01-01 ([VS 2021-157](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1654/pdf_file)) |
 | [850.100](850.100%20Ordonnance%20sur%20l%27int%C3%A9gration%20et%20l%27aide%20sociale%20%28OLIAS%29.md) | Ordonnance sur l'intégration et l'aide sociale | OLIAS | 2005-01-07 | 2024-10-01 ([VS RO/AGS 2024-110](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2564/pdf_file)) |
+| [850.101](850.101%20R%C3%A8glement%20d%27utilisation%20du%20fonds%20cantonal%20pour%20l%27int%C3%A9gration%20socio-professionnelle%20%28RFISP%29.md) | Règlement d'utilisation du fonds cantonal pour l'intégration socio-professionnelle | RFISP | 2024-10-01 | 2024-10-01 ([VS RO/AGS 2024-112](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2570/pdf_file)) |
 | [850.110](850.110%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20personnes%20relevant%20du%20domaine%20de%20l%27asile%20dans%20le%20canton%E2%80%A6.md) | Arrêté concernant la prise en charge des personnes relevant du domaine de l'asile dans le canton du Valais |  | 2004-04-01 | 2008-01-01 |
 | [850.2](850.2%20Loi%20sur%20l%27harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%20socio-professionnelle%20%28LHarm%29.md) | Loi sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle | LHarm | 2005-01-01 | 2015-01-01 |
 | [850.200](850.200%20R%C3%A8glement%20sur%20l%27harmonisation%20du%20financement%20des%20r%C3%A9gimes%20sociaux%20et%20d%27insertion%E2%80%A6.md) | Règlement sur l'harmonisation du financement des régimes sociaux et d'insertion socio-professionnelle |  | 2005-01-01 | 2005-01-01 |
