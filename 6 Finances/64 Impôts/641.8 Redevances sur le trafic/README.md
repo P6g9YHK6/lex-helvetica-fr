@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [641.811.911](641.811.911%20Ordonnance%20du%20DFF%20sur%20l%27indemnisation%20des%20autorit%C3%A9s%20cantonales%20pour%20l%27ex%C3%A9cution%20de%20la%20redevance%E2%80%A6.md) | Ordonnance du DFF du 5 mai 2000 sur l'indemnisation des autorités cantonales pour l'exécution de la redevance sur le trafic des poids lourds |  | 2001-01-01 | 2001-01-01 ([RO 2000 2535](https://fedlex.data.admin.ch/eli/oc/2000/403)) |
 | [641.811.912](641.811.912%20Ordonnance%20du%20DFF%20sur%20l%E2%80%99indemnisation%20de%20l%E2%80%99Office%20f%C3%A9d%C3%A9ral%20de%20la%20douane%20et%20de%20la%20s%C3%A9curit%C3%A9%E2%80%A6%20%282000%29.md) | Ordonnance du DFF du 5 mai 2000 sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds |  | 2001-01-01 | - |
 | [641.811.912](641.811.912%20Ordonnance%20du%20DFF%20sur%20l%E2%80%99indemnisation%20de%20l%E2%80%99Office%20f%C3%A9d%C3%A9ral%20de%20la%20douane%20et%20de%20la%20s%C3%A9curit%C3%A9%E2%80%A6.md) | Ordonnance du DFF du 12 mars 2024 sur l’indemnisation de l’Office fédéral de la douane et de la sécurité des frontières pour l’exécution de la législation sur la redevance sur le trafic des poids lourds |  | 2024-01-01 | 2024-05-01 ([RO 2024 592](https://fedlex.data.admin.ch/eli/oc/2024/592)) |
+| [641.814.2](641.814.2%20Ordonnance%20du%20DFF%20r%C3%A9glant%20le%20montant%20de%20la%20compensation%20pour%20les%20services%20que%20les%20prestataires%E2%80%A6.md) | Ordonnance du DFF du 7 août 2024 réglant le montant de la compensation pour les services que les prestataires du SET et du NETS fournissent en lien avec la perception de la redevance sur le trafic des poids lourds liée aux prestations |  | 2024-10-01 | 2024-10-01 ([RO 2024 455](https://fedlex.data.admin.ch/eli/oc/2024/455)) |
