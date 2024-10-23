@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2024-06-12"
+version_date: "2024-10-24"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -1259,6 +1259,20 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 [^art_87-1]: Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
+##### Art. 87a[^art_87a-1] <a id="art-87a"></a>
+
+<sup>1</sup> Deux ou plusieurs listes peuvent être apparentées par une déclaration écrite concordante de leur mandataire faite à la chancellerie d’Etat au plus tard jusqu’au lundi de la sixième semaine qui précède l’élection.
+
+<sup>2</sup> L’apparentement doit être indiqué sur la liste et sur les bulletins électoraux reproduisant les listes. Si l’apparentement n’est pas indiqué sur le bulletin, il n’en est pas tenu compte pour le calcul de quorum et la répartition des sièges entre les listes.
+
+<sup>3</sup> Le sous-apparentement est interdit.
+
+<sup>4</sup> Les listes apparentées sont considérées comme une liste. Les sièges qu’elle obtient sont répartis entre les listes apparentées selon les règles de l’article 60, à l’exception de la lettre a (quorum).
+
+[^art_87a-1]: Introduit par L du 3 septembre 2024 (FO 2024 N° 37) avec effet au 24 octobre 2024
+
+#### Dépôt des listes des candidates et des candidats
+
 ##### Art. 88[^art_88-1] <a id="art-88"></a>
 
 <sup>1</sup> Les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la huitième semaine qui précède l'élection.
@@ -1329,6 +1343,8 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 [^art_88e-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
+#### Publication
+
 ##### Art. 88f[^art_88f-1] <a id="art-88f"></a>
 
 La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle députée dans la Feuille officielle.
@@ -1339,11 +1355,11 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 ##### Art. 88g[^art_88g-1] <a id="art-88g"></a>
 
-<sup>1</sup> Les articles 47 à 52, 54, 55, 56 alinéa 2 et 57 à 63 sont applicables par analogie en cas d’élection selon le système de la représentation proportionnelle.
+<sup>1</sup> Les articles 47 à 49, 51 et 52, 54, 55, 56, alinéa 2 et 57 à 63 sont applicables par analogie en cas d’élection selon le système de la représentation proportionnelle.
 
 <sup>2</sup> Il en est de même, en cas d'élection à la majorité relative, des articles 77, 78, 79, 84 et 85.
 
-[^art_88g-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+[^art_88g-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et modifié par L du 3 septembre 2024 (FO 2024 N° 37) avec effet au 24 octobre 2024 
 
 #### Indemnités
 
@@ -1388,7 +1404,7 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 [^art_91-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87) 
 
-#### représentation proportionnelle
+#### Système de la représentation proportionnelle
 
 ##### Art. 92[^art_92-1] <a id="art-92"></a>
 
@@ -1450,7 +1466,7 @@ Les dispositions qui régissent l'élection du Grand Conseil sont applicables pa
 
 [^art_95a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et teneur selon L du 4 novembre 2003 (FO 2003 N° 87) 
 
-#### représentation proportionnelle
+#### Système de la représentation proportionnelle
 
 ##### Art. 95b[^art_95b-1] <a id="art-95b"></a>
 
@@ -1493,8 +1509,6 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 <sup>4</sup> Les dispositions qui régissent les élections communales sont applicables sous réserve des dispositions particulières du présent chapitre.
 
 [^art_95e-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 février 2007 (FO 2007 N° 18) 
-
-#### Garantie d'un siège aux anciennes communes
 
 ##### Art. 95f[^art_95f-1] <a id="art-95f"></a>
 
@@ -1834,7 +1848,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 [^art_117-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-#### Chapitre 3<sup>122</sup><sup>)</sup> Motion populaire cantonale 
+#### Chapitre 3<sup>123</sup><sup>)</sup> Motion populaire cantonale 
 
 ##### Principe et objet
 
@@ -1899,7 +1913,7 @@ La motion populaire peut être retirée par sa première ou son premier signatai
 
 [^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
-#### Chapitre 4<sup>129</sup><sup>)</sup> Motion populaire communale 
+#### Chapitre 4<sup>130</sup><sup>)</sup> Motion populaire communale 
 
 ##### Principe et objet
 
@@ -1923,8 +1937,6 @@ Les listes de signatures de la motion populaire doivent indiquer:
 
 [^art_117h-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
 
-##### Manière de signer
-
 ###### Art. 117i[^art_117i-1] <a id="art-117i"></a>
 
 Les dispositions relatives à l'initiative populaire en matière cantonale concernant la manière de signer, prévues à l'article 101 de la présente loi, sont applicables par analogie à la motion populaire.
@@ -1944,6 +1956,8 @@ Les dispositions relatives à l'initiative populaire en matière cantonale conce
 <sup>4</sup> Si la motion a recueilli le nombre prescrit de signatures valables, le Conseil communal la transmet au Conseil général pour inscription à l'ordre du jour de sa prochaine séance.
 
 [^art_117j-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+##### Traitement
 
 ###### Art. 117k[^art_117k-1] <a id="art-117k"></a>
 
@@ -2042,8 +2056,6 @@ Les listes de signatures demandant le référendum doivent être établies par c
 - c) l'échéance du délai pour le dépôt des listes;
 - d) le texte de l'article 101 de la loi.
 
-##### Renvoi
-
 ###### Art. 122 <a id="art-122"></a>
 
 Les dispositions relatives à l'initiative populaire et concernant la signature, l'attestation officielle et les causes de nullité, prévues aux articles 101 à 104 et 106 de la présente loi, sont applicables à la demande de référendum.
@@ -2069,6 +2081,8 @@ La demande de référendum ne peut être retirée.
 ###### Art. 125 <a id="art-125"></a>
 
 Lorsque la demande de référendum a abouti, le Conseil d'Etat soumet l'acte contesté au vote populaire dans les six mois qui suivent l'expiration du délai référendaire.
+
+##### Mesures de publicité
 
 ###### Art. 126[^art_126-1] <a id="art-126"></a>
 
@@ -2106,8 +2120,6 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 
 [^art_128-1]: Teneur selon L du 28 mars 2006 (FO 2006 No 26)
 
-##### Publication
-
 ###### Art. 129 <a id="art-129"></a>
 
 <sup>1</sup> Tout arrêté ou décision d'un Conseil général susceptible d'une demande de référendum doit faire l'objet, dans les meilleurs délais, d'une publication officielle par le Conseil communal.
@@ -2125,6 +2137,8 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 <sup>3</sup> L'article 130, alinéa 2 est applicable par analogie au dépôt de l'annonce au Conseil communal.
 
 [^art_129a-1]: Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017
+
+##### Délai pour la demande de référendum
 
 ###### Art. 130[^art_130-1] <a id="art-130"></a>
 
@@ -2168,15 +2182,15 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
-## Titre IV A[^titre_iv_a147-1]
+## Titre IV A[^titre_iv_a148-1]
 
-[^titre_iv_a147-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^titre_iv_a148-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques, des campagnes électorales et des votations 
 
-### Chapitre premier[^chapitre_premier148-1]
+### Chapitre premier[^chapitre_premier149-1]
 
-[^chapitre_premier148-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_premier149-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
@@ -2229,17 +2243,13 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 [^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 [^art_133e-2]: RSN 601.8
 
-### Chapitre 2[^chapitre_2155-1]
+### Chapitre 2[^chapitre_2156-1]
 
-[^chapitre_2155-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_2156-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques
 
-#### Principe
-
-#### et définition
-
-##### Art. 133f[^art_133f-1] <a id="art-133f"></a>
+#### Art. 133f[^art_133f-1] <a id="art-133f"></a>
 
 <sup>1</sup> Tout parti politique qui dépose des listes de candidats pour des élections cantonales ou communales peut recevoir des dons.
 
@@ -2301,9 +2311,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 3[^chapitre_3161-1]
+### Chapitre 3[^chapitre_3162-1]
 
-[^chapitre_3161-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_3162-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
@@ -2327,9 +2337,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 4[^chapitre_4164-1]
+### Chapitre 4[^chapitre_4165-1]
 
-[^chapitre_4164-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_4165-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
@@ -2397,9 +2407,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133p-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 5[^chapitre_5169-1]
+### Chapitre 5[^chapitre_5170-1]
 
-[^chapitre_5169-1]: Introduit par L du 23 avril 2024 (FO 2024 N° 20) avec effet au 12 juin 2024
+[^chapitre_5170-1]: Introduit par L du 23 avril 2024 (FO 2024 N° 20) avec effet au 12 juin 2024
 
 ### Liens d’intérêts des candidat-e-s à l’élection au Conseil d’Etat et au Conseil des Etats 
 
@@ -2442,8 +2452,6 @@ Les défraiements ne sont pas pris en compte.
 <sup>3</sup> Le recours au Tribunal cantonal contre les décisions du Grand Conseil ou du Conseil d'Etat n'est pas recevable.
 
 [^art_134-1]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-
-### Qualité pour recourir ou déposer une réclamation
 
 #### Art. 135[^art_135-1] <a id="art-135"></a>
 
@@ -2537,6 +2545,8 @@ Le code pénal neuchâtelois, du 20 novembre 1940[^art_139-1], est modifié comm
 ##### Art. 141[^art_141-1] <a id="art-141"></a>
 
 [^art_141-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
+
+#### Loi sur les communes
 
 ##### Art. 142 <a id="art-142"></a>
 
@@ -2684,7 +2694,7 @@ Système majoritaire à deux tours Dépôt des listes de candidats 68 Contenu de
 
 ### Chapitre 4 Élection des députés au Conseil des Etats
 
-Système électoral 87 Dépôt des listes des candidates et des candidats 88 Contenu de la liste 88a Mise au point des listes 88b Report de l'élection 88c Manière de voter 88d Vacance de siège pendant la législature 88e Publication 88f Renvoi 88g Abrogé 89
+Système électoral 87 Apparentements 87a Dépôt des listes des candidates et des candidats 88 Contenu de la liste 88a Mise au point des listes 88b Report de l'élection 88c Manière de voter 88d Vacance de siège pendant la législature 88e Publication 88f Renvoi 88g Abrogé 89
 
 ### Chapitre 5 Élections communales
 
@@ -2795,4 +2805,4 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 e
 
 <sup>78</sup> Teneur selon L du 28 mars 2023 (FO 2023 N°14) avec effet au 3 mai 2023
 
-<sup>122</sup> Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1er avril 2015
+<sup>123</sup> Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1er avril 2015
