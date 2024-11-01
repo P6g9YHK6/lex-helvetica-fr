@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2024-06-01"
+version_date: "2024-11-02"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -193,7 +193,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 ## Logements destinés à la vente
 
-- b)  les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements destinés à la vente doivent être occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs : 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu de travail ou un état de santé ne permettant plus le maintien dans le logement,
+- b)  les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général. Les logements destinés à la vente sont réservés aux personnes assujetties à l’impôt sur le revenu résidant à Genève depuis 4 années au moins; les logements doivent être occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :<sup>(55)</sup> 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu de travail ou un état de santé ne permettant plus le maintien dans le logement,
 
 2° le fait que le propriétaire du bien-fonds ait reçu le ou les appartements concernés en paiement du prix du terrain pour permettre la construction de logements prévus sur son bien-fonds ou une circonstance d’échange analogue, 3° une situation sur le marché du logement ne permettant pas de trouver un acquéreur au prix contrôlé et admis par l’Etat;<sup>(44)</sup>
 
@@ -355,29 +355,29 @@ Modifications et commentaire :
 
 | 1. n.t. : 1, 7 | 23.06.1961 07.05.1961 |
 |---|---|
-| 2. n. : 8-10; n.t. : 5 | 16.11.1962 30.12.1962 |
-| 3. n.t. : intitulé de la loi, 1-2, 6 | 12.12.1964 22.01.1965 |
+| 2. n. : 8, 9, 10; n.t. : 5 | 16.11.1962 30.12.1962 |
+| 3. n.t. : intitulé de la loi, 1, 2, 6 | 12.12.1964 22.01.1965 |
 | 4. n.t. : 7 | 29.05.1970 21.06.1971 |
 | 5. n.t. : 5 | 25.02.1972 08.04.1972 |
 | 6. n.t. : 6/1 | 25.04.1974 01.07.1974 |
 | 7. n. : 5/3; n.t. : 5/2 | 04.12.1977 01.01.1978 |
-| 8. n. : 11; n.t. : intitulé de la loi, 1-3, 6 | 19.05.1978 01.07.1978 |
+| 8. n. : 11; n.t. : intitulé de la loi, 1, 2, 3, 6 | 19.05.1978 01.07.1978 |
 | 9. n.t. : 3, 6/4 | 24.02.1983 23.04.1983 |
-| 10. n. : 2A; n.t. : 1-2, 3-5, 6 | 18.09.1987 26.11.1987 |
+| 10. n. : 2A; n.t. : 1, 2, 3, 4, 5, 6 | 18.09.1987 26.11.1987 |
 | 11. n.t. : 7, 11/2 | 14.04.1988 11.06.1988 |
 | 12. n.t. : 6/7 | 06.05.1988 02.07.1988 |
 | 13. n. : 5A | 15.09.1989 11.11.1989 |
-| 14. n. : (d. : 5A >> 6A) 5A, (d. : 6/9-12 >> 6/10-13) 6/9; n.t. : 6/1-4, 6/7-8, 6/10 | 29.04.1993 26.06.1993 |
+| 14. n. : (d. : 5A >> 6A) 5A, (d. : 6/9-12 >> 6/10-13) 6/9; n.t. : 6/1, 6/2, 6/3, 6/4, 6/7, 6/8, 6/10 | 29.04.1993 26.06.1993 |
 | 15. n.t. : dénomination du département (2A/1, 5/2, 7) | 28.04.1994 25.06.1994 |
 | 16. n.t. : 2A/2, 6 | 23.01.1998 21.03.1998 |
 | 17. n.t. : 6/6 | 11.06.1999 01.01.2000 |
 | 18. n. : 3/3c; n.t. : 3/3a | 16.03.2000 13.05.2000 |
 | 19. n.t. : 2 | 06.04.2001 02.06.2001 |
 | 20. n. : 12; n.t. : 3, 4/4 | 30.08.2001 27.10.2001 |
-| 21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15); n.t. : (d. : 6/11 >> 6/13), 6/4-12 | 27.06.2003 23.08.2003 |
+| 21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15); n.t. : (d. : 6/11 >> 6/13) 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 6/10, 6/11, 6/12 | 27.06.2003 23.08.2003 |
 | 22. n.t. : 2/2, 6/13; a. : 2A | 01.04.2004 29.05.2004 |
 | 23. n.t. : 3/4 | 01.04.2004 29.05.2004 |
-| 24. n. : (d. : 3/5-11 >> 3/6-12) 3/5, (d. : 12/1 >> 12/2) 12/1; n.t. : 3/3, 3/11-12 | 27.08.2004 26.10.2004 |
+| 24. n. : (d. : 3/5-11 >> 3/6-12) 3/5, (d. : 12/1 >> 12/2) 12/1; n.t. : 3/3, 3/11, 3/12 | 27.08.2004 26.10.2004 |
 | 25. n.t. : rectification selon 7C/1, B 2 05 (3, 5A, 7) | 30.05.2006 30.05.2006 |
 | 26. n. : 4A | 24.05.2007 31.07.2007 |
 | 27. n. : 2/3, 12/3; n.t. : 2/2 | 18.09.2009 24.11.2009 |
@@ -409,3 +409,4 @@ Modifications et commentaire :
 | 52. n.t. : 4A/2 | 20.05.2022 20.08.2022 |
 | 53. n.t. : rectification selon 7C/1, B 2 05 (3/7) | 24.05.2023 24.05.2023 |
 | 54. n.t. : 6A | 21.03.2024 01.06.2024 |
+| 55. n.t. : 5/1b phr. 1 | 30.08.2024 02.11.2024 |

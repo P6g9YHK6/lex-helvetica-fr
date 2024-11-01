@@ -4,7 +4,7 @@ nr: "I 4 53"
 title: "Loi sur l’aide à la propriété individuelle"
 short: "LAPI"
 link: "https://www.lexfind.ch/fe/de/tol/30973"
-version_date: "2019-01-19"
+version_date: "2024-11-02"
 type: "Loi"
 in_force_since: "1997-11-01"
 source_format: "pdf"
@@ -28,9 +28,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> La présente loi, sous réserve de l’article 12, peut être appliquée par analogie par les communes qui en émettent la volonté lorsque les logements à construire ou à acquérir sont situés sur leur territoire.
 
-### Art. 2 Nature de l’aide <a id="art-2"></a>
+### Art. 2<sup>(6)</sup> Nature de l’aide <a id="art-2"></a>
 
-L’Etat cautionne et accorde des prêts et consent des avances aux propriétaires aux conditions fixées par la présente loi.
+L’Etat cautionne et accorde des prêts aux propriétaires aux conditions fixées par la présente loi.
 
 ### Art. 3 Cumul d’aides <a id="art-3"></a>
 
@@ -54,9 +54,8 @@ Pour bénéficier de l’aide de l’Etat instituée par la présente loi, le re
 
 ### Art. 6 Aliénation ou opérations analogues <a id="art-6"></a>
 
-<sup>1</sup> Le bénéficiaire doit se libérer du cautionnement et rembourser les avances et les prêts fournis par l’Etat en capital et en intérêts si :
+<sup>1</sup> Le bénéficiaire doit se libérer du cautionnement et rembourser les prêts fournis par l’Etat en capital et en intérêts si :<sup>(6)</sup> a)  le logement en propriété est vendu;
 
-- a)  le logement en propriété est vendu;
 - b)  le logement est loué, sous réserve de l’article 5, lettre b;
 - c)  des droits équivalents économiquement à une aliénation sont concédés sur le logement en propriété.
 
@@ -68,37 +67,55 @@ Pour bénéficier de l’aide de l’Etat instituée par la présente loi, le re
 
 ### Section 1 Financement
 
-#### Art. 7 Financement <a id="art-7"></a>
+#### Art. 7<sup>(6)</sup> Cautionnement <a id="art-7"></a>
 
-<sup>1</sup> Pour la construction ou l’acquisition d’un logement en propriété, l’Etat peut se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% du coût d’acquisition du logement. Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 90% du coût d’acquisition du logement.
+<sup>1</sup> Pour la construction ou l’acquisition d’un logement en propriété, l’Etat peut se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% du coût d’acquisition du logement. Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 95% du coût d’acquisition du logement.
 
-<sup>2</sup> L’Etat peut aussi accorder lui-même des prêts lorsqu’un resserrement du marché des capitaux rend le financement difficile, à un taux d’intérêts ne pouvant être inférieur au taux d’intérêts pratiqué par la Banque cantonale de Genève pour des prêts hypothécaires sur des immeubles locatifs.
+#### Prêts
 
-<sup>3</sup> Le bénéficiaire de l’aide peut en tout temps se libérer du cautionnement et rembourser un éventuel prêt, en capital et en intérêts.
+<sup>2</sup> L’Etat peut aussi accorder lui-même des prêts pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 80% de la valeur de nantissement du logement. Les prêts ainsi accordés par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 95% du coût d’acquisition du logement. Le Conseil d’Etat fixe les modalités et décide, si nécessaire, de la postposition des contrats de prêt.
 
-#### Art. 8 Garantie <a id="art-8"></a>
+<sup>3</sup> Le prêt accordé par l’Etat prévoit un taux hypothécaire correspondant au taux d’intérêt moyen de la dette de l’Etat observé durant l’année précédente. Il est octroyé pour une durée fixe d’un maximum de 10 ans et doit prévoir un amortissement régulier et complet à son échéance.
+
+#### Libération de la caution et remboursement du prêt
+
+<sup>4</sup> Le bénéficiaire de l’aide peut en tout temps se libérer du cautionnement et rembourser un éventuel prêt en capital et en intérêts.
+
+##### Art. 8 Garantie <a id="art-8"></a>
 
 Une telle aide de l’Etat est subordonnée à la condition que le propriétaire garantisse le service des intérêts et l’amortissement des hypothèques de rangs inférieurs en fournissant des sûretés convenables, sous la forme de gages immobiliers.
 
-### Section 2 Abaissement des charges
+#### Section 2<sup>(6)</sup> Calcul des charges
 
-#### Art. 9 Avances remboursables <a id="art-9"></a>
+##### Art. 9<sup>(6)</sup> Charges du propriétaire <a id="art-9"></a>
 
-<sup>1</sup> Afin d’abaisser les charges du propriétaire pendant les années qui suivent la construction du logement ou son acquisition, l’Etat offre des avances remboursables en capital et en intérêts, à un taux ne pouvant être inférieur au taux d’intérêts pratiqués par la Banque cantonale de Genève pour des prêts hypothécaires en premier rang sur des immeubles locatifs.
+<sup>1</sup> Les charges du propriétaire sont constituées par les intérêts des capitaux empruntés, les frais d’entretien et d’administration et les prestations permettant l’amortissement des dettes hypothécaires en 15 ans à au moins 65% du coût de revient.
 
-<sup>2</sup> Les charges du propriétaire sont constituées par les intérêts des capitaux empruntés, les frais d’entretien et d’administration et les prestations permettant l’amortissement des dettes hypothécaires en 25 ans à au moins 60% du coût de revient.
+<sup>2</sup> Les charges du propriétaire sont fixées en prenant en considération un taux hypothécaire minimum correspondant au taux d’intérêt de référence applicable aux contrats de bail fixé par l’Office fédéral du logement augmenté de 2,5%.
 
-<sup>3</sup> Le bénéficiaire de l’aide peut en tout temps rembourser les avances fournies par l’Etat, en capital et en intérêts.
-
-<sup>4</sup> Le Conseil d’Etat fixe la quotité des avances remboursables, leur dégressivité et le délai maximal pour leur remboursement.
+<sup>3</sup> Les frais d’entretien et d’administration sont admis dans les charges du propriétaire à raison d’un montant annuel forfaitaire de 1% du prix de revient admis pour les logements en propriété par étage et de 0,8% du prix de revient pour les maisons individuelles.
 
 ### Section 3 Conditions relatives aux bénéficiaires
 
-#### Art. 10 Conditions <a id="art-10"></a>
+#### Art. 10<sup>(6)</sup> Conditions <a id="art-10"></a>
 
-<sup>1</sup> L’aide octroyée est accordée au propriétaire qui s’engage à rembourser les avances selon un plan financier accepté par le département.
+<sup>1</sup> L’aide est accordée au propriétaire qui s’engage à rembourser le prêt octroyé ou à libérer l’Etat de son cautionnement selon un plan financier accepté par le département.
 
-<sup>2</sup> Le Conseil d’Etat détermine les taux d’effort minimal et maximal que les charges du propriétaire doivent représenter par rapport à son revenu.
+<sup>2</sup> L’aide est accordée à des citoyens suisses majeurs ou à des étrangers titulaires d’un permis d’établissement.
+
+<sup>3</sup> Le propriétaire est considéré avoir son habitation principale dans le logement au sens de la loi s’il est déclaré y avoir son domicile légal auprès de l’office cantonal de la population et des migrations.
+
+#### Art. 10A<sup>(6)</sup> Limites de fortune <a id="art-10a"></a>
+
+La fortune nette du groupe familial du propriétaire ne peut pas excéder 50% du prix de revient du logement.
+
+#### Art. 10B<sup>(6)</sup> Limites de revenu <a id="art-10b"></a>
+
+Les charges du propriétaire ne doivent pas être inférieures à 1/5 du revenu brut du groupe familial et supérieures à 1/3 de ce même revenu.
+
+#### Art. 10C<sup>(6)</sup> Taux d’occupation <a id="art-10c"></a>
+
+Le nombre de pièces habitables du logement acquis avec l’aide cantonale ne peut excéder de plus de trois unités le nombre de personnes qui composent le groupe familial.
 
 ## Chapitre IV Dispositions financières et finales
 
@@ -110,9 +127,7 @@ Les créances de l’Etat découlant de la présente loi sont au bénéfice de g
 
 Aucun émolument ni aucun frais n’est perçu en relation avec les prestations fournies dans le cadre de la présente loi.
 
-### Art. 12 Engagements de l’Etat <a id="art-12"></a>
-
-Lorsque les conditions de l’octroi de l’aide de l’Etat fondée sur la présente loi sont remplies, le requérant est en droit de l’obtenir, à concurrence d’un montant total annuel de montants cautionnés de 40 000 000 de francs et d’avances de 3 000 000 de francs.
+### Art. 12<sup>(6)</sup> <a id="art-12"></a>
 
 ### Art. 13 Règlement d’application <a id="art-13"></a>
 
@@ -126,8 +141,10 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 Modifications :
 
-- 1. n.t. : rectification selon 7C/1, B 2 05 (4) 28.02.2006 28.02.2006
-- 2. n.t. : rectification selon 7C/1, B 2 05 (4) 03.09.2012 03.09.2012
-- 3. n.t. : rectification selon 7C/1, B 2 05 (4) 15.05.2014 15.05.2014
-- 4. n.t. : rectification selon 7C/1, B 2 05 (4) 04.09.2018 04.09.2018
-- 5. n. : 11A; n.t. : 4, 5/b, 5/d 02.11.2018 19.01.2019
+| 1. n.t. : rectification selon 7C/1, B 2 05 (4) | 28.02.2006 28.02.2006 |
+|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (4) | 03.09.2012 03.09.2012 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (4) | 15.05.2014 15.05.2014 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (4) | 04.09.2018 04.09.2018 |
+| 5. n. : 11A; n.t. : 4, 5/b, 5/d | 02.11.2018 19.01.2019 |
+| 6. n. : 10A, 10B, 10C; n.t. : 2, 6/1 phr. 1, 7, section 2 du chap. III, 9, 10; a. : 12 | 30.08.2024 02.11.2024 |
