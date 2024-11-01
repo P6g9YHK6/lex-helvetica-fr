@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2023-11-04"
+version_date: "2024-11-02"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -518,7 +518,7 @@ Les subventions d'investissement sont des montants alloués par l'Etat, liés à
 
 ### Art. 48 Prêts <a id="art-48"></a>
 
-<sup>1</sup> Lorsqu'une loi au sens formel le prévoit, le Conseil d'Etat peut consentir des prêts à des tiers en leur qualité de délégataires d'une tâche publique ou en vue de promouvoir une politique publique. Les conventions de trésorerie conclues par la trésorerie générale de l'Etat de Genève dans le cadre de la gestion centralisée des liquidités sont réservées.
+<sup>1</sup> Lorsqu’une loi au sens formel le prévoit, le Conseil d’Etat peut consentir des prêts à des tiers, ainsi que leur éventuelle postposition, en leur qualité de délégataires d’une tâche publique ou en vue de promouvoir une politique publique. Les conventions de trésorerie conclues par la trésorerie générale de l’Etat de Genève dans le cadre de la gestion centralisée des liquidités sont réservées.<sup>(9)</sup>
 
 <sup>2</sup> Les prêts portent intérêts.
 
@@ -713,3 +713,4 @@ Modifications :
 | 6. n. : 68/a<sup>bis</sup>; n.t. : 68/a, 68/c | 29.08.2019 02.11.2019 |
 | 7. n. : 69; n.t. : 12/2a | 04.06.2020 27.08.2020 |
 | 8. n. : 42/5; n.t. : 42/1 | 01.09.2023 04.11.2023 |
+| 9. n.t. : 48/1 | 30.08.2024 02.11.2024 |

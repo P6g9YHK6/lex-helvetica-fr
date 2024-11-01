@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2023-11-04"
+version_date: "2024-11-02"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -28,8 +28,9 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - b)  de régler la gestion quantitative des cours d'eau;
 - c)  de définir et de gérer l'espace nécessaire aux cours d'eau;
 - d)  de veiller à une utilisation parcimonieuse de l'eau;
-- e)  d'assurer la protection des cours d'eau et favoriser leur amélioration;
-- f)   de gérer les systèmes d'évacuation et de traitement des eaux.
+- e)  d’assurer l’accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques;<sup>(43)</sup>
+- f)   d'assurer la protection des cours d'eau et favoriser leur amélioration;<sup>(43)</sup>
+- g)  de gérer les systèmes d'évacuation et de traitement des eaux.<sup>(43)</sup>
 
 <sup>2</sup> Elle constitue la loi d'application de la législation sur les eaux, plus particulièrement la loi fédérale sur la protection des eaux, du 24 janvier 1991, de la loi fédérale sur l'aménagement des cours d'eau, du 21 juin 1991, et de la loi fédérale sur l’utilisation des forces hydrauliques, du 22 décembre 1916.
 
@@ -98,9 +99,7 @@ Il est interdit de porter atteinte aux eaux publiques ou privées, notamment par
 
 <sup>3</sup> Les propriétaires riverains et les communes sont tenus, dès qu’ils en ont connaissance, d’aviser l’autorité compétente de toute observation particulière sur les cours d’eau et les rives.
 
-## Titre II<sup>(21)</sup> Protection des cours d'eau et des rives
-
-## Chapitre I<sup>(21)</sup> Protection et gestion des cours d'eau et des rives
+## Titre II<sup>(21)</sup> Protection des cours d'eau et des rives Chapitre I<sup>(21)</sup> Protection et gestion des cours d'eau et des rives 
 
 ### Art. 10<sup>(21)</sup> Fonctions écologiques des cours d'eau et des rives <a id="art-10"></a>
 
@@ -263,13 +262,21 @@ Les dragages de la rade sont à la charge des Services industriels de Genève.
 
 Les propriétaires riverains prennent à leur charge l’étude et l’exécution d’aménagements et d’éventuelles protections contre les érosions après avoir obtenu les autorisations nécessaires au sens de l’article 7 de la présente loi. L’entretien des aménagements est à la charge de l’autorité ou des particuliers qui les ont établis. Les travaux d’entretien sont réalisés de façon à garantir les fonctions écologiques du cours d’eau.
 
-## Titre III<sup>(21)</sup> Utilisation de l'eau
+## Titre III<sup>(43)</sup> Utilisation de l’eau et accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques 
 
 ### Art. 27<sup>(21)</sup> Usage commun <a id="art-27"></a>
 
 <sup>1</sup> Chacun peut, dans les limites des lois et des règlements et dans la mesure où il ne porte pas atteinte aux droits privés d’autrui, utiliser l’eau pour naviguer, se baigner, abreuver les animaux ou puiser de l’eau sans moyens mécaniques.
 
 <sup>2</sup> Les nappes d’eau souterraine du domaine public sont soustraites à l’usage commun.
+
+### Art. 27A<sup>(43)</sup> Accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques <a id="art-27a"></a>
+
+<sup>1</sup> Les secteurs de baignade des rives du lac, propriété des collectivités publiques, sont accessibles au public en principe gratuitement. Un accès différencié en fonction du domicile est prohibé.
+
+<sup>2</sup> Demeure réservé l’accès aux secteurs de baignade disposant d’infrastructures ou offrant des prestations d’une certaine importance, qui peut être payant. Les prix d’entrée différenciés en fonction du domicile sont prohibés. La tarification ne doit pas constituer une mesure excluant de l’accès aux secteurs de baignade certaines catégories de la population.
+
+<sup>3</sup> La présente disposition prime toute disposition légale contraire.
 
 ### Art. 28<sup>(21)</sup> Utilisation excédant l’usage commun <a id="art-28"></a>
 
@@ -371,9 +378,7 @@ Le prélèvement de l’eau au moyen d’installations est soumis, quelle que so
 
 L’extraction de matériaux du lit des cours d’eau au moyen d’installations permanentes ou à des fins commerciales ou industrielles est interdite, à moins qu'elle ne nuise pas aux fonctions des cours d'eau et à la sécurité des biens et des personnes.
 
-## Titre IV<sup>(21)</sup> Renaturation des cours d’eau et des rives
-
-## Chapitre I<sup>(35)</sup> Programme
+## Titre IV<sup>(21)</sup> Renaturation des cours d’eau et des rives Chapitre I<sup>(35)</sup> Programme 
 
 ### Art. 43<sup>(21)</sup> But <a id="art-43"></a>
 
@@ -432,9 +437,7 @@ Le fonds cantonal contribue au financement du programme de renaturation; notamme
 
 ## [Art. 49, 50, 51, 52]<sup>(21)</sup> <a id="art-49"></a> <a id="art-50"></a> <a id="art-51"></a> <a id="art-52"></a>
 
-## Titre V<sup>(21)</sup> Evacuation et traitement des eaux
-
-## Chapitre I<sup>(19)</sup> Systèmes d’assainissement
+## Titre V<sup>(21)</sup> Evacuation et traitement des eaux Chapitre I<sup>(19)</sup> Systèmes d’assainissement 
 
 ### Art. 53<sup>(19)</sup> Notion de système d’assainissement <a id="art-53"></a>
 
@@ -741,9 +744,10 @@ Les propriétaires des installations privées sont responsables vis-à-vis des p
 
 <sup>1</sup> La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants maximums figurent dans le tableau suivant :
 
-| Consommation d’eau | Taxe annuelle | Prix au m<sup>3</sup> |
-|---|---|---|
+Prix au m<sup>3</sup> Consommation d’eau Taxe annuelle
+
 | potable | [fr./an] | supplémentaire |
+|---|---|---|
 | [m<sup>3</sup>/an] | [fr./m<sup>3</sup>] |
 | 0 à 100 268 | – |
 | 100 à 500 268 | 3,35 |
@@ -811,7 +815,7 @@ La taxe unique de raccordement est constituée des deux composantes suivantes :
 | [m<sup>3</sup>/an] | [fr./m<sup>3</sup>] |
 | 0 à 100 | 128 | – |
 | 100 à 500 | 128 | 1,57 |
-| 500 à 5 000 | 756 | 1,19 |
+| 500 à 5 000 | 1,19 |
 | 5 000 à 20 000 | 6 111 | 1,02 |
 | > 20 000 | 21 411 | 0,90 |
 
@@ -1103,38 +1107,37 @@ Sont abrogés :
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-L 2 05      L sur les eaux 05.07.1961 18.08.1961
-
-- a. approuvée par le Conseil fédéral le 08.01.1962 Modifications :
-
-| 1. n.t. : 8/2 phr. 1, 108/2 phr. 2 | 19.04.1963 31.05.1963 |
+| L 2 05      L sur les eaux | 05.07.1961 18.08.1961 |
 |---|---|
-| 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 134-135, 138-142, 144-147 | 06.12.1968 01.03.1969 |
+| a. approuvée par le Conseil fédéral le 08.01.1962 |  |
+| Modifications : |  |
+| 1. n.t. : 8/2 phr. 1, 108/2 phr. 2 | 19.04.1963 31.05.1963 |
+| 2. a. : 131, 132, 133/1, 133/2 (d. : 133/3 >> 133), 134, 135, 138, 139, 140, 141, 142, 144, 145, 146, 147 | 06.12.1968 01.03.1969 |
 | 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 149; a. : 150 | 09.10.1969 22.11.1969 |
 | 4. n.t. : section 2 du chap. IV du titre V, 137/1; a. : 137/3, section 3 du chap IV du titre V, 143, 148 | 29.05.1970 21.06.1971 |
 | 5. n.t. : 78, 114; a. : 80 | 11.01.1974 23.02.1974 |
 | 6. n.t. : 26 | 12.12.1975 24.01.1976 |
 | 7. n.t. : 122/1 phr. 1 | 04.06.1976 01.01.1977 |
-| 8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 >> 71/2- 3) | 24.06.1977 06.08.1977 |
+| 8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 >> 71/2-3) | 24.06.1977 06.08.1977 |
 | 9. n.t. : 49/2, 59/2, 60 | 06.12.1979 19.01.1980 |
 | 10. n.t. : 122/1 phr. 1, 122/2 | 21.04.1983 18.06.1983 |
 | 11. n.t. : 25 | 05.06.1987 01.08.1987 |
 | 12. n.t. : 108/2 | 14.04.1988 11.06.1988 |
-| 13. n. : 32A-32B; n.t. : 3, chap. III du titre I, 5, 26/2, 30-32, 33/2, 36, 37/1, 47/2, 72, 108-109, 113/2; a. : 39, titre III, 52, 107/2 | 17.06.1988 13.08.1988 |
+| 13. n. : 32A, 32B; n.t. : 3, chap. III du titre I, 5, 26/2, 30, 31, 32, 33/2, 36, 37/1, 47/2, 72, 108, 109, 113/2; a. : 39, titre III, 52, 107/2 | 17.06.1988 13.08.1988 |
 | 14. n.t. : dénomination du département (3/2, 49/2, 59/2, 60/1) | 25.01.1990 24.03.1990 |
-| 15. n.t. : section 3 du chap. II du titre IV, | 12.03.1993 01.01.1994 |
-
-§1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du chap. II du titre IV, 92, section 4 du chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, (d. : 84-97 >> 93-106);
-
-- a. : 107-114
-
-| 16. n.t. : dénomination du département (3/2- 3, 49/2, 59/2, 60/1) | 28.04.1994 25.06.1994 |
-|---|---|
-| 17. n. : 6/2, 22/3, (d. : 26/5 >> 26/6) 26/5, titre IVA (107-113) | 25.04.1997 21.06.1997 |
+| 15. n.t. : section 3 du chap. II du titre IV, paragraphe 1 de la section 3 du chap. II du titre IV, 84, 85, 86, 87, 88, paragraphe 2 de la section 3 du chap. II du titre IV, 89, 90, 91, paragraphe 3 de la section 3 du chap. II du titre IV, 92, section 4 du chap. II du titre IV, paragraphe 1 de la section 4 du chap. II du titre IV, (d. : 84-97 >> 93-106); a. : 107, 108, 109, 110, 111, 112, 113, 114 | 12.03.1993 01.01.1994 |
+| 16. n.t. : dénomination du département (3/2, 3/3, 49/2, 59/2, 60/1) | 28.04.1994 25.06.1994 |
+| 17. n. : 6/2, 22/3, (d. : 26/5 >> 26/6) 26/5, titre IVA (107, 108, 109, 110, 111, 112, 113) | 25.04.1997 21.06.1997 |
 | 18. n.t. : 130, 137; a. : 133, 136 | 11.06.1999 01.01.2000 |
-| 19. n. : chap. IV du titre IV; n.t. : 3, 31/1, titre IV, chap. I du titre IV, 53-56, chap. II du titre IV, 57-63, chap. III du titre IV, 64-78, 84; a. : 79-83, section 4 du chap. II du titre IV, 93-106 | 23.03.2001 19.05.2001 |
-| 20. n. : chap. V du titre IV, 93-98; n.t. : 57, 60/1 | 04.10.2001 01.01.2003 |
-| 21. n. : 1°-3°cons., section 1-2 du chap. III du titre II, titre III, 39, chap. I A, 121A-121B, 154A-154B, 157/e; n.t. : titre I, 1-9, titre II, chap. I du titre II, 10-15, chap. II du titre II, 16-18, chap. III du titre II, 19-25, 26, 27-38, 40-42, titre IV, § 1-2 du titre IV, (d. : 107 >> 43), (d. : 109-113 >> 44-48), (d. : titre IV >> titre V), (d. : titre V >> titre VI); a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149 | 15.11.2002 11.01.2003 |
+| 19. n. : chap. IV du titre IV; n.t. : 3, 31/1, titre IV, chap. I du titre IV, 53, 54, 55, 56, chap. II du titre IV, 57, 58, | 23.03.2001 19.05.2001 |
+
+59, 60, 61, 62, 63, chap. III du titre IV, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 84;
+
+- a. : 79, 80, 81, 82, 83, section 4 du chap. II du titre IV, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106
+
+| 20. n. : chap. V du titre IV, 93, 94, 95, 96, 97, 98; n.t. : 57, 60/1 | 04.10.2001 01.01.2003 |
+|---|---|
+| 21. n. : 1°cons., 2°cons., 3°cons., section 1 du chap. III du titre II, section 2 du chap. III du titre II, titre III, 39, chap. I A, 121A, 121B, 154A, 154B, 157/e; n.t. : titre I, 1, 2, 3, 4, 5, 6, 7, 8, 9, titre II, chap. I du titre II, 10, 11, 12, 13, 14, 15, chap. II du titre II, 16, 17, 18, chap. III du titre II, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, titre IV, paragraphe 1 du titre IV, paragraphe 2 du titre IV, (d. : 107 >> 43), (d. : 109-113 >> 44-48), (d. : titre IV >> titre V), (d. : titre V >> titre VI); a. : chap. I du titre I, chap. II du titre I, chap. III du titre I, titre IV A, 49, 50, 51, 52, 107, 108, 109, 110, 111, 112, 113, 114, 149 | 15.11.2002 11.01.2003 |
 | 22. n.t. : 44/1 | 05.12.2003 31.01.2004 |
 | 23. a. : 155/b | 17.03.2006 16.05.2006 |
 | 24. n.t. : rectification selon 7C/1, B 2 05 (15) | 30.05.2006 30.05.2006 |
@@ -1146,9 +1149,13 @@ L 2 05      L sur les eaux 05.07.1961 18.08.1961
 | 30. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. IV du titre VI, 130); a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI) | 01.01.2011 01.01.2011 |
 | 31. a. : 128/2 | 27.05.2011 27.09.2011 |
 | 32. n.t. : rectification selon 7C/1, B 2 05 (19/3, 45/1) | 15.05.2012 15.05.2012 |
-| 33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A) | 03.06.2013 03.06.2013 |
+| 33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, | 03.06.2013 03.06.2013 |
+
+73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A)
+
 | 34. n.t. : 46, 47/a; a. : 48 | 04.10.2013 01.01.2014 |
-| 35. n. : chap. I du titre IV, chap. II du titre IV, chap. IIA du titre V, 63A, 63B, 63C, section 1 du chap. IV du titre V, 85, 85A, section 2 du chap. IV du titre V, 86, 87, section 3 du chap. IV du titre V, sous-section 1 de la section 3 du chap. IV du titre V, sous-section 2 de la section 3 du chap. IV du titre V, sous-section 3 de la section 3 du chap. IV du titre V, 96, 98, 154C; n.t. : 45/2, 46/1, 47/c, 58/2, 60 (note), 60/1, 64 (note), 64/2, 76 (note), 76/1, chap. IV du titre V, 84, 88, 89, 90, 91, 92, 93, 94, 95, 97, 129/2; a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV du titre V, chap. V du titre V | 29.11.2013 01.01.2015 |
+|---|---|
+| 35. n. : chap. I du titre IV, chap. II du titre IV, chap. IIA du titre V, 63A, 63B, 63C, section 1 du chap. IV du titre V, 85, 85A, section 2 du chap. IV du titre V, 86, 87, section 3 du chap. IV du titre V, sous-section 1 de la section 3 du chap. IV du titre V, sous-section 2 de la section 3 du chap. IV du titre V, sous-section 3 de la section 3 du chap. IV du titre V, 96, 98, 154C; n.t. : 45/2, 46/1, 47/c, 58/2, 60 (note), 60/1, 64 (note), 64/2, 76 (note), 76/1, chap. IV du titre V, 84, 88, 89, 90, 91, 92, 93, 94, 95, 97, 129/2; a. : paragraphe 1 du chap. IV du titre V, paragraphe 2 du chap. IV du titre V, paragraphe 3 du chap. IV du titre V, chap. V du titre V | 29.11.2013 01.01.2015 |
 | 36. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/6) | 15.02.2014 15.02.2014 |
 | 37. n.t. : 63C/6 | 15.10.2015 19.12.2015 |
 | 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 | 07.04.2017 03.06.2017 |
@@ -1156,3 +1163,4 @@ L 2 05      L sur les eaux 05.07.1961 18.08.1961
 | 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; n.t. : 15/4 | 22.09.2017 18.11.2017 |
 | 41. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/7) | 04.09.2018 04.09.2018 |
 | 42. n.t. : 15/4; a. : 15/5 (d. : 15/6-8 >> 15/5-7) | 01.09.2023 04.11.2023 |
+| 43. n. : (d. : 1/1e-f >> 1/1f-g) 1/1e, 27A; n.t. : titre III | 30.08.2024 02.11.2024 |
