@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2024-05-11"
+version_date: "2024-11-02"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -329,16 +329,16 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 ### Art. 22<sup>(34)</sup> Montant des subsides <a id="art-22"></a>
 
-<sup>1</sup> Le montant des subsides est de : –   Groupe 1 : 300 francs par mois; –   Groupe 2 : 250 francs par mois; –   Groupe 3 : 200 francs par mois; –   Groupe 4 : 160 francs par mois; –   Groupe 5 : 130 francs par mois; –   Groupe 6 : 90 francs par mois; –   Groupe 7 : 70 francs par mois; –   Groupe 8 : 40 francs par mois.
+<sup>1</sup> Le montant des subsides est de : –   Groupe 1 : 320 francs par mois; –   Groupe 2 : 270 francs par mois; –   Groupe 3 : 220 francs par mois; –   Groupe 4 : 180 francs par mois; –   Groupe 5 : 150 francs par mois; –   Groupe 6 : 110 francs par mois; –   Groupe 7 : 80 francs par mois; –   Groupe 8 : 50 francs par mois.<sup>(42)</sup>
 
 <sup>2</sup> Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 
-- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 80% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur;
+- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 80% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 10 francs;<sup>(42)</sup>
 - b)  Groupe 9 : 60 francs par mois.
 
 <sup>3</sup> Pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, le montant des subsides est le suivant :
 
-- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 50% de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur;
+- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 50% de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 15 francs;<sup>(42)</sup>
 - b)  Groupe 9 : 100 francs par mois.
 
 <sup>4</sup> Le montant des subsides accordés ne peut dépasser le montant de la prime effective de l’assuré.
@@ -355,6 +355,8 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 <sup>8</sup> Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l’excédent des dépenses, mais au maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.
 
 <sup>9</sup> Le Conseil d’Etat détermine par règlement le montant des subsides des bénéficiaires d’aide sociale ainsi que les conditions d’application des alinéas 7 et 8.
+
+<sup>10</sup> Chaque année, les subsides sont indexés sur la base de la prime moyenne cantonale par rapport à la prime moyenne cantonale en vigueur l’année de l’entrée en vigueur de la présente loi. Les subsides ne sont indexés qu’en cas d’augmentation de la prime moyenne cantonale.<sup>(42)</sup>
 
 ### Art. 23<sup>(7)</sup> Procédure d'attribution des subsides et attestation <a id="art-23"></a>
 
@@ -622,12 +624,12 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>13</sup> Pour les procédures pendantes au moment de l’entrée en vigueur des modifications du 1<sup>er</sup> mars 2024, le Tribunal arbitral siège dans la composition prévue à l’article 42 dans sa teneur jusqu’au 11 mai 2024. Toutefois, si les arbitres n’ont pas encore été désignés, ils le sont selon l’article 43 dans sa nouvelle teneur.<sup>(41)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+### Date Entrée en RSG Intitulé d'adoption vigueur J 3 05 L d’application de la loi fédérale 29.05.1997 01.01.1998 sur l’assurance-maladie 
 
-| J 3 05      L d’application de la loi fédérale sur l’assurance-maladie | 29.05.1997 01.01.1998 |
-|---|---|
-| Modifications : |  |
+Modifications :
+
 | 1. n. : 23A; n.t. : 29/1; a. : 29/2, 29/3 | 25.09.1998 01.01.1999 |
+|---|---|
 | 2. n.t. : 21/4, 27/a | 22.09.2000 01.01.2001 |
 | 3. n.t. : 23/6 | 04.10.2001 01.01.2002 |
 | 4. n.t. : 39/1 | 20.09.2002 01.08.2003 |
@@ -667,8 +669,5 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 | 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 | 29.01.2021 01.04.2021 |
 | 39. n. : 51/9, 51/10, 51/11 | 27.01.2023 25.03.2023 |
 | 40. n. : 51/12 | 17.11.2023 20.01.2024 |
-| 41. n. : 46A, 51/13; | 01.03.2024 11.05.2024 |
-
-n.t. : 39, 41, 42, 43, 45/2, 45/3, 46/1;
-
-- a. : 40, 44, 45/4, 45/5
+| 41. n. : 46A, 51/13; n.t. : 39, 41, 42, 43, 45/2, 45/3, 46/1; a. : 40, 44, 45/4, 45/5 | 01.03.2024 11.05.2024 |
+| 42. n. : 22/10; n.t. : 22/1, 22/2a, 22/3a | 30.08.2024 02.11.2024 |
