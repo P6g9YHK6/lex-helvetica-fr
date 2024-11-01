@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2024-03-23"
+version_date: "2024-11-02"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -345,7 +345,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 <sup>2</sup> La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3).
 
-<sup>3</sup> La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).<sup>(7)</sup>
+<sup>3</sup> La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤  24).<sup>(7)</sup>
 
 <sup>4</sup> Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m 5 (H ≤ D + 3 ≤ 18). 3
 
@@ -388,7 +388,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 <sup>1</sup> A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m la distance fixée entre alignements (H ≤ D + 3).
 
-<sup>2</sup> La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤ 2D + 3).<sup>(41)</sup>
+<sup>2</sup> La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤  2D + 3).<sup>(41)</sup>
 
 <sup>3</sup> Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.<sup>(41)</sup>
 
@@ -444,7 +444,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 (H ≤ D + 6). La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2 5 (H ≤ D + 6).<sup>(41)</sup> 3
 
-<sup>6</sup> La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).<sup>(41)</sup>
+<sup>6</sup> La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤  21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤  27).<sup>(41)</sup>
 
 <sup>7</sup> Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.<sup>(41)</sup>
 
@@ -600,8 +600,6 @@ Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétran
 
 <sup>1</sup> Lorsque les distances aux limites de propriétés et les distances en constructions ne sont assurées que par un accord entre propriétaires voisins, sans modification des limites de leurs parcelles, cet accord doit faire l’objet d’une servitude inscrite au registre foncier.
 
-<sup>2</sup> L’autorisation de construire est subordonnée à la remise d’un extrait du registre foncier attestant que cette inscription a été opérée.
-
 <sup>3</sup> Le règlement d’application fixe les termes dans lesquels la servitude doit être établie.
 
 #### Section 6 Vues droites
@@ -673,6 +671,14 @@ Les WC, les cuisines, les laboratoires, les buanderies, les salles d’eau et, e
 ##### Art. 57 Buanderies <a id="art-57"></a>
 
 Les immeubles d’habitation doivent être pourvus d’une installation de buanderie et de séchage suffisante.
+
+##### Section 8<sup>(81)</sup> Flexibilité et réversibilité des constructions
+
+###### Art. 57A<sup>(81)</sup> <a id="art-57a"></a>
+
+###### Art. 57B<sup>(81)</sup> <a id="art-57b"></a>
+
+###### Art. 57C<sup>(81)</sup> <a id="art-57c"></a>
 
 ### Chapitre VI Cinquième zone
 
@@ -802,8 +808,6 @@ Des constructions de peu d’importance peuvent être édifiées à la limite de
 ##### Art. 71 Servitudes <a id="art-71"></a>
 
 <sup>1</sup> Lorsque les distances aux limites de propriétés et les distances entre constructions ne sont assurées que par un accord entre propriétaires voisins, sans modification des limites de leurs parcelles, cet accord doit faire l’objet d’une servitude inscrite au registre foncier.
-
-<sup>2</sup> L’autorisation de construire est subordonnée à la remise d’un extrait du registre foncier attestant que cette inscription a été opérée.
 
 <sup>3</sup> Le règlement d’application fixe les termes dans lesquels la servitude doit être établie.
 
@@ -1518,8 +1522,12 @@ Modifications :
 | 5. n.t. : dénomination du département (105) | 25.01.1990 24.03.1990 |
 | 6. n.t. : 150 | 09.04.1992 13.06.1992 |
 | 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c, 42 (note), 59/7 | 18.09.1992 14.11.1992 |
-| 8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III, 119A, 119B, 119C, section 2 du chap. II du titre III, 119D, 119E, 119F, 119G, 119H, section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119 | 09.04.1992 01.01.1993 |
+| 8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III, 119A, 119B, 119C, section 2 du chap. II du titre III, 119D, 119E, 119F, 119G, 119H, | 09.04.1992 01.01.1993 |
+
+section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119
+
 | 9. n.t. : 109 | 16.10.1992 12.12.1992 |
+|---|---|
 | 10. n.t. : 10/4 | 29.04.1993 26.06.1993 |
 | 11. n.t. : 118/1, 119B/4, 119B/7 | 27.01.1994 26.03.1994 |
 | 12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123) | 28.04.1994 25.06.1994 |
@@ -1589,6 +1597,6 @@ Modifications :
 | 76. n.t. : rectification selon 7C/1, B 2 05 (123) | 31.08.2021 31.08.2021 |
 | 77. n. : 106/5; n.t. : 106/4 | 25.11.2022 28.01.2023 |
 | 78. n. : 2/5 | 12.05.2023 08.07.2023 |
-| 79. n.t. : rectification selon 7C/1, B 2 05 | 29.08.2023 29.08.2023 |
-
-(123) 80. n.t. : 3/10, 4/3 25.01.2024 23.03.2024
+| 79. n.t. : rectification selon 7C/1, B 2 05 (123) | 29.08.2023 29.08.2023 |
+| 80. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
+| 81. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
