@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2024-05-11"
+version_date: "2024-11-02"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -329,16 +329,16 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 ### Art. 22<sup>(34)</sup> Montant des subsides <a id="art-22"></a>
 
-<sup>1</sup> Le montant des subsides est de : –   Groupe 1 : 300 francs par mois; –   Groupe 2 : 250 francs par mois; –   Groupe 3 : 200 francs par mois; –   Groupe 4 : 160 francs par mois; –   Groupe 5 : 130 francs par mois; –   Groupe 6 : 90 francs par mois; –   Groupe 7 : 70 francs par mois; –   Groupe 8 : 40 francs par mois.
+<sup>1</sup> Le montant des subsides est de : –   Groupe 1 : 320 francs par mois; –   Groupe 2 : 270 francs par mois; –   Groupe 3 : 220 francs par mois; –   Groupe 4 : 180 francs par mois; –   Groupe 5 : 150 francs par mois; –   Groupe 6 : 110 francs par mois; –   Groupe 7 : 80 francs par mois; –   Groupe 8 : 50 francs par mois.<sup>(42)</sup>
 
 <sup>2</sup> Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 
-- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 80% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur;
+- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 80% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 10 francs;<sup>(42)</sup>
 - b)  Groupe 9 : 60 francs par mois.
 
 <sup>3</sup> Pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, le montant des subsides est le suivant :
 
-- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 50% de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur;
+- a)  Groupes 1, 2, 3, 4, 5, 6, 7 ou 8 : il couvre le 50% de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 15 francs;<sup>(42)</sup>
 - b)  Groupe 9 : 100 francs par mois.
 
 <sup>4</sup> Le montant des subsides accordés ne peut dépasser le montant de la prime effective de l’assuré.
@@ -355,6 +355,8 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 <sup>8</sup> Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l’excédent des dépenses, mais au maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.
 
 <sup>9</sup> Le Conseil d’Etat détermine par règlement le montant des subsides des bénéficiaires d’aide sociale ainsi que les conditions d’application des alinéas 7 et 8.
+
+<sup>10</sup> Chaque année, les subsides sont indexés sur la base de la prime moyenne cantonale par rapport à la prime moyenne cantonale en vigueur l’année de l’entrée en vigueur de la présente loi. Les subsides ne sont indexés qu’en cas d’augmentation de la prime moyenne cantonale.<sup>(42)</sup>
 
 ### Art. 23<sup>(7)</sup> Procédure d'attribution des subsides et attestation <a id="art-23"></a>
 
@@ -626,10 +628,9 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 Modifications :
 
-- 1. n. : 23A; n.t. : 29/1; a. : 29/2, 29/3 25.09.1998 01.01.1999
-- 2. n.t. : 21/4, 27/a 22.09.2000 01.01.2001
-- 3. n.t. : 23/6 04.10.2001 01.01.2002 4. n.t. : 39/1 20.09.2002 01.08.2003 5. n.t. : 35, 36, 40/1a, 45/1; 14.11.2002 01.08.2003 a. : section 2 du chap. VII, 37, 38 6. n.t. : 7 23.01.2004 20.03.2004 7. n. : 20/2, 29/2, 51/2, 51/3; 23.01.2004 01.07.2004 n.t. : 10/3, 10/4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
+1\. n. : 23A; n.t. : 29/1; a. : 29/2, 29/3 25.09.1998 01.01.1999 2. n.t. : 21/4, 27/a 22.09.2000 01.01.2001 3. n.t. : 23/6 04.10.2001 01.01.2002 4. n.t. : 39/1 20.09.2002 01.08.2003 5. n.t. : 35, 36, 40/1a, 45/1; 14.11.2002 01.08.2003 a. : section 2 du chap. VII, 37, 38 6. n.t. : 7 23.01.2004 20.03.2004 7. n. : 20/2, 29/2, 51/2, 51/3; 23.01.2004 01.07.2004 n.t. : 10/3, 10/4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
+
 - a. : 21/2 (d. : 21/3 >> 21/2), 21/4, 26, 30 8. n. : 24A; 13.02.2004 15.04.2004 n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c 9. n. : 4/4, (d. : 10/3-6 >> 10/4-7) 10/3, 24.06.2004 01.10.2004 (d. : 35/2 >> 35/4) 35/2, 35/3, 36/2, 36A, section 2 du chap. VII, 37, 38; n.t. : 4/2, section 1 du chap. VII, 51/2 10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6), 17.12.2004 01.01.2005 28/1, 28/2, 28/3, 51/4; n.t. : 21/1, 23/2, 23/5 11. n.t. : 20/1, 22/6, 23A 19.05.2005 01.07.2006 12. n.t. : 47/4 07.04.2006 01.09.2006 13. n. : (d. : 21/2 >> 21/3) 21/2 19.05.2005 01.01.2007 14. n.t. : 23/2, 33; a. : 28 12.10.2006 01.01.2007 15. n.t. : 9/1, 19 25.05.2007 01.01.2008 16. n.t. : 21/3, 27/a 24.01.2008 01.07.2008 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b; 25.01.2008 01.01.2009 n.t. : 20/3, 23/6, 23/7, 37/c 18. n. : 21/4; n.t. : 22/4 10.10.2008 01.01.2009 19. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/1b, 22/6, 23A (note), 23A/1, 33/2) 20. n.t. : 27/a 27.09.2009 01.01.2010 21. n.t. : 40/1a, 46/1 19.03.2010 18.05.2010 22. a. : 3/2b 07.05.2010 06.07.2010 23. a. : 40/2 phr. 2 02.07.2010 31.08.2010 24. n.t. : 36, 38/3, 40/1a, 45/1 26.09.2010 01.01.2011 25. n. : (d. : 22/7 >> 22/8) 22/7; 11.02.2011 01.11.2012 n.t. : 20/1b, 22/6, 23A 26. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 23.09.2011 01.01.2012 16F, 16G, 16H, 51/5, 51/6 27. n. : 10A, 19/3, 33/3, 51/7; 15.12.2011 15.02.2012 n.t. : section 5 du chap. III, 10, 11, 31;
 - a. : 23A/5 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1 12.10.2012 08.12.2012 29. n.t. : 21/2 05.06.2014 06.09.2014 30. n. : 22/9; n.t. : 22/6 18.12.2014 01.07.2016 31. n.t. : 39/1 15.10.2015 19.12.2015 32. n.t. : 21, 22 23.11.2017 27.01.2018 33. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (25/2) 34. n.t. : 21, 22, 24A/2 19.05.2019 01.01.2020 35. n.t. : 27/b 13.03.2020 18.07.2020 36. n.t. : 16C/2 phr. 2, 16C/3c, 16C/3e, 16E 28.08.2020 31.10.2020 (note);
 - a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2) 37. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 28.08.2020 31.10.2020 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 29.01.2021 01.04.2021 39. n. : 51/9, 51/10, 51/11 27.01.2023 25.03.2023 40. n. : 51/12 17.11.2023 20.01.2024 41. n. : 46A, 51/13; 01.03.2024 11.05.2024 n.t. : 39, 41, 42, 43, 45/2, 45/3, 46/1;
-- a. : 40, 44, 45/4, 45/5
+- a. : 40, 44, 45/4, 45/5 42. n. : 22/10; n.t. : 22/1, 22/2a, 22/3a 30.08.2024 02.11.2024
