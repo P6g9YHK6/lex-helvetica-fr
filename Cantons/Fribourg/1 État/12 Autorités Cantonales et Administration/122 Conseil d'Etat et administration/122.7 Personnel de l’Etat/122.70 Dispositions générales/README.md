@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -18,7 +18,6 @@
 | [122.70.18](122.70.18%20Ordonnance%20relative%20%C3%A0%20la%20contribution%20de%20soutien%20en%20faveur%20des%20associations%20de%20personnel.md) | Ordonnance relative à la contribution de soutien en faveur des associations de personnel |  | 2007-01-01 | 2022-01-01 ([FR 2021_172](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7105/pdf_file)) |
 | [122.70.19](122.70.19%20Ordonnance%20sur%20l%27organe%20de%20conciliation%20et%20d%27arbitrage%20en%20mati%C3%A8re%20de%20conflits%20collectifs%E2%80%A6%20%28OOCA%29.md) | Ordonnance sur l'organe de conciliation et d'arbitrage en matière de conflits collectifs de travail impliquant le personnel de l'Etat | OOCA | 2019-07-01 | 2019-07-01 ([FR 2019_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5513/pdf_file)) |
 | [122.70.21](122.70.21%20Ordonnance%20relative%20%C3%A0%20la%20conduite%2C%20par%20objectifs%2C%20du%20d%C3%A9veloppement%20et%20de%20l%27%C3%A9valuation%E2%80%A6%20%28OODE%29.md) | Ordonnance relative à la conduite, par objectifs, du développement et de l'évaluation du personnel de l'Etat | OODE | 2022-01-01 | 2022-01-01 ([FR 2021_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6851/pdf_file)) |
-| [122.70.22](122.70.22%20R%C3%A8glement%20sur%20les%20voies%20de%20droit%20relatives%20aux%20qualifications%20p%C3%A9riodiques%20du%20personnel%20de%20l%27Etat.md) | Règlement sur les voies de droit relatives aux qualifications périodiques du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
 | [122.70.23](122.70.23%20Ordonnance%20relative%20%C3%A0%20la%20conduite%2C%20par%20objectifs%2C%20du%20d%C3%A9veloppement%20et%20de%20l%27%C3%A9valuation%E2%80%A6%20%28OODE-Ens%29.md) | Ordonnance relative à la conduite, par objectifs, du développement et de l'évaluation du personnel enseignant de la DFAC | OODE-Ens | 2022-11-01 | 2022-11-01 ([FR 2022_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8825/pdf_file)) |
 | [122.70.31](122.70.31%20Ordonnance%20sur%20le%20travail%20mobile%20du%20personnel%20de%20l%27Etat.md) | Ordonnance sur le travail mobile du personnel de l'Etat |  | 2017-07-01 | 2020-11-01 ([FR 2020_134](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6229/pdf_file)) |
 | [122.70.43](122.70.43%20Ordonnance%20relative%20%C3%A0%20la%20r%C3%A9int%C3%A9gration%20de%20personnes%20atteintes%20dans%20leur%20sant%C3%A9%20%28ORPS%29.md) | Ordonnance relative à la réintégration de personnes atteintes dans leur santé | ORPS | 1996-07-01 | 2024-10-01 ([FR 2024_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10719/pdf_file)) |
