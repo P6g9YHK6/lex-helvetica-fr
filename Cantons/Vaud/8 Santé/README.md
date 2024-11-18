@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 170](https://img.shields.io/badge/Actes-170-A3261F)
+![Actes: 169](https://img.shields.io/badge/Actes-169-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,4 @@
 | [82](82%20Travail/) | Travail | <details><summary>8 actes, voir le contenu</summary>📂 <a href="82%20Travail/821%20Droit%20du%20travail/">821</a> Droit du travail (2)<br>📂 <a href="82%20Travail/822%20Protection%20du%20travailleur/">822</a> Protection du travailleur (4)<br>📂 <a href="82%20Travail/823%20March%C3%A9%20du%20travail/">823</a> Marché du travail (2)</details> |
 | [83](83%20Assurances%20Sociales/) | Assurances Sociales | <details><summary>29 actes, voir le contenu</summary>📂 <a href="83%20Assurances%20Sociales/831%20AVS-AI-Pr%C3%A9voyance%20professionnelle/">831</a> AVS / AI / Prévoyance professionnelle (13)<br>📂 <a href="83%20Assurances%20Sociales/832%20Assurance-maladie%20et%20accidents/">832</a> Assurance-maladie et accidents (8)<br>📂 <a href="83%20Assurances%20Sociales/836%20Allocations%20familiales/">836</a> Allocations familiales (8)</details> |
 | [84](84%20Logement/) | Logement | <details><summary>10 actes, voir le contenu</summary>📂 <a href="84%20Logement/840%20Logement%20en%20g%C3%A9n%C3%A9ral/">840</a> Logement en général (10)</details> |
-| [85](85%20Action%20Sociale/) | Action Sociale | <details><summary>30 actes, voir le contenu</summary>📂 <a href="85%20Action%20Sociale/850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/">850</a> Action sociale en général (30)</details> |
+| [85](85%20Action%20Sociale/) | Action Sociale | <details><summary>29 actes, voir le contenu</summary>📂 <a href="85%20Action%20Sociale/850%20Action%20sociale%20en%20g%C3%A9n%C3%A9ral/">850</a> Action sociale en général (29)</details> |
