@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [701.012](701.012%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99octroi%20d%E2%80%99un%20d%C3%A9lai%20suppl%C3%A9mentaire%20pour%20l%E2%80%99adaptation%20des%20plans%20d%E2%80%99affectation%E2%80%A6.md) | Arrêté concernant l’octroi d’un délai supplémentaire pour l’adaptation des plans d’affectation à l’AIHC |  | 2018-05-02 | 2018-05-02 |
 | [701.013](701.013%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20du%20plan%20directeur%20cantonal%20de%20l%E2%80%99am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la modification du plan directeur cantonal de l’aménagement du territoire |  | 2018-05-02 | 2018-05-02 |
 | [701.02](701.02%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28RELCAT%29.md) | Règlement d'exécution de la loi cantonale sur l'aménagement du territoire | RELCAT | 2006-03-01 | 2023-05-10 |
+| [701.021](701.021%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20du%20plan%20directeur%20cantonal%20de%20l%E2%80%99am%C3%A9nagement%20du%20territoire.md) | Arrêté concernant la modification du plan directeur cantonal de l’aménagement du territoire |  | 2024-11-20 | 2024-11-20 |
 | [701.022](701.022%20Arr%C3%AAt%C3%A9%20concernant%20la%20modification%20de%20la%20fiche%20de%20coordination%20R_38%20du%20plan%20directeur%20cantonal%E2%80%A6.md) | Arrêté concernant la modification de la fiche de coordination R_38 du plan directeur cantonal de l’aménagement du territoire |  | 2022-02-16 | 2022-02-16 |
 | [701.05](701.05%20D%C3%A9cret%20concernant%20la%20protection%20des%20marais%2C%20des%20sites%20mar%C3%A9cageux%20et%20des%20zones%20alluviales%E2%80%A6.md) | Décret concernant la protection des marais, des sites marécageux et des zones alluviales d'importance nationale |  | 1990-08-29 | 2007-01-01 |
 | [701.06](701.06%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20pour%20les%20pr%C3%A9avis%20relatifs%20%C3%A0%20la%20pr%C3%A9vention%E2%80%A6%20%28Aem-PDIEN%29.md) | Arrêté concernant les émoluments perçus pour les préavis relatifs à la prévention et la défense contre les incendies et les éléments naturels établis dans le cadre des permis de construire et des mesures d’aménagement | Aem-PDIEN | 2018-01-01 | 2018-01-01 |
