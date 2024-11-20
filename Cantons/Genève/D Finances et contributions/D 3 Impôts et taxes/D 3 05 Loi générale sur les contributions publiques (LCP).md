@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2024-01-01"
+version_date: "2024-11-21"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -2015,7 +2015,11 @@ L'impôt sur les ambulances est de 128 francs.
 
 <sup>1</sup> L’impôt est payable en une fois par période annuelle, avant le 1<sup>er</sup> janvier.
 
-<sup>2</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.
+<sup>2</sup> Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2025.<sup>(260)</sup>
+
+<sup>3</sup> Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2026.<sup>(260)</sup>
+
+<sup>4</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.<sup>(260)</sup>
 
 ##### Art. 424 Dégrèvement <a id="art-424"></a>
 
@@ -2072,9 +2076,7 @@ La perception et le remboursement d’impôt se prescrivent dans un délai de 5 
 
 <sup>2</sup> Il fixe notamment l’impôt perçu en cas de délivrance d’un permis de circulation collectif.
 
-##### Titre VII<sup>(115)</sup> Impôt sur les bateaux
-
-##### Chapitre I<sup>(115)</sup> Principe
+##### Titre VII<sup>(115)</sup> Impôt sur les bateaux Chapitre I<sup>(115)</sup> Principe 
 
 ###### Art. 432<sup>(228)</sup> Assiette <a id="art-432"></a>
 
@@ -2254,7 +2256,9 @@ Modifications et commentaires :
 - 1. Collationnement et coordination de la loi 13.05.1908 24.06.1908 générale sur les contributions publiques avec les autres lois d’impôts
 - 2. n.t. : titre I de la quatrième partie 29.05.1912 01.01.1913
 - 3. n.t. : titre X de la quatrième partie 455- 07.10.1922 01.01.1923 457 (articles de l’annexe 1958 correspondant à ceux du ROLG 1922)
-- 4. n. : 14/2, 337bis; 24.12.1924 01.01.1925 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357;
+
+4\. n. : 14/2, 337bis; 24.12.1924 01.01.1925 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357;
+
 - a. : 30, 38;
 - d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe
 - 1958)
@@ -2321,9 +2325,7 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 | 116.  d.t. : 434/b 2° devenu sans objet | — | 01.01.1981 |
 |---|---|---|
 
-(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 18.09.1980 01.01.1981 119.  n. : (d. : 89/5 >> 89/6) 89/5
-
-120\.  n. : 12/4 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
+(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 119.  n. : (d. : 89/5 >> 89/6) 89/5 120.  n. : 12/4 18.09.1980 01.01.1981 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
 
 - a. : 30
 
@@ -2403,4 +2405,4 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 
 - a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C
 
-258\.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 259.  n.t. : 377/c 01.09.2023 01.01.2024
+258\.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 259.  n.t. : 377/c 01.09.2023 01.01.2024 260.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024
