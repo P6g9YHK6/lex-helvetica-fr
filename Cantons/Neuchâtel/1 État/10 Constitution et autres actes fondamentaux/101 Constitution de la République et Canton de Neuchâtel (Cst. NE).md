@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2018-01-01"
+version_date: "2024-11-24"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -163,6 +163,16 @@ La langue officielle du canton est le français.
 <sup>1</sup> La liberté personnelle est garantie.
 
 <sup>2</sup> Sont en particulier garantis le droit à la vie, le droit à l'intégrité physique, mentale et psychique, ainsi que la liberté de mouvement.
+
+##### Art. 10a [^art_10a-1] <a id="art-10a"></a>
+
+<sup>1</sup> L’intégrité numérique est garantie.
+
+<sup>2</sup> Elle inclut notamment le droit d’être protégé contre le traitement abusif des données liées à sa vie numérique, le droit à la sécurité dans l’espace numérique, le droit à une vie hors ligne, ainsi que le droit à l’oubli.
+
+<sup>3</sup> L’Etat favorise l’inclusion numérique et sensibilise la population aux enjeux du numérique. Il s’engage en faveur du développement de la souveraineté numérique de la Suisse et collabore à sa mise en œuvre.
+
+[^art_10a-1]: Introduit par D accepté en votation populaire du 24 novembre 2024; promulgué le 12 février 2025 (FO 2024 N° 24) avec effet au jour de son acceptation par le peuple  
 
 #### Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications
 
@@ -403,13 +413,11 @@ L'Etat et les communes prennent des mesures en vue de compenser les inégalités
 
 <sup>2</sup> La loi peut prévoir une procédure qui permette à la personne interdite d’obtenir, en prouvant qu’elle est capable de discernement, sa réintégration dans le corps électoral.
 
-#### Election du Grand Conseil et du Conseil d’Etat
+#### Election du Grand Conseil et du
 
 ##### Art. 38 <a id="art-38"></a>
 
 Les électrices et les électeurs élisent les membres du Grand Conseil et les membres du Conseil d’Etat.
-
-#### Election de la députation au
 
 ##### Art. 39[^art_39-1] <a id="art-39"></a>
 
@@ -561,7 +569,7 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 
 #### A. Composition
 
-##### Nombre de membres et mode d’élection
+##### Nombre de membres et mode
 
 ###### Art. 52[^art_52-1] <a id="art-52"></a>
 
@@ -572,6 +580,8 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 <sup>3</sup> La loi peut organiser une suppléance en vue du remplacement des membres empêchés.
 
 [^art_52-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
+
+##### Durée de la législature
 
 ###### Art. 53 <a id="art-53"></a>
 
@@ -620,8 +630,6 @@ Le Grand Conseil adopte les lois.
 ###### Art. 58 <a id="art-58"></a>
 
 Le Grand Conseil exerce les compétences de planification que la loi lui attribue.
-
-##### Haute surveillance
 
 ###### Art. 59[^art_59-1] <a id="art-59"></a>
 
@@ -754,8 +762,6 @@ Le Conseil d’Etat conduit la politique du canton, sous la réserve des compét
 
 Le Conseil d’Etat veille à la bonne application du droit cantonal ainsi qu’à celle du droit fédéral dans la mesure où elle incombe au canton.
 
-##### Surveillance sur les communes
-
 ###### Art. 73 <a id="art-73"></a>
 
 Le Conseil d’Etat exerce la surveillance sur les communes.
@@ -827,6 +833,8 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 <sup>1</sup> Dans la première année de la législature, le Conseil d’Etat présente au Grand Conseil un programme politique, dans lequel il annonce ce qu’il se propose de faire au cours de cette législature. Il accompagne ce programme d'un plan financier.
 
 <sup>2</sup> Le Grand Conseil prend connaissance du programme et du plan. Il en fait l’objet d’un débat.
+
+##### Motion et recommandation
 
 ###### Art. 81[^art_81-1] <a id="art-81"></a>
 
