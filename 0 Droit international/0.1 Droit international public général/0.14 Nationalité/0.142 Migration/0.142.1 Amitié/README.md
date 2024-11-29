@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 245](https://img.shields.io/badge/Actes-245-A3261F)
+![Actes: 246](https://img.shields.io/badge/Actes-246-A3261F)
 
 ## Domaines
 
@@ -111,6 +111,7 @@
 | [0.142.113.329](0.142.113.329%20Accord%20avec%20le%20Royaume%20d%27Espagne%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Accord du 17 novembre 2003 entre la Confédération suisse et le Royaume d'Espagne relatif à la réadmission des personnes en situation irrégulière (avec prot. et annexes) |  | 2005-01-12 | 2005-01-12 ([RO 2005 737](https://fedlex.data.admin.ch/eli/oc/2005/91)) |
 | [0.142.113.342](0.142.113.342%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Estonie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281998%29.md) | Accord du 29 janvier 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Estonie sur la suppression réciproque de l'obligation du visa |  | 1998-02-28 | 1998-02-28 ([RO 2000 1921](https://fedlex.data.admin.ch/eli/oc/2000/295)) |
 | [0.142.113.349](0.142.113.349%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Estonie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 29 janvier 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Estonie relatif à la réadmission de personnes en situation irrégulière (Accord sur la réadmission) (avec prot.) |  | 1998-03-01 | 1998-03-01 ([RO 2000 1924](https://fedlex.data.admin.ch/eli/oc/2000/296)) |
+| [0.142.113.367](0.142.113.367%20Accord%20avec%20le%20Gouvernement%20des%20%C3%89tats-Unis%20d%E2%80%99Am%C3%A9rique%20relatif%20%C3%A0%20l%E2%80%99%C3%A9change%20de%20stagiaires%E2%80%A6%20%282024%29.md) | Accord du 11 octobre 2024 entre le Conseil fédéral suisse et le Gouvernement des États-Unis d’Amérique relatif à l’échange de stagiaires et de jeunes professionnels |  | 2024-11-30 | 2024-11-30 ([RO 2024 613](https://fedlex.data.admin.ch/eli/oc/2024/613)) |
 | [0.142.113.411](0.142.113.411%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20l%27%C3%89thiopie%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié et de commerce du 24 mai 1933 entre la Suisse et l'Éthiopie (avec prot. fin.) |  | 1934-09-21 | 1934-09-21 ([RO 50 644](https://fedlex.data.admin.ch/eli/oc/50/624_644_704)) |
 | [0.142.113.451](0.142.113.451%20Trait%C3%A9%20avec%20la%20Finlande%20concernant%20le%20traitement%20des%20ressortissants%20et%20des%20soci%C3%A9t%C3%A9s%E2%80%A6%20%28avec%20prot.%20add.%29.md) | Traité du 7 mai 1935 entre la Suisse et la Finlande concernant le traitement des ressortissants et des sociétés, coopératives et associations de l'autre pays (avec prot. add.) |  | 1936-01-28 | 1936-01-28 ([RO 52 54](https://fedlex.data.admin.ch/eli/oc/52/54_54_54)) |
 | [0.142.113.457](0.142.113.457%20Arrangement%20avec%20la%20Finlande%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281951%29.md) | Arrangement du 7 décembre 1951 entre la Suisse et la Finlande réglant l'échange de stagiaires |  | 1951-12-07 | 1951-12-07 ([RO 1985 1239](https://fedlex.data.admin.ch/eli/oc/1985/1239_1239_1239)) |
