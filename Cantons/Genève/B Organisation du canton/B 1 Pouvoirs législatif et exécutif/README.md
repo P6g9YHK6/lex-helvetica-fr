@@ -19,4 +19,4 @@
 | [B 1 25](B%201%2025%20Loi%20sur%20le%20protocole%20%28LProt%29.md) | Loi sur le protocole | LProt | 2011-11-08 | 2019-03-09 |
 | [B 1 25.01](B%201%2025.01%20R%C3%A8glement%20sur%20le%20protocole%20%28RProt%29.md) | Règlement sur le protocole | RProt | 2011-11-08 | 2022-03-22 |
 | [B 1 30.12](B%201%2030.12%20R%C3%A8glement%20pour%20la%20promotion%20de%20l%27%C3%A9galit%C3%A9%20et%20la%20pr%C3%A9vention%20des%20violences%20%28RPEPV%29.md) | Règlement pour la promotion de l'égalité et la prévention des violences | RPEPV | 2004-09-02 | 2023-06-07 |
-| [B 1 40](B%201%2040%20Loi%20sur%20la%20m%C3%A9diation%20administrative%20%28LM%C3%A9d-GE%29.md) | Loi sur la médiation administrative | LMéd-GE | 2015-06-13 | 2024-05-11 |
+| [B 1 40](B%201%2040%20Loi%20sur%20la%20m%C3%A9diation%20administrative%20%28LM%C3%A9d-GE%29.md) | Loi sur la médiation administrative | LMéd-GE | 2015-06-13 | 2024-12-01 |
