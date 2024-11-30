@@ -4,7 +4,7 @@ nr: "B 1 40"
 title: "Loi sur la médiation administrative"
 short: "LMéd-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31987"
-version_date: "2024-05-11"
+version_date: "2024-12-01"
 type: "Loi"
 in_force_since: "2015-06-13"
 source_format: "pdf"
@@ -50,11 +50,9 @@ Il est institué un bureau de médiation administrative (ci-après : bureau) aya
 
 ## Chapitre II Organisation
 
-### Art. 4 Composition <a id="art-4"></a>
+### Art. 4<sup>(4)</sup> Composition <a id="art-4"></a>
 
-<sup>1</sup> Le bureau se compose d’un médiateur administratif titulaire (ci-après : médiateur), ainsi que du personnel nécessaire à son fonctionnement.<sup>(1)</sup>
-
-<sup>2</sup> En outre, il lui est affecté un médiateur administratif suppléant (ci-après : suppléant), lequel n’intervient qu’en cas d’empêchement du médiateur.
+Le bureau se compose d’une médiatrice administrative titulaire ou d’un médiateur administratif titulaire (ciaprès : médiatrice ou médiateur), ainsi que du personnel nécessaire à son fonctionnement.
 
 ### Art. 5 Election <a id="art-5"></a>
 
@@ -119,39 +117,65 @@ Avant d’entrer en fonction, la médiatrice ou le médiateur prête le serment 
 
 <sup>7</sup> Le médiateur établit un rapport annuel de ses activités, à l'intention du Grand Conseil et du Conseil d'Etat.
 
+### Art. 10A<sup>(4)</sup> Tâches des collaboratrices ou collaborateurs <a id="art-10a"></a>
+
+<sup>1</sup> La médiatrice ou le médiateur peut déléguer des tâches à un ou plusieurs membres de son personnel, à l’exception des recommandations selon les articles 10, alinéa 6, et 16A.
+
+<sup>2</sup> Les collaboratrices ou collaborateurs peuvent notamment mener l’entier d’une médiation, sous le contrôle et la responsabilité de la médiatrice ou du médiateur.
+
 ## Chapitre III Procédure
 
-### Art. 11 Saisine <a id="art-11"></a>
+### Art. 11<sup>(4)</sup> Saisine <a id="art-11"></a>
 
-<sup>1</sup> Le médiateur agit sur requête.<sup>(1)</sup>
+<sup>1</sup> La médiatrice ou le médiateur agit sur requête de la personne concernée ou de l’administration.
 
-<sup>2</sup> Toute personne physique ou morale peut saisir le médiateur d'une requête orale ou écrite faisant apparaître son objet et l'identité de son auteur.
+<sup>2</sup> Elle ou il ne peut agir de sa propre initiative.
 
-<sup>3</sup> L’administration peut saisir le médiateur lorsqu'elle n'arrive pas à régler un conflit avec un administré.
+<sup>3</sup> Les requêtes anonymes ne sont pas traitées.
 
-<sup>4</sup> Les requêtes anonymes ne sont pas traitées.
+<sup>4</sup> Il ne peut être procédé à un processus de médiation sans l’accord des parties.
 
-<sup>5</sup> Les requêtes n'ont pas d'effet suspensif sur les délais légaux.
+### Art. 11A<sup>(4)</sup> Conditions d’entrée en matière <a id="art-11a"></a>
+
+<sup>1</sup> La personne concernée doit avoir fait précéder sa requête des démarches usuelles auprès de l’administration afin de résoudre le conflit à l’amiable.
+
+<sup>2</sup> La requête peut être formulée par écrit ou oralement. Elle expose l’identité de son auteure ou auteur et l’objet du conflit.
+
+<sup>3</sup> La requête n’est soumise à aucun délai. Toutefois, l’autorité concernée peut ordonner la suspension de la procédure en cas d’accord de toutes les parties, afin de permettre une médiation.
+
+<sup>4</sup> Le cas échéant, l’autorité concernée peut fixer un délai pour saisir la médiatrice ou le médiateur, sous peine de reprise de la procédure ordinaire.
+
+### Art. 11B<sup>(4)</sup> Relation avec des procédures administratives <a id="art-11b"></a>
+
+<sup>1</sup> Lorsqu’elle ou il en est requis, la médiatrice ou le médiateur peut intervenir en dehors de toute procédure administrative, lorsqu’une procédure administrative est pendante, ou après la clôture d’une procédure administrative.
+
+<sup>2</sup> Son intervention n’a pas d’effet sur le cours des délais fixés par la loi ou l’autorité administrative, ni ne remplace les actes judiciaires nécessaires à la sauvegarde des droits des parties ou au respect d’obligations.
+
+<sup>3</sup> L’article 11A, alinéa 3, relatif à une suspension de la procédure par l’autorité concernée demeure réservé.
+
+<sup>4</sup> L’autorité concernée demeure libre de sa décision et de la conduite de la procédure.
 
 ### Art. 12 Récusation <a id="art-12"></a>
 
 L’article 15, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, s’applique par analogie.
 
-### Art. 13 Examen <a id="art-13"></a>
+### Art. 13<sup>(4)</sup> Examen <a id="art-13"></a>
 
-<sup>1</sup> Le médiateur examine si, et le cas échéant de quelle façon, il entend traiter une affaire.
+<sup>1</sup> Lorsqu’elle ou il est saisi d’une requête, la médiatrice ou le médiateur décide si, et le cas échéant de quelle façon, elle ou il entend traiter une affaire.
 
-<sup>2</sup> Si la demande n'entre pas dans la compétence du bureau, le médiateur peut orienter le requérant vers un tiers.
+<sup>2</sup> Si la médiatrice ou le médiateur estime que la requête n’entre pas dans le champ d’application de la présente loi ou que les conditions d’entrée en matière prévues à l’article 11A ne sont pas remplies, elle ou il en informe son auteure ou auteur, après lui avoir donné la possibilité de s’exprimer, et peut l’orienter vers un tiers.
 
-<sup>3</sup> Si le médiateur entre en matière, il en informe les parties et leur donne l’occasion de s’exprimer. Dans le cas contraire, il en expose les motifs aux parties.
+<sup>3</sup> Si la médiatrice ou le médiateur estime que la requête entre dans le champ d’application de la présente loi et que les conditions d’entrée en matière prévues à l’article 11A sont remplies, elle ou il en communique le contenu à l’autorité concernée et lui demande son accord pour tenter une médiation. Le refus de l’autorité concernée doit faire l’objet d’une motivation sommaire à l’attention de la médiatrice ou du médiateur.
 
-<sup>4</sup> L'examen peut donner lieu, notamment, à un complément d'information, à un rappel de la législation, à une recommandation, à la dissipation d'un malentendu ou à une médiation entre les parties lorsqu'elle s'avère nécessaire.
+### Art. 14<sup>(4)</sup> Examen de l’affaire <a id="art-14"></a>
 
-<sup>5</sup> Le médiateur n'a pas compétence pour examiner une affaire qui fait l'objet d'une procédure judiciaire en cours ou qui a été préalablement tranchée en droit, à moins que cette dernière ne soit suspendue en vue d'un règlement à l'amiable devant lui.
+<sup>1</sup> Si elle ou il peut donner suite à la requête, la médiatrice ou le médiateur invite la partie mise en cause à s’exprimer sur l’affaire.
 
-### Art. 14 Critères d'appréciation <a id="art-14"></a>
+<sup>2</sup> La médiatrice ou le médiateur entreprend les démarches nécessaires dans le but d’établir les faits et de comprendre les motifs du conflit.
 
-Le médiateur examine si l'administration a agi de façon légale, proportionnelle, opportune et équitable.
+<sup>3</sup> La médiatrice ou le médiateur examine si l’administration a agi de façon légale, proportionnelle, opportune et équitable.
+
+<sup>4</sup> Si une des parties interrompt la médiation, la médiatrice ou le médiateur procède conformément à l’article 16. Il en est de même si, en application de l’article 13, alinéa 3, l’autorité concernée refuse de procéder à une médiation.
 
 ### Art. 15 Accès à l’information <a id="art-15"></a>
 
@@ -164,19 +188,22 @@ Le médiateur examine si l'administration a agi de façon légale, proportionnel
 
 <sup>2</sup> Tout collaborateur ou collaboratrice des entités soumises à la présente loi, quel que soit son niveau hiérarchique, doit prêter appui au médiateur, en particulier en lui fournissant tous les renseignements ou documents, ainsi qu'en donnant un droit d'accès aux données ou en lui facilitant un tel accès, sous réserve des dispositions découlant de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. Les personnes astreintes au secret de fonction sont déliées de celui-ci à l'égard du médiateur.
 
-### Art. 16 Résultat <a id="art-16"></a>
+### Art. 16<sup>(4)</sup> Résultat <a id="art-16"></a>
 
-<sup>1</sup> Le médiateur informe les parties concernées du résultat de l'examen.
+<sup>1</sup> Sur la base de son examen, la médiatrice ou le médiateur peut :
 
-<sup>2</sup> Si nécessaire, il tente une médiation entre les parties concernées.
+- a)  donner les renseignements utiles à la personne concernée et en informer l’administration;
+- b)  prendre acte d’un accord trouvé par les parties, le cas échéant par écrit si ces dernières le demandent.
 
-<sup>3</sup> En cas d’issue positive de la médiation et pour autant que les parties le demandent, le résultat de l’accord est formalisé dans un document écrit par le médiateur et signé par les parties. L’affaire est ensuite classée.
+<sup>2</sup> Si elle ou il constate l’échec ou l’impossibilité d’aboutir à une médiation, la médiatrice ou le médiateur clôt le processus de médiation et en informe les parties.
 
-<sup>4</sup> Si aucun accord n'est possible, le médiateur en avise le requérant et peut l'informer, cas échéant, des voies de droit à sa disposition.
+### Art. 16A<sup>(4)</sup> Recommandation <a id="art-16a"></a>
 
-<sup>5</sup> S'il l'estime nécessaire, le médiateur adresse une recommandation à l'autorité concernée et peut proposer une modification des procédures en vigueur.
+<sup>1</sup> La médiatrice ou le médiateur peut émettre une recommandation à l’intention de l’autorité concernée.
 
-<sup>6</sup> L’autorité qui a reçu une recommandation du médiateur lui rend dans un délai de 3 mois un rapport sur les suites qui lui sont données.
+<sup>2</sup> L’autorité concernée qui a reçu une recommandation de la médiatrice ou du médiateur détermine les mesures qu’il y a lieu de prendre suite à la recommandation.
+
+<sup>3</sup> Elle rend à la médiatrice ou au médiateur un rapport sur les suites données à la recommandation dans un délai de 3 mois.
 
 ### Art. 17 Gratuité <a id="art-17"></a>
 
@@ -221,3 +248,4 @@ Modifications :
 | 2. n.t. : 9/2 | 21.11.2019 17.10.2020 |
 | 3. n. : 21 | 27.01.2023 25.03.2023 |
 | 4. n. : 5/5, 21/2, 21/3, 21/4; n.t. : 5/1, 5/3, 6/d, 7/1 phr. 1, 8 phr. 1, 9/3, 9/4, 9/5; a. : 7/3 | 29.02.2024 11.05.2024 |
+| n. : 10A, 11A, 11B, 16A; n.t. : 4, 11, 13, 14, 16 | 01.12.2024 |
