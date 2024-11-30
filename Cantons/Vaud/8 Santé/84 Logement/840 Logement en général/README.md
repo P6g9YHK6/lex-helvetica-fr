@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [840.11.6](840.11.6%20R%C3%A8glement%20sur%20l%27aide%20financi%C3%A8re%20accord%C3%A9e%20%C3%A0%20la%20Coop%C3%A9rative%20vaudoise%20de%20cautionnement%E2%80%A6%20%28RAFCVCH%29.md) | Règlement sur l'aide financière accordée à la Coopérative vaudoise de cautionnement hypothécaire favorisant l'accession à la propriété du logement | RAFCVCH | 2008-01-01 | 2023-06-28 |
 | [840.15](840.15%20Loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28LPPPL%29.md) | Loi sur la préservation et la promotion du parc locatif | LPPPL | 1991-07-01 | 2018-01-01 |
 | [840.15.1](840.15.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28RLPPPL%29.md) | Règlement d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif | RLPPPL | 1998-12-16 | 2023-11-01 |
+| [840.151](840.151%20D%C3%A9cret%20sur%20la%20cr%C3%A9ation%20d%27un%20fonds%20permettant%20l%27exercice%20du%20droit%20de%20pr%C3%A9emption%20de%20l%27Etat%E2%80%A6%20%28DF-DP%29.md) | Décret sur la création d'un fonds permettant l'exercice du droit de préemption de l'Etat au sens de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif | DF-DP | 2024-12-01 | 2024-12-01 |
