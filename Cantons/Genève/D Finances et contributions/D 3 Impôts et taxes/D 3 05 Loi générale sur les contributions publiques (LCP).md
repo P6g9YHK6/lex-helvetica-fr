@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2024-11-21"
+version_date: "2024-12-13"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1933,6 +1933,12 @@ Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non éq
 
 <sup>5</sup> Pour les voitures de tourisme dont les émissions de CO<sup>2</sup> ne sont pas répertoriées, le système de coefficient multiplicateur de l'alinéa 4 ne s'applique pas.<sup>(230)</sup>
 
+##### Art. 415A<sup>(261)</sup> <a id="art-415a"></a>
+
+<sup>1</sup> Les corbillards, véhicules cellulaires et véhicules d’habitation sont exclus du champ d'application de l'article 415. Ils sont taxés selon l'article 416.
+
+<sup>2</sup> Les véhicules vétérans ne sont pas soumis aux surtaxes prévues à l’article 415, alinéas 2 et 3.
+
 ##### Art. 416 Camions, voitures de livraison, chariots à moteur <a id="art-416"></a>
 
 <sup>1</sup> Les véhicules automobiles destinés au transport de choses sont taxés d’après leur poids total.<sup>(209)</sup>
@@ -2076,7 +2082,9 @@ La perception et le remboursement d’impôt se prescrivent dans un délai de 5 
 
 <sup>2</sup> Il fixe notamment l’impôt perçu en cas de délivrance d’un permis de circulation collectif.
 
-##### Titre VII<sup>(115)</sup> Impôt sur les bateaux Chapitre I<sup>(115)</sup> Principe 
+##### Titre VII<sup>(115)</sup> Impôt sur les bateaux
+
+##### Chapitre I<sup>(115)</sup> Principe
 
 ###### Art. 432<sup>(228)</sup> Assiette <a id="art-432"></a>
 
@@ -2236,6 +2244,23 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 - b)  Meyrin : la première année, 500 000 francs, la deuxième, 1 000 000 francs, la troisième, 1 500 000 francs, la quatrième, 2 000 000 francs, la cinquième, 2 000 000 francs, et la sixième, 1 000 000 francs;
 - c)  Versoix : la première année, 40 000 francs, la deuxième, 80 000 francs, la troisième, 120 000 francs, la quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.<sup>(257)</sup>
 
+#### Modification du 13 décembre 2024
+
+<sup>6</sup> L'article 415A est applicable à partir de la période annuelle débutant au 1<sup>er</sup> janvier 2025.<sup>(261)</sup>
+
+<sup>7</sup> Pendant les périodes annuelles débutant le 1<sup>er</sup> janvier 2025, le 1<sup>er</sup> janvier 2026 et le 1<sup>er</sup> janvier 2027, l’impôt annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1<sup>er</sup> janvier 2025 ne peut excéder au total 200% de la charge fiscale qui aurait résulté d’un impôt calculé de la manière suivante :
+
+- a)  un barème de base dépendant de la puissance effective du moteur de la voiture calculée en kilowatts (kW) serait appliqué comme suit : 1° jusqu’à 31 kW                                                              182 fr.
+
+2° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW                                                             5,50 fr. 3° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW                                                              22 fr. 4° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW                                                              33 fr. 5° en sus, par tranche ou fraction de tranche de 5 kW          44 fr.
+
+- b)  pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant;
+- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur    bonus/malus 1° ≤ 120 g/km            0,5                                    bonus de 50% 2° > 120 g/km et ≤ 200 g/km           1                                      bonus de 0%
+
+3° > 200 g/km            1,5                                    malus de 50% Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
+
+- d)  pour les voitures de tourisme dont les émissions de CO<sup>2</sup>ne sont pas répertoriées, le système de coefficient multiplicateur de la lettre c ne s’appliquerait pas.<sup>(261)</sup>
+
 #### Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
 ##### Art. 4 Dispositions transitoires <a id="art-4"></a>
@@ -2256,14 +2281,17 @@ Modifications et commentaires :
 - 1. Collationnement et coordination de la loi 13.05.1908 24.06.1908 générale sur les contributions publiques avec les autres lois d’impôts
 - 2. n.t. : titre I de la quatrième partie 29.05.1912 01.01.1913
 - 3. n.t. : titre X de la quatrième partie 455- 07.10.1922 01.01.1923 457 (articles de l’annexe 1958 correspondant à ceux du ROLG 1922)
-
-4\. n. : 14/2, 337bis; 24.12.1924 01.01.1925 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357;
-
+- 4. n. : 14/2, 337bis; 24.12.1924 01.01.1925 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357;
 - a. : 30, 38;
 - d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe
 - 1958)
+- 5. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926)
+- 6. Collationnement et coordination de la loi 20.10.1928 28.11.1928 générale sur les contributions publiques avec les autres lois d’impôts et de taxes
+- 7. n.t. : 266-268 17.11.1928 01.01.1929
+- 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928)
+- 9. n.t. : 292/2 22.03.1930 19.05.1930 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930)
 
-5\. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926) 6. Collationnement et coordination de la loi 20.10.1928 28.11.1928 générale sur les contributions publiques avec les autres lois d’impôts et de taxes 7. n.t. : 266-268 17.11.1928 01.01.1929 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928) 9. n.t. : 292/2 22.03.1930 19.05.1930 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930) 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
+11\. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
 
 - a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
 
@@ -2325,7 +2353,7 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 | 116.  d.t. : 434/b 2° devenu sans objet | — | 01.01.1981 |
 |---|---|---|
 
-(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 119.  n. : (d. : 89/5 >> 89/6) 89/5 120.  n. : 12/4 18.09.1980 01.01.1981 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
+(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 18.09.1980 01.01.1981 119.  n. : (d. : 89/5 >> 89/6) 89/5 18.09.1980 01.01.1981 120.  n. : 12/4 18.09.1980 01.01.1981 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
 
 - a. : 30
 
@@ -2405,4 +2433,4 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 
 - a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C
 
-258\.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 259.  n.t. : 377/c 01.09.2023 01.01.2024 260.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024
+258\.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 259.  n.t. : 377/c 01.09.2023 01.01.2024 260.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 261.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024
