@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2024-11-21"
+version_date: "2024-12-13"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1941,6 +1941,12 @@ Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non éq
 
 <sup>5</sup> Pour les voitures de tourisme dont les émissions de CO<sup>2</sup> ne sont pas répertoriées, le système de coefficient multiplicateur de l'alinéa 4 ne s'applique pas.<sup>(230)</sup>
 
+##### Art. 415A<sup>(261)</sup> <a id="art-415a"></a>
+
+<sup>1</sup> Les corbillards, véhicules cellulaires et véhicules d’habitation sont exclus du champ d'application de l'article 415. Ils sont taxés selon l'article 416.
+
+<sup>2</sup> Les véhicules vétérans ne sont pas soumis aux surtaxes prévues à l’article 415, alinéas 2 et 3.
+
 ##### Art. 416 Camions, voitures de livraison, chariots à moteur <a id="art-416"></a>
 
 <sup>1</sup> Les véhicules automobiles destinés au transport de choses sont taxés d’après leur poids total.<sup>(209)</sup>
@@ -2084,7 +2090,9 @@ La perception et le remboursement d’impôt se prescrivent dans un délai de 5 
 
 <sup>2</sup> Il fixe notamment l’impôt perçu en cas de délivrance d’un permis de circulation collectif.
 
-##### Titre VII<sup>(115)</sup> Impôt sur les bateaux Chapitre I<sup>(115)</sup> Principe 
+##### Titre VII<sup>(115)</sup> Impôt sur les bateaux
+
+##### Chapitre I<sup>(115)</sup> Principe
 
 ###### Art. 432<sup>(228)</sup> Assiette <a id="art-432"></a>
 
@@ -2243,6 +2251,23 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 - b)  Meyrin : la première année, 500 000 francs, la deuxième, 1 000 000 francs, la troisième, 1 500 000 francs, la quatrième, 2 000 000 francs, la cinquième, 2 000 000 francs, et la sixième, 1 000 000 francs;
 - c)  Versoix : la première année, 40 000 francs, la deuxième, 80 000 francs, la troisième, 120 000 francs, la quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.<sup>(257)</sup>
 
+#### Modification du 13 décembre 2024
+
+<sup>6</sup> L'article 415A est applicable à partir de la période annuelle débutant au 1<sup>er</sup> janvier 2025.<sup>(261)</sup>
+
+<sup>7</sup> Pendant les périodes annuelles débutant le 1<sup>er</sup> janvier 2025, le 1<sup>er</sup> janvier 2026 et le 1<sup>er</sup> janvier 2027, l’impôt annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1<sup>er</sup> janvier 2025 ne peut excéder au total 200% de la charge fiscale qui aurait résulté d’un impôt calculé de la manière suivante :
+
+- a)  un barème de base dépendant de la puissance effective du moteur de la voiture calculée en kilowatts (kW) serait appliqué comme suit : 1° jusqu’à 31 kW                                                              182 fr.
+
+2° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW                                                             5,50 fr. 3° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW                                                              22 fr. 4° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW                                                              33 fr. 5° en sus, par tranche ou fraction de tranche de 5 kW          44 fr.
+
+- b)  pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant;
+- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur    bonus/malus 1° ≤ 120 g/km            0,5                                    bonus de 50% 2° > 120 g/km et ≤ 200 g/km           1                                      bonus de 0%
+
+3° > 200 g/km            1,5                                    malus de 50% Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
+
+- d)  pour les voitures de tourisme dont les émissions de CO<sup>2</sup>ne sont pas répertoriées, le système de coefficient multiplicateur de la lettre c ne s’appliquerait pas.<sup>(261)</sup>
+
 #### Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
 ##### Art. 4 Dispositions transitoires <a id="art-4-4"></a>
@@ -2331,14 +2356,8 @@ Modifications et commentaires :
 | 68. n. : (d. : 58/3-4 >> 58/4-5) 58/3; n.t. : 58/1, 58/2 | 26.10.1962 07.12.1962 |
 | 69. n.t. : 21/o 2° | 08.12.1962 01.01.1963 |
 | 70. n.t. : 295/3 | 02.02.1963 01.01.1963 |
-| 71. n. : 2/1c 4°, 2/1d, 3A, (d. : 16/2d >> 16/2j) 16/2d, 17/4, 17/5, 23/g, 64/2, 66/g, 66/h; n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f, | 16.11.1963 01.01.1964 |
-
-31, 32, 32A/1, 32B/1, 33, 47/2, 50, 51, 320, 365/1, 375, 377;
-
-- a. : 4/1 (d. : 4/2-4 >> 4/1-3)
-
+| 71. n. : 2/1c 4°, 2/1d, 3A, (d. : 16/2d >> 16/2j) 16/2d, 17/4, 17/5, 23/g, 64/2, 66/g, 66/h; n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f, 31, 32, 32A/1, 32B/1, 33, 47/2, 50, 51, 320, 365/1, 375, 377; a. : 4/1 (d. : 4/2-4 >> 4/1-3) | 16.11.1963 01.01.1964 |
 | 72. n. : 21/r, 21/s | 16.11.1963 01.01.1964 |
-|---|---|
 | 73. n.t. : 19/3 | 03.04.1964 15.05.1964 |
 | 74. n. : 56/6; n.t. : 57/2, 58; n. : (d. : 18 >> 18A) 18; n.t. : 48/c, 48/d, 76/2 | 24.04.1964 01.01.1964 01.01.1965 |
 | 75. n.t. : 316/2 | 22.05.1964 03.07.1964 |
@@ -2346,8 +2365,12 @@ Modifications et commentaires :
 | 77. n.t. : 321 | 12.12.1964 22.01.1965 |
 | 78. n. : 331A, 332/2, 332/3, 341A, 345A; n.t. : 326/1, 333/2, 335, 340/3, 341, 342 | 11.09.1965 23.10.1965 |
 | 79. n.t. : 347/1 | 24.09.1965 06.11.1965 |
-| 80. n. : chap. I du titre VIII de la quatrième partie, 440A, chap. II du titre VIII de la quatrième partie, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L; n.t. : titre VIII de la quatrième partie, 438, 439, 440, 441, 442 | 10.09.1966 01.01.1967 |
+| 80. n. : chap. I du titre VIII de la quatrième partie, 440A, chap. II du titre VIII de la quatrième partie, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L; | 10.09.1966 01.01.1967 |
+
+n.t. : titre VIII de la quatrième partie, 438, 439, 440, 441, 442
+
 | 81. n.t. : 457 | 10.09.1966 01.01.1967 |
+|---|---|
 | 82. n. : 350/3 | 07.10.1966 19.11.1966 |
 | 83. n. : titre IIA de la première partie, 88, 89, 90, 90A, 91, 91A; n.t. : 21/g | 12.11.1966 01.01.1967 |
 | 84. n.t. : 391/1 | 02.12.1966 14.01.1967 |
@@ -2364,21 +2387,17 @@ Modifications et commentaires :
 |---|---|
 | 93. n. : 21/t; n.t. : 21/h, 21/n, 21/o, 21/p, 30, 31/1, 32/2 | 18.12.1970 01.01.1971 |
 | 94. d.t. : 310/1 devenu sans objet (cf. modification n° 90) | — 01.01.1972 |
-| 95. n. : 347/3, 347/4, 416/3; n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p, | 04.02.1972 01.01.1972 |
+| 95. n. : 347/3, 347/4, 416/3; n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p, 21/t, 30, 31/1, 32/2, 347/2, 415/1, 415/2, 416/2, 417, 418/2, 418/3, 418/5, 419, 420/2, 421, 422; a. : 414 | 04.02.1972 01.01.1972 |
+| 96. n. : 83/3, 86A; n.t. : 56/2, 81/1a, 85/1e, 87/1; a. : 85/2 (d. : 85/3 >> 85/2) | 04.02.1972 15.03.1972 |
+| 97. n. : (d. : 30 >> 30A) 30; n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1, 32/2; a. : 426 | 04.02.1972 01.01.1973 |
+| b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30) |  |
+| 97A. n.t. : 308/3; a. : 302/3 | 25.02.1972 01.01.1972 |
+| 98. a. : 111/h | 01.12.1972 01.01.1973 |
+| 99. n.t. : 21A/a, 347/2 | 25.05.1973 01.09.1973 |
+| 100.  n. : 332A, 342A | 21.09.1973 03.11.1973 |
+| 101.  n. : (d. : 295 >> 295A) 295; | 15.02.1974 01.01.1974 |
 
-21/t, 30, 31/1, 32/2, 347/2, 415/1, 415/2, 416/2, 417, 418/2, 418/3, 418/5, 419, 420/2, 421, 422;
-
-- a. : 414
-
-96\. n. : 83/3, 86A; 04.02.1972 15.03.1972 n.t. : 56/2, 81/1a, 85/1e, 87/1;
-
-- a. : 85/2 (d. : 85/3 >> 85/2)
-
-97\. n. : (d. : 30 >> 30A) 30; 04.02.1972 01.01.1973 n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1, 32/2;
-
-- a. : 426
-
-b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30) 97A. n.t. : 308/3; a. : 302/3 25.02.1972 01.01.1972 98. a. : 111/h 01.12.1972 01.01.1973 99. n.t. : 21A/a, 347/2 25.05.1973 01.09.1973 100.  n. : 332A, 342A 21.09.1973 03.11.1973 101.  n. : (d. : 295 >> 295A) 295; 15.02.1974 01.01.1974 n.t. : 293/B phr. 1, 295A, 296; d.t. : 293/B phr. 1, 295/2 102.  n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 25.10.1974 01.01.1975 48A; n.t. : 17/1, 21/f, 32B/2b, 48/a, 48/b, 48/d, 48/e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67, 68, 73, 80/2, 88/1, 415/3;
+n.t. : 293/B phr. 1, 295A, 296; d.t. : 293/B phr. 1, 295/2 102.  n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 25.10.1974 01.01.1975 48A; n.t. : 17/1, 21/f, 32B/2b, 48/a, 48/b, 48/d, 48/e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67, 68, 73, 80/2, 88/1, 415/3;
 
 - a. : 19 (d. : 18A >> 19), 74;
 - n. : 48A/c 1°; 01.01.1976 n.t. : 20, 48/c
@@ -2398,7 +2417,7 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 116.  d.t. : 434/b 2° devenu sans objet | — | 01.01.1981 |
 |---|---|---|
 
-(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 119.  n. : (d. : 89/5 >> 89/6) 89/5 120.  n. : 12/4 18.09.1980 01.01.1981 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
+(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 18.09.1980 01.01.1981 119.  n. : (d. : 89/5 >> 89/6) 89/5 18.09.1980 01.01.1981 120.  n. : 12/4 18.09.1980 01.01.1981 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
 
 - a. : 30
 
@@ -2422,13 +2441,12 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 
 - a. : 16/2 in fine, 21/s; d.t. : 21A/e
 
-| 155.  n. : 86B; n.t. : titre II de la première partie, 53/1, 80, 81, 82, 83, 84, 85, 86, 86A, 87 | 13.11.1986 01.01.1987 |
-|---|---|
-| 156.  n.t. : 18/b, 76/2, 399/4 | 10.04.1987 13.06.1987 |
-| 157.  n.t. : 198/r, 220/1, 359/3 | 10.04.1987 01.08.1987 |
-| 158.  n. : 32/2; n.t. : 31/2, 31/3a, 31/3b, 31/3d, 33A | 05.06.1987 01.01.1988 |
-| 159.  n. : 409; n.t. : 293C, 377/d, 401/1, 404, 405/1, 405/4, 408, 444/3, 446/4, 447, 448, 449, 450/1, 452; a. : titre II de la quatrième partie, 379, 380, 381, 382, 383, 384, 385, titre III de la quatrième partie, chap. I du titre III de la quatrième partie, 386, 387, 388, chap. II du titre III de la quatrième partie, 389, 390, titre VIII de la quatrième partie, chap. I du titre VIII de la quatrième partie, 438, 439, 440, 441, chap. II du titre VIII de la quatrième partie, 442, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L), 453 | 12.11.1987 01.01.1988 |
+155\.  n. : 86B; 13.11.1986 01.01.1987 n.t. : titre II de la première partie, 53/1, 80, 81, 82, 83, 84, 85, 86, 86A, 87 156.  n.t. : 18/b, 76/2, 399/4 10.04.1987 13.06.1987 157.  n.t. : 198/r, 220/1, 359/3 10.04.1987 01.08.1987 158.  n. : 32/2; n.t. : 31/2, 31/3a, 31/3b, 05.06.1987 01.01.1988 31/3d, 33A 159.  n. : 409; 12.11.1987 01.01.1988 n.t. : 293C, 377/d, 401/1, 404, 405/1, 405/4, 408, 444/3, 446/4, 447, 448, 449, 450/1, 452;
+
+- a. : titre II de la quatrième partie, 379, 380, 381, 382, 383, 384, 385, titre III de la quatrième partie, chap. I du titre III de la quatrième partie, 386, 387, 388, chap. II du titre III de la quatrième partie, 389, 390, titre VIII de la quatrième partie, chap. I du titre VIII de la quatrième partie, 438, 439, 440, 441, chap. II du titre VIII de la quatrième partie, 442, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L), 453
+
 | 160.  n.t. : 307A/2 | 17.03.1988 01.01.1989 |
+|---|---|
 | 161.  n. : 374/2; n.t. : 10, 11/3, 21/h 5° phr. 1, 21/k 2° phr. 1, 31/1, 32A/1, 47/2, 50/1a premier et deuxième paragraphes, 80/3, 377/c; a. : 348/3, 377/b | 06.05.1988 01.01.1989 |
 | 162.  n.t. : 32/1, 32A/1, 32B/1, 33, 375; a. : 32C, 32D, 33A | 17.06.1988 01.01.1989 |
 | 163.  n.t. : 21A/a, 347/2 phr. 1 | 04.10.1989 01.09.1991 |
@@ -2478,15 +2496,15 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 204.  a. : 2, 3, 3A, 4, 4A, 4B, 5, 6, 7, 8, 9, 11, 13, 14, 14A, 15 | 22.09.2000 01.01.2001 |
 | 205.  a. : 34, 35, 36, 37, 38, 39, 40, 41, 42, 43/1, 43/2, 44, 45, 46, 47, 48, 49, 50, 51, 51A, 53, 54, 55, 56, 58 | 22.09.2000 01.01.2001 |
 | 206.  a. : 16, 18, 19, 20, 21A, 24, 25, 26, 27, 28, 29 | 22.09.2000 01.01.2001 |
-| 207.  a. : 21, 22, 23, 30, 30B, 31, 31A, 31B, 31C, 32, 32A, 32B, 32C, 33, 33A, 33B, | 22.09.2000 01.01.2001 |
-
-33C, 43/3, 52, 57, 59, 88, 89, 90, 91, 91A
-
+| 207.  a. : 21, 22, 23, 30, 30B, 31, 31A, 31B, 31C, 32, 32A, 32B, 32C, 33, 33A, 33B, 33C, 43/3, 52, 57, 59, 88, 89, 90, 91, 91A | 22.09.2000 01.01.2001 |
 | 208.  n. : 444/4, 444/5; n.t. : 444/1, 445, 448/1; a. : 446, 447, 454 | 26.11.2000 15.12.2000 |
-|---|---|
 | 209.  n. : 414, 426, 430A, 433B, 437B, 437C; n.t. : 415, 416 (note), 416/1, 418 (note), 418/1, 418/2, 418/3, 419/1, 419/2, 420 (note), 420/1, 422/1, 422/2, 422/3, 422/5, 422/6, 423, 429, 430, 434, 436, 437A; a. : 418/4, 418/5, 418/6, 424/2 | 29.06.2001 01.01.2002 |
-| 210.  n. : 350/4, 367/5; n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409; a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7, titre I de la troisième partie, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 331A, titre II de la troisième partie, 332, 333, 334, 335, 336, 337, 338, 339, titre III de la troisième partie, 340, 341, 342, 343, 344, 345, 345A, 346, 347, 348, 349, titre V de la troisième partie, 351, 352, 353, 354, 355, 356, 357, 358, 359, 368, 369 | 04.10.2001 01.01.2002 |
+| 210.  n. : 350/4, 367/5; n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409; a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7, titre I de la troisième partie, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 331A, titre II de la troisième partie, 332, 333, 334, 335, 336, 337, 338, 339, titre III de la troisième partie, 340, 341, 342, 343, 344, 345, 345A, 346, 347, 348, 349, | 04.10.2001 01.01.2002 |
+
+titre V de la troisième partie, 351, 352, 353, 354, 355, 356, 357, 358, 359, 368, 369
+
 | 211.  a. : 10/8 | 27.06.2003 01.01.2006 |
+|---|---|
 | 212.  n.t. : 394, 395/1 | 01.10.2003 29.11.2003 |
 | 213.  n.t. : 378 | 24.10.2003 10.06.2004 |
 | 214.  n.t. : 445 | 12.03.2004 15.05.2004 |
@@ -2536,3 +2554,4 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 258.  n.t. : rectification selon 7C/1, B 2 05 (82/4, 266, 404) | 29.08.2023 29.08.2023 |
 | 259.  n.t. : 377/c | 01.09.2023 01.01.2024 |
 | 260.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 | 21.11.2024 21.11.2024 |
+| 261.  n. : 415A, 459/6, 459/7 | 13.12.2024 13.12.2024 |
