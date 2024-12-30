@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Domaines
 
@@ -43,5 +43,6 @@
 | [0.351.946.3](0.351.946.3%20D%C3%A9claration%20de%20r%C3%A9ciprocit%C3%A9%20avec%20le%20Japon%20concernant%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20%281937%29.md) | Déclaration de réciprocité des 16 avril/12 mai 1937 entre la Suisse et le Japon concernant l'entraide judiciaire en matière pénale |  | 1937-05-12 | 1937-05-12 ([RO 53 635](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
 | [0.351.947.5](0.351.947.5%20Trait%C3%A9%20d%E2%80%99entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20du%20Kosovo%20%282022%29.md) | Traité d’entraide judiciaire en matière pénale du 5 avril 2022 entre la Confédération suisse et la République du Kosovo |  | 2023-08-13 | 2023-08-13 ([RO 2023 396](https://fedlex.data.admin.ch/eli/oc/2023/396)) |
 | [0.351.956.3](0.351.956.3%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%282005%29.md) | Traité d'entraide judiciaire en matière pénale du 11 novembre 2005 entre la Confédération Suisse et les États-Unis du Mexique |  | 2008-09-15 | 2008-09-15 ([RO 2008 4103](https://fedlex.data.admin.ch/eli/oc/2008/575)) |
+| [0.351.962.7](0.351.962.7%20Trait%C3%A9%20d%E2%80%99entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20du%20Panama%20%282023%29.md) | Traité du 3 mars 2023 d’entraide judiciaire en matière pénale entre la Confédération suisse et la République du Panama |  | 2024-12-31 | 2024-12-31 ([RO 2024 630](https://fedlex.data.admin.ch/eli/oc/2024/630)) |
 | [0.351.964.1](0.351.964.1%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20%281997%29.md) | Traité d'entraide judiciaire en matière pénale du 21 avril 1997 entre la Confédération suisse et la République du Pérou |  | 1998-12-02 | 1998-12-02 ([RO 2000 817](https://fedlex.data.admin.ch/eli/oc/2000/131)) |
 | [0.351.964.5](0.351.964.5%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20des%20Philippines%20%282002%29.md) | Traité d'entraide judiciaire en matière pénale du 9 juillet 2002 entre la Confédération suisse et la République des Philippines |  | 2005-12-01 | 2005-12-01 ([RO 2006 765](https://fedlex.data.admin.ch/eli/oc/2006/110)) |
