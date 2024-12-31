@@ -4,7 +4,7 @@ nr: "J 4 18"
 title: "Loi relative à l'office cantonal des assurances sociales"
 short: "LOCAS"
 link: "https://www.lexfind.ch/fe/de/tol/31914"
-version_date: "2023-02-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2012-11-01"
 source_format: "pdf"
@@ -254,6 +254,10 @@ Le contrôle périodique de la caisse s’effectue conformément au droit fédé
 
 <sup>2</sup> L’OCAS peut, avec l’approbation de la Confédération, lui confier des tâches particulières relatives à l’application de la politique cantonale en faveur des personnes invalides.
 
+### Art. 23A<sup>(15)</sup> Collaboration interinstitutionnelle <a id="art-23a"></a>
+
+L’office collabore avec les organes d’exécution de l’assurance-chômage et de l’aide sociale, afin d’établir pour les personnes concernées une stratégie concertée de réinsertion dans le cadre des dispositions légales en vigueur.
+
 ### Art. 24 Direction <a id="art-24"></a>
 
 <sup>1</sup> L’office est dirigé par un directeur ou une directrice (ci-après : directeur) nommé par le conseil d'administration de l’OCAS. Cette nomination est approuvée par le Conseil d'Etat.
@@ -381,8 +385,5 @@ Modifications et commentaire :
 - 7. n. : (d. : 13/c-f >> 13/d-g) 13/c, 19.09.2008 01.01.2009 (d. : 16/2 >> 16/3) 16/2
 - 8. n.t. : 11/7 27.08.2009 01.01.2011
 - 9. n.t. : rectification selon 7C/1, B 2 05 (6/h, 31.08.2010 31.08.2010 11/3)
-- 10. n.t. : 27A, 27D/3 26.09.2010 01.01.2011
-- 11. n.t. : 16/1 20.04.2012 16.06.2012
-- a. changement de la référence de la loi 01.11.2012 01.11.2012 (anc. J 7 04)
-- 12. n.t. : 19 (note), 19/2 18.03.2016 01.01.2017
-- 13. n. : 11A 22.09.2017 01.05.2018 14. n.t. : 13/b 24.11.2022 01.02.2023
+
+10\. n.t. : 27A, 27D/3 26.09.2010 01.01.2011 11. n.t. : 16/1 20.04.2012 16.06.2012 a. changement de la référence de la loi 01.11.2012 01.11.2012 (anc. J 7 04) 12. n.t. : 19 (note), 19/2 18.03.2016 01.01.2017 13. n. : 11A 22.09.2017 01.05.2018 14. n.t. : 13/b 24.11.2022 01.02.2023 15. n. : 23A 23.06.2023 01.01.2025
