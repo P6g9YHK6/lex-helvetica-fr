@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2024-01-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ La présente loi est applicable aux impôts régis par les lois suivantes et for
 
 ### Art. 4 Département et autorités subordonnées <a id="art-4"></a>
 
-<sup>1</sup> Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires extérieures<sup>(42)</sup> (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
+<sup>1</sup> Toutes les opérations qui incombent au département des finances, des ressources humaines et des affaires extérieures<sup>(43)</sup> (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé.
 
 <sup>2</sup> Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
 
@@ -109,7 +109,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 
 ##### Art. 12<sup>(2)</sup> Exceptions au secret fiscal En faveur des autorités cantonales  <a id="art-12"></a>
 
-<sup>1</sup> Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014 <sup>(29)</sup>; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1<sup>er</sup> mars 1996; de la loi sur l’administration des communes, du 13 avril 1984<sup>(34)</sup>; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021<sup>(39)</sup>; de la loi sur le revenu déterminant unifié, du 19 mai 2005<sup>(31)</sup>; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :<sup>(27)</sup> a)  au personnel du service des bourses et prêts d'études;<sup>(16)</sup>
+<sup>1</sup> Le département est autorisé à communiquer les renseignements nécessaires à l’application de la loi sur les bourses et prêts d’études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d’application de la loi fédérale sur l’assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014; du règlement d’application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023; de la loi sur les allocations familiales, du 1<sup>er</sup> mars 1996; de la loi sur l’administration des communes, du 13 avril 1984; de la loi sur le service de l’emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l’office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d’exécution; de la loi sur l’énergie, du 18 septembre 1986; de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l’assistance juridique et l’indemnisation des conseils juridiques et défenseurs d’office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021; de la loi sur le revenu déterminant unifié, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d’application, du 6 septembre 2006; de la loi fédérale sur l’harmonisation des registres des habitants et d’autres registres officiels de personnes, du 23 juin 2006, respectivement :<sup>(42)</sup> a)  au personnel du service des bourses et prêts d'études;<sup>(16)</sup>
 
 - b)  au personnel du service de l’assurance-maladie;
 - c)  à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;<sup>(20)</sup>
@@ -118,7 +118,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 - f)   au personnel de l’office du registre foncier<sup>(36)</sup>;
 - g)  au personnel de l’office cantonal de la statistique chargé de l’élaboration des statistiques cantonales en matière fiscale et en matière de revenus;<sup>(29)</sup>
 - h)  au Tribunal administratif de première instance<sup>(21)</sup> pour l'instruction des cas en matière fiscale dont il est saisi;<sup>(12)</sup>
-- i)   au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007;<sup>(22)</sup>
+- i)   au personnel de l’Hospice général chargé de l’application de la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023;<sup>(42)</sup>
 - j)   au personnel des caisses d’allocations familiales;
 - k)  aux magistrats communaux qui ont accès au rôle des contribuables et sont informés sur demande du montant des centimes additionnels communaux dus par chaque contribuable de leur commune pour une période fiscale donnée;<sup>(34)</sup>
 - l)   <sup>(8)</sup>
@@ -127,7 +127,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 - o)  au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
 - p)  à l’office cantonal de l’inspection et des relations du travail<sup>(5)</sup>;
 - q)  au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
-- r)   au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;<sup>(31)</sup>
+- r)  au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;<sup>(31)</sup>
 - s)  au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du 19 mai 2005;<sup>(31)</sup>
 - t)   au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006;<sup>(31)</sup>
 - u)  au personnel de l’institution compétente chargée de l’orientation des bénéficiaires au sens de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021;<sup>(39)</sup>
@@ -329,7 +329,7 @@ Il doit signer personnellement la déclaration et la remettre au département, a
 <sup>2</sup> Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale :
 
 - a)  les comptes annuels signés (bilan, compte de résultats et, le cas échéant, annexe) de la période fiscale concernée; ou
-- b)  en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations : un relevé des recettes et des dépenses, de l’état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.<sup>(43)</sup>
+- b)  en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations : un relevé des recettes et des dépenses, de l’état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.<sup>(44)</sup>
 
 <sup>3</sup> Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés coopératives doivent en outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le montant de leur capital propre. Ce capital propre comprend le capital-actions ou le capital social libéré, les réserves issues d’apports de capital au sens de l’article 22, alinéas 3 à 7, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, portées au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés ainsi que la part des fonds étrangers qui est économiquement assimilable au capital propre.<sup>(37)</sup>
 
@@ -351,7 +351,7 @@ Il doit signer personnellement la déclaration et la remettre au département, a
 
 <sup>2</sup> Sur demande du département, il doit notamment fournir des renseignements oraux ou écrits, présenter ses livres comptables, les pièces justificatives et autres attestations ainsi que les pièces concernant ses relations d’affaires.
 
-<sup>3</sup> Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant 10 ans les documents et pièces justificatives en relation avec leur activité. Le mode de tenue et de conservation de ces documents est régi par les articles 957 à 958f du code des obligations.<sup>(43)</sup>
+<sup>3</sup> Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant 10 ans les documents et pièces justificatives en relation avec leur activité. Le mode de tenue et de conservation de ces documents est régi par les articles 957 à 958f du code des obligations.<sup>(44)</sup>
 
 #### Chapitre III Collaboration de tiers
 
@@ -894,10 +894,9 @@ Le contribuable marié qui vit en ménage commun avec son conjoint ne répond qu
 <sup>1</sup> La poursuite pénale se prescrit :
 
 - a)  en cas de violation des obligations de procédure par 3 ans et en cas de tentative de soustraction d’impôt par 6 ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de procédure ou la tentative de soustraction a été commise;
-- b)  en cas de soustraction d’impôt consommée, par 10 ans : 1°  à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69,
-- al. 1),
+- b)  en cas de soustraction d’impôt consommée, par 10 ans : 1° à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69, al. 1),
 
-2°  à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise d’impôt injustifiée a été obtenue (art. 69, al. 1), ou des biens successoraux ont été dissimulés ou distraits dans la procédure d’inventaire (art. 72, al. 1 à 3).
+2° à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise d’impôt injustifiée a été obtenue (art. 69, al. 1), ou des biens successoraux ont été dissimulés ou distraits dans la procédure d’inventaire (art. 72, al. 1 à 3).
 
 <sup>2</sup> La prescription ne court plus si une décision a été rendue par l’autorité compétente (art. 75) avant l’échéance du délai de prescription.
 
@@ -1014,5 +1013,6 @@ Modifications et commentaire :
 | 39. n.t. : 12/1 phr. 1, 12/1u | 28.01.2021 27.03.2021 |
 | 40. n.t. : 77, 79/1, 81, 84 | 23.06.2023 16.09.2023 |
 | 41. a.: 12/1e | 11.05.2023 01.01.2024 |
-| 42. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 29.08.2023 29.08.2023 |
-| 43. n.t. : 29/2, 31/3 | 13.10.2023 01.01.2024 |
+| 42. n.t. : 12/1 phr. 1, 12/1i | 23.06.2023 01.01.2025 |
+| 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 29.08.2023 29.08.2023 |
+| 44. n.t. : 29/2, 31/3 | 13.10.2023 01.01.2024 |
