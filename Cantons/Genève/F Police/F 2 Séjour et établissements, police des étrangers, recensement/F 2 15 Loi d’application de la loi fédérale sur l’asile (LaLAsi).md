@@ -4,7 +4,7 @@ nr: "F 2 15"
 title: "Loi d’application de la loi fédérale sur l’asile"
 short: "LaLAsi"
 link: "https://www.lexfind.ch/fe/de/tol/31102"
-version_date: "2017-04-29"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -66,7 +66,7 @@ La police est l’autorité compétente pour prendre les mesures nécessaires à
 
 <sup>4</sup> Les prestations d’assistance sont allouées aux réfugiés selon les principes appliqués aux Confédérés; s’agissant des requérants d’asile, elles sont adaptées à leur situation particulière.
 
-<sup>5</sup> La fixation, l’octroi et le remboursement des prestations d’assistance, de même que la procédure de réclamation, sont régis par la loi sur l’assistance publique.
+<sup>5</sup> La fixation, l’octroi et le remboursement des prestations d’assistance, de même que la procédure de réclamation, sont régis par la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023<sup>(9)</sup>.
 
 ### Chapitre III<sup>(8)</sup> Mesures de réquisition d’immeubles en mains publiques aux fins d’héberger des personnes migrantes 
 
@@ -174,3 +174,4 @@ Modifications :
 | 6. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 3/3, 5/1b, 5/1d) | 15.05.2014 15.05.2014 |
 | 7. a. : 4, 5 | 15.10.2015 19.12.2015 |
 | 8. n. : (d. : chap. III >> chap. IV) chap. III, (d. : 9-13 >> 19-23) 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 | 23.02.2017 29.04.2017 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (8/5) | 01.01.2025 01.01.2025 |
