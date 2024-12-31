@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2023-06-18"
+version_date: "2025-01-01"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -1338,11 +1338,7 @@ Revision partielle Art. 136  <sup>1</sup> La revision partielle suit la procédu
 
 [^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
 
-### Processus tendant à la création d'un nouveau canton
-
-#### Art. 139<sup>12)</sup> <a id="art-13912"></a>
-
-Le Gouvernement est habilité à engager un processus tendant à la création d'un nouveau canton couvrant les territoires du Jura bernois et de la République et Canton du Jura, dans le respect du droit fédéral et des cantons concernés.
+#### Art. 139<sup>12)</sup> <sup>15)</sup> <a id="art-13912"></a>
 
 ## DISPOSITIONS FINALES ET TRANSITOIRES
 
@@ -1511,5 +1507,13 @@ Acceptée en votation populaire le 5 juin 2016.
 Garantie fédérale accordée le 29 mai / 12 juin 2017. 14)<sup>Introduction de l'article 66a (Destitution).</sup>
 
 Acceptée en votation populaire le 18 juin 2023.
+
+Garantie fédérale accordée le 10 septembre / 18 septembre 2024.
+
+15\) <sup>Abrogation de l'article 139</sup>
+
+Acceptée en votation populaire le 22 septembre 2024
+
+Entrée en vigueur le 1<sup>er</sup><sup>janvier 2025.</sup>
 
 Procédure de garantie fédérale en cours.
