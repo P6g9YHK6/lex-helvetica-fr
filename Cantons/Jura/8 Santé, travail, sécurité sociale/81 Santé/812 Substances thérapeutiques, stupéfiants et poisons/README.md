@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [812.21](812.21%20Loi%20sur%20la%20vente%20des%20m%C3%A9dicaments.md) | Loi sur la vente des médicaments |  | 1993-07-01 | 1993-07-01 |
 | [812.211](812.211%20Ordonnance%20sur%20les%20m%C3%A9dicaments%20v%C3%A9t%C3%A9rinaires.md) | Ordonnance sur les médicaments vétérinaires |  | 2014-01-01 | 2014-01-01 |
-| [812.41](812.41%20Ordonnance%20sur%20les%20pharmacies%2C%20les%20produits%20th%C3%A9rapeutiques%20et%20les%20stup%C3%A9fiants.md) | Ordonnance sur les pharmacies, les produits thérapeutiques et les stupéfiants |  | 2000-01-01 | 2021-01-26 |
+| [812.41](812.41%20Ordonnance%20sur%20les%20pharmacies%2C%20les%20produits%20th%C3%A9rapeutiques%20et%20les%20stup%C3%A9fiants.md) | Ordonnance sur les pharmacies, les produits thérapeutiques et les stupéfiants |  | 2000-01-01 | 2025-01-01 |
 | [812.42](812.42%20Ordonnance%20sur%20les%20drogueries.md) | Ordonnance sur les drogueries |  | 2007-01-01 | 2007-01-01 |
 | [812.51](812.51%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20fournitures%20de%20m%C3%A9dicaments%20faites%20par%20les%20pharmaciens%20ou%20les%20m%C3%A9decins%E2%80%A6.md) | Arrêté concernant le tarif des fournitures de médicaments faites par les pharmaciens ou les médecins aux membres de caisses-maladie reconnues |  | 1979-01-01 | 1979-01-01 |
 | [812.52](812.52%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20m%C3%A9dicaments%20d%C3%A9livr%C3%A9s%20par%20les%20pharmaciens%20ou%20m%C3%A9decins%20aux%20personnes%E2%80%A6.md) | Arrêté concernant le tarif des médicaments délivrés par les pharmaciens ou médecins aux personnes assurées obligatoirement auprès de la Caisse nationale suisse d’assurance en cas d’accidents |  | 1979-01-01 | 1979-01-01 |
