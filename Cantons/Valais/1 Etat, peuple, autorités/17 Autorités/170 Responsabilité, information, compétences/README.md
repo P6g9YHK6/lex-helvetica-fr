@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -21,3 +21,4 @@
 | [170.6](170.6%20Loi%20sur%20la%20m%C3%A9diation%20administrative%20%28LMA%29.md) | Loi sur la médiation administrative | LMA | 2024-01-01 | 2024-01-01 ([VS RO/AGS 2023-112](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2244/pdf_file)) |
 | [170.7](170.7%20Loi%20sur%20l%27organisation%20de%20la%20cour%20charg%C3%A9e%20de%20statuer%20sur%20les%20conflits%20de%20comp%C3%A9tence%20entre%20le%20pouvoir%E2%80%A6.md) | Loi sur l'organisation de la cour chargée de statuer sur les conflits de compétence entre le pouvoir administratif et le pouvoir judiciaire |  | 1992-01-01 | 1992-01-01 |
 | [170.8](170.8%20Loi%20sur%20les%20services%20num%C3%A9riques%20des%20autorit%C3%A9s%20%28LSNA%29.md) | Loi sur les services numériques des autorités | LSNA | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-125](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2600/pdf_file)) |
+| [170.800](170.800%20Ordonnance%20sur%20les%20services%20num%C3%A9riques%20des%20autorit%C3%A9s%20%28OSNA%29.md) | Ordonnance sur les services numériques des autorités | OSNA | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-127](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2604/pdf_file)) |
