@@ -4,7 +4,7 @@ nr: "J 4 07"
 title: "Loi sur l'Hospice général"
 short: "LHG"
 link: "https://www.lexfind.ch/fe/de/tol/31723"
-version_date: "2018-05-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2006-05-16"
 source_format: "pdf"
@@ -38,11 +38,16 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 39, 149
 
 <sup>2</sup> A ce titre, il est l’organe d'exécution de la législation cantonale sur l'aide sociale, dans les limites définies par cette législation.
 
-<sup>3</sup> Il est également chargé des tâches d'assistance qui incombent au canton en vertu de la législation fédérale sur l'asile.
+<sup>3</sup> En sa qualité d’organe chargé de l’aide sociale, l’Hospice général exécute les tâches qui incombent au canton en application :
 
-<sup>4</sup> Le Conseil d'Etat peut lui confier d'autres tâches. Dans ce cas, il les fixe dans le mandat de prestations mentionné à l'article 4 de la présente loi.
+- a)  de la loi fédérale sur la compétence en matière d’assistance des personnes dans le besoin, du 24 juin 1977;
+- b)  de la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26 septembre 2014, et de l’ordonnance fédérale sur les personnes et les institutions suisses à l’étranger, du 7 octobre 2015.<sup>(9)</sup>
 
-<sup>5</sup> Dans l'exercice de ses tâches, l'Hospice général applique la politique définie par le Conseil d'Etat dans le cadre législatif fixé par le Grand Conseil.
+<sup>4</sup> Il est également chargé des tâches d'assistance qui incombent au canton en vertu de la législation fédérale sur l'asile.<sup>(9)</sup>
+
+<sup>5</sup> Le Conseil d'Etat peut lui confier d'autres tâches. Dans ce cas, il les fixe dans le mandat de prestations mentionné à l'article 4 de la présente loi.<sup>(9)</sup>
+
+<sup>6</sup> Dans l'exercice de ses tâches, l'Hospice général applique la politique définie par le Conseil d'Etat dans le cadre législatif fixé par le Grand Conseil.<sup>(9)</sup>
 
 ### Art. 4 Mandat de prestations <a id="art-4"></a>
 
@@ -210,3 +215,4 @@ Modifications :
 | 6. a. : 22/5 | 13.03.2014 01.06.2014 |
 | 7. n.t. : cons., 2/1, 3/1, 6/3, 7 | 23.01.2015 21.03.2015 |
 | 8. n.t. : 8, 9/1b, 16; a. : 5, 9/2, 9/3, 9/4, 9/5, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, chap. III du titre II, chap. IV du titre II (d. : chap. V-VI du titre II >> chap. III-IV du titre II), titre III (d. : titres IV-V >> titres III-IV), 28, 29, 30/2 | 22.09.2017 01.05.2018 |
+| 9. n. : (d. : 3/3-5 >> 3/4-6) 3/3 | 23.06.2023 01.01.2025 |
