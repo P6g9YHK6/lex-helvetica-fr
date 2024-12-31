@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2024-12-13"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -97,15 +97,17 @@ Il est perçu, chaque année, dans le canton de Genève :
 
 <sup>4</sup> Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général.
 
+<sup>5</sup> Il est également réduit à 0,2‰ pour les immeubles détenus par les personnes physiques et affectés à leur résidence principale.<sup>(257)</sup>
+
 ## Débiteur de l’impôt
 
-<sup>5</sup> L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier<sup>(251)</sup> à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.<sup>(225)</sup>
+<sup>6</sup> L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier<sup>(251)</sup> à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.<sup>(257)</sup>
 
 ## Valeur déterminante
 
-<sup>6</sup> L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date.<sup>(203)</sup>
+<sup>7</sup> L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date.<sup>(257)</sup>
 
-<sup>7</sup> Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu.<sup>(203)</sup>
+<sup>8</sup> Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu.<sup>(257)</sup>
 
 ### Art. 77 Immeubles appartenant à des personnes morales <a id="art-77"></a>
 
@@ -176,7 +178,7 @@ Dans le présent titre, les partenaires enregistrés ont le même statut que des
 
 <sup>3</sup> Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession.
 
-<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances, des ressources humaines et des affaires extérieures<sup>(258)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
+<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances, des ressources humaines et des affaires extérieures<sup>(260)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
 
 <sup>5</sup> Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.<sup>(231)</sup>
 
@@ -215,7 +217,7 @@ Dans le présent titre, les partenaires enregistrés ont le même statut que des
 - d)  20% lorsqu’il l’a été pendant 6 ans au moins, mais moins de 8 ans;
 - e)  15% lorsqu’il l’a été pendant 8 ans au moins, mais moins de 10 ans;
 - f)   10% lorsqu’il l’a été pendant 10 ans au moins, mais moins de 25 ans;
-- g)    0% lorsqu’il l’a été pendant 25 ans et plus.
+- g)    2% lorsqu’il l’a été pendant 25 ans et plus.<sup>(257)</sup>
 
 <sup>2</sup> Lorsque, postérieurement à l’acquisition d’un immeuble, des travaux lui ont apporté une plus-value d’une certaine importance, le gain est déterminé et imposé séparément pour les divers éléments selon la durée de propriété de chacun d’eux; si la répartition du bénéfice entre les divers éléments ne peut être déterminée, elle est fixée par estimation.
 
@@ -269,7 +271,9 @@ Il n'est pas perçu de centimes additionnels.
 
 ## [Art. 88, 89, 90, 91]<sup>(207)</sup>
 
-## Titre III<sup>(248)</sup> Droits de succession et d’enregistrement Chapitre I Droits de succession et d’enregistrement 
+## Titre III<sup>(248)</sup> Droits de succession et d’enregistrement
+
+## Chapitre I Droits de succession et d’enregistrement
 
 ## Section 1 Fixation des droits
 
@@ -323,7 +327,7 @@ Dans les constitutions de rentes viagères et pensions créées à titre gratuit
 | 5½ | » | de 70 à 74 ans |
 | 4 | » | de 75 à 79 ans |
 | 3 | » | de 80 à 84 ans |
-| 2 | » | dès 85 ans et au-dessus. |
+| » | dès 85 ans et au-dessus. |
 
 ### Art. 98 Déclaration estimative <a id="art-98"></a>
 
@@ -1442,7 +1446,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir au Tri
 
 ### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département des institutions et du numérique<sup>(258)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département des institutions et du numérique<sup>(260)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1486,7 +1490,7 @@ Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encou
 
 ## Titre I Dispositions générales
 
-### Art. 291<sup>(257)</sup> Droit fiscal des communes <a id="art-291"></a>
+### Art. 291<sup>(258)</sup> Droit fiscal des communes <a id="art-291"></a>
 
 Lorsque les recettes d’une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l’Etat sur des taxes ou impôts, ou de ses autres ressources, ne lui permettent pas de subvenir à ses dépenses, elle est autorisée à percevoir un impôt communal, sous forme de centimes additionnels applicables en supplément :
 
@@ -1501,7 +1505,7 @@ Lorsque les recettes d’une commune, provenant de ses propres biens, des alloca
 
 <sup>3</sup> Dans les autres communes, l’imposition de centimes additionnels doit être décidée et le taux en être fixé chaque année, lors de l’établissement du budget communal et suivant les besoins de la commune.
 
-<sup>4</sup> Les centimes additionnels complémentaires sur l’impôt sur le bénéfice des personnes morales au sens du titre III de la 2<sup>e</sup> partie de la présente loi ne sont pas soumis à la délibération des communes et perçus sans limitation de durée.<sup>(257)</sup>
+<sup>4</sup> Les centimes additionnels complémentaires sur l’impôt sur le bénéfice des personnes morales au sens du titre III de la 2<sup>e</sup> partie de la présente loi ne sont pas soumis à la délibération des communes et perçus sans limitation de durée.<sup>(258)</sup>
 
 ## Titre II Centimes additionnels communaux
 
@@ -1597,9 +1601,9 @@ Le taux des centimes additionnels imposés par les communes est fixé par elles,
 
 Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur budget prévisionnel, notamment la production de l’impôt par tranches de revenus.
 
-## Titre III<sup>(257)</sup> Centimes additionnels complémentaires sur l’impôt sur le bénéfice des personnes morales 
+## Titre III<sup>(258)</sup> Centimes additionnels complémentaires sur l’impôt sur le bénéfice des personnes morales 
 
-### Art. 301<sup>(257)</sup> Fonds de compensation <a id="art-301"></a>
+### Art. 301<sup>(258)</sup> Fonds de compensation <a id="art-301"></a>
 
 <sup>1</sup> Il est constitué un fonds de compensation géré par le département, distinct du fonds de péréquation intercommunale institué par l’article 295.
 
@@ -1607,11 +1611,11 @@ Le département transmet chaque année aux communes des informations nécessaire
 
 <sup>3</sup> Ce fonds est réparti entre les communes conformément aux articles 303 et 459, alinéas 3 et 4.
 
-### Art. 302<sup>(257)</sup> Centimes additionnels complémentaires <a id="art-302"></a>
+### Art. 302<sup>(258)</sup> Centimes additionnels complémentaires <a id="art-302"></a>
 
 En sus des centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi, sont perçus 28,5 centimes additionnels complémentaires, par franc et fraction de franc, sur le montant de l’impôt cantonal sur le bénéfice des personnes morales.
 
-### Art. 303<sup>(257)</sup> Répartition entre communes <a id="art-303"></a>
+### Art. 303<sup>(258)</sup> Répartition entre communes <a id="art-303"></a>
 
 <sup>1</sup> Au débit du fonds, le département répartit entre les communes le montant, afférent à chaque exercice, des centimes additionnels complémentaires perçus.
 
@@ -1634,25 +1638,23 @@ En sus des centimes additionnels communaux afférents aux impôts sur les person
 
 <sup>5</sup> La clé de répartition est arrêtée pour chaque exercice fiscal et reste déterminante pour la répartition de tous les centimes additionnels complémentaires versés ultérieurement au fonds au terme des opérations de taxation et perception afférentes aux impôts dus pour ce même exercice. Elle s’applique également aux charges liées à la perception des centimes additionnels complémentaires (frais de perception, remises et irrécouvrables).
 
-### Art. 303A<sup>(257)</sup> <a id="art-303a"></a>
+### Art. 303A<sup>(258)</sup> <a id="art-303a"></a>
 
-### Art. 304<sup>(257)</sup> Modalités de perception et de répartition <a id="art-304"></a>
+### Art. 304<sup>(258)</sup> Modalités de perception et de répartition <a id="art-304"></a>
 
 Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités que celle prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi.
 
-## [Art. 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311]<sup>(257)</sup> 
+## [Art. 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311]<sup>(258)</sup> 
 
 ### Art. 312<sup>(245)</sup> <a id="art-312"></a>
 
-## [Art. 313, 314, 315, 316, 317, 318, 318A, 318B, 318C]<sup>(257)</sup>
+## [Art. 313, 314, 315, 316, 317, 318, 318A, 318B, 318C]<sup>(258)</sup>
 
 ## Partie III Perception des impôts<sup>(210)</sup>
 
 ## Titre I<sup>(210)</sup>
 
-## [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329,
-
-## 330, 331]<sup>(210)</sup>
+## [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331]<sup>(210)</sup> 
 
 ## Titre II<sup>(210)</sup>
 
@@ -1748,8 +1750,8 @@ Sont exemptés du paiement de la taxe personnelle :
 
 - a)  les enfants mineurs;
 - b)  <sup>(161)</sup>
-- c)  le contribuable sans fortune auquel s’applique le barème de l’article 41, alinéa 1, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 francs, et celui auquel s’appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 francs, ainsi que celui auquel s’applique l’article 41, alinéa 4, de la loi précitée et dont le revenu ne dépasse pas 4 500 francs;<sup>(259)</sup>
-- d)  les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007<sup>(239)</sup>;
+- c)  le contribuable sans fortune auquel s’applique le barème de l’article 41, alinéa 1, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 francs, et celui auquel s’appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 francs, ainsi que celui auquel s’applique l’article 41, alinéa 4, de la loi précitée et dont le revenu ne dépasse pas 4 500 francs;<sup>(261)</sup>
+- d)  les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023;<sup>(259)</sup>
 - e)  <sup>(103)</sup>
 - f)   les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h)  les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1838,7 +1840,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ### Art. 404<sup>(166)</sup> Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département de la santé et des mobilités<sup>(258)</sup> à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la santé et des mobilités<sup>(260)</sup> à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ### Art. 405<sup>(166)</sup> Montant <a id="art-405"></a>
 
@@ -1866,7 +1868,9 @@ Les dispositions pertinentes de la loi relative à la perception et aux garantie
 
 ### Art. 410<sup>(60)</sup> <a id="art-410"></a>
 
-## Titre VI<sup>(60)</sup> Impôts sur les véhicules à moteur et sur leurs remorques Chapitre I Principe 
+## Titre VI<sup>(60)</sup> Impôts sur les véhicules à moteur et sur leurs remorques
+
+## Chapitre I Principe
 
 ### Art. 411<sup>(228)</sup> Assiette <a id="art-411"></a>
 
@@ -1884,41 +1888,44 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 ## Chapitre II Tarif
 
-### Art. 415<sup>(209)</sup> Voitures de tourisme <a id="art-415"></a>
+### Art. 415<sup>(262)</sup> Voitures de tourisme <a id="art-415"></a>
 
-<sup>1</sup> Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après leurs émissions de CO<sup>2</sup> exprimées en grammes par kilomètre (g/km).<sup>(230)</sup>
+<sup>1</sup> Les véhicules automobiles destinés au transport de personnes comportant 9 places au plus (y compris celle du conducteur) sont taxés d’un impôt annuel de base de 120 francs.
 
-<sup>2</sup> Le barème est le suivant :
+<sup>2</sup> En sus, pour les voitures 100% électriques ou à hydrogène, une surtaxe sur le poids à vide est calculée selon le barème suivant : Voitures dont le poids à vide est
 
-- a) jusqu’à 31 kW 165 fr.
-- b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW 5 fr.
-- c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW 20 fr.
-- d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW 30 fr.
-- e) en sus, par tranche ou fraction de tranche de 5 kW 40 fr.
+- a) de 1 401 à 1 650 kg 50 fr.
+- b) de 1 651 à 1 750 kg 100 fr.
+- c) de 1 751 à 1 900 kg 200 fr.
+- d) de 1 901 à 2 100 kg 400 fr.
+- e) de 2 101 à 2 300 kg 600 fr.
 
-<sup>3</sup> Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
-
-<sup>4</sup> Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant :
-
-| émissions de CO2 | coefficient- | bonus/malus |
+| f) | de 2 301 à 2 400 kg | 800 fr. |
 |---|---|---|
+| g) de 2 401 à 2 500 kg | 1 100 fr. |
+| h) de 2 501 à 2 600 kg | 1 200 fr. |
+| i) | > 2 600 kg | 1 400 fr. |
 
-multiplicateur
+<sup>3</sup> En sus, pour les voitures thermiques (y compris les hybrides), une surtaxe sur les émissions de CO<sup>2</sup> est calculée selon le barème suivant : Emissions de CO<sup>2</sup> par g/km de CO<sup>2</sup>
 
-| a) | ≤  120 g/km | 0,5 | bonus de 50% |
-|---|---|---|---|
-| b) | > 120 g/km et ≤  200 | 1 | bonus de 0% |
+- a) ≤ 120 g/km 0,25 fr.
+- b) de 121 à 135 g/km 0,75 fr.
+- c) de 136 à 155 g/km 1,25 fr.
+- d) de 156 à 175 g/km 2,25 fr.
+- e) de 176 à 200 g/km 3,50 fr.
 
-g/km
+| f) | de 201 à 250 g/km | 4,50 fr. |
+|---|---|---|
+| g) de 251 à 300 g/km | 8,00 fr. |
+| h) > 300 g/km | 12,00 fr. |
 
-| c) | > 200 g/km | 1,5 | malus de 50% |
-|---|---|---|---|
+<sup>4</sup> Pour les voitures thermiques (y compris les hybrides) dont le CO<sup>2</sup> n’est pas répertorié, la surtaxe se monte forfaitairement à 500 francs. Il appartient au détenteur de la voiture d’amener la preuve de l’émission de CO<sup>2</sup>, cas échéant.
 
-Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non équipées d'un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes.<sup>(230)</sup>
+<sup>5</sup> En sus, les voitures thermiques (y compris les hybrides) dont la norme d’émission est antérieure à EURO 03 sont soumises à une surtaxe forfaitaire de 200 francs.
 
-<sup>5</sup> Pour les voitures de tourisme dont les émissions de CO<sup>2</sup> ne sont pas répertoriées, le système de coefficient multiplicateur de l'alinéa 4 ne s'applique pas.<sup>(230)</sup>
+<sup>6</sup> Les véhicules vétérans ne sont pas soumis aux surtaxes prévues à l’article 415, alinéas 4 et 5.
 
-### Art. 415A<sup>(261)</sup> <a id="art-415a"></a>
+### Art. 415A<sup>(264)</sup> <a id="art-415a"></a>
 
 <sup>1</sup> Les corbillards, véhicules cellulaires et véhicules d’habitation sont exclus du champ d'application de l'article 415. Ils sont taxés selon l'article 416.
 
@@ -1943,6 +1950,8 @@ Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non éq
 
 <sup>3</sup> Toutefois, l'impôt ne peut pas excéder 1 780 francs.<sup>(222)</sup>
 
+<sup>4</sup> Au montant calculé selon le barème susmentionné s’applique – pour les véhicules 100% électriques ou à hydrogène – un coefficient multiplicateur de 0,5 (bonus de 50%).<sup>(262)</sup>
+
 ### Art. 417<sup>(95)</sup> Autocars <a id="art-417"></a>
 
 Les véhicules automobiles destinés au transport des personnes et comportant 10 places et plus (y compris celle du conducteur) sont frappés d’un impôt de 28 francs par place (non compris celle du conducteur).
@@ -1962,6 +1971,8 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 5 kW
 
 <sup>3</sup> Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
+
+<sup>4</sup> Au montant calculé selon le barème susmentionné s’applique – pour les véhicules 100% électriques ou à hydrogène – un coefficient multiplicateur de 0,5 (bonus de 50%).<sup>(262)</sup>
 
 ### Art. 419<sup>(209)</sup> Tracteurs <a id="art-419"></a>
 
@@ -2006,11 +2017,11 @@ L'impôt sur les ambulances est de 128 francs.
 
 <sup>1</sup> L’impôt est payable en une fois par période annuelle, avant le 1<sup>er</sup> janvier.
 
-<sup>2</sup> Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2025.<sup>(260)</sup>
+<sup>2</sup> Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2025.<sup>(263)</sup>
 
-<sup>3</sup> Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2026.<sup>(260)</sup>
+<sup>3</sup> Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2026.<sup>(263)</sup>
 
-<sup>4</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.<sup>(260)</sup>
+<sup>4</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.<sup>(263)</sup>
 
 ### Art. 424 Dégrèvement <a id="art-424"></a>
 
@@ -2032,7 +2043,7 @@ Dès que les plaques de contrôle sont déposées en mains de l’office cantona
 
 - a)  les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières suffisantes;
 - b)  les véhicules des forains;
-- c)  les véhicules de faible consommation ou peu polluants, pour une durée maximum de 3 ans depuis leur première immatriculation;
+- c)  <sup>(262)</sup>
 - d)  les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de handicap utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés.<sup>(256)</sup>
 
 ### Art. 427 Plaques interchangeables <a id="art-427"></a>
@@ -2219,19 +2230,19 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 ## Modification du 11 mai 2023
 
-<sup>3</sup> Durant les 9 premières années suivant l’entrée en vigueur de la modification du 11 mai 2023, la distribution aux communes au sens de l’article 303 s’effectue sur la base d’une combinaison évolutive entre, d’une part, la clé de répartition définie par l’article 303 et, d’autre part, la production moyenne comptabilisée par chacune des communes au titre de la taxe professionnelle communale, au sens du titre III de la 2<sup>e</sup> partie (ancienne teneur) de la présente loi, sur les exercices 2020, 2021 et 2022.<sup>(257)</sup>
+<sup>3</sup> Durant les 9 premières années suivant l’entrée en vigueur de la modification du 11 mai 2023, la distribution aux communes au sens de l’article 303 s’effectue sur la base d’une combinaison évolutive entre, d’une part, la clé de répartition définie par l’article 303 et, d’autre part, la production moyenne comptabilisée par chacune des communes au titre de la taxe professionnelle communale, au sens du titre III de la 2<sup>e</sup> partie (ancienne teneur) de la présente loi, sur les exercices 2020, 2021 et 2022.<sup>(258)</sup>
 
-<sup>4</sup> Lors de la première année de cette période transitoire, la répartition en proportion de la production moyenne de la taxe professionnelle communale compte pour 90% et la répartition selon l’article 303 pour 10%; pour chaque année subséquente, ces pourcentages diminuent, respectivement augmentent de 10%.<sup>(257)</sup>
+<sup>4</sup> Lors de la première année de cette période transitoire, la répartition en proportion de la production moyenne de la taxe professionnelle communale compte pour 90% et la répartition selon l’article 303 pour 10%; pour chaque année subséquente, ces pourcentages diminuent, respectivement augmentent de 10%.<sup>(258)</sup>
 
 <sup>5</sup> Lors des 6 premières années de cette période transitoire, les montants suivants sont versés aux communes de Bellevue, Meyrin et Versoix par le fonds intercommunal institué par la loi sur le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009, sans requérir une décision de l’Association des communes genevoises selon l’article 79 de la loi sur l’administration des communes, du 13 avril 1984, comme suit :
 
 - a)  Bellevue : la première année, 50 000 francs, la deuxième, 100 000 francs, la troisième, 150 000 francs, la quatrième, 200 000 francs, la cinquième, 200 000 francs, et la sixième, 100 000 francs;
 - b)  Meyrin : la première année, 500 000 francs, la deuxième, 1 000 000 francs, la troisième, 1 500 000 francs, la quatrième, 2 000 000 francs, la cinquième, 2 000 000 francs, et la sixième, 1 000 000 francs;
-- c)  Versoix : la première année, 40 000 francs, la deuxième, 80 000 francs, la troisième, 120 000 francs, la quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.<sup>(257)</sup>
+- c)  Versoix : la première année, 40 000 francs, la deuxième, 80 000 francs, la troisième, 120 000 francs, la quatrième, 170 000 francs, la cinquième, 170 000 francs, et la sixième, 85 000 francs.<sup>(258)</sup>
 
 ## Modification du 13 décembre 2024
 
-<sup>6</sup> L'article 415A est applicable à partir de la période annuelle débutant au 1<sup>er</sup> janvier 2025.<sup>(261)</sup>
+<sup>6</sup> L'article 415A est applicable à partir de la période annuelle débutant au 1<sup>er</sup> janvier 2025.<sup>(264)</sup>
 
 <sup>7</sup> Pendant les périodes annuelles débutant le 1<sup>er</sup> janvier 2025, le 1<sup>er</sup> janvier 2026 et le 1<sup>er</sup> janvier 2027, l’impôt annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1<sup>er</sup> janvier 2025 ne peut excéder au total 200% de la charge fiscale qui aurait résulté d’un impôt calculé de la manière suivante :
 
@@ -2240,8 +2251,15 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 2° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW                                                             5,50 fr. 3° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW                                                              22 fr. 4° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW                                                              33 fr. 5° en sus, par tranche ou fraction de tranche de 5 kW          44 fr.
 
 - b)  pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant;
-- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur    bonus/malus 1° ≤ 120 g/km            0,5                                    bonus de 50% 2° > 120 g/km et ≤ 200 g/km           1                                      bonus de 0% 3° > 200 g/km            1,5                                    malus de 50% Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
-- d)  pour les voitures de tourisme dont les émissions de CO<sup>2</sup>ne sont pas répertoriées, le système de coefficient multiplicateur de la lettre c ne s’appliquerait pas.<sup>(261)</sup>
+- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur    bonus/malus 1° ≤ 120 g/km            0,5                                    bonus de 50% 2° > 120 g/km et ≤ 200 g/km           1                                      bonus de 0% 3° > 200 g/km            1,5                                    malus de 50%
+
+Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
+
+- d)  pour les voitures de tourisme dont les émissions de CO<sup>2</sup>ne sont pas répertoriées, le système de coefficient multiplicateur de la lettre c ne s’appliquerait pas.<sup>(264)</sup>
+
+## Modification du 3 mars 2024
+
+<sup>8</sup> La surtaxe prévue à l’article 415, alinéa 5, n’est prélevée qu’à partir de la 3<sup>e</sup> année qui suit l’entrée en vigueur de la loi 12888.<sup>(262)</sup>
 
 ## Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
@@ -2263,12 +2281,7 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 - 4. n. : 14/2, 337bis; 24.12.1924 01.01.1925 n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357;
 - a. : 30, 38;
 - d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe
-- 1958)
-- 5. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926)
-- 6. Collationnement et coordination de la loi 20.10.1928 28.11.1928 générale sur les contributions publiques avec les autres lois d’impôts et de taxes
-- 7. n.t. : 266-268 17.11.1928 01.01.1929
-- 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928)
-- 9. n.t. : 292/2 22.03.1930 19.05.1930 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930) 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
+- 1958) 5. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926) 6. Collationnement et coordination de la loi 20.10.1928 28.11.1928 générale sur les contributions publiques avec les autres lois d’impôts et de taxes 7. n.t. : 266-268 17.11.1928 01.01.1929 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928) 9. n.t. : 292/2 22.03.1930 19.05.1930 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930) 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
 - a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l’annexe 1958 correspondant à ceux du ROLG 1954) 37. n.t. : titre II de la quatrième partie, 379- 22.12.1954 01.01.1955 385 (articles de l’annexe 1958 correspondant à ceux du ROLG 1954) 38. n. : 21/14°-15°, 21bis/5°-7°, 32ter, 26.11.1955 01.01.1956 36/5°-6°; n.t. : 19, 21/8°, 21/11°, 21bis/2°, 31-32, 32bis, 50, 73, 74, 377/c (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1955) 39. n.t. : 312 17.03.1956 01.01.1956 40. n. : chap. I-II du titre XI de la quatrième 05.05.1956 01.01.1957 partie, 398-399; n.t. : 391/1-2, 391/4-6, 392, 393/2, 395/3, 396;
 - a. : 394/2 41. n.t. : 295/2, 296 in fine 14.12.1956 01.01.1957 42. n. : 45a-45l; n.t. : 45 09.03.1957 01.01.1957 43. n. : 10bis; n.t. : 10/1 26.10.1957 06.12.1957 44. n.t. : 353/3 phr. 1 09.12.1957 01.12.1957 45. n.t. : 353/3 16.05.1958 23.05.1958 46. n.t. : 276/p 28.06.1958 08.08.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 47. n.t. : 386 in fine 15.11.1958 28.12.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; 15.11.1958 01.04.1959 n.t. : 111/1d Création du rs/GE 49. n. : 424; n.t. : 423/1 23.12.1958 01.01.1959 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958) 50. n. : 21/16° 18.02.1959 01.01.1959 51. n. : titre IV de la première partie, chap. II 18.02.1959 01.04.1959 du titre VI de la quatrième partie, chap. III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129, 130, 131, 133, 134, 143/4, 289, 302bis, 309/1, 355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430 52. n. : 74/2, 75/1f; 06.03.1959 01.01.1959 a. : 75/1c in fine, 75/1e in fine 53. n. : 406/a 3°; 19.12.1959 30.12.1959 n.t. : 400/2, 406/a 1°, 406/a 2° 54. n.t. : 117; a. : 121, 122, 123, 144 19.12.1959 01.01.1960 55. n.t. : 295/3 19.02.1960 01.01.1960 56. n.t. : 443/2 25.03.1960 06.05.1960 57. n. : 128/2; n.t. : 121, 122, 174/1d 29.04.1960 12.06.1960 58. n. : 4bis, 4ter; n.t. : 4 26.11.1960 01.01.1961 59. n.t. : restructuration du titre V de la 26.11.1960 01.01.1961 quatrième partie (400, 401, 402, 403, 404, 405, 406, 407, 408) 60. n.t. : restructuration du titre VI de la 26.11.1960 01.01.1961 quatrième partie (411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431);
 - a. : 409, 410 61. n.t. : 117 18.03.1961 01.04.1961 62. n. : 16/3, (d. : 56/2-3 >> 56/4-5) 56/2, 13.05.1961 13.05.1961 56/3, 80, 81, 82, 83, 84, 85, 86, 87; n.t. : 368, titre II de la première partie 63. n.t. : 81/3 23.06.1961 13.05.1961 64. n.t. : 48/b, 48/c, 48/d, 48/e 29.09.1961 10.11.1961 65. n.t. : 420/2 13.01.1962 01.01.1962 66. n. : 21/p, 30; n.t. : 21/h, 21/o, 31/1, 31/5 13.01.1962 01.01.1962 67. n. : 21/q; n.t. : 21bis/b 24.03.1962 01.01.1962 68. n. : (d. : 58/3-4 >> 58/4-5) 58/3; 26.10.1962 07.12.1962 n.t. : 58/1, 58/2 69. n.t. : 21/o 2° 08.12.1962 01.01.1963 70. n.t. : 295/3 02.02.1963 01.01.1963 71. n. : 2/1c 4°, 2/1d, 3A, (d. : 16/2d >> 16/2j) 16.11.1963 01.01.1964 16/2d, 17/4, 17/5, 23/g, 64/2, 66/g, 66/h; n.t. : 7/3, 9/2, 14/2, 16/2e, 19/3, 21/f, 31, 32, 32A/1, 32B/1, 33, 47/2, 50, 51, 320, 365/1, 375, 377;
@@ -2337,5 +2350,6 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 - a. : 425/2, 437 229.  n.t. : 293/B phr. 1, 295/2 27.09.2009 01.01.2009 230.  n. : 415/4, 415/5; n.t. : 415/1 27.09.2009 01.01.2010 231.  n. : 80A; 27.09.2009 01.01.2010 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c 232.  n.t. : 78 07.03.2010 05.08.2010 233.  n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 234.  n. : 5<sup>e</sup> partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6 235.  n.t. : 175/b, 198/r, 212/3, 220/1, 276/h; 28.11.2010 01.01.2011 a. : 189 236.  n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) 237.  n.t. : titre IV de la 4<sup>e</sup> partie, 391, 392, 27.11.2011 01.01.2012 393, 394, 395, 396;
 - a. : chap. I du titre IV de la 4<sup>e</sup> partie, 397, chap. II du titre IV de la 4<sup>e</sup> partie, 398, 399 238.  n.t. : 304/3b; 27.11.2011 01.01.2013 a. : titre IX de la 4<sup>e</sup> partie, 443, 444, 445, 448, 450, 452 239.  n.t. : rectification selon 7C/1, B 2 05 21.02.2012 21.02.2012 (265, 377/d) 240.  n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (266, 404) 241.  n.t. : 175/b, 197/h, 198/j, 198/k, 198/r, 11.10.2012 01.01.2013 212/3, 221/1, 227/1 242.  n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (424, 429/2, 436/2) 243.  n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (266, 404, 424, 429/2, 436/2) 244.  n.t. : 112; a. : 111, 122, 127 23.01.2015 21.03.2015 245.  n. : 459/2; 15.10.2015 19.12.2015 n.t. : 303/2, 314/2, 314/3, 315/1, 318B;
 - a. : 312, 313/3, 313/4, 314/4 246.  n. : (d. : 295A/4 >> 295A/5) 295A/4 23.09.2016 19.11.2016 247.  n.t. : 421 13.10.2016 01.07.2017 248.  n.t. : titre III de la 1<sup>re</sup> partie, 217/5, 27.04.2018 01.01.2019 219/1, 219/3, 263/2, 263/3, 287/a, 288;
-- a. : chap. II du titre III de la 1<sup>re</sup> partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286 249.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021 255.  n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (266) 256.  n. : 426/2d 28.01.2022 01.11.2022 257.  n. : 459/3, 459/4, 459/5; 11.05.2023 01.01.2024 n.t. : 291, 292/4, titre III de la 2<sup>e</sup> partie, 301, 302, 303, 304;
-- a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C 258.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 259.  n.t. : 377/c 01.09.2023 01.01.2024 260.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 261.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024
+- a. : chap. II du titre III de la 1<sup>re</sup> partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286 249.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021 255.  n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (266) 256.  n. : 426/2d 28.01.2022 01.11.2022 257.  n. : (d. : 76/5-7 >> 76/6-8) 76/5; 04.11.2022 01.01.2025 n.t. : 84/1g 258.  n. : 459/3, 459/4, 459/5; 11.05.2023 01.01.2024 n.t. : 291, 292/4, titre III de la 2<sup>e</sup> partie, 301, 302, 303, 304;
+- a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C 259.  n.t. : 377/d 23.06.2023 01.01.2025 260.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 261.  n.t. : 377/c 01.09.2023 01.01.2024 262.  n. : 416/4, 418/4, 459/8; 03.03.2024 01.01.2025 n.t. : 415;
+- a. : 426/2c 263.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 264.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024
