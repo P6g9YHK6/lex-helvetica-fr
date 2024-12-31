@@ -2,8 +2,8 @@
 sr: "861"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20230201/fr"
-version_date: "2023-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20250101/fr"
+version_date: "2025-01-01"
 type: "Loi fédérale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -14,7 +14,7 @@ source_format: "xml"
 
 (LAAcc)[^preface-1]
 
-du 4 octobre 2002 (État le 1<sup>er</sup> février 2023)
+du 4 octobre 2002 (État le 1<sup>er</sup> janvier 2025)
 
 [^preface-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
@@ -204,8 +204,11 @@ L’OFAS octroie des aides financières au sens de la section 2 (art. 2 et 3) ju
 
 <sup>2</sup> Le délai prévu à l’art. 9*a* est prolongé jusqu’au 31 décembre 2024.[^art_9b-2]
 
+<sup>3</sup> Le délai prévu à l’art. 9*a* est prolongé jusqu’au 31 décembre 2026.[^art_9b-3]
+
 [^art_9b-1]: Introduit par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1<sup>er</sup> fév. 2019 ([RO **2019** 349](https://fedlex.data.admin.ch/eli/oc/2019/58); [FF **2018** 3453](https://fedlex.data.admin.ch/eli/fga/2018/1271)[3479](https://fedlex.data.admin.ch/eli/fga/2018/1274)).
-[^art_9b-2]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1<sup>er</sup> fév. 2023 (RO **20****23** 35; [FF **2022** 1056](https://fedlex.data.admin.ch/eli/fga/2022/1056), [1254](https://fedlex.data.admin.ch/eli/fga/2022/1254)).
+[^art_9b-2]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1<sup>er</sup> fév. 2023 ([RO **2023** 35](https://fedlex.data.admin.ch/eli/oc/2023/35); [FF **2022** 1056](https://fedlex.data.admin.ch/eli/fga/2022/1056), [1254](https://fedlex.data.admin.ch/eli/fga/2022/1254)).
+[^art_9b-3]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1<sup>er</sup> janv. 2025 (RO **202****5** 52; [FF **2024** 560](https://fedlex.data.admin.ch/eli/fga/2024/560), [1109](https://fedlex.data.admin.ch/eli/fga/2024/1109)).
 
 ### Art. 10 Référendum, durée de validité et entrée en vigueur <a id="art-10"></a>
 
@@ -223,10 +226,13 @@ L’OFAS octroie des aides financières au sens de la section 2 (art. 2 et 3) ju
 
 <sup>7</sup> La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2024.[^art_10-4]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2003[^art_10-5]
+<sup>8</sup> La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2026.[^art_10-5]
+
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2003[^art_10-6]
 
 [^art_10-1]: Introduit par le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis le 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
 [^art_10-2]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1<sup>er</sup> fév. 2015 ([RO **2015** 513](https://fedlex.data.admin.ch/eli/oc/2015/70); [FF **2014** 6369](https://fedlex.data.admin.ch/eli/fga/2014/1496)[6393](https://fedlex.data.admin.ch/eli/fga/2014/1499)).
 [^art_10-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 [^art_10-4]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1<sup>er</sup> fév. 2023 ([RO **2023** 35](https://fedlex.data.admin.ch/eli/oc/2023/35); [FF **2022** 1056](https://fedlex.data.admin.ch/eli/fga/2022/1056), [1254](https://fedlex.data.admin.ch/eli/fga/2022/1254)).
-[^art_10-5]: ACF du 9 déc. 2002
+[^art_10-5]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2025** 52](https://fedlex.data.admin.ch/eli/oc/2025/52); [FF **2024** 560](https://fedlex.data.admin.ch/eli/fga/2024/560), [1109](https://fedlex.data.admin.ch/eli/fga/2024/1109)).
+[^art_10-6]: ACF du 9 déc. 2002
