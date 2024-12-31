@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -23,4 +23,3 @@
 | [0.653.255.4](0.653.255.4%20%C3%89change%20de%20lettres%20avec%20Maurice%20concernant%20l%27application%20de%20la%20Convention%20sur%20l%27assistance%E2%80%A6%20%282017%29.md) | Échange de lettres des 1/28 décembre 2017  entre la Suisse et Maurice concernant l'application de la Convention sur l'assistance administrative sur des périodes imposables antérieures |  | 2018-01-01 | 2018-01-01 ([RO 2018 251](https://fedlex.data.admin.ch/eli/oc/2018/39)) |
 | [0.653.259.8](0.653.259.8%20%C3%89change%20de%20lettres%20avec%20la%20Norv%C3%A8ge%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 26 octobre/13 décembre 2016 entre la Suisse et la Norvège concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 5291](https://fedlex.data.admin.ch/eli/oc/2016/835)) |
 | [0.653.261.4](0.653.261.4%20%C3%89change%20de%20lettres%20avec%20la%20Nouvelle-Z%C3%A9lande%20concernant%20l%27application%20de%20la%20Convention%E2%80%A6%20%282017%29.md) | Échange de lettres des 13/15 décembre 2017  entre la Suisse et la Nouvelle-Zélande concernant l'application de la Convention sur l'assistance administrative sur des périodes imposables antérieures |  | 2018-01-01 | 2018-01-01 ([RO 2018 255](https://fedlex.data.admin.ch/eli/oc/2018/40)) |
-| [0.653.268.9](0.653.268.9%20Accord%20avec%20la%20R%C3%A9publique%20de%20Singapour%20concernant%20l%27%C3%A9change%E2%80%A6%20%28avec%20proc%C3%A8s-verbal%20agr%C3%A9%C3%A9%20et%20annexes%29.md) | Accord du 17 juillet 2017 entre la Confédération suisse et la République de Singapour concernant l'échange automatique de renseignements relatifs aux comptes financiers en vue d'améliorer le respect des obligations fiscales internationales (avec procès-verbal agréé et annexes) |  | 2018-01-01 | 2019-08-01 ([RO 2019 2591](https://fedlex.data.admin.ch/eli/oc/2019/481)) |
