@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 259](https://img.shields.io/badge/Actes-259-A3261F)
+![Actes: 258](https://img.shields.io/badge/Actes-258-A3261F)
 
 ## Actes
 
@@ -134,7 +134,6 @@
 | [412.101.221.31](412.101.221.31%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20couturi%C3%A8re%20d%27int%C3%A9rieur-couturier%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 31 mai 2010 sur la formation professionnelle initiale de couturière d'intérieur/couturier d'intérieur avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.32](412.101.221.32%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20courtepointi%C3%A8re-courtepointier%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 31 mai 2010 sur la formation professionnelle initiale de courtepointière/courtepointier avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.33](412.101.221.33%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20sur%20bois-praticien%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 23 août 2010 sur la formation professionnelle initiale de praticienne sur bois/praticien sur bois avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
-| [412.101.221.34](412.101.221.34%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20ma%C3%A7onne-ma%C3%A7on%20avec%20certificat%E2%80%A6%20%28CFC%29%20%282010%29.md) | Ordonnance du SEFRI du 14 septembre 2010 sur la formation professionnelle initiale de maçonne/maçon avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.35](412.101.221.35%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20ramoneuse-ramoneur%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 mars 2022 sur la formation professionnelle initiale de ramoneuse / ramoneur avec certificat fédéral de capacité (CFC) |  | 2023-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.36](412.101.221.36%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20droguiste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 20 septembre 2010 sur la formation professionnelle initiale de droguiste avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.37](412.101.221.37%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-ma%C3%A7onne-aide-ma%C3%A7on%20avec%E2%80%A6%20%28AFP%29%20%282010%29.md) | Ordonnance du SEFRI du 14 septembre 2010 sur la formation professionnelle initiale d'aide-maçonne/aide-maçon avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
