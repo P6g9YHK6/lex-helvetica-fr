@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,6 +11,5 @@
 | [175.31.1](175.31.1%20R%C3%A8glement%20sur%20la%20comptabilit%C3%A9%20des%20communes%20%28RCCom%29.md) | Règlement sur la comptabilité des communes | RCCom | 2006-03-01 | 2024-01-01 |
 | [175.34.1](175.34.1%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20administratifs%20des%20communes%20%28AE-AC%29.md) | Arrêté fixant les émoluments administratifs des communes | AE-AC | 2005-05-01 | 2018-01-01 |
 | [175.35.1](175.35.1%20Arr%C3%AAt%C3%A9%20permettant%20%C3%A0%20tous%20les%20citoyens%20de%20miser%20les%20produits%20des%20biens%20communaux%20%28AMPBC%29.md) | Arrêté permettant à tous les citoyens de miser les produits des biens communaux | AMPBC | 1803-11-17 | 1803-11-17 |
-| [175.51](175.51%20Loi%20sur%20les%20p%C3%A9r%C3%A9quations%20intercommunales%20%28LPIC%29.md) | Loi sur les péréquations intercommunales | LPIC | 2006-01-01 | 2020-01-01 |
-| [175.515](175.515%20D%C3%A9cret%20fixant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20loi%20sur%20les%20p%C3%A9r%C3%A9quations%20intercommunales%20%28DLPIC%29.md) | Décret fixant les modalités d'application de la loi sur les péréquations intercommunales | DLPIC | 2006-01-01 | 2024-01-01 |
+| [175.51](175.51%20Loi%20sur%20la%20p%C3%A9r%C3%A9quation%20intercommunale%20%28LPIV%29.md) | Loi sur la péréquation intercommunale | LPIV | 2006-01-01 | 2025-01-01 |
 | [175.517](175.517%20D%C3%A9cret%20r%C3%A9glant%20les%20modalit%C3%A9s%20d%27application%20de%20l%27impact%20financier%20de%20la%20RPT%20sur%20les%20communes%E2%80%A6%20%28DRPTC%29.md) | Décret réglant les modalités d'application de l'impact financier de la RPT sur les communes vaudoises pour la facture sociale | DRPTC | 2011-01-01 | 2013-12-20 |
