@@ -14,5 +14,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [631.1](631.1%20Loi%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20et%20la%20compensation%20des%20charges%20%28LPFC%29.md) | Loi sur la péréquation financière et la compensation des charges | LPFC | 2005-06-01 | 2022-01-01 ([BE 21-102](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |
+| [631.1](631.1%20Loi%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20et%20la%20compensation%20des%20charges%20%28LPFC%29.md) | Loi sur la péréquation financière et la compensation des charges | LPFC | 2005-06-01 | 2025-01-01 ([BE 24-054](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4681/pdf_file)) |
 | [631.111](631.111%20Ordonnance%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20et%20la%20compensation%20des%20charges%20%28OPFC%29.md) | Ordonnance sur la péréquation financière et la compensation des charges | OPFC | 2003-01-01 | 2025-01-01 ([BE 24-050](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4673/pdf_file)) |
