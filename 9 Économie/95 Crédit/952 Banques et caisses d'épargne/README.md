@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [952.03](952.03%20Ordonnance%20les%20fonds%20propres%20et%20la%20r%C3%A9partition%20des%20risques%E2%80%A6%20%28Ordonnance%20sur%20les%20fonds%20propres%2C%20OFR%29.md) | Ordonnance du 1<sup>er</sup> juin 2012 les fonds propres et la répartition des risques des banques et des maisons de titres (Ordonnance sur les fonds propres, OFR) | OFR | 2013-01-01 | 2025-01-01 ([RO 2024 13](https://fedlex.data.admin.ch/eli/oc/2024/13)) |
 | [952.031.11](952.031.11%20Ordonnance%20de%20la%20FINMA%20sur%20le%20portefeuille%20de%20n%C3%A9gociation%20et%20le%20portefeuille%20de%20la%20banque%E2%80%A6%20%28OPFP-FINMA%29.md) | Ordonnance de la FINMA sur le portefeuille de négociation et le portefeuille de la banque ainsi que les fonds propres pris en compte des banques et des maisons de titres (OPFP-FINMA) | OPFP-FINMA | 2025-01-01 | 2025-01-01 ([RO 2024 139](https://fedlex.data.admin.ch/eli/oc/2024/139)) |
 | [952.033.21](952.033.21%20Ordonnance%20de%20la%20FINMA%20sur%20les%20risques%20de%20cr%C3%A9dit%20des%20banques%20et%20des%20maisons%20de%20titres%20%28OCr%C3%A9-FINMA%29.md) | Ordonnance de la FINMA du 6 mars 2024 sur les risques de crédit des banques et des maisons de titres (OCré-FINMA) | OCré-FINMA | 2025-01-01 | 2025-01-01 ([RO 2024 141](https://fedlex.data.admin.ch/eli/oc/2024/141)) |
+| [952.033.41](952.033.41%20Ordonnance%20de%20la%20FINMA%20sur%20les%20risques%20de%20march%C3%A9%20des%20banques%20et%20des%20maisons%20de%20titres%20%28OMar-FINMA%29.md) | Ordonnance de la FINMA du 6 mars 2024 sur les risques de marché des banques et des maisons de titres (OMar-FINMA) | OMar-FINMA | 2025-01-01 | 2025-01-01 ([RO 2024 142](https://fedlex.data.admin.ch/eli/oc/2024/142)) |
 | [952.05](952.05%20Ordonnance%20de%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%20financiers%20sur%20l%27insolvabilit%C3%A9%E2%80%A6.md) | Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 30 août 2012 sur l'insolvabilité des banques et des maisons de titres (Ordonnance de la FINMA sur l'insolvabilité bancaire, OIB-FINMA) | OIB-FINMA | 2012-11-01 | 2021-01-01 ([RO 2020 5327](https://fedlex.data.admin.ch/eli/oc/2020/922)) |
 | [952.06](952.06%20Ordonnance%20sur%20les%20liquidit%C3%A9s%20des%20banques%20et%20des%20maisons%E2%80%A6%20%28Ordonnance%20sur%20les%20liquidit%C3%A9s%2C%20OLiq%29.md) | Ordonnance du 30 novembre 2012 sur les liquidités des banques et des maisons de titres (Ordonnance sur les liquidités, OLiq) | OLiq | 2013-01-01 | 2025-01-01 ([RO 2024 13](https://fedlex.data.admin.ch/eli/oc/2024/13)) |
 | [952.111](952.111%20Ordonnance%20de%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%20financiers%20sur%20les%20banques%20%C3%A9trang%C3%A8res%E2%80%A6.md) | Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 21 octobre 1996 sur les banques étrangères en Suisse (Ordonnance de la FINMA sur les banques étrangères, OBE-FINMA) | OBE-FINMA | 1997-01-01 | 2015-01-01 ([RO 2014 4561](https://fedlex.data.admin.ch/eli/oc/2014/762)) |
