@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [142.31](142.31%20Loi%20sur%20l%27asile%20%28LAsi%29.md) | Loi du 26 juin 1998 sur l'asile (LAsi) | LAsi | 1999-10-01 | 2024-06-01 ([RO 2024 188](https://fedlex.data.admin.ch/eli/oc/2024/188)) |
+| [142.31](142.31%20Loi%20sur%20l%27asile%20%28LAsi%29.md) | Loi du 26 juin 1998 sur l'asile (LAsi) | LAsi | 1999-10-01 | 2025-01-01 ([RO 2024 590](https://fedlex.data.admin.ch/eli/oc/2024/590)) |
 | [142.311](142.311%20Ordonnance%201%20sur%20l%27asile%20relative%20%C3%A0%20la%20proc%C3%A9dure%20%28Ordonnance%201%20sur%20l%27asile%2C%20OA%201%29.md) | Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1) | OA 1 | 1999-10-01 | 2024-06-21 ([RO 2024 296](https://fedlex.data.admin.ch/eli/oc/2024/296)) |
 | [142.311.23](142.311.23%20Ordonnance%20du%20DFJP%20relative%20%C3%A0%20l%27exploitation%20des%20centres%20de%20la%20Conf%C3%A9d%C3%A9ration%20et%20des%20logements%20dans%E2%80%A6.md) | Ordonnance du DFJP du 4 décembre 2018 relative à l'exploitation des centres de la Confédération et des logements dans les aéroports |  | 2019-03-01 | 2023-01-26 ([RO 2023 32](https://fedlex.data.admin.ch/eli/oc/2023/32)) |
 | [142.312](142.312%20Ordonnance%202%20sur%20l%27asile%20relative%20au%20financement%20%28Ordonnance%202%20sur%20l%27asile%2C%20OA%202%29.md) | Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2) | OA 2 | 1999-10-01 | 2024-06-26 ([RO 2024 315](https://fedlex.data.admin.ch/eli/oc/2024/315)) |
