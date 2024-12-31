@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [611.5](611.5%20Accord-cadre%20pour%20la%20collaboration%20intercantonale%20assortie%20d%27une%20compensation%E2%80%A6%20%28Accord-cadre%2C%20ACI%29.md) | Accord-cadre pour la collaboration intercantonale assortie d'une compensation des charges [1] | Accord-cadre, ACI | 2007-06-01 | 2007-06-01 |
 | [611.6](611.6%20D%C3%A9cret%20sur%20le%20plafond%20et%20l%E2%80%99alimentation%20du%20fonds%20de%20compensation%20des%20fluctuations%20de%20recettes.md) | Décret sur le plafond et l’alimentation du fonds de compensation des fluctuations de recettes |  | 2023-03-15 | 2023-03-15 ([VS RO/AGS 2023-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2096/pdf_file)) |
 | [612.1](612.1%20Loi%20sur%20le%20frein%20aux%20d%C3%A9penses%20et%20%C3%A0%20l%27endettement.md) | Loi sur le frein aux dépenses et à l'endettement |  | 2005-01-01 | 2005-01-01 |
+| [612.2](612.2%20D%C3%A9cret%20concernant%20l%E2%80%99application%20des%20dispositions%20sur%20le%20frein%20aux%20d%C3%A9penses%20et%20%C3%A0%20l%E2%80%99endettement%20dans%E2%80%A6.md) | Décret concernant l’application des dispositions sur le frein aux dépenses et à l’endettement dans le cadre du budget 2025 en lien avec la gestion des fonds |  | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-147](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2654/pdf_file)) |
 | [612.3](612.3%20Loi%20sur%20le%20Fonds%20de%20financement%20de%20l%27investissement%20et%20de%20la%20gestion%20des%20immeubles%E2%80%A6%20%28Fonds%20FIGI%29.md) | Loi sur le Fonds de financement de l'investissement et de la gestion des immeubles de l'Etat | Fonds FIGI | 2018-11-01 | 2018-11-01 ([VS 2018-060](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/506/pdf_file)) |
 | [612.5](612.5%20Loi%20concernant%20le%20financement%20des%20grands%20projets%20d%27infrastructures%20du%2021%20e%20si%C3%A8cle.md) | Loi concernant le financement des grands projets d'infrastructures du 21 e siècle |  | 2011-12-31 | 2012-02-01 |
 | [612.7](612.7%20Loi%20sur%20le%20financement%20de%20la%203%20e%20correction%20du%20Rh%C3%B4ne%20%28LFinR3%29.md) | Loi sur le financement de la 3 e correction du Rhône | LFinR3 | 2019-05-01 | 2019-05-01 ([VS 2019-037](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/612/pdf_file)) |
