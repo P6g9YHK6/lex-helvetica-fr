@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [211.423.1](211.423.1%20Ordonnance%20sur%20l%27engagement%20du%20b%C3%A9tail%20%28OEnB%29.md) | Ordonnance du 30 octobre 1917 sur l'engagement du bétail | OEnB | 1917-11-10 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [211.423.4](211.423.4%20Loi%20sur%20l%27%C3%A9mission%20de%20lettres%20de%20gage%20%28LLG%29.md) | Loi du 25 juin 1930 sur l'émission de lettres de gage (LLG) | LLG | 1931-02-01 | 2023-01-01 ([RO 2022 732](https://fedlex.data.admin.ch/eli/oc/2022/732)) |
-| [211.423.41](211.423.41%20Ordonnance%20sur%20l%27%C3%A9mission%20de%20lettres%20de%20gage%20%28OLG%29.md) | Ordonnance du 23 janvier 1931 sur l'émission de lettres de gage (OLG) | OLG | 1931-02-01 | 2023-01-01 ([RO 2022 804](https://fedlex.data.admin.ch/eli/oc/2022/804)) |
+| [211.423.41](211.423.41%20Ordonnance%20sur%20l%27%C3%A9mission%20de%20lettres%20de%20gage%20%28OLG%29.md) | Ordonnance du 23 janvier 1931 sur l'émission de lettres de gage (OLG) | OLG | 1931-02-01 | 2025-01-01 ([RO 2024 13](https://fedlex.data.admin.ch/eli/oc/2024/13)) |
