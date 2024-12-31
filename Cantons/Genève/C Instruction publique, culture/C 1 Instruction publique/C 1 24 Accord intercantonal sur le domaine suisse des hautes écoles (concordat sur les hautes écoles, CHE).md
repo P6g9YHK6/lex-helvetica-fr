@@ -4,7 +4,7 @@ nr: "C 1 24"
 title: "Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles)"
 short: "CHE"
 link: "https://www.lexfind.ch/fe/de/tol/31983"
-version_date: "2023-01-01"
+version_date: "2025-01-01"
 type: "Concordat"
 in_force_since: "2015-01-01"
 source_format: "pdf"
@@ -160,55 +160,55 @@ La présidente :                                   Le secrétaire général :
 
 Isabelle Chassot                                Hans Ambühl
 
-## ANNEXE<sup>(5)</sup>
+## ANNEXE<sup>(6)</sup>
 
 I.      Représentation au Conseil des hautes écoles conformément à l’article 6
 
 ## Représentation des cantons universitaires au Nombre Conseil d’étudiantes des hautes écoles et étudiants 
 
-Zurich : Université de Zurich, Haute école spécialisée zurichoise, Haute école intercantonale de pédagogie spécialisée 50 725,50
+Zurich : Université de Zurich, Haute école spécialisée zurichoise, Haute école intercantonale de pédagogie spécialisée 50 577,00
 
-Berne : Université de Berne, Haute école spécialisée bernoise, Haute école pédagogique de Berne (alémanique), sites de la Haute école pédagogique BEJUNE et de la Haute école spécialisée de Suisse occidentale sis dans le canton de Berne 27 137,00
+Berne : Université de Berne, Haute école spécialisée bernoise, Haute école pédagogique de Berne (alémanique), sites de la Haute école pédagogique BEJUNE et de la Haute école spécialisée de Suisse occidentale sis dans le canton de Berne 27 515,50
 
-Vaud : Université de Lausanne, Haute école pédagogique du canton de Vaud, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Vaud 26 922,00
+Vaud : Université de Lausanne, Haute école pédagogique du canton de Vaud, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Vaud 26 920,50
 
-Genève : Université de Genève, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Genève 24 864,50
+Genève : Université de Genève, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Genève 23 564,50
 
-Bâle-Ville : Université de Bâle, sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Ville 15 404,00
+Bâle-Ville : Université de Bâle, sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Ville 15 271,50
 
-Saint-Gall : Université de Saint-Gall, Haute école pédagogique de Saint-Gall, Haute école suisse de logopédie de Rorschach, sites de la Haute école spécialisée de Suisse orientale sis dans le canton de Saint-Gall 14 244,50
+Saint-Gall : Université de Saint-Gall, Haute école pédagogique de Saint-Gall, Haute école suisse de logopédie de Rorschach, sites de la Haute école spécialisée de Suisse orientale sis dans le canton de Saint-Gall 14 837,00
 
-Fribourg : Université de Fribourg, Haute école pédagogique fribourgeoise, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Fribourg 13 478,00
+Fribourg : Université de Fribourg, Haute école pédagogique fribourgeoise, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Fribourg 12 929,00
 
-Lucerne : Université de Lucerne, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Lucerne (Haute école de Lucerne), Haute école pédagogique de Lucerne 12 076,50
+Lucerne : Université de Lucerne, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Lucerne (Haute école de Lucerne), Haute école pédagogique de Lucerne 12 421,50
 
-Tessin : Université de la Suisse italienne, Haute école spécialisée de la Suisse italienne 9 230,00
+Tessin : Université de la Suisse italienne, Haute école spécialisée de la Suisse italienne 10 279,50
 
-Neuchâtel : Université de Neuchâtel, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Neuchâtel, sites de la Haute école pédagogique BEJUNE sis dans le canton de Neuchâtel 6 246,50
+Neuchâtel : Université de Neuchâtel, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Neuchâtel, sites de la Haute école pédagogique BEJUNE sis dans le canton de Neuchâtel 5 928,00
 
 ## Autres représentations conformément à Nombre l’article 6, alinéa 3, du concordat sur les hautes d’étudiantes écoles et étudiants 
 
-Argovie : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton d’Argovie 3 433,00
+Argovie : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton d’Argovie 3 353,00
 
-Grisons : Haute école pédagogique des Grisons, Haute école spécialisée des Grisons 2 348,00
+Grisons : Haute école pédagogique des Grisons, Haute école spécialisée des Grisons 2 296,50
 
-Zoug : Haute école pédagogique de Zoug, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Zoug (Haute école de Lucerne) 1 927,00
+Zoug : Haute école pédagogique de Zoug, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Zoug (Haute école de Lucerne) 2 177,50
 
-Jura : sites de la Haute école spécialisée de Suisse occidentale et de la Haute école pédagogique BEJUNE sis dans le canton du Jura 465,00
+Jura : sites de la Haute école spécialisée de Suisse occidentale et de la Haute école pédagogique BEJUNE sis dans le canton du Jura 443,50
 
 ## Nombre Cantons non représentés au Conseil des hautes d’étudiantes écoles et étudiants 
 
-Valais : Haute école pédagogique du Valais, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton du Valais, Unidistance Suisse 5 108,50
+Valais : Haute école pédagogique du Valais, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton du Valais, Unidistance Suisse 5 008,50
 
-Bâle-Campagne : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Campagne 3 937,50
+Bâle-Campagne : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Campagne 4 112,00
 
-Soleure : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Soleure 3 592,00
+Soleure : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Soleure 3 680,00
 
-Thurgovie : Haute école pédagogique de Thurgovie 748,00
+Thurgovie : Haute école pédagogique de Thurgovie 715,50
 
-Schwyz : Haute école pédagogique de Schwyz 394,50
+Schwyz : Haute école pédagogique de Schwyz 342,00
 
-Schaffhouse : Haute école pédagogique de Schaffhouse 191,00
+Schaffhouse : Haute école pédagogique de Schaffhouse 168,00
 
 ## Nidwald 0,00
 
@@ -224,29 +224,30 @@ Glaris 0,00
 
 II.     Attribution des points servant à pondérer les voix pour les décisions du Conseil des hautes écoles conformément à l’article 7
 
-Les points sont calculés tous les 2 ans sur la base des moyennes des années précédentes. La Conférence des cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ci-après sont basés sur la moyenne des effectifs estudiantins 2020/2021 et 2021/2022 (source : Office fédéral de la statistique) et sur les indications fournies par les cantons. Selon le commentaire du concordat sur les hautes écoles (art. 7), les points servant à pondérer les voix pour les décisions du Conseil des hautes écoles sont répartis proportionnellement à l’effectif estudiantin que représente chaque canton. Les cantons reçoivent un point pour 1 000 étudiantes et étudiants (valeurs ≤ 499 arrondies au millier inférieur, ≥ 500 au millier supérieur). Ceux qui sont dotés de moins de 500 étudiants et qui sont représentés au Conseil des hautes écoles reçoivent un point.
+Les points sont calculés tous les 2 ans sur la base des moyennes des années précédentes. La Conférence des cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ci-après sont basés sur la moyenne des effectifs estudiantins 2022/2023 et 2023/2024 (source : Office fédéral de la statistique) et sur les indications fournies par les cantons. Selon le commentaire du concordat sur les hautes écoles (art. 7), les points servant à pondérer les voix pour les décisions du Conseil des hautes écoles sont répartis proportionnellement à l’effectif estudiantin que représente chaque canton. Les cantons reçoivent un point pour 1 000 étudiantes et étudiants (valeurs ≤ 499 arrondies au millier inférieur, ≥ 500 au millier supérieur). Ceux qui sont dotés de moins de 500 étudiants et qui sont représentés au Conseil des hautes écoles reçoivent un point.
 
 Selon la décision de la Conférence des cantons concordataires le 26 février 2015, les cantons responsables d’une haute école qui ne sont pas représentés au Conseil des hautes écoles cèdent pour une période de 4 ans les points qui leur reviennent à un membre élu avec lequel ils partagent la responsabilité d’une haute école intercantonale. Selon la décision du 28 octobre 2022, 4 cantons disposant de points et non représentés au Conseil des hautes écoles ont cédé ceux-ci à un membre dudit Conseil.
 
 canton de Bâle-Campagne : 4 points cédés au canton de Bâle- Ville canton de Soleure : 4 points cédés au canton d’Argovie canton de Thurgovie : 1 point cédé au canton de Saint-Gall canton du Valais : 5 points cédés au canton du Jura
 
-La répartition des points servant à pondérer les voix pour les décisions du Conseil des hautes écoles est donc la suivante pour la période 2023/2024 :
+La répartition des points servant à pondérer les voix pour les décisions du Conseil des hautes écoles est donc la suivante pour la période 2025/2026 :
 
 ## Représentation des cantons universitaires au Points Total des Points Conseil des hautes cédés points écoles 
 
 | Zurich | 51 | 51 | |
 |---|---|---|---|
-| Berne | 27 | 27 |
+| Berne | 28 | 28 |
 | Vaud | 27 | 27 |
-| Genève | 25 | 25 |
+| Genève | 24 | 24 |
 | Bâle-Ville | 15 | 4 (BL) | 19 |
-| Saint-Gall | 14 | 1 (TG) | 15 |
+| Saint-Gall | 15 | 1 (TG) | 16 |
 
 ## Fribourg 13 13
 
 ## Lucerne 12 12
 
-## Tessin 9 9
+| Tessin | 10 | 10 |
+|---|---|---|
 
 ## Neuchâtel 6 6
 
@@ -262,7 +263,7 @@ La répartition des points servant à pondérer les voix pour les décisions du 
 
 ## Total des points
 
-| Total | 207 | 14 | 221 |
+| Total | 209 | 14 | 223 |
 |---|---|---|---|
 
 <sup>1</sup> <sup>Loi fédérale du 30 septembre 2011 sur l’encouragement des hautes écoles et la</sup> coordination dans le domaine suisse des hautes écoles.
@@ -282,6 +283,7 @@ Modifications :
 - 3. n.t. : annexe 26.10.2018 01.01.2019
 - 4. n.t. : annexe 30.10.2020 01.01.2021
 - 5. n.t. : annexe 28.10.2022 01.01.2023
+- 6. n.t. : annexe 25.10.2024 01.01.2025
 
 | 1.  Argovie | — | 01.01.2015 |
 |---|---|---|
