@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [822.201](822.201%20R%C3%A8glement%20concernant%20l%27ouverture%20des%20magasins%20%28RLOM%29.md) | Règlement concernant l'ouverture des magasins | RLOM | 2002-11-01 | 2024-03-01 ([VS RO/AGS 2024-023](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2358/pdf_file)) |
 | [823.1](823.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s%20et%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28LALD%C3%A9tLTN%29.md) | Loi d'application de la loi fédérale sur les travailleurs détachés et de la loi fédérale sur le travail au noir | LALDétLTN | 2005-05-01 | 2023-03-01 ([VS RO/AGS 2023-023](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2042/pdf_file)) |
 | [823.100](823.100%20Ordonnance%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s%20et%20de%20la%20loi%E2%80%A6.md) | Ordonnance de la loi d'application de la loi fédérale sur les travailleurs détachés et de la loi fédérale sur le travail au noir |  | 2008-01-01 | 2021-05-01 ([VS 2021-039](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1126/pdf_file)) |
+| [823.102](823.102%20Ordonnance%20sur%20le%20moyen%20de%20contr%C3%B4le%20individuel%20%28OMCI%29.md) | Ordonnance sur le moyen de contrôle individuel | OMCI | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-134](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2620/pdf_file)) |
