@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.056.1](172.056.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20march%C3%A9s%20publics%20%28LMP%29.md) | Loi fédérale du 21 juin 2019 sur les marchés publics (LMP) | LMP | 2021-01-01 | 2024-01-01 ([RO 2023 786](https://fedlex.data.admin.ch/eli/oc/2023/786)) |
+| [172.056.1](172.056.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20march%C3%A9s%20publics%20%28LMP%29.md) | Loi fédérale du 21 juin 2019 sur les marchés publics (LMP) | LMP | 2021-01-01 | 2025-01-01 ([RO 2024 648](https://fedlex.data.admin.ch/eli/oc/2024/648)) |
 | [172.056.11](172.056.11%20Ordonnance%20sur%20les%20march%C3%A9s%20publics%20%28OMP%29.md) | Ordonnance du 12 février 2020 sur les marchés publics (OMP) | OMP | 2021-01-01 | 2023-09-01 ([RO 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
 | [172.056.12](172.056.12%20Ordonnance%20du%20DEFR%20sur%20l%27adaptation%20des%20valeurs%20seuils%20des%20march%C3%A9s%20publics%20pour%20les%20ann%C3%A9es%202014%E2%80%A6%20%282013%29.md) | Ordonnance du DEFR du 2 décembre 2013 sur l'adaptation des valeurs seuils des marchés publics pour les années 2014 et 2015 |  | 2014-01-01 | 2014-01-01 ([RO 2013 4395](https://fedlex.data.admin.ch/eli/oc/2013/779)) |
 | [172.056.12](172.056.12%20Ordonnance%20du%20DEFR%20sur%20l%27adaptation%20des%20valeurs%20seuils%20des%20march%C3%A9s%20publics%20pour%20les%20ann%C3%A9es%202016%E2%80%A6%20%282015%29.md) | Ordonnance du DEFR du 23 novembre 2015 sur l'adaptation des valeurs seuils des marchés publics pour les années 2016 et 2017 |  | 2016-01-01 | 2016-01-01 ([RO 2015 4743](https://fedlex.data.admin.ch/eli/oc/2015/777)) |
