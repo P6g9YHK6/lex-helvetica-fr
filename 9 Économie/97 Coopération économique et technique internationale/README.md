@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [974.1](974.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20coop%C3%A9ration%20avec%20les%20Etats%20d%27Europe%20de%20l%27Est%20%282006%29.md) | Loi fédérale du 24 mars 2006 sur la coopération avec les Etats d'Europe de l'Est |  | 2007-06-01 | 2007-06-01 ([RO 2007 2387](https://fedlex.data.admin.ch/eli/oc/2007/332)) |
 | [974.1](974.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20coop%C3%A9ration%20avec%20les%20Etats%20d%27Europe%20de%20l%27Est.md) | Loi fédérale du 30 septembre 2016 sur la coopération avec les Etats d'Europe de l'Est |  | 2017-06-01 | 2022-01-01 ([RO 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [974.11](974.11%20Ordonnance%20sur%20la%20coop%C3%A9ration%20avec%20les%20Etats%20d%27Europe%20de%20l%27Est.md) | Ordonnance du 19 décembre 2018 sur la coopération avec les Etats d'Europe de l'Est |  | 2019-02-01 | 2019-02-01 ([RO 2019 453](https://fedlex.data.admin.ch/eli/oc/2019/80)) |
+| [974.4](974.4%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20soci%C3%A9t%C3%A9%20financi%C3%A8re%20de%20d%C3%A9veloppement%20SIFEM%20%28Loi%20SIFEM%29.md) | Loi fédérale du 14 juin 2024 sur la société financière de développement SIFEM (Loi SIFEM) |  | 2025-01-01 | 2025-01-01 ([RO 2024 711](https://fedlex.data.admin.ch/eli/oc/2024/711)) |
 | [979.1](979.1%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20la%20participation%20de%20la%20Suisse%20aux%20institutions%20de%20Bretton%20Woods.md) | Loi fédérale du 4 octobre 1991 concernant la participation de la Suisse aux institutions de Bretton Woods |  | 1992-05-29 | 2002-12-01 ([RO 2002 3680](https://fedlex.data.admin.ch/eli/oc/2002/565)) |
