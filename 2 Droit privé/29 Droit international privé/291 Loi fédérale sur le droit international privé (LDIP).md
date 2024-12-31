@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20230901/fr"
-version_date: "2023-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20250101/fr"
+version_date: "2025-01-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LDIP)
 
-du 18 décembre 1987 (État le 1<sup>er</sup> septembre 2023)
+du 18 décembre 1987 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,8 +25,8 @@ vu le message du Conseil fédéral du 10 novembre 1982[^preamble-3],[^preamble-4
 
 arrête:
 
-[^preamble-1]: Cette compétence se fonde sur l’art. 54, al. 1, de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
-[^preamble-2]: [RS **1** 3]. A la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-1]: Cette compétence se fonde sur l’art. 54, al. 1, de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
+[^preamble-2]: [[RS **1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4713)3]. A la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
 [^preamble-3]: [FF **1983** I 255](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)
 [^preamble-4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1<sup>er</sup> juin 2004 ([RO **2003** 1370](https://fedlex.data.admin.ch/eli/oc/2003/231); [FF **1999** 5440](https://fedlex.data.admin.ch/eli/fga/1999/1_6128_5440_5092)).
 
@@ -70,20 +70,25 @@ Lorsque la présente loi ne prévoit aucun autre for en Suisse, l’action en va
 
 ##### Art. 5 <a id="art-5"></a>
 
-<sup>1</sup> En matière patrimoniale, les parties peuvent convenir du tribunal appelé à trancher un différend né ou à naître à l’occasion d’un rapport de droit déterminé. La convention peut être passée par écrit, télégramme, télex, télécopieur ou tout autre moyen de communication qui permet d’en établir la preuve par un texte. Sauf stipulation contraire, l’élection de for est exclusive.
+<sup>1</sup> En matière patrimoniale, les parties peuvent convenir du tribunal appelé à trancher un différend né ou à naître à l’occasion d’un rapport de droit déterminé. La convention peut être passée par écrit ou par tout autre moyen permettant d’en établir la preuve par un texte.[^art_5-1] Sauf stipulation contraire, l’élection de for est exclusive.
+
+<sup>1bis</sup> Si les parties ont seulement convenu que le for est en Suisse, la compétence des tribunaux suisses est déterminée par les dispositions de la présente loi. À défaut de telles dispositions, le premier tribunal saisi est compétent.[^art_5-2]
 
 <sup>2</sup> L’élection de for est sans effet si elle conduit à priver d’une manière abusive une partie de la protection que lui assure un for prévu par le droit suisse.
 
-<sup>3</sup> Le tribunal élu ne peut décliner sa compétence:
+<sup>3</sup> …[^art_5-3]
 
-- a. si une partie est domiciliée, a sa résidence habituelle ou un établissement dans le canton où il siège, ou
-- b. si, en vertu de la présente loi, le droit suisse est applicable au litige.
+[^art_5-1]: Nouvelle teneur de la phrase selon l’annexe ch. 1 de l’AF du 22 déc. 2023 portant approbation et mise en œuvre de la Conv. de La Haye sur les accords d’élection de for, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 561](https://fedlex.data.admin.ch/eli/oc/2024/561); [FF **2023** 1460](https://fedlex.data.admin.ch/eli/fga/2023/1460)).
+[^art_5-2]: Introduit par l’annexe ch. 1 de l’AF du 22 déc. 2023 portant approbation et mise en œuvre de la Conv. de La Haye sur les accords d’élection de for, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 561](https://fedlex.data.admin.ch/eli/oc/2024/561); [FF **2023** 1460](https://fedlex.data.admin.ch/eli/fga/2023/1460)).
+[^art_5-3]: Abrogé par l’annexe ch. 2 de l’AF du 22 déc. 2023 portant approbation et mise en œuvre de la Conv. de La Haye sur les accords d’élection de for, avec effet au 1<sup>er</sup> janv. 2025 ([RO **2024** 561](https://fedlex.data.admin.ch/eli/oc/2024/561); [FF **2023** 1460](https://fedlex.data.admin.ch/eli/fga/2023/1460)).
 
 #### V. Acceptation tacite
 
-##### Art. 6 <a id="art-6"></a>
+##### Art. 6[^art_6-1] <a id="art-6"></a>
 
-En matière patrimoniale, le tribunal devant lequel le défendeur procède au fond sans faire de réserve est compétent, à moins qu’il ne décline sa compétence dans la mesure où l’art. 5, al. 3, le lui permet.
+En matière patrimoniale, le tribunal devant lequel le défendeur procède au fond sans faire de réserve est compétent.
+
+[^art_6-1]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 22 déc. 2023 portant approbation et mise en œuvre de la Conv. de La Haye sur les accords d’élection de for, en vigueur depuis le 1<sup>er </sup>janv. 2025 ([RO **2024** 561](https://fedlex.data.admin.ch/eli/oc/2024/561); [FF **2023** 1460](https://fedlex.data.admin.ch/eli/fga/2023/1460)).
 
 #### VI. Convention d’arbitrage
 
@@ -123,7 +128,7 @@ Le tribunal suisse compétent pour connaître de l’action principale connaît 
 
 ##### Art. 8*c*[^art_8c-1] <a id="art-8c"></a>
 
-Lorsque il est possible de faire valoir des prétentions civiles par adhésion à une procédure pénale, le tribunal suisse saisi de la procédure pénale est également compétent pour l’action civile pour autant qu’un for existe en Suisse pour cette action en vertu de la présente loi.
+Lorsque il est possible de faire valoir des prétentions civiles par adhésion à une procédure pénale, le tribunal suisse saisi de la procédure pénale est également compétent pour l’action civile pour autant qu’un for existe en Suisse pour cette action en vertu de la présente loi. 
 
 [^art_8c-1]: Introduit par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
@@ -150,7 +155,7 @@ Sont compétents pour prononcer des mesures provisoires:
 - a. soit les tribunaux ou les autorités suisses qui sont compétents au fond;
 - b. soit les tribunaux ou les autorités suisses du lieu de l’exécution de la mesure.
 
-[^art_10-1]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_10-1]: Nouvelle teneur selon l’annexe 1 ch. II 18 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### XIII. Actes d’entraide judiciaire
 
@@ -162,7 +167,7 @@ Sont compétents pour prononcer des mesures provisoires:
 
 Les demandes d’entraide judiciaire émanant de la Suisse ou adressées à elle sont traitées par l’Office fédéral de la justice.
 
-[^art_11-1]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_11-1]: Nouvelle teneur selon l’annexe 1 ch. II 18 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ##### 2. Droit applicable
 
@@ -176,17 +181,17 @@ Les demandes d’entraide judiciaire émanant de la Suisse ou adressées à elle
 
 <sup>4</sup> La convention de La Haye du 1<sup>er</sup> mars 1954 relative à la procédure civile[^art_11a-2] s’applique aux demandes d’entraide concernant la notification ou l’obtention de preuves émanant de Suisse ou adressées à elle.
 
-[^art_11a-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_11a-2]: [RS **0.274.12**](https://fedlex.data.admin.ch/eli/cc/1957/467_467_485)
+[^art_11a-1]: Introduit par l’annexe 1 ch. II 18 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_11a-2]: [RS **0.274.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1199)
 
 ##### 3. Avance de frais et sûretés en garantie des dépens
 
 ###### Art. 11*b*[^art_11b-1] <a id="art-11b"></a>
 
-L’avance de frais et les sûretés en garantie des dépens sont régies par le code de procédure civile du 19 décembre 2008 (CPC)[^art_11b-2].
+L’avance de frais et les sûretés en garantie des dépens sont régies par le CPC[^art_11b-2].
 
-[^art_11b-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
-[^art_11b-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_11b-1]: Introduit par l’annexe 1 ch. II 18 du CPC du 19 déc. 2008 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)). Nouvelle teneur selon le ch. II 3 de la LF du 17 mars 2023 (Amélioration de la praticabilité et de l’application du droit), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2023** 491](https://fedlex.data.admin.ch/eli/oc/2023/491); [FF **2020** 2607](https://fedlex.data.admin.ch/eli/fga/2020/653)).
+[^art_11b-2]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 
 ##### 4. Assistance judiciaire
 
@@ -194,11 +199,11 @@ L’avance de frais et les sûretés en garantie des dépens sont régies par le
 
 L’assistance judiciaire est accordée aux personnes domiciliées à l’étranger aux mêmes conditions qu’aux personnes domiciliées en Suisse.
 
-[^art_11c-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_11c-1]: Introduit par l’annexe 1 ch. II 18 du CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### Art. 12[^art_12-1] <a id="art-12"></a>
 
-[^art_12-1]: Abrogé par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_12-1]: Abrogé par l’annexe 1 ch. II 18 du CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ### Section 3 Droit applicable
 
@@ -266,7 +271,7 @@ Sont réservées les dispositions impératives du droit suisse qui, en raison de
 
 <sup>2</sup> Nul ne peut avoir en même temps plusieurs domiciles. Si une personne n’a nulle part de domicile, la résidence habituelle est déterminante. Les dispositions du code civil suisse[^art_20-1] relatives au domicile et à la résidence ne sont pas applicables.
 
-[^art_20-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_20-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 #### II. Siège et établissement des sociétés et des trusts
 
@@ -308,8 +313,8 @@ La nationalité d’une personne physique se détermine d’après le droit de l
 
 <sup>3</sup> Lorsque la présente loi s’applique aux apatrides et aux réfugiés, le domicile remplace la nationalité.
 
-[^art_24-1]: [RS **0.142.40**](https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150)
-[^art_24-2]: [[RO **1980** 1718](https://fedlex.data.admin.ch/eli/oc/1980/1718_1718_1718), [**1986** 2062](https://fedlex.data.admin.ch/eli/oc/1986/2062_2062_2062), [**1987** 1674](https://fedlex.data.admin.ch/eli/oc/1987/1674_1674_1674), [**1990** 938](https://fedlex.data.admin.ch/eli/oc/1990/938_938_938)[1587](https://fedlex.data.admin.ch/eli/oc/1990/1587_1587_1587)art. 3 al. 1, [**1994** 1634](https://fedlex.data.admin.ch/eli/oc/1994/1634_1634_1634)ch. I 8.1 [2876](https://fedlex.data.admin.ch/eli/oc/1994/2876_2876_2876), [**1995** 146](https://fedlex.data.admin.ch/eli/oc/1995/146_146_146)ch. II [1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126)ch. II 1 [4356](https://fedlex.data.admin.ch/eli/oc/1995/4356_4356_4356), [**1997** 2372](https://fedlex.data.admin.ch/eli/oc/1997/2372_2372_2372)[2394](https://fedlex.data.admin.ch/eli/oc/1997/2394_2394_2394), [**1998** 1582](https://fedlex.data.admin.ch/eli/oc/1998/1582_1582_1582). [RO **1999** 2262](https://fedlex.data.admin.ch/eli/oc/1999/358)art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 ([RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)).
+[^art_24-1]: [RS **0.142.40**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/460)
+[^art_24-2]: [[RO **1980** 1718](https://fedlex.data.admin.ch/eli/oc/1980/1718_1718_1718); [**1986** 2062](https://fedlex.data.admin.ch/eli/oc/1986/2062_2062_2062); [**1987** 1674](https://fedlex.data.admin.ch/eli/oc/1987/1674_1674_1674); [**1990** 938](https://fedlex.data.admin.ch/eli/oc/1990/938_938_938), [1587](https://fedlex.data.admin.ch/eli/oc/1990/1587_1587_1587)art. 3 al. 1; [**1994** 1634](https://fedlex.data.admin.ch/eli/oc/1994/1634_1634_1634)ch. I 8.1, [2876](https://fedlex.data.admin.ch/eli/oc/1994/2876_2876_2876); [**1995** 146](https://fedlex.data.admin.ch/eli/oc/1995/146_146_146)ch. II, [1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126)ch. II 1, [4356](https://fedlex.data.admin.ch/eli/oc/1995/4356_4356_4356), [**1997** 2372](https://fedlex.data.admin.ch/eli/oc/1997/2372_2372_2372), [2394](https://fedlex.data.admin.ch/eli/oc/1997/2394_2394_2394); [**1998** 1582](https://fedlex.data.admin.ch/eli/oc/1998/1582_1582_1582). [RO **1999** 2262](https://fedlex.data.admin.ch/eli/oc/1999/358)art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 ([RS **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)).
 
 ### Section 5 Reconnaissance et exécution des décisions étrangères
 
@@ -510,14 +515,18 @@ La célébration du mariage en Suisse est régie par le droit suisse.
 
 ##### Art. 45 <a id="art-45"></a>
 
-<sup>1</sup> Un mariage valablement célébré à l’étranger est reconnu en Suisse.
+<sup>1</sup> Un mariage valablement célébré à l’étranger est reconnu en Suisse. L’art. 45*a* est réservé.[^art_45-1]
 
-<sup>2</sup> Si un des fiancés est suisse ou si tous deux ont leur domicile en Suisse, le mariage célébré à l’étranger est reconnu, à moins qu’ils ne l’aient célébré à l’étranger dans l’intention manifeste d’éluder les dispositions sur l’annulation du mariage prévues par le droit suisse.[^art_45-1]
+<sup>2</sup> Si un des fiancés est suisse ou si tous deux ont leur domicile en Suisse, le mariage célébré à l’étranger est reconnu, à moins qu’ils ne l’aient célébré à l’étranger dans l’intention manifeste d’éluder les dispositions sur l’annulation du mariage prévues par le droit suisse.[^art_45-2]
 
-<sup>3</sup> …[^art_45-2]
+<sup>3</sup> Un mariage célébré à l’étranger n’est pas reconnu:
 
-[^art_45-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
-[^art_45-2]: Introduit par l’annexe ch. 17 de la LF du 18 juin 2004 sur le partenariat ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)). Abrogé par l’annexe ch. 2 de la LF du 18 déc. 2020 (Mariage pour tous), avec effet au 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
+- a. tant que les deux époux n’ont pas atteint l’âge de 16 ans, ou
+- b. si, lorsque le mariage a été célébré, l’un des époux n’avait pas atteint l’âge de 18 ans et que l’un des deux au moins était domicilié en Suisse.[^art_45-3]
+
+[^art_45-1]: Phrase introduite par l’annexe ch. 4 de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
+[^art_45-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
+[^art_45-3]: Introduit par l’annexe ch. 17 de la LF du 18 juin 2004 sur le partenariat ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)). Nouvelle teneur selon l’annexe ch. 4 de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
 
 #### IV. Annulation du mariage
 
@@ -567,7 +576,7 @@ Lorsque les époux n’ont ni domicile ni résidence habituelle en Suisse et que
 
 L’obligation alimentaire entre époux est régie par la convention de La Haye du 2 octobre 1973 sur la loi applicable aux obligations alimentaires[^art_49-1].
 
-[^art_49-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620)
+[^art_49-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/838)
 
 #### III. Décisions ou mesures étrangères
 
@@ -588,11 +597,12 @@ Les décisions ou mesures étrangères relatives aux effets du mariage sont reco
 
 Sont compétentes pour connaître des actions ou ordonner les mesures relatives aux régimes matrimoniaux:
 
-- a. lors de la dissolution du régime matrimonial consécutive au décès d’un des époux, les autorités judiciaires ou administratives suisses compétentes pour liquider la succession (art. 86 à 89);
-- b.[^art_51-1] lors de la dissolution du régime matrimonial consécutive à la dissolution judiciaire du lien conjugal ou à la séparation de corps, les autorités judiciaires suisses compétentes à cet effet (art. 59, 60, 60*a*, 63, 64);
+- a.[^art_51-1] lors de la dissolution du régime matrimonial consécutive au décès d’un des époux, les autorités judiciaires ou administratives suisses compétentes pour liquider la succession (art. 86 à 89), à l’exclusion de l’art. 88*b*;
+- b.[^art_51-2] lors de la dissolution du régime matrimonial consécutive à la dissolution judiciaire du lien conjugal ou à la séparation de corps, les autorités judiciaires suisses compétentes à cet effet (art. 59, 60, 60*a*, 63, 64);
 - c. dans les autres cas, les autorités judiciaires ou administratives suisses compétentes pour statuer sur les effets du mariage (art. 46, 47).
 
-[^art_51-1]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
+[^art_51-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+[^art_51-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 déc. 2020 (Mariage pour tous), en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2021** 747](https://fedlex.data.admin.ch/eli/oc/2021/747); [FF **2019** 8127](https://fedlex.data.admin.ch/eli/fga/2019/2985); [**2020** 1223](https://fedlex.data.admin.ch/eli/fga/2020/273)).
 
 #### II. Droit applicable
 
@@ -673,7 +683,9 @@ Le contrat de mariage est valable quant à la forme s’il satisfait aux conditi
 - c. lorsqu’elles ont été rendues ou qu’elles sont reconnues dans l’État dont, en vertu de la présente loi, le droit s’applique au régime matrimonial, ou
 - d. dans la mesure où elles concernent des immeubles, lorsqu’elles ont été rendues ou qu’elles sont reconnues dans l’État dans lequel ces immeubles sont situés.
 
-<sup>2</sup> La reconnaissance de décisions relatives au régime matrimonial prises dans le cadre de mesures protectrices de l’union conjugale ou à la suite d’un décès, d’une déclaration de nullité du mariage, d’un divorce ou d’une séparation de corps est régie par les dispositions de la présente loi relatives aux effets généraux du mariage, au divorce ou aux successions (art. 50, 65 et 96).
+<sup>2</sup> La reconnaissance de décisions relatives au régime matrimonial prises dans le cadre de mesures protectrices de l’union conjugale ou à la suite d’un décès, d’une déclaration de nullité du mariage, d’un divorce ou d’une séparation de corps est régie par les dispositions de la présente loi relatives aux effets généraux du mariage, au divorce ou aux successions (art. 50, 65 et 96), à l’exception de l’art. 96, al. 1, let. c.[^art_58-1]
+
+[^art_58-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 ### Section 4 Divorce et séparation de corps
 
@@ -955,7 +967,7 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 <sup>2</sup> Dans la mesure où les droits à l’entretien de la mère et le remboursement des dépenses occasionnées par la naissance ne sont pas réglés par ladite convention, ses dispositions s’appliquent par analogie.
 
-[^art_83-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620)
+[^art_83-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/838)
 
 #### III. Décisions étrangères
 
@@ -980,8 +992,8 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 <sup>4</sup> Les mesures ordonnées dans un État qui n’est pas partie aux conventions mentionnées aux al. 1 et 2 sont reconnues si elles ont été ordonnées ou si elles sont reconnues dans l’État de la résidence habituelle de l’enfant ou de l’adulte.[^art_85-4]
 
 [^art_85-1]: Nouvelle teneur selon l’art. 15 de la LF du 21 déc. 2007 sur l’enlèvement international d’enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1<sup>er</sup> juil. 2009 ([RO **2009** 3077](https://fedlex.data.admin.ch/eli/oc/2009/379); [FF **2007** 2433](https://fedlex.data.admin.ch/eli/fga/2007/421)).
-[^art_85-2]: [RS **0.211.231.011**](https://fedlex.data.admin.ch/eli/cc/2009/380)
-[^art_85-3]: [RS **0.211.232.1**](https://fedlex.data.admin.ch/eli/cc/2009/381)
+[^art_85-2]: [RS **0.211.231.011**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/860)
+[^art_85-3]: [RS **0.211.232.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/864)
 [^art_85-4]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ## Chapitre 6 Successions
@@ -1000,41 +1012,77 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 ##### Art. 87 <a id="art-87"></a>
 
-<sup>1</sup> Les autorités judiciaires ou administratives du lieu d’origine du défunt sont compétentes pour régler la succession d’un Suisse domicilié à l’étranger à son décès dans la mesure où les autorités étrangères ne s’en occupent pas.
+<sup>1</sup> Les autorités judiciaires ou administratives suisses du lieu d’origine du défunt sont compétentes pour régler la succession d’un Suisse domicilié à l’étranger à son décès dans la mesure où les autorités de l’État du domicile ne s’en occupent pas. Afin d’éviter des conflits de compétence, elles peuvent décliner leur compétence si les autorités d’un État national étranger du défunt, de l’État de sa dernière résidence habituelle, ou encore, dans le cas de biens successoraux isolés, de l’État du lieu de situation s’occupent de la succession.[^art_87-1]
 
-<sup>2</sup> Les autorités du lieu d’origine sont toujours compétentes lorsque, par un testament ou un pacte successoral, un Suisse ayant eu son dernier domicile à l’étranger soumet à la compétence ou au droit suisse l’ensemble de sa succession ou la part de celle-ci se trouvant en Suisse. L’art. 86, al. 2, est réservé.
+<sup>2</sup> Les autorités judiciaires ou administratives du lieu d’origine sont toujours compétentes lorsque, par un testament ou un pacte successoral, un Suisse ayant eu son dernier domicile à l’étranger soumet à la compétence des autorités suisses ou, pour autant qu’il n’ait pas fait de réserve quant à la compétence, au droit suisse l’ensemble de sa succession ou certains biens se trouvant en Suisse.[^art_87-2] L’art. 86, al. 2, est réservé.
+
+[^art_87-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+[^art_87-2]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 #### 3. For du lieu de situation
 
 ##### Art. 88 <a id="art-88"></a>
 
-<sup>1</sup> Si un étranger, domicilié à l’étranger à son décès, laisse des biens en Suisse, les autorités judiciaires ou administratives suisses du lieu de situation sont compétentes pour régler la part de succession sise en Suisse dans la mesure où les autorités étrangères ne s’en occupent pas.
+<sup>1</sup> Si un étranger, domicilié à l’étranger à son décès, laisse des biens en Suisse, les autorités judiciaires ou administratives suisses du lieu de situation sont compétentes pour régler la part de succession sise en Suisse dans la mesure où les autorités de l’État du domicile ne s’en occupent pas. Afin d’éviter des conflits de compétence, elles peuvent décliner leur compétence si les autorités d’un État national étranger du défunt ou de l’État de sa dernière résidence habituelle s’occupent de la succession.[^art_88-1]
 
 <sup>2</sup> S’il y a des biens en différents lieux, l’autorité suisse saisie la première est compétente.
 
+[^art_88-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+
+#### 3*a*. Litispendance
+
+##### Art. 88*a*[^art_88a-1] <a id="art-88a"></a>
+
+L’art. 9 s’applique par analogie à la procédure de règlement de la succession dans son ensemble.
+
+[^art_88a-1]: Introduit par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+
+#### 3*b*. Dérogation à la compétence suisse
+
+##### Art. 88*b*[^art_88b-1] <a id="art-88b"></a>
+
+<sup>1</sup> La compétence au sens des art. 86 à 88 est exclue si le défunt a soumis, par un testament ou un pacte successoral, la totalité ou une partie de sa succession à la compétence d’un État national étranger et dans la mesure où les autorités de cet État s’en occupent. Le défunt doit avoir eu la nationalité en question au moment de disposer ou au moment de son décès.
+
+<sup>2</sup> La compétence au sens des art. 86 à 88 est en outre exclue si le défunt a soumis, par un testament ou un pacte successoral, un immeuble sis à l’étranger à la compétence des autorités de l’État de situation de l’immeuble et dans la mesure où ces autorités s’en occupent.
+
+[^art_88b-1]: Introduit par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+
 #### 4. Mesures conservatoires
 
-##### Art. 89 <a id="art-89"></a>
+##### Art. 89[^art_89-1] <a id="art-89"></a>
 
-Si le défunt avait son dernier domicile à l’étranger et laisse des biens en Suisse, les autorités suisses du lieu de situation de ces biens prennent les mesures nécessaires à la protection provisionnelle de ceux-ci.
+Si le défunt laisse des biens en Suisse et que les art. 86 à 88 ne fondent aucune compétence, les autorités suisses du lieu de situation de ces biens prennent les mesures nécessaires à la protection provisionnelle de ceux-ci. 
+
+[^art_89-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 ### II. Droit applicable
 
-#### 1. Dernier domicile en Suisse
+#### 1. Principe[^1_principe-1]
+
+[^1_principe-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 ##### Art. 90 <a id="art-90"></a>
 
 <sup>1</sup> La succession d’une personne qui avait son dernier domicile en Suisse est régie par le droit suisse.
 
-<sup>2</sup> Un étranger peut toutefois soumettre sa succession par testament ou pacte successoral au droit de l’un de ses États nationaux. Ce choix est caduc si, au moment de son décès, le disposant n’avait plus cette nationalité ou avait acquis la nationalité suisse.
+<sup>2</sup> La succession d’une personne qui avait son dernier domicile à l’étranger est régie par le droit que désignent les règles de droit international privé de l’État dans lequel le défunt était domicilié.Si ces règles renvoient au droit international privé suisse, le droit successoral matériel de l’État du dernier domicile du défunt est applicable.[^art_90-1]
 
-#### 2. Dernier domicile à l’étranger
+<sup>3</sup> Dans la mesure où les autorités judiciaires ou administratives suisses du lieu d’origine du défunt sont compétentes en vertu de l’art. 87, al. 1, la succession est régie par le droit suisse.[^art_90-2]
 
-##### Art. 91 <a id="art-91"></a>
+[^art_90-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+[^art_90-2]: Introduit par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
-<sup>1</sup> La succession d’une personne qui a eu son dernier domicile à l’étranger est régie par le droit que désignent les règles de droit international privé de l’État dans lequel le défunt était domicilié.
+#### 2. Élection de droit
 
-<sup>2</sup> Dans la mesure où les autorités judiciaires ou administratives suisses sont compétentes en vertu de l’art. 87, la succession d’un défunt suisse qui a eu son dernier domicile à l’étranger est régie par le droit suisse à moins que, par testament ou pacte successoral, le défunt n’ait réservé expressément le droit de son dernier domicile.
+##### Art. 91[^art_91-1] <a id="art-91"></a>
+
+<sup>1</sup> Une personne peut soumettre sa succession par testament ou pacte successoral au droit d’un de ses États nationaux. Le disposant doit avoir eu la nationalité en question au moment de disposer ou au moment de son décès. Les Suisses ne peuvent déroger aux dispositions du droit suisse sur la quotité disponible.
+
+<sup>2</sup> Lorsqu’un Suisse a soumis la totalité ou une partie de sa succession à la compétence des autorités suisses (art. 87, al. 2), les biens concernés sont, à défaut de dispositions contraires, présumés soumis au droit suisse.
+
+<sup>3</sup> L’élection de droit partielle est uniquement licite lorsque le droit suisse est choisi pour des biens se trouvant en Suisse et que ce choix est lié au choix du for suisse pour ces biens ou qu’il a un tel for pour conséquence (art. 87, al. 2).
+
+[^art_91-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 #### 3. Domaine du statut successoral et de la liquidation
 
@@ -1042,7 +1090,9 @@ Si le défunt avait son dernier domicile à l’étranger et laisse des biens en
 
 <sup>1</sup> Le droit applicable à la succession détermine en quoi consiste la succession, qui est appelé à succéder, pour quelle part et qui répond des dettes successorales, quelles institutions de droit successoral peuvent être invoquées, quelles mesures peuvent être ordonnées et à quelles conditions.
 
-<sup>2</sup> Les modalités d’exécution sont régies par le droit de l’État dont l’autorité est compétente. Ce droit régit notamment les mesures conservatoires et la liquidation, y compris l’exécution testamentaire.
+<sup>2</sup> Les modalités d’exécution sont régies par le droit de l’État dont l’autorité est compétente. Ce droit régit notamment les mesures conservatoires et la liquidation, y compris les aspects procéduraux relatifs à l’exécution testamentaire ou à l’administration de la succession, ainsi que la question des droits de l’exécuteur testamentaire ou de l’administrateur sur la succession et de son pouvoir de disposition sur celle-ci.[^art_92-1]
+
+[^art_92-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 #### 4. Forme
 
@@ -1052,38 +1102,77 @@ Si le défunt avait son dernier domicile à l’étranger et laisse des biens en
 
 <sup>2</sup> Cette convention s’applique par analogie à la forme d’autres dispositions pour cause de mort.
 
-[^art_93-1]: [RS **0.211.312.1**](https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366)
+[^art_93-1]: [RS **0.211.312.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/867)
 
-#### 5. Capacité de disposer
+#### 5. Testaments
 
-##### Art. 94 <a id="art-94"></a>
+##### Art. 94[^art_94-1] <a id="art-94"></a>
 
-Une personne peut disposer pour cause de mort si, au moment de disposer, elle en a la capacité en vertu du droit de l’État de son domicile ou de sa résidence habituelle, ou en vertu du droit de l’un de ses États nationaux.
+<sup>1</sup> La validité au fond, la révocabilité et l’interprétation d’un testament, ainsi que les effets déployés par ses dispositions, sont régis par le droit de l’État dans lequel le disposant est domicilié au moment où il dispose.
 
-#### 6. Pactes successoraux et autres dispositions réciproques pour cause de mort
+<sup>2</sup> Si, dans le testament en question ou une disposition antérieure, le disposant a soumis toute sa succession au droit d’un de ses États nationaux (art. 91, al. 1), ce droit s’applique en lieu et place du droit désigné par l’al. 1.
 
-##### Art. 95 <a id="art-95"></a>
+<sup>3</sup> Le disposant peut soumettre le testament au droit d’un de ses États nationaux. Il doit avoir eu la nationalité de l’État en question au moment de disposer ou au moment de son décès.
 
-<sup>1</sup> Le pacte successoral est régi par le droit de l’État dans lequel le disposant est domicilié au moment de la conclusion du pacte.
+[^art_94-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
-<sup>2</sup> Si, dans le pacte, un disposant soumet toute sa succession au droit de son État national, ce droit s’applique en lieu et place du droit du domicile.
+#### 6. Pactes successoraux
 
-<sup>3</sup> Les dispositions réciproques pour cause de mort sont valables si elles sont conformes au droit du domicile de chacun des disposants ou au droit d’un État national commun qu’ils ont choisi.
+##### Art. 95[^art_95-1] <a id="art-95"></a>
 
-<sup>4</sup> Sont réservées les dispositions de la présente loi sur la forme et la capacité de disposer (art. 93 et 94).
+<sup>1</sup> La validité au fond d’un pacte successoral, ses effets contraignants et son interprétation, ainsi que les effets déployés par ses dispositions, sont régis par le droit de l’État dans lequel le disposant est domicilié au moment de la conclusion du pacte.
+
+<sup>2</sup> Si, dans le pacte successoral en question ou une disposition antérieure, le disposant a soumis toute sa succession au droit d’un de ses États nationaux (art. 91, al. 1), ce droit s’applique en lieu et place du droit désigné par l’al. 1.
+
+<sup>3</sup> Lorsqu’un pacte successoral compte deux disposants ou plus, les dispositions relatives à la succession de chaque disposant sont soumises au droit qui leur est applicable selon les al. 1 ou 2. Sont également réputés pactes successoraux les testaments qui se fondent sur un accord conjoint liant les disposants.
+
+<sup>4</sup> Les parties peuvent soumettre le pacte successoral au droit d’un des États nationaux du disposant ou d’un des disposants, ou au droit de l’État dans lequel un des disposants est domicilié au moment de la conclusion du pacte. Le disposant concerné doit avoir eu la nationalité de l’État en question au moment de la conclusion du pacte ou au moment du décès du premier disposant.
+
+[^art_95-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+
+#### 7. Autres dispositions contractuelles pour cause de mort
+
+##### Art. 95*a*[^art_95a-1] <a id="art-95a"></a>
+
+L’art. 95 s’applique par analogie aux autres dispositions contractuelles pour cause de mort.
+
+[^art_95a-1]: Introduit par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+
+#### 8. Notion de validité au fond
+
+##### Art. 95*b*[^art_95b-1] <a id="art-95b"></a>
+
+<sup>1</sup> La validité au fond au sens des art. 94 à 95*a* comprend:
+
+- a. l’admissibilité de principe du testament, du pacte ou du contrat concerné;
+- b. l’établissement du testament, du pacte ou du contrat;
+- c. la capacité de disposer de la personne concernée;
+- d. la possibilité de contester le testament, le pacte ou le contrat;
+- e. l’admissibilité de ses dispositions.
+
+<sup>2</sup> La quotité disponible est régie par le droit désigné par les art. 90 et 91.
+
+[^art_95b-1]: Introduit par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 ### III. Décisions, mesures, documents et droits étrangers
 
 #### Art. 96 <a id="art-96"></a>
 
-<sup>1</sup> Les décisions, les mesures ou les documents relatifs à une succession, de même que les droits qui dérivent d’une succession ouverte à l’étranger, sont reconnus en Suisse:
+<sup>1</sup> Les décisions, les mesures et les documents relatifs à une succession, de même que les droits qui dérivent d’une succession ouverte à l’étranger, sont reconnus en Suisse, sous réserve de l’art. 87, al. 2:[^art_96-1]
 
-- a. lorsqu’ils ont été rendus, pris, dressés ou constatés dans l’État du dernier domicile du défunt ou dans l’État au droit duquel le défunt a soumis sa succession ou s’ils sont reconnus dans un de ces États, ou
-- b. lorsqu’ils se rapportent à des immeubles et ont été rendus, pris, dressés ou constatés dans l’État dans lequel ces biens sont situés ou s’ils sont reconnus dans cet État.
+- a.[^art_96-2] lorsqu’ils ont été rendus, pris, dressés ou constatés dans l’État du dernier domicile du défunt ou lorsqu’ils sont reconnus dans cet État;
+- b. lorsqu’ils se rapportent à des immeubles et ont été rendus, pris, dressés ou constatés dans l’État dans lequel ces biens sont situés ou s’ils sont reconnus dans cet État;
+- c.[^art_96-3] lorsqu’ils ont été rendus, pris, dressés ou constatés dans un des États nationaux du défunt et que ce dernier a soumis sa succession à la compétence ou au droit de l’État concerné, ou
+- d.[^art_96-4] lorsqu’ils ont été rendus, pris, dressés ou constatés dans l’État de la dernière résidence habituelle du défunt, dans un de ses États nationaux ou encore, dans le cas de biens successoraux mobiliers isolés, dans l’État dans lequel ces biens sont situés, pour autant que le défunt avait son dernier domicile à l’étranger et que l’État concerné ne s’occupe pas de la succession.
 
 <sup>2</sup> S’agissant d’un immeuble sis dans un État qui revendique une compétence exclusive, seuls les décisions, mesures ou documents émanant de cet État sont reconnus.
 
 <sup>3</sup> Les mesures conservatoires prises dans l’État du lieu de situation des biens du défunt sont reconnues en Suisse.
+
+[^art_96-1]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+[^art_96-2]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+[^art_96-3]: Introduite par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+[^art_96-4]: Introduite par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
 
 ## Chapitre 7 Droits réels
 
@@ -1112,7 +1201,7 @@ Les tribunaux du lieu de situation des immeubles en Suisse sont exclusivement co
 Le tribunal du domicile ou du siège du défendeur ou le tribunal du lieu où se trouve le bien culturel est compétent pour connaître des actions en retour au sens de l’art. 9 de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_98a-2].
 
 [^art_98a-1]: Introduit par l’art. 32 ch. 3 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
-[^art_98a-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
+[^art_98a-2]: [RS **444.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7147)
 
 ### II. Droit applicable
 
@@ -1206,7 +1295,7 @@ Sont réservées celles des dispositions d’autres lois qui sont relatives aux 
 
 - a. lorsqu’elles ont été rendues dans l’État du domicile du défendeur;
 - b. lorsqu’elles ont été rendues dans l’État dans lequel les biens sont situés, pour autant que le défendeur y ait eu sa résidence habituelle.
-- c.[^art_108-1] ...
+- c.[^art_108-1] …
 
 [^art_108-1]: Abrogée par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Conv. de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, avec effet au 1<sup>er</sup> janv. 2010 ([RO **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8817](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
@@ -1220,7 +1309,7 @@ Sont réservées celles des dispositions d’autres lois qui sont relatives aux 
 
 On entend par titres intermédiés les titres détenus auprès d’un intermédiaire au sens de la Convention de La Haye du 5 juillet 2006 sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire[^art_108a-1].
 
-[^art_108a-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
+[^art_108a-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/899)
 
 ### II. Compétence
 
@@ -1236,7 +1325,7 @@ On entend par titres intermédiés les titres détenus auprès d’un intermédi
 
 Le droit applicable aux titres intermédiés est régi par la Convention de La Haye du 5 juillet 2006 sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire[^art_108c-1].
 
-[^art_108c-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
+[^art_108c-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/899)
 
 ### IV. Décisions étrangères
 
@@ -1316,7 +1405,7 @@ Lorsque la prestation caractéristique du contrat doit être exécutée en Suiss
 
 ###### Art. 114 <a id="art-114"></a>
 
-<sup>1</sup> Dans les contrats qui répondent aux conditions énoncées par l’art. 120, al. 1, l’action intentée par un consommateur peut être portée, au choix de ce dernier, devant le tribunal suisse;
+<sup>1</sup> Dans les contrats qui répondent aux conditions énoncées par l’art. 120, al. 1, l’action intentée par un consommateur peut être portée, au choix de ce dernier, devant le tribunal suisse:
 
 - a. de son domicile ou de sa résidence habituelle, ou
 - b. du domicile ou, à défaut de domicile, de la résidence habituelle du fournisseur.
@@ -1375,7 +1464,7 @@ Lorsque la prestation caractéristique du contrat doit être exécutée en Suiss
 
 <sup>2</sup> L’art. 120 est réservé.
 
-[^art_118-1]: [RS **0.221.211.4**](https://fedlex.data.admin.ch/eli/cc/1972/1882_1906_2087)
+[^art_118-1]: [RS **0.221.211.4**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/887)
 
 ###### b. Immeubles
 
@@ -1501,7 +1590,7 @@ Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la réside
 <sup>3</sup> Les règles de compétence prévues à l’al. 2 s’appliquent par analogie aux actions qui ne relèvent pas de la Convention de Paris. Dans un tel cas, si ni le lieu de l’accident ni l’installation nucléaire ne se situent en Suisse, l’action peut également être intentée dans le canton sur le territoire duquel le dommage est survenu. Si des dommages se sont produits dans différents cantons, le plus affecté par les conséquences de l’accident est compétent.[^art_130-3]
 
 [^art_130-1]: Nouvelle teneur selon l’annexe ch. II 3 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1<sup>er </sup>janv. 2022, publiée le 27 janv. 2022 ([RO **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 5125](https://fedlex.data.admin.ch/eli/fga/2007/761)).
-[^art_130-2]: [RS **0.732.44**](https://fedlex.data.admin.ch/eli/cc/2022/44)
+[^art_130-2]: [RS **0.732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/2779)
 [^art_130-3]: Nouvelle teneur selon l’annexe 2 ch. 1 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ###### b. Droit d’accès ou de consultation par rapport à un traitement de données personnelles
@@ -1546,7 +1635,7 @@ Les parties peuvent, après l’événement dommageable, convenir à tout moment
 
 Les prétentions résultant d’accidents de la circulation routière sont régies par la convention de La Haye du 4 mai 1971 sur la loi applicable en matière d’accidents de la circulation routière[^art_134-1].
 
-[^art_134-1]: [RS **0.741.31**](https://fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253)
+[^art_134-1]: [RS **0.741.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/2830)
 
 ###### b. Responsabilité du fait d’un produit
 
@@ -1597,7 +1686,7 @@ Les prétentions résultant des immissions dommageables provenant d’un immeubl
 <sup>3</sup> L’al. 2 s’applique par analogie à l’exploitant d’une installation nucléaire se trouvant dans un État non membre de la Convention de Paris si cet État prévoit une réglementation au moins équivalente à l’égard de la Suisse.
 
 [^art_138a-1]: Introduit par l’annexe ch. II 3 de la LF du 13 juin 2008 sur la responsabilité civile en matière nucléaire, en vigueur depuis le 1<sup>er</sup> janv. 2022, publiée le 27 janv. 2022 ([RO **2022** 43](https://fedlex.data.admin.ch/eli/oc/2022/43); [FF **2007** 5125](https://fedlex.data.admin.ch/eli/fga/2007/761)).
-[^art_138a-2]: [RS **0.732.44**](https://fedlex.data.admin.ch/eli/cc/2022/44)
+[^art_138a-2]: [RS **0.732.44**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/2779)
 
 ###### f. Atteinte à la personnalité
 
@@ -1740,7 +1829,7 @@ Lorsque le créancier peut faire valoir sa créance contre plusieurs débiteurs,
 
 On entend par trusts les trusts constitués par acte juridique au sens de la Convention de La Haye du 1<sup>er</sup> juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^art_149a-1], indépendamment du fait que la preuve de ces trusts est apportée ou non par écrit au sens de l’art. 3 de ladite convention.
 
-[^art_149a-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/eli/cc/2007/375)
+[^art_149a-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/890)
 
 ### II. Compétence
 
@@ -1769,7 +1858,7 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>2</sup> Le droit désigné par ladite convention est également déterminant dans les cas où, conformément à son art. 5, elle n’est pas applicable, et où, conformément à son art. 13, l’État n’est pas tenu de reconnaître un trust.
 
-[^art_149c-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/eli/cc/2007/375)
+[^art_149c-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/890)
 
 ### IV. Dispositions spéciales concernant la publicité
 
@@ -1819,7 +1908,7 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>4</sup> …[^art_151-1]
 
-[^art_151-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)). Abrogé par le ch. II 2 de la LF du 28 sept. 2012, avec effet au 1<sup>er</sup> mai 2013 ([RO **2013** 1103](https://fedlex.data.admin.ch/eli/oc/2013/250); [FF **2011** 6329](https://fedlex.data.admin.ch/eli/fga/2011/1111)).
+[^art_151-1]: Introduit par l’annexe 1 ch. II 18 du CPC du 19 déc. 2008 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)). Abrogé par le ch. II 2 de la LF du 28 sept. 2012, avec effet au 1<sup>er</sup> mai 2013 ([RO **2013** 1103](https://fedlex.data.admin.ch/eli/oc/2013/250); [FF **2011** 6329](https://fedlex.data.admin.ch/eli/fga/2011/1111)).
 
 #### 2. Responsabilité pour une société étrangère
 
@@ -1926,7 +2015,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>3</sup> Avant de s’inscrire, une société de capitaux est tenue de prouver, en produisant un rapport délivré par un expert-réviseur agréé au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^art_162-1], que son capital est couvert conformément au droit suisse.[^art_162-2]
 
-[^art_162-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_162-1]: [RS **221.302**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5919)
 [^art_162-2]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 #### 2. Transfert d’une société de la Suisse à l’étranger
@@ -1940,8 +2029,8 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 <sup>3</sup> Sont réservées les dispositions relatives aux mesures conservatoires en cas de conflits internationaux au sens de l’art. 61 de la loi fédérale du 8 octobre 1982 sur l’approvisionnement du pays[^art_163-3].
 
 [^art_163-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
-[^art_163-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
-[^art_163-3]: [[RO **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)annexe 2 ch. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)annexe ch. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)annexe 1 ch. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)ch. I 15. [RO **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)annexe 2 ch. I]. Voir actuellement la Loi du 17 juin 2016 ([RS **531**](https://fedlex.data.admin.ch/eli/cc/2017/308)).
+[^art_163-2]: [RS **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
+[^art_163-3]: [[RO **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931); [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 24; [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018), [1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794); [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)annexe 2 ch. 1; [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205); [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)annexe ch. 48; [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)annexe 1 ch. II 18; [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)ch. I 15. [RO **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)annexe 2 ch. I]. Voir actuellement la Loi du 17 juin 2016 ([RS **531**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7641)).
 
 #### 3. Fusion
 
@@ -1971,7 +2060,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 <sup>4</sup> Pour le reste, la fusion est régie par le droit applicable à la société étrangère reprenante.
 
 [^art_163b-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
-[^art_163b-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_163b-2]: [RS **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 
 ##### c. Contrat de fusion
 
@@ -2009,7 +2098,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 - b.[^art_164-4] qu’un expert-réviseur agréé atteste que la société étrangère a attribué aux associés de la société suisse les parts sociales ou les droits de sociétariat auxquels ils ont droit, ou qu’elle a versé ou garanti une éventuelle soulte ou un éventuel dédommagement.
 
 [^art_164-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
-[^art_164-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_164-2]: [RS **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 [^art_164-3]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 [^art_164-4]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
@@ -2022,7 +2111,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 <sup>2</sup> Le lieu de la poursuite et le for en Suisse subsistent aussi longtemps que les créanciers ou les titulaires de parts n’ont pas été désintéressés ou que leurs créances n’ont pas été garanties.
 
 [^art_164a-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
-[^art_164a-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_164a-2]: [RS **221.301**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5917)
 
 ##### c. Transfert, fusion, scission et transfert de patrimoine à l’étranger
 
@@ -2065,7 +2154,7 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 <sup>3</sup> Si une procédure au sens de l’art. 50, al. 1, LP est déjà ouverte et que le délai prévu à l’art. 250 LP n’est pas écoulé, la procédure est suspendue après la reconnaissance de la décision de faillite étrangère. Les créances qui ont déjà été produites sont admises à l’état de collocation de la procédure de faillite ancillaire conformément à l’art. 172. Les frais de procédure sont reportés sur la procédure de faillite ancillaire.
 
 [^art_166-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
-[^art_166-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_166-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 ### II. Procédure
 
@@ -2088,7 +2177,7 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 
 Dès le dépôt de la requête en reconnaissance de la décision de faillite rendue à l’étranger, le tribunal peut, à la demande de la partie requérante, ordonner les mesures conservatoires prévues aux art. 162 à 165 et 170 LP[^art_168-1].
 
-[^art_168-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)**.** Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)). Il a été tenu compte de cette mod. dans tout le texte.
+[^art_168-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)**.** Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)). Il a été tenu compte de cette mod. dans tout le texte.
 
 #### 3. Publication
 
@@ -2123,7 +2212,7 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>2</sup> L’ouverture de la faillite à l’étranger est déterminante pour le calcul des délais visés aux art. 285 à 288*a* et 292 LP.[^art_171-2]
 
-[^art_171-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_171-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_171-2]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 3. Collocation
@@ -2140,7 +2229,7 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>3</sup> Lorsqu’un créancier a déjà été partiellement désintéressé dans une procédure étrangère liée à la faillite, le montant qu’il a obtenu est imputé, après déduction des frais encourus, sur le dividende qui lui revient dans la procédure suisse.
 
-[^art_172-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_172-1]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 [^art_172-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 [^art_172-3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
@@ -2165,7 +2254,7 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 <sup>2</sup> Il en va de même lorsque l’état de collocation n’est pas déposé aux fins de reconnaissance dans le délai fixé par le juge.
 
 [^art_174-1]: Nouvelle classe selon l’annexe ch. 22 de la LF du 16 déc. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1995** 1227](https://fedlex.data.admin.ch/eli/oc/1995/1227_1227_1227); [FF **1991** III 1](https://fedlex.data.admin.ch/eli/fga/1991/3_1_1_1)).
-[^art_174-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_174-2]: [RS **281.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6149)
 
 #### 5. Renonciation à la procédure de faillite ancillaire
 
@@ -2218,7 +2307,7 @@ Un concordat ou une procédure analogue homologué par une juridiction étrangè
 <sup>3</sup> Les parties en cause ou l’institution d’arbitrage désignée par elles ou, à défaut, les arbitres déterminent le siège du tribunal arbitral.
 
 [^art_176-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_176-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_176-2]: [RS **272**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6136)
 [^art_176-3]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### II. Arbitrabilité
@@ -2268,11 +2357,11 @@ Un concordat ou une procédure analogue homologué par une juridiction étrangè
 
 #### 2. Récusation
 
-#### a. Motifs[^a_motifs-1]
+##### a. Motifs[^a_motifs-1]
 
 [^a_motifs-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
-##### Art. 180 <a id="art-180"></a>
+###### Art. 180 <a id="art-180"></a>
 
 <sup>1</sup> Un arbitre peut être récusé:
 
@@ -2471,7 +2560,7 @@ Sauf convention contraire, le tribunal arbitral peut rendre des sentences partie
 L’unique instance de recours et de révision est le Tribunal fédéral. Les procédures sont régies par les art. 77 et 119*a* de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_191-2].
 
 [^art_191-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_191-2]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_191-2]: [RS **173.110**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5575)
 
 ### X. Renonciation au recours
 
@@ -2482,7 +2571,7 @@ L’unique instance de recours et de révision est le Tribunal fédéral. Les pr
 <sup>2</sup> Lorsque les parties ont exclu tout recours contre les sentences et que celles-ci doivent être exécutées en Suisse, la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_192-2] s’applique par analogie.
 
 [^art_192-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
-[^art_192-2]: [RS **0.277.12**](https://fedlex.data.admin.ch/eli/cc/1965/795_799_793)
+[^art_192-2]: [RS **0.277.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1278)
 
 ### XI. Dépôt et certificat de force exécutoire
 
@@ -2503,7 +2592,7 @@ L’unique instance de recours et de révision est le Tribunal fédéral. Les pr
 
 La reconnaissance et l’exécution des sentences arbitrales étrangères sont régies par la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_194-1].
 
-[^art_194-1]: [RS **0.277.12**](https://fedlex.data.admin.ch/eli/cc/1965/795_799_793)
+[^art_194-1]: [RS **0.277.12**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1278)
 
 ## Chapitre 13 Dispositions finales
 
@@ -2545,6 +2634,32 @@ La présente loi détermine le droit applicable aux actions et requêtes qui son
 
 Les requêtes en reconnaissance ou en exécution d’une décision étrangère qui étaient pendantes lors de l’entrée en vigueur de la présente loi sont régies par celle-ci en ce qui concerne les conditions de la reconnaissance et de l’exécution.
 
+#### III. Modifications de la loi
+
+##### 1. Principe
+
+###### Art. 199*a*[^art_199a-1] <a id="art-199a"></a>
+
+Les art. 196 à 199 s’appliquent par analogie aux modifications de la présente loi.
+
+[^art_199a-1]: Introduit par le ch. I de la LF du 22 déc. 2023 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)). Nouvelle teneur selon l’annexe ch. 4 de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
+
+##### 2. Successions
+
+###### Art. 199*b*[^art_199b-1] <a id="art-199b"></a>
+
+Toute modification du chap. 6 concernant le droit applicable s’applique aux successions ouvertes après son entrée en vigueur. Les dispositions pour cause de mort prises avant l’entrée en vigueur de la modification qui seraient nulles selon les dispositions désignées par le nouveau droit sont régies par les dispositions désignées par l’ancien droit. La question de la quotité disponible reste toutefois régie par les dispositions désignées par le nouveau droit.
+
+[^art_199b-1]: Introduit par le ch. I de la LF du 22 déc. 2023, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 330](https://fedlex.data.admin.ch/eli/oc/2024/330); [FF **2020** 3215](https://fedlex.data.admin.ch/eli/fga/2020/739)).
+
+#### IV. Disposition transitoire de la modification du 14 juin 2024
+
+##### Art. 199*c*[^art_199c-1] <a id="art-199c"></a>
+
+L’art. 45, al. 3, let. a, s’applique également aux mariages conclus avant l’entrée en vigueur de la modification du 14 juin 2024. Les procédures réglées à l’art. 45*a* qui sont pendantes au moment de l’entrée en vigueur de ladite modification ne sont pas affectées.
+
+[^art_199c-1]: Introduit par le ch. III de la LF du 14 juin 2024 (Mesures de lutte contre les mariages avec un mineur), en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2024** 590](https://fedlex.data.admin.ch/eli/oc/2024/590); [FF **2023** 2127](https://fedlex.data.admin.ch/eli/fga/2023/2127)).
+
 ### Section 3 Référendum et entrée en vigueur
 
 #### Art. 200 <a id="art-200"></a>
@@ -2573,13 +2688,13 @@ Sont abrogées dès l’entrée en vigueur de la présente loi:
 - f. l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^i_abrogation_du_droit_en_vigueur-6];
 - g. l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^i_abrogation_du_droit_en_vigueur-7].
 
-[^i_abrogation_du_droit_en_vigueur-1]: [RS **2** 727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1]
-[^i_abrogation_du_droit_en_vigueur-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^i_abrogation_du_droit_en_vigueur-3]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
-[^i_abrogation_du_droit_en_vigueur-4]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
-[^i_abrogation_du_droit_en_vigueur-5]: [RS **2** 837; [RO **1951** 906](https://fedlex.data.admin.ch/eli/oc/1951/903_906_931)art. 1, [**1971** 1617](https://fedlex.data.admin.ch/eli/oc/1971/1617_1617_1617), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 8. [RO **1993** 274](https://fedlex.data.admin.ch/eli/oc/1993/274_274_274)art. 74]
-[^i_abrogation_du_droit_en_vigueur-6]: [RS **2** 866; [RO **1956** 861](https://fedlex.data.admin.ch/eli/oc/1956/805_861_872)art. 1, **1962** 479, [**1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. 1 let. f, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 9, [**1995** 1784](https://fedlex.data.admin.ch/eli/oc/1995/1784_1784_1784)[5050](https://fedlex.data.admin.ch/eli/oc/1995/5050_5050_5050)annexe ch. 3. [RO **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226)annexe ch. I]
-[^i_abrogation_du_droit_en_vigueur-7]: [RS **232.16**](https://fedlex.data.admin.ch/eli/cc/1977/862_862_862)
+[^i_abrogation_du_droit_en_vigueur-1]: [[RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1; [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1; [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1]
+[^i_abrogation_du_droit_en_vigueur-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^i_abrogation_du_droit_en_vigueur-3]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
+[^i_abrogation_du_droit_en_vigueur-4]: [RS **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
+[^i_abrogation_du_droit_en_vigueur-5]: [[RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)837; [RO **1951** 906](https://fedlex.data.admin.ch/eli/oc/1951/903_906_931)art. 1; [**1971** 1617](https://fedlex.data.admin.ch/eli/oc/1971/1617_1617_1617); 1992 288 annexe ch. 8. [RO **1993** 274](https://fedlex.data.admin.ch/eli/oc/1993/274_274_274)art. 74]
+[^i_abrogation_du_droit_en_vigueur-6]: [[RS **2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5701)866; [RO **1956** 861](https://fedlex.data.admin.ch/eli/oc/1956/805_861_872)art. 1; **1962** 479; [**1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. 1 let. f; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 9; [**1995** 1784](https://fedlex.data.admin.ch/eli/oc/1995/1784_1784_1784), [5050](https://fedlex.data.admin.ch/eli/oc/1995/5050_5050_5050)annexe ch. 3. [RO **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226)annexe ch. I]
+[^i_abrogation_du_droit_en_vigueur-7]: [RS **232.16**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5983)
 
 #### II. Modifications du droit en vigueur
 
