@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.111](172.111%20Ordonnance%20sur%20l%27organisation%20du%20Conseil%20f%C3%A9d%C3%A9ral%20%28Org%20CF%29.md) | Ordonnance sur l'organisation du Conseil fédéral du 29 novembre 2013 (Org CF) | Org CF | 2014-01-01 | 2024-01-10 ([RO 2023 810](https://fedlex.data.admin.ch/eli/oc/2023/810)) |
+| [172.111](172.111%20Ordonnance%20sur%20l%27organisation%20du%20Conseil%20f%C3%A9d%C3%A9ral%20%28Org%20CF%29.md) | Ordonnance sur l'organisation du Conseil fédéral du 29 novembre 2013 (Org CF) | Org CF | 2014-01-01 | 2025-01-01 ([RO 2024 650](https://fedlex.data.admin.ch/eli/oc/2024/650)) |
