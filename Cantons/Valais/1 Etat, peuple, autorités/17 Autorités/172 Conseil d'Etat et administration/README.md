@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -30,6 +30,7 @@
 | [172.240](172.240%20R%C3%A8glement%20sur%20la%20politique%20de%20gestion%20des%20conflits%20et%20de%20la%20violence%20au%20travail.md) | Règlement sur la politique de gestion des conflits et de la violence au travail |  | 2013-01-01 | 2013-01-01 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des employés de l'Etat du Valais |  | 1999-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des employés de l'Etat du Valais | OTrait | 2005-08-01 | 2025-01-01 ([VS RO/AGS 2024-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2626/pdf_file)) |
+| [172.420](172.420%20Ordonnance%20sur%20l%E2%80%99indemnisation%20de%20la%20perte%20de%20gain%20en%20cas%20de%20maladie%20et%20d%E2%80%99accident%20non%E2%80%A6%20%28OIPG%29.md) | Ordonnance sur l’indemnisation de la perte de gain en cas de maladie et d’accident non professionnel du personnel de l’Etat du Valais | OIPG | 2025-01-01 | 2025-01-01 ([VS RO/AGS 2024-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2626/pdf_file)) |
 | [172.431](172.431%20R%C3%A8glement%20sur%20les%20indemnit%C3%A9s%20de%20d%C3%A9placements.md) | Règlement sur les indemnités de déplacements |  | 2005-08-01 | 2018-05-01 ([VS 2018-019](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/406/pdf_file)) |
 | [172.432](172.432%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20diverses%20et%20de%20d%C3%A9placement%20%C3%A0%20verser%20au%20personnel%20ouvrier%E2%80%A6.md) | Règlement fixant les indemnités diverses et de déplacement à verser au personnel ouvrier et aux cantonniers du Service des routes et des cours d'eau |  | 2005-01-01 | 2020-09-01 ([VS 2020-131](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1038/pdf_file)) |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 2008-01-01 |
