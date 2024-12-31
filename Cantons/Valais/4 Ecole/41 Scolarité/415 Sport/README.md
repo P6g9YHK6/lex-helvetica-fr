@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [415.1](415.1%20Loi%20sur%20le%20sport.md) | Loi sur le sport |  | 2018-01-01 | 2018-01-01 ([VS 2018-029](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/432/pdf_file)) |
+| [415.1](415.1%20Loi%20sur%20le%20sport.md) | Loi sur le sport |  | 2018-01-01 | 2025-01-01 ([VS RO/AGS 2024-147](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2654/pdf_file)) |
 | [415.100](415.100%20Ordonnance%20sur%20le%20sport.md) | Ordonnance sur le sport |  | 2018-01-01 | 2018-01-01 ([VS 2018-028](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/430/pdf_file)) |
 | [415.102](415.102%20R%C3%A8glement%20concernant%20le%20subventionnement%20des%20installations%20sportives%20%28RSIS%29.md) | Règlement concernant le subventionnement des installations sportives | RSIS | 2024-01-01 | 2024-01-01 ([VS RO/AGS 2023-125](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2266/pdf_file)) |
 | [415.2](415.2%20Loi%20r%C3%A9glant%20l%27octroi%20de%20subventions%20cantonales%20pour%20la%20construction%20et%20l%27agrandissement%E2%80%A6.md) | Loi réglant l'octroi de subventions cantonales pour la construction et l'agrandissement d'aménagements destinés à la gymnastique et au sport |  | 1996-05-01 | 1996-05-01 |
