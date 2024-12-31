@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -16,7 +16,6 @@
 | [121.2](121.2%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20et%20les%20syst%C3%A8mes%20de%20stockage%20de%20donn%C3%A9es%20du%20Service%E2%80%A6%20%28OSIS-SRC%29.md) | Ordonnance du 16 août 2017 sur les systèmes d'information et les systèmes de stockage de données du Service de renseignement de la Confédération (OSIS-SRC) | OSIS-SRC | 2017-09-01 | 2024-01-01 ([RO 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [121.3](121.3%20Ordonnance%20sur%20la%20surveillance%20des%20activit%C3%A9s%20de%20renseignement%20%28OSRens%29.md) | Ordonnance du 16 août 2017 sur la surveillance des activités de renseignement (OSRens) | OSRens | 2017-09-01 | 2024-01-01 ([RO 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales%20pour%E2%80%A6.md) | Ordonnance du 24 juin 2015 sur l'engagement d'entreprises de sécurité privées par des autorités fédérales pour l'exécution de tâches en matière de protection (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2015-09-01 | 2015-10-20 ([RO 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
-| [125](125%20Ordonnance%20concernant%20le%20port%20d%27uniformes%20%C3%A9trangers%20en%20Suisse%20et%20de%20l%27uniforme%20militaire%20suisse%E2%80%A6.md) | Ordonnance du 4 novembre 1970 concernant le port d'uniformes étrangers en Suisse et de l'uniforme militaire suisse à l'étranger |  | 1971-01-01 | 2001-10-01 ([RO 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
 | [128](128%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20%28Loi%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%2C%20LSI%29.md) | Loi fédérale du 18 décembre 2020 sur la sécurité de l’information (Loi sur la sécurité de l’information, LSI) | LSI | 2022-05-01 | 2024-01-01 ([RO 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [128.1](128.1%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20dans%20l%E2%80%99administration%20f%C3%A9d%C3%A9rale%20et%20l%E2%80%99arm%C3%A9e%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 8 novembre 2023 sur la sécurité de l’information dans l’administration fédérale et l’armée (Ordonnance sur la sécurité de l’information, OSI) | OSI | 2024-01-01 | 2024-07-01 ([RO 2024 224](https://fedlex.data.admin.ch/eli/oc/2024/224)) |
 | [128.31](128.31%20Ordonnance%20sur%20les%20contr%C3%B4les%20de%20s%C3%A9curit%C3%A9%20relatifs%20aux%20personnes%20%28OCSP%29.md) | Ordonnance du 8 novembre 2023 sur les contrôles de sécurité relatifs aux personnes (OCSP) | OCSP | 2024-01-01 | 2024-01-01 ([RO 2023 736](https://fedlex.data.admin.ch/eli/oc/2023/736)) |
