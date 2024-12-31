@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [440.1](440.1%20Loi%20sur%20la%20promotion%20de%20la%20culture%20%28LPrC%29.md) | Loi sur la promotion de la culture | LPrC | 1997-07-01 | 2021-04-01 ([VS 2021-048](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1140/pdf_file)) |
+| [440.1](440.1%20Loi%20sur%20la%20promotion%20de%20la%20culture%20%28LPrC%29.md) | Loi sur la promotion de la culture | LPrC | 1997-07-01 | 2025-01-01 ([VS RO/AGS 2024-147](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2654/pdf_file)) |
 | [440.100](440.100%20R%C3%A8glement%20sur%20la%20promotion%20de%20la%20culture%20%28RPrC%29.md) | Règlement sur la promotion de la culture | RPrC | 1999-07-07 | 2021-04-01 ([VS 2021-050](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1146/pdf_file)) |
 | [440.102](440.102%20R%C3%A8glement%20sur%20la%20sauvegarde%20du%20patrimoine%20culturel%20mobilier%2C%20documentaire%2C%20immat%C3%A9riel%E2%80%A6%20%28RSPC%29.md) | Règlement sur la sauvegarde du patrimoine culturel mobilier, documentaire, immatériel et linguistique | RSPC | 2019-07-01 | 2019-07-01 ([VS 2019-061](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/648/pdf_file)) |
 | [440.104](440.104%20R%C3%A8glement%20sur%20les%20%C3%A9coles%20de%20musique%20%28REMAS%29.md) | Règlement sur les écoles de musique | REMAS | 2018-01-01 | 2018-01-01 |
