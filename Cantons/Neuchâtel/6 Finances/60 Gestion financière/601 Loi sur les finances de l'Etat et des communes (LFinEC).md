@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2024-09-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -34,7 +34,7 @@ décrète:
 
 ### Champ d'application
 
-#### Art. 2 <a id="art-2"></a>
+#### Art. 2[^art_2-1] <a id="art-2"></a>
 
 <sup>1</sup> La présente loi s'applique à l'Etat et aux communes, soit:
 
@@ -44,9 +44,11 @@ décrète:
 
 <sup>2</sup> Les principes de gestion financière, de présentation des comptes ainsi que les règles de gestion de la présente loi, en particulier les articles 5 à 12, 23 à 29, 51 à 56 et 59 à 66, sont applicables aux établissements autonomes de droit public cantonal ou communal qui disposent de la personnalité juridique.
 
-<sup>3</sup> La présente loi ne s'applique pas à la Banque cantonale neuchâteloise (BCN), à la Caisse de pensions de la fonction publique du canton de Neuchâtel, à la Caisse cantonale d'assurance populaire (CCAP) et à l'Établissement cantonal d'assurance et de prévention (ECAP).
+<sup>3</sup> La présente loi ne s’applique pas à la Banque cantonale neuchâteloise (BCN), à la Caisse de pensions de la fonction publique du canton de Neuchâtel, à la Caisse cantonale d’assurance populaire (CCAP), à l’Établissement cantonal d’assurance et de prévention (ECAP) et au Bureau de contrôle des ouvrages en métaux précieux (BCMP).
 
 <sup>4</sup> L'exécutif peut exclure du champ d'application de la présente loi d'autres établissements lorsque celle-ci n'est manifestement pas compatible avec leur activité.
+
+[^art_2-1]: Teneur selon L du 3 septembre 2024 (RSN 941.2 ; FO 2024 N° 37) avec effet au 1er janvier
 
 ### Institutions subventionnées
 
@@ -255,6 +257,8 @@ Le budget sert à la gestion annuelle des finances et des prestations de l'Etat 
 - c) les dépenses motivées par des impératifs de santé, de sécurité et d'ordre publics à caractère d’urgence. Le Conseil d’État en informe immédiatement la commission des finances.
 
 [^art_19a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
+#### Structure
 
 ##### Art. 20 <a id="art-20"></a>
 
@@ -1224,11 +1228,11 @@ La présente loi est soumise au référendum facultatif.
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202045-1]
+### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202046-1]
 
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30 septembre 2020.
 
-[^modification_temporaire_du_26_mai_202045-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
+[^modification_temporaire_du_26_mai_202046-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
 
 ### Modification temporaire du 29 septembre 2020[^modification_temporaire_du_29_septembre_-1]
 

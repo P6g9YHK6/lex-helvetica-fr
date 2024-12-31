@@ -8,13 +8,13 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [601](601%20Loi%20sur%20les%20finances%20de%20l%27Etat%20et%20des%20communes%20%28LFinEC%29.md) | Loi sur les finances de l'Etat et des communes | LFinEC | 2005-07-01 | 2024-09-01 |
+| [601](601%20Loi%20sur%20les%20finances%20de%20l%27Etat%20et%20des%20communes%20%28LFinEC%29.md) | Loi sur les finances de l'Etat et des communes | LFinEC | 2005-07-01 | 2025-01-01 |
 | [601.0](601.0%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20finances%20de%20l%27Etat%20et%20des%20Communes%20%28RLFinEC%29.md) | Règlement général d'exécution de la loi sur les finances de l'Etat et des Communes | RLFinEC | 2015-01-01 | 2024-12-11 |
 | [601.01](601.01%20Arr%C3%AAt%C3%A9%20fixant%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitation%20accord%C3%A9s%20par%20l%27Etat.md) | Arrêté fixant des conditions pour le calcul des subsides d'exploitation accordés par l'Etat |  | 1994-01-01 | 2024-03-01 |
 | [601.02](601.02%20Arr%C3%AAt%C3%A9%20pr%C3%A9cisant%20le%20champ%20d%27application%20de%20la%20LFinEC%20aux%20%C3%A9tablissements%20autonomes%20de%20droit%20public%E2%80%A6.md) | Arrêté précisant le champ d'application de la LFinEC aux établissements autonomes de droit public relevant de l'Etat |  | 2015-01-01 | 2024-06-01 |
 | [601.03](601.03%20Arr%C3%AAt%C3%A9%20concernant%20le%20pilotage%20des%20investissements%20de%20l%27Etat.md) | Arrêté concernant le pilotage des investissements de l'Etat |  | 2012-03-26 | 2012-03-26 |
 | [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20%C5%93uvre%20de%20la%20LFinEC%20et%20du%20RLFinEC.md) | Arrêté concernant la mise en œuvre de la LFinEC et du RLFinEC |  | 1992-01-01 | 2017-02-01 |
-| [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCFI%29.md) | Loi sur le contrôle des finances | LCCFI | 2007-01-01 | 2023-08-01 |
+| [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCFI%29.md) | Loi sur le contrôle des finances | LCCFI | 2007-01-01 | 2025-01-01 |
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2024-06-01 |
 | [601.50](601.50%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20des%20finances.md) | Règlement sur le contrôle des finances |  | 2005-01-01 | 2024-03-01 |
 | [601.51](601.51%20Arr%C3%AAt%C3%A9%20sur%20la%20gestion%20des%20risques%20et%20le%20contr%C3%B4le%20interne%20au%20sens%20de%20l%27article%206%20du%20r%C3%A8glement%E2%80%A6.md) | Arrêté sur la gestion des risques et le contrôle interne au sens de l'article 6 du règlement sur le contrôle des finances |  | 2007-05-29 | 2024-03-01 |
