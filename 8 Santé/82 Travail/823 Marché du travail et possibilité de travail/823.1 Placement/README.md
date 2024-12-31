@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,6 +10,5 @@
 |---|---|---|---|---|
 | [823.11](823.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20service%20de%20l%27emploi%20et%20la%20location%20de%20services%20%28LSE%29.md) | Loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE) | LSE | 1991-07-01 | 2024-01-01 ([RO 2020 811](https://fedlex.data.admin.ch/eli/oc/2020/149)) |
 | [823.111](823.111%20Ordonnance%20sur%20le%20service%20de%20l%27emploi%20et%20la%20location%20de%20services%20%28Ordonnance%20sur%20le%20service%E2%80%A6.md) | Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE) | OSE | 1991-07-01 | 2024-08-01 ([RO 2024 333](https://fedlex.data.admin.ch/eli/oc/2024/333)) |
-| [823.111.3](823.111.3%20Ordonnance%20du%20DEFR%20sur%20la%20soumission%20de%20genres%20de%20profession%20%C3%A0%20l%E2%80%99obligation%20d%E2%80%99annoncer%20les%20postes%E2%80%A6%20%282023%29.md) | Ordonnance du DEFR du 24 novembre 2023 sur la soumission de genres de profession à l’obligation d’annoncer les postes vacants pendant l’année 2024 |  | 2024-01-01 | - |
 | [823.111.3](823.111.3%20Ordonnance%20du%20DEFR%20sur%20la%20soumission%20de%20genres%20de%20profession%20%C3%A0%20l%E2%80%99obligation%20d%E2%80%99annoncer%20les%20postes%E2%80%A6.md) | Ordonnance du DEFR du 22 novembre 2024 sur la soumission de genres de profession à l’obligation d’annoncer les postes vacants pendant l’année 2025 |  | 2025-01-01 | 2025-01-01 ([RO 2024 696](https://fedlex.data.admin.ch/eli/oc/2024/696)) |
 | [823.113](823.113%20Ordonnance%20sur%20les%20%C3%A9moluments%2C%20commissions%20et%20s%C3%BBret%C3%A9s%20pr%C3%A9vus%20par%20la%20loi%20sur%20le%20service%20de%20l%27emploi%E2%80%A6.md) | Ordonnance du 16 janvier 1991 sur les émoluments, commissions et sûretés prévus par la loi sur le service de l'emploi (Ordonnance sur les émoluments LSE, OEmol-LSE) | OEmol-LSE | 1991-07-01 | 2014-01-01 ([RO 2013 5325](https://fedlex.data.admin.ch/eli/oc/2013/848)) |
