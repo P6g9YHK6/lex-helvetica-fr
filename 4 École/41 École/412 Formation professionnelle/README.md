@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 259](https://img.shields.io/badge/Actes-259-A3261F)
+![Actes: 260](https://img.shields.io/badge/Actes-260-A3261F)
 
 ## Actes
 
@@ -121,6 +121,7 @@
 | [412.101.221.18](412.101.221.18%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice%20d%27%C3%A9l%C3%A9ments%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 octobre 2009 sur la formation professionnelle initiale de constructrice d'éléments en béton préfabriqués/constructeur d'éléments en béton préfabriqués avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.19](412.101.221.19%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27%C3%A9lectroplaste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 octobre 2009 sur la formation professionnelle initiale d'électroplaste avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.20](412.101.221.20%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20traitement%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 16 octobre 2009 sur la formation professionnelle initiale d'assistante en traitement de surface/assistant en traitement de surface avec attestation fédérale de formation professionnelle (AFP) |  | 2010-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
+| [412.101.221.21](412.101.221.21%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20dans%20les%20professions%20avec%20CFC%20du%20champ%E2%80%A6.md) | Ordonnance du SEFRI sur la formation professionnelle initiale dans les professions avec CFC du champ professionnel «planification en technique du bâtiment» |  | 2025-01-01 | 2025-01-01 ([RO 2024 441](https://fedlex.data.admin.ch/eli/oc/2024/441)) |
 | [412.101.221.22](412.101.221.22%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20tailleuse%20de%20pierre-tailleur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 juin 2020 sur la formation professionnelle initiale de tailleuse de pierre / tailleur de pierre avec certificat fédéral de capacité (CFC) |  | 2021-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.23](412.101.221.23%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20mouleuse-mouleur%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 30 octobre 2009 sur la formation professionnelle initiale de mouleuse/mouleur avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.221.24](412.101.221.24%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-mouleuse-aide-mouleur%20avec%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 30 octobre 2009 sur la formation professionnelle initiale d'aide-mouleuse/aide-mouleur avec attestation fédérale de formation professionnelle (AFP) |  | 2010-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
