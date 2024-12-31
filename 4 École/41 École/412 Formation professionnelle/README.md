@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 231](https://img.shields.io/badge/Actes-231-A3261F)
+![Actes: 230](https://img.shields.io/badge/Actes-230-A3261F)
 
 ## Actes
 
@@ -32,7 +32,6 @@
 | [412.101.220.29](412.101.220.29%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27imprimeuse-imprimeur%20d%27emballage%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 11 septembre 2020 sur la formation professionnelle initiale d'imprimeuse / imprimeur d'emballage avec certificat fédéral de capacité (CFC) |  | 2021-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.30](412.101.220.30%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20logisticienne%20AFP-logisticien%20AFP.md) | Ordonnance du SEFRI du 15 septembre 2023 sur la formation professionnelle initiale de logisticienne AFP / logisticien AFP |  | 2024-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.31](412.101.220.31%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20des%20professions%20avec%20CFC%20dans%20le%20champ%E2%80%A6.md) | Ordonnance du SEFRI du 15 septembre 2023 sur la formation professionnelle initiale des professions avec CFC dans le champ professionnel «logistique» |  | 2024-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
-| [412.101.220.32](412.101.220.32%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20cuisini%C3%A8re%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 9 octobre 2006 sur la formation professionnelle initiale de cuisinière en diététique/cuisinier en diététique avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2022-01-01 ([RO 2021 362](https://fedlex.data.admin.ch/eli/oc/2021/362)) |
 | [412.101.220.33](412.101.220.33%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9canicienne-m%C3%A9canicien%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 25 octobre 2006 sur la formation professionnelle initiale de mécanicienne/mécanicien d'appareils à moteur avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.34](412.101.220.34%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9canicienne-m%C3%A9canicien%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 25 octobre 2006 sur la formation professionnelle initiale de mécanicienne/mécanicien en machines agricoles avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.35](412.101.220.35%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9canicienne-m%C3%A9canicien%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 25 octobre 2006 sur la formation professionnelle initiale de mécanicienne/mécanicien en machines de chantier avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
