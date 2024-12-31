@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [836.2](836.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20allocations%20familiales%20et%20les%20aides%20financi%C3%A8res%20aux%20organisations%20familiales%E2%80%A6.md) | Loi fédérale du 24 mars 2006 sur les allocations familiales et les aides financières aux organisations familiales (Loi sur les allocations familiales, LAFam) | LAFam | 2009-01-01 | 2024-01-01 ([RO 2023 688](https://fedlex.data.admin.ch/eli/oc/2023/688)) |
 | [836.21](836.21%20Ordonnance%20sur%20les%20allocations%20familiales%20%28OAFam%29.md) | Ordonnance du 31 octobre 2007 sur les allocations familiales (OAFam) | OAFam | 2009-01-01 | 2024-01-01 ([RO 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [836.22](836.22%20Ordonnance%20sur%20les%20aides%20financi%C3%A8res%20allou%C3%A9es%20aux%20organisations%20familiales%20%28OFOrg%29.md) | Ordonnance du 19 juin 2020 sur les aides financières allouées aux organisations familiales (OFOrg) | OFOrg | 2020-08-01 | 2020-08-01 ([RO 2020 2783](https://fedlex.data.admin.ch/eli/oc/2020/504)) |
+| [836.24](836.24%20Ordonnance%20sur%20les%20adaptations%20%C3%A0%20l%E2%80%99%C3%A9volution%20des%20prix%20dans%20le%20r%C3%A9gime%20des%20allocations%20familiales.md) | Ordonnance du 28 août 2024 sur les adaptations à l’évolution des prix dans le régime des allocations familiales |  | 2025-01-01 | 2025-01-01 ([RO 2024 493](https://fedlex.data.admin.ch/eli/oc/2024/493)) |
