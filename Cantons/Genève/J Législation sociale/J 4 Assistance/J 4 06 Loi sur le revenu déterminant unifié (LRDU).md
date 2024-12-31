@@ -4,7 +4,7 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 short: "LRDU"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2023-01-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -49,7 +49,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> Le revenu déterminant unifié sert de base pour le calcul du droit à une prestation au sens des articles 8 à 10.
 
-<sup>2</sup> Les éléments énoncés aux articles 4 à 7 constituent le socle du revenu déterminant unifié. Ils se définissent conformément à la législation fiscale genevoise, en particulier la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP). Sont réservées les exceptions prévues par la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, par la loi d’application de la loi fédérale sur l’assurance-maladie, du 29 mai 1997, et par la présente loi.<sup>(9)</sup>
+<sup>2</sup> Les éléments énoncés aux articles 4 à 7 constituent le socle du revenu déterminant unifié. Ils se définissent conformément à la législation fiscale genevoise, en particulier la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP). Sont réservées les exceptions prévues par la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023, par la loi d’application de la loi fédérale sur l’assurance-maladie, du 29 mai 1997, et par la présente loi.<sup>(13)</sup>
 
 <sup>3</sup> Les prestations mentionnées à l’article 13 s’ajoutent au socle du revenu déterminant unifié, selon l’article 8, alinéa 3.
 
@@ -326,3 +326,4 @@ Modifications :
 | 10. n. : (d. : 13/1b 1°-8° >> 13/1b 2°-9°) 13/1b 1° | 12.11.2021 01.02.2022 |
 | 11. n. : 2/2d, (d. : 13G-13I >> 13H-13J) 13G; n.t. : 1/2 | 19.05.2022 01.11.2022 |
 | 12. n.t. : 4/1n | 02.09.2022 01.01.2023 |
+| 13. n.t. : 3/2 | 23.06.2023 01.01.2025 |

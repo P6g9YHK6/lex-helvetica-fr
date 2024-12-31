@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2024-01-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -31,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - a)  les sociétés de capitaux (sociétés anonymes, sociétés en commandite par actions, sociétés à responsabilité limitée) et les sociétés coopératives;
 - b)  les associations, les fondations et les autres personnes morales.
 
-<sup>3</sup> Les placements collectifs qui possèdent des immeubles en propriété directe au sens de l’article 58 de la loi fédérale sur les placements collectifs de capitaux, du 23 juin 2006, sont assimilés aux autres personnes morales. Les sociétés d’investissement à capital fixe au sens de l’article 110 de la loi fédérale sur les placements collectifs de capitaux, du 23 juin 2006, sont imposées comme des sociétés de capitaux.<sup>(12)</sup>
+<sup>3</sup> Les placements collectifs qui possèdent des immeubles en propriété directe au sens de l’article 58 ou 118a de la loi fédérale sur les placements collectifs de capitaux, du 23 juin 2006, sont assimilés aux autres personnes morales.<sup>(22)</sup> Les sociétés d’investissement à capital fixe au sens de l’article 110 de la loi fédérale sur les placements collectifs de capitaux, du 23 juin 2006, sont imposées comme des sociétés de capitaux.<sup>(12)</sup>
 
 <sup>4</sup> Les personnes morales étrangères ainsi que les sociétés commerciales et communautés de personnes étrangères sont assimilées aux personnes morales suisses dont elles se rapprochent le plus par leur forme juridique ou leur structure effective.
 
@@ -136,7 +136,7 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 
 <sup>1</sup> Le Conseil d’Etat peut, après consultation des communes concernées, accorder des allégements fiscaux à des personnes morales nouvellement créées ou en cours de restructuration, afin de faciliter leur installation et leur développement, si elles sont dans l’intérêt de l’économie du canton; ces allégements ne peuvent aller au-delà de 10 ans.
 
-<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal. <sup>(8)</sup>
+<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal.<sup>(8)</sup>
 
 <sup>3</sup> Le Conseil d’Etat informe les communes concernées des allégements fiscaux accordés et présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur sa politique en matière d’allégements fiscaux.<sup>(3)</sup>
 
@@ -353,16 +353,13 @@ Sont exonérés de l’impôt les bénéfices des personnes morales qui poursuiv
 
 <sup>6</sup> Les corrections de valeur et les amortissements effectués sur le coût d’investissement des participations qui remplissent les conditions prévues à l'alinéa 5, lettre b, sont ajoutés au bénéfice imposable dans la mesure où ils ne sont plus justifiés.<sup>(9)</sup>
 
-<sup>7</sup> En ce qui concerne les sociétés mères de banques d’importance systémique au sens de l’article 7, alinéa 1, de la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934, ne sont pas pris en compte pour le calcul du rendement net, au sens de l’alinéa 2, les frais de financement relatifs aux emprunts suivants et la créance inscrite au bilan à la suite du transfert au sein du groupe des fonds provenant des emprunts suivants :
-
-- a)  emprunts à conversion obligatoire et emprunts assortis d’un abandon de créances visés à l’article 11, alinéa 4, de la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934, et
-- b)  instruments de dette destinés à absorber les pertes en présence de mesures en cas d’insolvabilité au sens des articles 28 à 32 de la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934.<sup>(15)</sup>
+<sup>7</sup> En ce qui concerne les sociétés mères de banques d’importance systémique au sens de l’article 7, alinéa 1, de la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934, ne sont pas pris en compte pour le calcul du rendement net au sens de l’alinéa 2 les frais de financement et la créance inscrite au bilan à la suite du transfert au sein du groupe des fonds provenant des instruments d’emprunt visés aux articles 11, alinéa 4, ou 30b, alinéa 6 ou 7, lettre b, de la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934, et approuvés par l’Autorité fédérale de surveillance des marchés financiers pour répondre aux exigences réglementaires.<sup>(22)</sup>
 
 #### [Art. 22, 23, 24]<sup>(14)</sup> <a id="art-22"></a> <a id="art-23"></a> <a id="art-24"></a>
 
-##### Art. 25<sup>(14)</sup> Associations, fondations, placements collectifs de capitaux<sup>(12)</sup> et autres personnes morales <a id="art-25"></a>
+##### Art. 25<sup>(21)</sup> Associations, fondations, placements collectifs de capitaux<sup>(12)</sup> et autres personnes morales <a id="art-25"></a>
 
-L’impôt dû par les associations, fondations, placements collectifs de capitaux et autres personnes morales est fixé à 5,144%.
+L’impôt dû par les associations, fondations, placements collectifs de capitaux et autres personnes morales est fixé à 4,951%.
 
 ##### Art. 26 Imputation de l’impôt sur les bénéfices et gains immobiliers <a id="art-26"></a>
 
@@ -425,9 +422,12 @@ Tranches Impôt total Taux de la Impôt tranche maximum de la tranche
 | 150 001 | à | 300 000 | 1,25 | 187,50 | 325,00 |
 | 300 001 | à | 500 000 | 1,5 | 300,00 | 625,00 |
 | 500 001 | à | 750 000 | 1,75 | 437,50 | 1 062,50 |
-| 750 001 | 1 050 000 | 2,25 | 675,00 | 1 737,50 |
-| 1 050 001 | 1 450 000 | 2,75 | 1 100,00 | 2 837,50 |
-| 1 450 001 à au-de dessus | 2 000 000 2 000 000 | 3,25 4,25 | 1 787,50 | 4 625,00 |
+| 750 001 | à | 1 050 000 | 2,25 | 675,00 | 1 737,50 |
+| 1 050 001 | à | 1 450 000 | 2,75 | 1 100,00 | 2 837,50 |
+| 1 450 001 | à | 3,25 | 1 787,50 | 4 625,00 |
+| au- | de | 4,25 |
+
+dessus
 
 #### Art. 36A<sup>(14)</sup> Réduction de l’impôt sur le capital <a id="art-36a"></a>
 
@@ -536,3 +536,5 @@ Modifications :
 | 18. n.t. : 13 | 23.09.2022 01.01.2023 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (9/3) | 29.08.2023 29.08.2023 |
 | 20. n.t. : 16A/1 | 13.10.2023 01.01.2024 |
+| 21. n.t. : 25 | 21.06.2024 01.01.2025 |
+| 22. n.t. : 1/3 phr. 1, 21/7 | 30.08.2024 01.01.2025 |
