@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [822.1](822.1%20Loi%20cantonale%20sur%20le%20travail%20%28LcTr%29.md) | Loi cantonale sur le travail | LcTr | 1999-01-01 | 2021-01-01 ([VS 2020-074](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/914/pdf_file)) |
+| [822.1](822.1%20Loi%20cantonale%20sur%20le%20travail%20%28LcTr%29.md) | Loi cantonale sur le travail | LcTr | 1999-01-01 | 2025-01-01 ([VS RO/AGS 2024-094](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2540/pdf_file)) |
 | [822.100](822.100%20Ordonnance%20cantonale%20sur%20le%20travail%20%28OcTr%29.md) | Ordonnance cantonale sur le travail | OcTr | 2005-09-09 | 2016-10-01 |
 | [822.103](822.103%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20du%20Tribunal%20du%20travail%20et%20de%20la%20Commission%20cantonale%E2%80%A6.md) | Arrêté fixant les indemnités dues aux membres du Tribunal du travail et de la Commission cantonale de conciliation pour les litiges relevant de la loi fédérale sur l'égalité |  | 1997-01-01 | 2019-12-01 ([VS 2020-001](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/756/pdf_file)) |
 | [822.106](822.106%20R%C3%A8glement%20sur%20l%27octroi%20de%20permis%20professionnels%20pour%20les%20conducteurs%20de%20machines%20de%20chantier%20%28RPM%29.md) | Règlement sur l'octroi de permis professionnels pour les conducteurs de machines de chantier | RPM | 2001-10-01 | 2015-04-01 |
