@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [915.1](915.1%20Ordonnance%20sur%20la%20vulgarisation%20agricole%20et%20la%20vulgarisation%E2%80%A6%20%28Ordonnance%20sur%20la%20vulgarisation%20agricole%29.md) | Ordonnance du 3 novembre 2021 sur la vulgarisation agricole et la vulgarisation en économie familiale rurale (Ordonnance sur la vulgarisation agricole) |  | 2022-01-01 | 2022-01-01 ([RO 2021 684](https://fedlex.data.admin.ch/eli/oc/2021/684)) |
-| [915.7](915.7%20Ordonnance%20sur%20la%20recherche%20agronomique%20%28ORAgr%29%20%282012%29.md) | Ordonnance du 23 mai 2012 sur la recherche agronomique (ORAgr) | ORAgr | 2013-01-01 | 2016-01-01 ([RO 2015 4019](https://fedlex.data.admin.ch/eli/oc/2015/673)) |
+| [915.7](915.7%20Ordonnance%20sur%20la%20recherche%20agronomique%20%28ORAgr%29.md) | Ordonnance du 6 novembre 2024 sur la recherche agronomique (ORAgr) | ORAgr | 2025-01-01 | 2025-01-01 ([RO 2024 652](https://fedlex.data.admin.ch/eli/oc/2024/652)) |
