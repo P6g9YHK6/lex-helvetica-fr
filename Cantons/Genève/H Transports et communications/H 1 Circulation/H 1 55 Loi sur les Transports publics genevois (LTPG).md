@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2018-05-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -304,6 +304,8 @@ Abonnement annuel Tout Genève transmissible 900 fr.<sup>(19)</sup>
 
 <sup>4</sup> Les titres de transport et les facilités tarifaires des entreprises partenaires donnant accès au réseau des Transports publics genevois sont reconnus. Le Conseil d'Etat en fixe la liste par voie réglementaire.<sup>(19)</sup>
 
+<sup>5</sup> L’Etat prend en charge l’intégralité du prix des abonnements mensuels et annuels Unireso pour les jeunes de 6 à 24 ans révolus, domiciliés ou en formation à Genève, sous condition de formation ou de revenu, ainsi que la moitié du prix des abonnements mensuels et annuels Unireso pour les personnes bénéficiaires de prestation AVS/AI domiciliées sur le canton de Genève. Le Conseil d'Etat édicte les dispositions d'exécution du présent article.<sup>(20)</sup>
+
 #### Art. 37 Conseil d’Etat <a id="art-37"></a>
 
 Sont soumis à l’approbation du Conseil d’Etat :
@@ -370,3 +372,4 @@ Modifications :
 - 17. n.t. : 1/7, 1/8 23.09.2016 19.11.2016
 - 18. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (7A/3)
 - 19. n.t. : 1/1, 8, 9/1f, 11, 19, 31, 36/1a; 22.09.2017 01.05.2018 a. : 9/2, 10, 13/1, 13/3, 14, 15, 16, 17, 18, 20, 26, chap. VI du titre II, 33, 34, 35, 36/2 (d. : 36/3-5 >> 36/2-4), 37/h, 38
+- 20. n. : 36/5 30.05.2024 01.01.2025
