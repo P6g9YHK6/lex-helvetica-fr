@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.5](641.5%20Loi%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles.md) | Loi sur l'imposition des véhicules automobiles |  | 2005-01-01 | 2020-01-01 ([VS 2021-132](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1600/pdf_file)) |
+| [641.5](641.5%20Loi%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles.md) | Loi sur l'imposition des véhicules automobiles |  | 2005-01-01 | 2025-01-01 ([VS RO/AGS 2024-148](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2656/pdf_file)) |
 | [641.52](641.52%20Loi%20sur%20l%27imposition%20des%20bateaux.md) | Loi sur l'imposition des bateaux |  | 1996-01-01 | 1996-01-01 |
 | [641.800](641.800%20D%C3%A9cision%20concernant%20l%27utilisation%20de%20la%20part%20cantonale%20de%20la%20redevance%20sur%20le%20trafic%20des%20poids%E2%80%A6.md) | Décision concernant l'utilisation de la part cantonale de la redevance sur le trafic des poids lourds liée aux prestations RPLP |  | 2021-01-01 | 2021-01-01 ([VS 2020-028](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/822/pdf_file)) |
 | [642.034](642.034%20Accord%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%20%C3%A0%20l%27imposition%20des%20r%C3%A9mun%C3%A9rations%E2%80%A6.md) | Accord entre le Conseil fédéral suisse et le gouvernement de la République française relatif à l'imposition des rémunérations des travailleurs frontaliers [1] |  | 1986-06-24 | 1986-06-24 |
