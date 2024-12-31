@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [162.15](162.15%20R%C3%A8glement%20sur%20l%E2%80%99affectation%20des%20juges%20non%20professionnels%E2%80%A6%20%28R%C3%A8glement%20sur%20l%27affectation%2C%20RAff%20CS%29.md) | Règlement sur l’affectation des juges non professionnels et des juges spécialisés aux tribunaux régionaux et aux autorités régionales de conciliation | Règlement sur l'affectation, RAff CS | 2011-01-01 | 2013-01-01 |
 | [162.16](162.16%20R%C3%A8glement%20sur%20la%20conservation%20des%20documents%20des%20tribunaux%E2%80%A6%20%28R%C3%A8glement%20sur%20la%20conservation%2C%20RC%20JCP%29.md) | Règlement sur la conservation des documents des tribunaux civils et pénaux de première instance et d'instance supérieure | Règlement sur la conservation, RC JCP | 2011-01-01 | 2023-06-01 ([BE 23-025](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4377/pdf_file)) |
 | [162.17](162.17%20R%C3%A8glement%20sur%20la%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20en%20mati%C3%A8re%20de%20personnel%20de%20la%20Cour%20supr%C3%AAme%20%28RD%C3%A9l%20CS%29.md) | Règlement sur la délégation de compétences en matière de personnel de la Cour suprême | RDél CS | 2015-04-01 | 2025-01-01 ([BE 25-005](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4717/pdf_file)) |
+| [162.18](162.18%20R%C3%A8glement%20sur%20le%20port%20de%20symboles%20religieux%20ostensibles%20et%20de%20v%C3%AAtements%20religieux%20dans%E2%80%A6%20%28RSR%20JCP%29.md) | Règlement sur le port de symboles religieux ostensibles et de vêtements religieux dans les juridictions civile et pénale | RSR JCP | 2025-01-01 | 2025-01-01 ([BE 25-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4719/pdf_file)) |
