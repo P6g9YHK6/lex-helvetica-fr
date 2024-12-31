@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2024-01-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -66,7 +66,7 @@ Le département des finances, des ressources humaines et des affaires extérieur
 
 ##### Art. 6 Echéance, délai de paiement, nombre et montant minimum des acomptes <a id="art-6"></a>
 
-<sup>1</sup> Les acomptes des personnes physiques et des personnes morales sont échus le 10<sup>e</sup> jour de chaque mois, de février à novembre de l’année fiscale en ce qui concerne les personnes physiques, et le 10<sup>e</sup> jour de chaque mois du deuxième au onzième mois de la période fiscale en ce qui concerne les personnes morales.
+<sup>1</sup> Les acomptes des personnes physiques et des personnes morales sont échus le dixième jour de chaque mois, de janvier à décembre de l’année fiscale en ce qui concerne les personnes physiques, et le dixième jour de chaque mois du premier au douzième mois de la période fiscale en ce qui concerne les personnes morales.<sup>(14)</sup>
 
 <sup>2</sup> Ils doivent être payés dans le délai d'un mois à compter de leur échéance.
 
@@ -76,7 +76,7 @@ Le département des finances, des ressources humaines et des affaires extérieur
 
 ##### Art. 7 Escompte <a id="art-7"></a>
 
-<sup>1</sup> Un escompte est bonifié sur la totalité des acomptes figurant sur la facture d’acomptes lorsque le montant calculé selon l’alinéa 2 est versé avant l’échéance du premier acompte.
+<sup>1</sup> Un escompte est bonifié sur la totalité des acomptes figurant sur la facture d’acomptes lorsque le montant calculé selon l’alinéa 2 est versé avant le délai de paiement du premier acompte.<sup>(14)</sup>
 
 <sup>2</sup> L’escompte est calculé sur le montant total figurant sur la facture d’acomptes et déduit de celui-ci.
 
@@ -547,7 +547,7 @@ Le contribuable peut recourir contre la décision sur réclamation du départeme
 
 <sup>3</sup> S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation.
 
-<sup>4</sup> En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice <sup>(3)</sup> contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
+<sup>4</sup> En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice<sup>(3)</sup> contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
 
 ### Art. 41<sup>(4)</sup> Hypothèque légale <a id="art-41"></a>
 
@@ -602,4 +602,4 @@ Modifications :
 | 12. n.t. : rectification selon 7C/1, B 2 05 (3) | 29.08.2023 29.08.2023 |
 | 13. n. : 37A, 37B, 37C, 37D, 37E, 37F, 37G, | 13.10.2023 01.01.2024 |
 
-37H
+37H 14. n.t. : 6/1, 7/1 21.06.2024 01.01.2025

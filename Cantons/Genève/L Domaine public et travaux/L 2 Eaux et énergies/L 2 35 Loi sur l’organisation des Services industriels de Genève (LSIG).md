@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2019-01-26"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -291,7 +291,7 @@ Sont soumis à l’approbation du Grand Conseil :
 
 Sont soumis à l’approbation du Conseil d’Etat :
 
-- a)  les tarifs pour l’utilisation du réseau, les droits de raccordement et la fourniture de l’électricité, du gaz naturel et de l’eau potable, les tarifs des taxes d’élimination des déchets, selon la loi sur la gestion des déchets, du 20 mai 1999, ainsi que les tarifs de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 5 juillet 1961;<sup>(23)</sup>
+- a)  les tarifs pour l’utilisation du réseau, les droits de raccordement et la fourniture de l’électricité, du gaz naturel, de l’énergie thermique sur les réseaux thermiques structurants et de l’eau potable, les tarifs des taxes d’élimination des déchets, selon la loi sur la gestion des déchets, du 20 mai 1999, ainsi que les tarifs de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 5 juillet 1961;<sup>(25)</sup>
 - b)  <sup>(5)</sup>
 - c)  les dépenses d’investissement hors budget ou les engagements ayant de tels effets prévus à l’article 27;
 - d)  les emprunts excédant en montant ou en durée les normes fixées à l’article 29, alinéa 2;
@@ -366,3 +366,4 @@ Modifications et commentaire :
 | 22. n.t. : 30/1 | 23.01.2015 21.03.2015 |
 | 23. n. : (d. : 24/2 >> 24/3) 24/2; n.t. : cons., 1/1 phr. 1, 1/3, 6/b, 6/f, 16, 18/1, 20/1, chap. IIIA, 20A/1, 20A/2, 20B phr. 1, 22/1, 28/1f, 28/2, 38/a, 38/h; a. : 1/8, 1/9, 5A, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18/4, 21, 26/2, 26/3, chap. VI du titre II (d. : chap. VII du titre II >> chap. VI du titre II), 34, 35, 36, 37/a (d. : 37/b-c >> 37/a-b) | 22.09.2017 01.05.2018 |
 | 24. n. : 26/2, 26/3, (d. : 37/a-b >> 37/b-c) 37/a | 23.11.2018 26.01.2019 |
+| 25. n.t. : 38/a | 03.09.2021 01.01.2025 |
