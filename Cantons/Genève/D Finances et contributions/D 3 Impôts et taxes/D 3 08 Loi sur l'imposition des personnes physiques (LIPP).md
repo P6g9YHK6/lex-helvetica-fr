@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2024-01-01"
+version_date: "2025-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -73,7 +73,7 @@ Demeure réservée la loi sur l’imposition à la source des personnes physique
 
 <sup>3</sup> L'étendue de l'assujettissement pour une entreprise, un établissement stable ou un immeuble est définie, dans les relations intercantonales et internationales, conformément aux règles du droit fédéral concernant l'interdiction de la double imposition.
 
-<sup>4</sup> Si une entreprise ayant son siège ou son administration effective dans le canton compense, sur la base du droit interne, les pertes subies à l'étranger par un établissement stable avec des revenus obtenus dans le canton et que cet établissement stable enregistre des bénéfices au cours des 7 années qui suivent, le département des finances, des ressources humaines et des affaires extérieures<sup>(29)</sup> (ci-après : département) doit procéder à une révision de la taxation initiale, à concurrence du montant des bénéfices compensés auprès de l'établissement stable; dans ce cas, la perte subie par l'établissement stable à l'étranger ne devra être prise en considération, a posteriori, que pour déterminer le taux de l'impôt dans le canton. Dans toutes les autres hypothèses, les pertes subies à l'étranger ne doivent être prises en considération dans le canton que lors de la détermination du taux de l'impôt.
+<sup>4</sup> Si une entreprise ayant son siège ou son administration effective dans le canton compense, sur la base du droit interne, les pertes subies à l'étranger par un établissement stable avec des revenus obtenus dans le canton et que cet établissement stable enregistre des bénéfices au cours des 7 années qui suivent, le département des finances, des ressources humaines et des affaires extérieures<sup>(30)</sup> (ci-après : département) doit procéder à une révision de la taxation initiale, à concurrence du montant des bénéfices compensés auprès de l'établissement stable; dans ce cas, la perte subie par l'établissement stable à l'étranger ne devra être prise en considération, a posteriori, que pour déterminer le taux de l'impôt dans le canton. Dans toutes les autres hypothèses, les pertes subies à l'étranger ne doivent être prises en considération dans le canton que lors de la détermination du taux de l'impôt.
 
 #### Art. 6 Taux de l’impôt <a id="art-6"></a>
 
@@ -321,7 +321,7 @@ Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés,
 - c)  les revenus de droits de superficie;
 - d)  les revenus provenant de l'exploitation de gravières, de sablières ou d'autres ressources du sol.
 
-<sup>2</sup> La valeur locative est déterminée en tenant compte des conditions locales. Le loyer théorique des villas et des appartements en copropriété par étage occupés par leur propriétaire est fixé en fonction notamment de la surface habitable, du nombre de pièces, de l’aménagement, de la vétusté, de l’ancienneté, des nuisances éventuelles et de la situation du logement. Le loyer théorique est pondéré par la durée d’occupation continue de l’immeuble conformément au barème applicable en matière d’évaluation des immeubles situés dans le canton; il ne saurait excéder un taux d’effort de 20% des revenus bruts totaux. Ce taux d’effort est calculé sur les revenus bruts totaux, mais au minimum sur le montant de la première tranche exonérée d’impôt selon le barème inscrit à l’article 41, alinéa 1, pour les personnes seules, sur le double de ce montant pour les contribuables visés à l’article 41, alinéas 2 et 3, et sur ce même montant multiplié par un facteur de 1,8 pour les contribuables visés à l’article 41, alinéa 4. La valeur locative limitée à ce taux d’effort n’est toutefois prise en compte qu’à la condition que les intérêts sur le financement de l’immeuble ne soient pas supérieurs à son montant.<sup>(30)</sup>
+<sup>2</sup> La valeur locative est déterminée en tenant compte des conditions locales. Le loyer théorique des villas et des appartements en copropriété par étage occupés par leur propriétaire est fixé en fonction notamment de la surface habitable, du nombre de pièces, de l’aménagement, de la vétusté, de l’ancienneté, des nuisances éventuelles et de la situation du logement. Le loyer théorique est pondéré par la durée d’occupation continue de l’immeuble conformément au barème applicable en matière d’évaluation des immeubles situés dans le canton; il ne saurait excéder un taux d’effort de 20% des revenus bruts totaux. Ce taux d’effort est calculé sur les revenus bruts totaux, mais au minimum sur le montant de la première tranche exonérée d’impôt selon le barème inscrit à l’article 41, alinéa 1, pour les personnes seules, sur le double de ce montant pour les contribuables visés à l’article 41, alinéas 2 et 3, et sur ce même montant multiplié par un facteur de 1,8 pour les contribuables visés à l’article 41, alinéa 4. La valeur locative limitée à ce taux d’effort n’est toutefois prise en compte qu’à la condition que les intérêts sur le financement de l’immeuble ne soient pas supérieurs à son montant.<sup>(31)</sup>
 
 <sup>3</sup> Pour les bâtiments d'habitation des exploitations agricoles, la valeur locative est calculée selon les normes fédérales en matière de valeur de rendement et de bail à ferme.
 
@@ -399,15 +399,15 @@ Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou 
 - a)  les dépenses faites pour l'exploitation d'un commerce, d'une industrie ou d'une entreprise et celles qui sont nécessaires pour l'exercice d'une profession ou d'un métier;
 - b)  le loyer des locaux et des immeubles qui sont affectés à l'exercice d'un commerce, d'une industrie, d'une profession ou d'un métier, le prix du fermage des biens ruraux exploités par le contribuable, sauf la valeur du loyer afférent à l'habitation;
 - c)  les traitements et salaires des employés et ouvriers, autres que ceux des employés de maison attachés au ménage, ainsi que les prestations en nature qui leur sont faites sous forme de nourriture, de logement, d'entretien ou de toute autre manière et les primes d'assurance que le contribuable est tenu de payer pour ses employés et ouvriers;
-- d)  les amortissements justifiés par l’usage commercial à la condition qu’ils soient comptabilisés ou, en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations, qu’ils apparaissent dans un plan spécial d’amortissement;<sup>(31)</sup>
-- e)  les provisions constituées à la charge du compte de résultat pour : 1°  les engagements de l'exercice, dont le montant est encore indéterminé, 2°  les risques de pertes sur des actifs, notamment sur les marchandises et les débiteurs, 3°  les autres risques de pertes imminentes durant l’exercice; les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable,
+- d)  les amortissements justifiés par l’usage commercial à la condition qu’ils soient comptabilisés ou, en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations, qu’ils apparaissent dans un plan spécial d’amortissement;<sup>(32)</sup>
+- e)  les provisions constituées à la charge du compte de résultat pour : 1° les engagements de l'exercice, dont le montant est encore indéterminé, 2° les risques de pertes sur des actifs, notamment sur les marchandises et les débiteurs, 3° les autres risques de pertes imminentes durant l’exercice; les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable,
 
-4°  les futurs mandats de recherche et de développement confiés à des tiers, jusqu'à 10% au plus du bénéfice commercial imposable, mais au total jusqu'à 1 000 000 de francs au maximum;
+4° les futurs mandats de recherche et de développement confiés à des tiers, jusqu'à 10% au plus du bénéfice commercial imposable, mais au total jusqu'à 1 000 000 de francs au maximum;
 
 - f)   les pertes subies durant les 7 exercices ayant précédé la période fiscale, pour la part qui n'a pas pu être prise en considération lors du calcul du revenu imposable des années antérieures. Les pertes des exercices antérieurs qui n’ont pas encore pu être déduites du revenu peuvent être soustraites des prestations de tiers destinées à équilibrer un bilan déficitaire dans le cadre d’un assainissement. Ces principes sont aussi applicables en cas de transfert de domicile au regard du droit fiscal ou du lieu d’exploitation de l’entreprise à l’intérieur de la Suisse;
 - g)  les versements légaux, les cotisations et les primes aux caisses de compensation, en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurance contre le chômage;
 - h)  les contributions légales, statutaires ou réglementaires, uniques et périodiques, versées à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute utilisation contraire à leur but soit exclue;
-- i)<sup>(28)</sup>
+- i)<sup>(29)</sup>
 - j)   les intérêts de dettes commerciales ainsi que les intérêts versés sur le financement des participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition;
 - k)  les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris;<sup>(20)</sup>
 - l)   les sanctions visant à réduire le bénéfice, dans la mesure où elles n’ont pas de caractère pénal.<sup>(24)</sup>
@@ -423,9 +423,9 @@ Sont déduits du revenu les versements dans un but de prévoyance et les revenus
 - a)  les cotisations versées par le contribuable aux caisses de compensation en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurances contre le chômage, ainsi que celles versées en vertu des dispositions sur l’assurance-accidents obligatoire, en totalité;
 - b)  les versements du contribuable à une institution de prévoyance professionnelle, au sens et dans les limites du droit fédéral;
 - c)  les versements du contribuable en vue d'acquérir des droits contractuels dans une institution reconnue de prévoyance individuelle liée, au sens et dans les limites du droit fédéral;
-- d)  1°  les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 francs pour les époux vivant en ménage commun, respectivement 2 200 francs pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
+- d)  1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 francs pour les époux vivant en ménage commun, respectivement 2 200 francs pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
 
-Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2°  cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 francs lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
+Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2° cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 francs lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
 
 #### Art. 32 Déductions de santé <a id="art-32"></a>
 
@@ -448,7 +448,7 @@ Sont déduits du revenu :
 - c)  les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
 - d)  les frais nécessaires à l’entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d’assurances relatives à ces immeubles et les frais d’administration par des tiers. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes.
 
-Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, est la suivante : 1°  15%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans, 2°  25%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans;<sup>(32)</sup>
+Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, est la suivante : 1° 15%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans, 2° 25%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans;<sup>(33)</sup>
 
 - e)  les coûts d’investissement destinés à économiser l’énergie et à ménager l’environnement concernant les bâtiments existants en tant que frais d’entretien. Il en va de même des frais de démolition en vue d’une construction de remplacement. Ces frais sont déductibles selon les conditions fixées, en collaboration avec le canton, par le Département fédéral des finances en matière d’impôt fédéral direct. Lorsque ces frais ne peuvent pas être entièrement pris en considération durant la période fiscale en cours pendant laquelle les dépenses ont été effectuées, ces coûts sont déductibles au cours des deux périodes fiscales suivantes. Pour son propre logement, le contribuable peut choisir de faire valoir, au lieu du montant effectif de ces frais, la déduction forfaitaire prévue à la lettre d;<sup>(18)</sup>
 - f)   les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.<sup>(18)</sup>
@@ -538,12 +538,12 @@ Déduction
 
 Revenu déterminant simple majorée (un époux (deux époux rentier) rentiers)
 
-| 0 fr. | à | 57 500 fr. | 10 000 fr. | 11 500 fr. |
-|---|---|---|---|---|
-| 57 501 fr. | à | 65 200 fr. | 8 000 fr. | 9 200 fr. |
-| 65 201 fr. | à | 73 600 fr. | 6 000 fr. | 6 900 fr. |
-| 73 601 fr. | à | 82 200 fr. | 4 000 fr. | 4 600 fr. |
-| 82 201 fr. | à | 92 000 fr. | 2 000 fr. | 2 300 fr. |
+| 0 fr. | à | 57 500 fr.      10 000 fr. | 11 500 fr. |
+|---|---|---|---|
+| 57 501 fr. | à | 65 200 fr.        8 000 fr. | 9 200 fr. |
+| 65 201 fr. | à | 73 600 fr.        6 000 fr. | 6 900 fr. |
+| 73 601 fr. | à | 82 200 fr.        4 000 fr. | 4 600 fr. |
+| 82 201 fr. | à | 92 000 fr.        2 000 fr. | 2 300 fr. |
 
 <sup>2</sup> Peuvent faire valoir la même déduction d'un montant maximal de 10 000 francs, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de fait remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, et dont ils assurent pour l'essentiel l'entretien.
 
@@ -568,29 +568,29 @@ Taux de Revenu déterminant la tranche
 
 | 0 fr. | à | 17 493 fr. | 0,00% |
 |---|---|---|---|
-| 17 494 fr. | à | 21 076 fr. | 8,00% |
-| 21 077 fr. | à | 23 184 fr. | 9,00% |
-| 23 185 fr. | à | 25 291 fr. | 10,00% |
-| 25 292 fr. | à | 27 399 fr. | 11,00% |
-| 27 400 fr. | à | 32 668 fr. | 12,00% |
-| 32 669 fr. | à | 36 883 fr. | 13,00% |
-| 36 884 fr. | à | 41 099 fr. | 14,00% |
-| 41 100 fr. | à | 45 314 fr. | 14,50% |
-| 45 315 fr. | à | 72 713 fr. | 15,00% |
-| 72 714 fr. | à | 119 081 fr. | 15,50% |
-| 119 082 fr. | à | 160 179 fr. | 16,00% |
-| 160 180 fr. | à | 181 256 fr. | 16,50% |
-| 181 257 fr. | à | 259 238 fr. | 17,00% |
-| 259 239 fr. | à | 276 099 fr. | 17,50% |
-| 276 100 fr. | à | 388 857 fr. | 18,00% |
-| 388 858 fr. | à | 609 103 fr. | 18,50% |
-| Plus de 609 103 fr. | 19,00% |
+| 17 494 fr. | à | 21 076 fr. | 7,30% |
+| 21 077 fr. | à | 23 184 fr. | 8,20% |
+| 23 185 fr. | à | 25 291 fr. | 9,10% |
+| 25 292 fr. | à | 27 399 fr. | 10,00% |
+| 27 400 fr. | à | 32 668 fr. | 10,90% |
+| 32 669 fr. | à | 36 883 fr. | 11,30% |
+| 36 884 fr. | à | 41 099 fr. | 12,30% |
+| 41 100 fr. | à | 45 314 fr. | 12,80% |
+| 45 315 fr. | à | 72 713 fr. | 13,20% |
+| 72 714 fr. | à | 119 081 fr. | 14,20% |
+| 119 082 fr. | à | 160 179 fr. | 15,00% |
+| 160 180 fr. | à | 181 256 fr. | 15,60% |
+| 181 257 fr. | à | 259 238 fr. | 15,80% |
+| 259 239 fr. | à | 276 099 fr. | 16,00% |
+| 276 100 fr. | à | 388 857 fr. | 16,80% |
+| 388 858 fr. | à | 609 103 fr. | 17,60% |
+| Plus de 609 103 fr. | 18,00%(34) |
 
 <sup>2</sup> Pour les époux vivant en ménage commun, le taux appliqué à leur revenu est celui qui correspond à 50% de ce dernier.
 
 <sup>3</sup> L’alinéa 2 est également applicable aux contribuables célibataires, veufs, divorcés, séparés de corps ou de fait, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, et dont ils assurent pour l'essentiel l'entretien.
 
-<sup>4</sup> Pour le parent célibataire, divorcé, séparé de corps ou de fait, qui fait ménage avec son ou ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l’article 39, alinéa 2, pour lesquels il est tenu d’assurer pour moitié avec l’autre parent, dont il vit séparé, la prise en charge, l’entretien et le paiement des frais, le taux appliqué à son revenu est celui qui correspond à 55,56% de ce dernier.<sup>(30)</sup>
+<sup>4</sup> Pour le parent célibataire, divorcé, séparé de corps ou de fait, qui fait ménage avec son ou ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l’article 39, alinéa 2, pour lesquels il est tenu d’assurer pour moitié avec l’autre parent, dont il vit séparé, la prise en charge, l’entretien et le paiement des frais, le taux appliqué à son revenu est celui qui correspond à 55,56% de ce dernier.<sup>(31)</sup>
 
 #### Art. 42 Imputation de l’impôt sur les bénéfices et gains immobiliers <a id="art-42"></a>
 
@@ -616,7 +616,7 @@ Lorsque le revenu comprend des versements de capitaux remplaçant des prestation
 
 #### Art. 44A<sup>(a)</sup> Bénéfices de liquidation <a id="art-44a"></a>
 
-<sup>1</sup> Le total des réserves latentes réalisées au cours des deux derniers exercices commerciaux est imposable séparément des autres revenus si le contribuable âgé de 55 ans révolus cesse définitivement d’exercer son activité lucrative indépendante ou s’il est incapable de poursuivre cette activité pour cause d’invalidité. Les rachats au sens de l’article 31, lettre b, sont déductibles. Si un tel rachat n’est pas effectué, l’impôt est calculé, sur la base du taux représentant le cinquième du barème inscrit à l’article 41, sur la part des réserves latentes réalisées correspondant au montant dont le contribuable prouve l’admissibilité comme rachat au sens de l’article 31, lettre b. Sur le solde des réserves latentes réalisées, seul un cinquième de ce montant est déterminant pour la fixation du taux applicable. L’application de l’article 41, alinéas 2 à 4, demeure réservée.<sup>(30)</sup>
+<sup>1</sup> Le total des réserves latentes réalisées au cours des deux derniers exercices commerciaux est imposable séparément des autres revenus si le contribuable âgé de 55 ans révolus cesse définitivement d’exercer son activité lucrative indépendante ou s’il est incapable de poursuivre cette activité pour cause d’invalidité. Les rachats au sens de l’article 31, lettre b, sont déductibles. Si un tel rachat n’est pas effectué, l’impôt est calculé, sur la base du taux représentant le cinquième du barème inscrit à l’article 41, sur la part des réserves latentes réalisées correspondant au montant dont le contribuable prouve l’admissibilité comme rachat au sens de l’article 31, lettre b. Sur le solde des réserves latentes réalisées, seul un cinquième de ce montant est déterminant pour la fixation du taux applicable. L’application de l’article 41, alinéas 2 à 4, demeure réservée.<sup>(31)</sup>
 
 <sup>2</sup> L’alinéa 1 s’applique également au conjoint survivant, aux autres héritiers et aux légataires, pour autant qu’ils ne poursuivent pas l’exploitation de l’entreprise qu’ils ont reprise; le décompte fiscal a lieu au plus tard cinq années civiles après la fin de l’année civile dans laquelle le contribuable est décédé.
 
@@ -626,7 +626,7 @@ Lorsque le revenu comprend des versements de capitaux remplaçant des prestation
 
 <sup>2</sup> L'impôt est calculé sur la base du taux représentant le cinquième du barème inscrit à l’article 41.
 
-<sup>3</sup> Pour déterminer ce taux, les diverses prestations telles que celles mentionnées à l’alinéa 1 du présent article sont additionnées. Il en va de même des prestations touchées par les époux vivant en ménage commun. L’application de l’article 41, alinéas 2 à 4, demeure réservée.<sup>(30)</sup>
+<sup>3</sup> Pour déterminer ce taux, les diverses prestations telles que celles mentionnées à l’alinéa 1 du présent article sont additionnées. Il en va de même des prestations touchées par les époux vivant en ménage commun. L’application de l’article 41, alinéas 2 à 4, demeure réservée.<sup>(31)</sup>
 
 <sup>4</sup> Les déductions sociales prévues aux articles 39 et 40 ne sont pas autorisées.
 
@@ -693,27 +693,43 @@ Cette estimation est diminuée de 4% par année d'occupation continue par le mê
 
 <sup>2</sup> Le coût de ces constructions et travaux est intégré à la valeur fiscale.
 
-#### Art. 52 IV. Procédure d’estimation a) Immeubles locatifs  <a id="art-52"></a>
+#### Art. 52<sup>(27)</sup> IV. Procédure d’estimation a) Immeubles locatifs  <a id="art-52"></a>
 
-<sup>1</sup> L'évaluation des immeubles locatifs est faite par le contribuable lui-même, dans sa déclaration pour l'impôt.
+<sup>1</sup> L’évaluation des immeubles locatifs visés à l’article 50, lettre a, est faite par le contribuable lui-même, dans sa déclaration pour l’impôt.
 
-#### b) Immeubles estimés
+#### b) Immeubles servant à l’exploitation agricole et sylvicole
 
-<sup>2</sup> L'évaluation des autres immeubles est faite par des commissions d'experts et vaut pour une période de 10 ans appelée période décennale.
+<sup>2</sup> Lorsque la valeur d’un immeuble servant à l’exploitation agricole et sylvicole visé à l’article 50, lettre c, n’est pas disponible, l’administration fiscale cantonale reprend la valeur fiscale entrée en force de la dernière période fiscale précédant l’entrée en vigueur de la loi sur l’évaluation fiscale des immeubles, du 4 novembre 2022.
 
-<sup>3</sup> Lorsque, pendant cette période, un immeuble est aliéné à titre onéreux ou à titre gratuit, ou dévolu pour cause de mort, la valeur d'aliénation ou la valeur de succession retenue par le département pour la perception des droits d'enregistrement et de succession se substitue à la valeur d'estimation pour le reste de la période décennale.
+<sup>3</sup> Lorsqu’un immeuble visé à l’alinéa 2 change de propriétaire ou d’usufruitier après l’entrée en vigueur de la loi sur les estimations fiscales de certains immeubles, du 4 novembre 2022, l’alinéa 2 ne s’applique pas et cet immeuble est taxé conformément à l’article 50, lettre c.
 
-<sup>4</sup> Pour le reste de la période décennale, l'adaptation de la valeur d'estimation selon l'alinéa 3 est suspendue :
+#### c) Immeubles estimés
 
-- a)  pour les propriétés rurales, tant qu'elles sont exploitées à des fins exclusivement agricoles par le propriétaire;
-- b)  en cas de succession, pour le logement principal de la personne décédée, s'il est attribué en propriété ou en usufruit à un héritier qui faisait ménage commun avec elle, tant que cet héritier continue à occuper personnellement le logement comme résidence principale;
-- c)  en cas de liquidation du régime matrimonial, pour le logement principal du couple attribué en propriété ou en usufruit à l'un des conjoints, tant que celui-ci continue à l'occuper personnellement comme résidence principale.
+<sup>4</sup> L’évaluation des autres immeubles est faite individuellement, périodiquement, de manière non échelonnée à l’échelle du canton par des commissions d’experts diplômés en matière d’évaluation immobilière, externes à l’administration. Les membres de ces commissions sont désignés par le Conseil d’Etat sur proposition pour moitié du département chargé de l’administration fiscale cantonale et pour moitié des groupements de propriétaires.
 
-<sup>5</sup> Le Conseil d'Etat, comme le contribuable, ont, en tout temps, la faculté de faire procéder à de nouvelles estimations si des changements importants dans la valeur des immeubles le justifient.
+<sup>5</sup> A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition par le contribuable. Cette évaluation est indexée, chaque année, à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
 
-#### c) Nouvelles constructions
+<sup>6</sup> Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur de succession retenue par le département pour la perception des droits d’enregistrement et de succession correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4. Cette valeur fiscale est indexée annuellement à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
 
-<sup>6</sup> Pendant la période décennale, les nouvelles constructions peuvent être évaluées par experts, tant à la demande du propriétaire qu'à celle du département.
+<sup>7</sup> L’adaptation de la valeur d’estimation en vertu de l’alinéa 6 est suspendue jusqu’à la prochaine évaluation en vertu de l’alinéa 4 :
+
+- a)  en cas de succession, pour le logement principal de la personne décédée, s’il est attribué en propriété ou en usufruit à un héritier qui faisait ménage commun avec elle, tant que cet héritier continue à occuper personnellement le logement comme résidence principale;
+- b)  en cas de liquidation du régime matrimonial, pour le logement principal du couple attribué en propriété ou en usufruit à l’un des conjoints, tant que celui-ci continue à l’occuper personnellement comme résidence principale.
+- c)  en cas de donation, pour le logement principal du donateur, s’il est attribué en propriété ou en usufruit à un donataire qui faisait ménage commun avec lui, tant que ce donataire continue à occuper personnellement le logement comme résidence principale.
+
+<sup>8</sup> Le Conseil d’Etat, comme le contribuable, ont, en tout temps, la faculté de faire procéder à de nouvelles estimations si des changements importants dans la valeur des immeubles le justifient.
+
+#### d) Nouvelles constructions
+
+<sup>9</sup> Pendant la période, les nouvelles constructions peuvent être évaluées par des experts, tant à la demande du propriétaire qu’à celle du département.
+
+<sup>10</sup> Pour les immeubles à l’étranger, la valeur en monnaie étrangère est convertie en francs suisses au 31 décembre de la période fiscale.
+
+##### Art. 52A<sup>(27)</sup> Evaluation <a id="art-52a"></a>
+
+<sup>1</sup> Pour les immeubles sis à l’étranger, l’administration fiscale cantonale se fonde sur la valeur fiscale fixée par les autorités fiscales du pays de situation.
+
+<sup>2</sup> Lorsque la valeur fiscale des immeubles visée à l’alinéa 1 n’est pas disponible, l’administration fiscale cantonale la fixe à partir de leur prix d’achat, respectivement à partir de leur valeur de succession ou de donation.
 
 ##### Art. 53 Expertise contradictoire <a id="art-53"></a>
 
@@ -765,36 +781,52 @@ Les personnes qui, outre les biens soumis à l'impôt dans le canton, possèdent
 
 <sup>1</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est divisée en tranches taxées conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 
-| 111 060 fr. à | 222 117 fr. | 2,25‰ | 249,90 fr. | 444,25 fr. |
-|---|---|---|---|---|
-| 222 118 fr. à | 333 176 fr. | 2,75‰ | 305,40 fr. | 749,65 fr. |
-| 333 177 fr. à | 444 234 fr. | 3,00‰ | 333,15 fr. | 1 082,80 fr. |
-| 444 235 fr. à | 666 352 fr. | 3,25‰ | 721,90 fr. | 1 804,70 fr. |
-| 666 353 fr. à | 888 469 fr. | 3,50‰ | 777,40 fr. | 2 582,10 fr. |
-| 888 470 fr. à | 1 110 586 fr. | 3,75‰ | 832,95 fr. | 3 415,05 fr. |
-| 1 110 587 fr. à | 1 332 703 fr. | 4,00‰ | 888,45 fr. | 4 303,50 fr. |
-| 1 332 704 fr.  à | 1 665 879 fr. | 4,25‰ | 1 416,00 fr. | 5 719,50 fr. |
+Impôt Taux réel Taux de la
 
-4,50‰ plus de 1 665 879 fr<sup>.</sup>
+| Tranches | maximum | Impôt total |
+|---|---|---|
+| tranche | du maximum |
+| de la | de la tranche |
+
+tranche
+
+| 1 fr. à         111 059 fr. | 1,49‰ | 165,50 fr. | 165,50 fr. | 1,49‰ |
+|---|---|---|---|---|
+| 111 060 fr. à        222 117 fr. | 1,91‰ | 212,10 fr. | 377,60 fr. | 1,70‰ |
+| 222 118 fr. à        333 176 fr. | 2,34‰ | 259,90 fr. | 637,50 fr. | 1,91‰ |
+| 333 177 fr. à        444 234 fr. | 2,55‰ | 283,20 fr. | 920,70 fr. | 2,07‰ |
+| 444 235 fr. à        666 352 fr. | 2,76‰ | 613,05 fr. | 1 533,75 fr. | 2,30‰ |
+| 666 353 fr. à        888 469 fr. | 2,98‰ | 661,90 fr. | 2 195,65 fr. | 2,47‰ |
+| 888 470 fr. à      1 110 586 fr. | 3,19‰ | 708,55 fr. | 2 904,20 fr. | 2,62‰ |
+| 1 110 587 fr. à     1 332 703 fr. | 3,40‰ | 755,20 fr. | 3 659,40 fr. | 2,75‰ |
+| 1 332 704 fr. à     1 665 879 fr. | 3,61‰ | 1 202,75 fr. | 4 862,15 fr. | 2,92‰ |
+
+3,83‰ plus de 1 665 879 fr. <sup>tendant vers</sup> 3,83‰<sup>(27)</sup>
 
 <sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 
-Taux Impôt Taux de <sup>réel du</sup> maximum <sup>Impôt</sup> Tranches chaque <sup>maximum</sup> total de la tranche de la tranche tranche
+Impôt Taux réel du Taux de la
 
-| 1 fr. à | 111 059 fr. | 0,00 fr. | 0,00 fr. | 0,0000‰ | 0,0000‰ |
-|---|---|---|---|---|---|
-| 111 060 fr. à | 222 117 fr. | 12,50 fr. | 12,50 fr. | 0,1125‰ | 0,0563‰ |
-| 222 118 fr. à | 333 176 fr. | 15,25 fr. | 27,75 fr. | 0,1375‰ | 0,0833‰ |
-| 333 177 fr. à | 444 234 fr. | 33,30 fr. | 61,05 fr. | 0,3000‰ | 0,1374‰ |
-| 444 235 fr. à | 666 352 fr. | 72,20 fr. | 133,25 fr. | 0,3250‰ | 0,2000‰ |
-| 666 353 fr. à | 888 469 fr. | 116,60 fr. | 249,85 fr. | 0,5250‰ | 0,2812‰ |
-| 888 470 fr. à | 1 110 586 fr. | 124,95 fr. | 374,80 fr. | 0,5625‰ | 0,3375‰ |
-| 1 110 587 fr. à | 1 332 703 fr. | 177,70 fr. | 552,50 fr. | 0,8000‰ | 0,4146‰ |
-| 1 332 704 fr.  à | 1 665 879 fr. | 283,20 fr. | 835,70 fr. | 0,8500‰ | 0,5017‰ |
-| 1 665 880 fr. à | 3 331 758 fr. 1 874,10 fr. | 2 709,80 fr. | 1,1250‰ | 0,8133‰ |
-| plus de 3 331 758 fr. | 1,3500‰ |
+| Tranches | maximum | Impôt total |
+|---|---|---|
+| tranche | maximum de |
+| de la | la tranche |
 
-tendant vers 1,3500‰
+tranche
+
+| 1 fr. à         111 059 fr. | 0,0000‰ | 0,00 fr. | 0,00 fr. | 0,0000‰ |
+|---|---|---|---|---|
+| 111 060 fr. à        222 117 fr. | 0,0956‰ | 10,60 fr. | 10,60 fr. | 0,0477‰ |
+| 222 118 fr. à        333 176 fr. | 0,1169‰ | 13,00 fr. | 23,60 fr. | 0,0708‰ |
+| 333 177 fr. à        444 234 fr. | 0,2550‰ | 28,30 fr. | 51,90 fr. | 0,1168‰ |
+| 444 235 fr. à        666 352 fr. | 0,2763‰ | 61,35 fr. | 113,25 fr. | 0,1700‰ |
+| 666 353 fr. à        888 469 fr. | 0,4463‰ | 99,15 fr. | 212,40 fr. | 0,2391‰ |
+| 888 470 fr. à      1 110 586 fr. | 0,4781‰ | 106,20 fr. | 318,60 fr. | 0,2869‰ |
+| 1 110 587 fr. à     1 332 703 fr. | 0,6800‰ | 151,05 fr. | 469,65 fr. | 0,3524‰ |
+| 1 332 704 fr. à     1 665 879 fr. | 0,7225‰ | 240,70 fr. | 710,35 fr. | 0,4264‰ |
+| 1 665 880 fr. à     3 331 758 fr. | 0,9563‰ | 1 593,10 fr. | 2 303,45 fr. | 0,6914‰ |
+
+1,1475‰ plus de 3 331 758 fr. <sup>tendant vers</sup> 1,1475‰<sup>(27)</sup>
 
 Il n'est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -867,13 +899,13 @@ Les contribuables qui exercent une activité lucrative indépendante doivent cl�
 
 <sup>1</sup> Les barèmes prévus aux articles 41 et 59 sont adaptés, chaque année, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée.
 
-<sup>2</sup> Chaque année, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 14, alinéa 3, lettre a, 27, lettre o, 29, alinéa 1, lettre a, et alinéa 2, 29A, alinéa 1, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.<sup>(27)</sup>
+<sup>2</sup> Chaque année, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 14, alinéa 3, lettre a, 27, lettre o, 29, alinéa 1, lettre a, et alinéa 2, 29A, alinéa 1, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.<sup>(28)</sup>
 
 <sup>3</sup> L’indice de renchérissement pour la période fiscale considérée (année t) correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre de l’année t-2 à août de l’année t-1, arrondie à une décimale.
 
-<sup>4</sup> L’adaptation visée aux alinéas 1 et 2 est exclue si le renchérissement est négatif. L’adaptation qui a lieu après un renchérissement négatif se fait sur la base de l’indice déterminant lors de la dernière compensation.<sup>(27)</sup>
+<sup>4</sup> L’adaptation visée aux alinéas 1 et 2 est exclue si le renchérissement est négatif. L’adaptation qui a lieu après un renchérissement négatif se fait sur la base de l’indice déterminant lors de la dernière compensation.<sup>(28)</sup>
 
-<sup>5</sup> Le Conseil d’Etat publie chaque année, dans le règlement, l’indice de renchérissement, les barèmes indexés ainsi que les montants adaptés.<sup>(27)</sup>
+<sup>5</sup> Le Conseil d’Etat publie chaque année, dans le règlement, l’indice de renchérissement, les barèmes indexés ainsi que les montants adaptés.<sup>(28)</sup>
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -966,6 +998,10 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2010, à l’excepti
 
 <sup>17</sup> La première adaptation au renchérissement, selon l’article 67, alinéa 2, des montants prévus à l’article 29A, alinéa 1, a lieu pour la période fiscale 2025. L’indice de renchérissement pour l’année de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.<sup>(25)</sup>
 
+### Modification du 4 novembre 2022 – Indexation des barèmes de l’impôt sur la fortune
+
+<sup>18</sup> L’alinéa 4 s’applique à l’indexation des barèmes de l’impôt sur la fortune prévus à l’article 59, alinéas 1 et 2.<sup>(27)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur D 3 08 L sur l’imposition des personnes 27.09.2009 01.01.2010 physiques 
 
 Modifications et commentaires :
@@ -982,9 +1018,21 @@ Modifications et commentaires :
 - a. : 38/b
 - 9. n. : 72/11, 72/12; n.t. : 14, 67/2 15.10.2015 01.01.2016
 - 10. n. : 72/13; n.t. : 29/1a, 67/2 17.12.2015 01.01.2017 Entrée en vigueur de la loi 11685 le 1<sup>er</sup> janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018)
-
-11\. n.t. : rectification selon 7C/1, B 2 05 (5/4) 04.09.2018 04.09.2018 12. n.t. : 39/2b 21.09.2018 01.01.2019 13. n. : 72/14 ; n.t. : 35 21.09.2018 01.01.2019 14. n.t. : 39/2c 15.05.2019 01.01.2020 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 19.05.2019 01.01.2020 49/4; n.t. : 19B/1, 22/2, 22/3, 23/1b 16. n.t. : 27/k 13.09.2019 01.01.2019 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1 21. n.t. : 39/2b 30.10.2020 01.01.2023 22. n. : 27/n 12.11.2021 01.02.2022 23. n. : (d. : 27/l-n >> 27/n-p) 27/l, 27/m, 02.09.2022 01.01.2023 72/16; n.t. : 27/f, 27/k, 27/n, 36A, 67/2, 72/8;
-
+- 11. n.t. : rectification selon 7C/1, B 2 05 (5/4) 04.09.2018 04.09.2018
+- 12. n.t. : 39/2b 21.09.2018 01.01.2019
+- 13. n. : 72/14 ; n.t. : 35 21.09.2018 01.01.2019
+- 14. n.t. : 39/2c 15.05.2019 01.01.2020
+- 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 19.05.2019 01.01.2020 49/4; n.t. : 19B/1, 22/2, 22/3, 23/1b
+- 16. n.t. : 27/k 13.09.2019 01.01.2019
+- 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021
+- 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020
+- 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021
+- 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1
+- 21. n.t. : 39/2b 30.10.2020 01.01.2023
+- 22. n. : 27/n 12.11.2021 01.02.2022
+- 23. n. : (d. : 27/l-n >> 27/n-p) 27/l, 27/m, 02.09.2022 01.01.2023 72/16; n.t. : 27/f, 27/k, 27/n, 36A, 67/2, 72/8;
 - a. : 26/e (d. : 26/f >> 26/e)
+- 24. n. : 30/l; n.t. : 38 23.09.2022 01.01.2023
+- 25. n. : 29A, 72/17; n.t. : 67/2 14.10.2022 01.01.2024 26. n. : (d. : 39/2c >> 39/2d) 39/2c; 14.10.2022 01.01.2024 n.t. : 39/2b (sous-note), 39/2d
 
-24\. n. : 30/l; n.t. : 38 23.09.2022 01.01.2023 25. n. : 29A, 72/17; n.t. : 67/2 14.10.2022 01.01.2024 26. n. : (d. : 39/2c >> 39/2d) 39/2c; 14.10.2022 01.01.2024 n.t. : 39/2b (sous-note), 39/2d 27. n. : (d. : 67/4 >> 67/5) 67/4; 27.01.2023 01.01.2024 n.t. : 67/2, 67/5 28. a. : 30/i 11.05.2023 01.01.2024 29. n.t. : rectification selon 7C/1, B 2 05 (5/4) 29.08.2023 29.08.2023 30. n. : 41/4; n.t. : 24/2, 44A/1, 45/3 01.09.2023 01.01.2024 31. n.t. : 30/d 13.10.2023 01.01.2024 32. n.t. : 34/d 23.11.2023 01.01.2024
+27\. n. : 52A, 72/18; 04.11.2022 01.01.2025 n.t. : 52, 59/1 tableau, 59/2 tableau 28. n. : (d. : 67/4 >> 67/5) 67/4; 27.01.2023 01.01.2024 n.t. : 67/2, 67/5 29. a. : 30/i 11.05.2023 01.01.2024 30. n.t. : rectification selon 7C/1, B 2 05 (5/4) 29.08.2023 29.08.2023 31. n. : 41/4; n.t. : 24/2, 44A/1, 45/3 01.09.2023 01.01.2024 32. n.t. : 30/d 13.10.2023 01.01.2024 33. n.t. : 34/d 23.11.2023 01.01.2024 34. n.t. : 41/1 24.11.2024 01.01.2025
