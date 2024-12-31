@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [176.210.1](176.210.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 1991-07-01 | 1991-07-01 |
 | [176.210.10](176.210.10%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 2015-01-01 | 2015-01-01 |
 | [176.210.11](176.210.11%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 2016-01-01 | 2016-01-01 |
+| [176.210.12](176.210.12%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99indexation%20des%20%C3%A9moluments%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant l’indexation des émoluments de l’administration cantonale |  | 2025-01-01 | 2025-01-01 |
 | [176.210.2](176.210.2%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99indexation%20des%20%C3%A9moluments%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant l’indexation des émoluments de l’administration cantonale |  | 1992-04-01 | 1992-04-01 |
 | [176.210.3](176.210.3%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 1993-07-01 | 1993-07-01 |
 | [176.210.4](176.210.4%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 2000-01-01 | 2000-01-01 |
