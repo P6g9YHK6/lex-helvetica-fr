@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 228](https://img.shields.io/badge/Actes-228-A3261F)
+![Actes: 229](https://img.shields.io/badge/Actes-229-A3261F)
 
 ## Actes
 
@@ -221,6 +221,7 @@
 | [412.101.222.40](412.101.222.40%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 10 juillet 2023 sur la formation professionnelle initiale d’employée en hôtellerie-intendance / employé en hôtellerie-intendance avec attestation fédérale de formation professionnelle (AFP) |  | 2023-10-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.222.41](412.101.222.41%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20gestionnaire%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 juillet 2023 sur la formation professionnelle initiale de gestionnaire en hôtellerie-intendance avec certificat fédéral de capacité (CFC) |  | 2023-10-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.222.42](412.101.222.42%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99assistante%20en%20maintenance%E2%80%A6.md) | Ordonnance du SEFRI du 13 août 2024 sur la formation professionnelle initiale d’assistante en maintenance des deux-roues AFP / assistant en maintenance des deux-roues AFP |  | 2024-10-01 | 2024-10-01 ([RO 2024 431](https://fedlex.data.admin.ch/eli/oc/2024/431)) |
+| [412.101.222.43](412.101.222.43%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e%20en%20restauration%20de%20syst%C3%A8me%E2%80%A6.md) | Ordonnance du SEFRI  du 4 octobre 2024 sur la formation professionnelle initiale d’employée en restauration de système AFP / employé en restauration de système AFP |  | 2025-01-01 | 2025-01-01 ([RO 2024 579](https://fedlex.data.admin.ch/eli/oc/2024/579)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2014-03-04 ([RO 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DEFR concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) |  | 2017-11-01 | 2023-04-01 ([RO 2023 128](https://fedlex.data.admin.ch/eli/oc/2023/128)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2016-08-23 ([RO 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
