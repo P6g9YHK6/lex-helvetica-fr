@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [311.039.6](311.039.6%20Ordonnance%20sur%20les%20mesures%20visant%20%C3%A0%20promouvoir%20la%20s%C3%A9curit%C3%A9%20des%20minorit%C3%A9s%20ayant%20un%20besoin%E2%80%A6%20%28OSMP%29.md) | Ordonnance du 9 octobre 2019 sur les mesures visant à promouvoir la sécurité des minorités ayant un besoin de protection particulier (OSMP) | OSMP | 2019-11-01 | 2024-10-01 ([RO 2024 451](https://fedlex.data.admin.ch/eli/oc/2024/451)) |
 | [311.039.7](311.039.7%20Ordonnance%20sur%20les%20mesures%20visant%20%C3%A0%20pr%C3%A9venir%20et%20%C3%A0%20combattre%20la%20violence%20%C3%A0%20l%27%C3%A9gard%20des%20femmes%E2%80%A6.md) | Ordonnance du 13 novembre 2019 sur les mesures visant à prévenir et à combattre la violence à l'égard des femmes et la violence domestique (Ordonnance contre la violence à l'égard des femmes et la violence domestique) |  | 2020-01-01 | 2020-01-01 ([RO 2019 3699](https://fedlex.data.admin.ch/eli/oc/2019/672)) |
 | [311.1](311.1%20Loi%20f%C3%A9d%C3%A9rale%20r%C3%A9gissant%20la%20condition%20p%C3%A9nale%20des%20mineurs%20%28Droit%20p%C3%A9nal%20des%20mineurs%2C%20DPMin%29.md) | Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin) | DPMin | 2007-01-01 | 2024-07-01 ([RO 2024 27](https://fedlex.data.admin.ch/eli/oc/2024/27)) |
+| [311.6](311.6%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99interdiction%20de%20se%20dissimuler%20le%20visage%20%28LIDV%29.md) | Loi fédérale du 29 septembre 2023 sur l’interdiction de se dissimuler le visage (LIDV) | LIDV | 2025-01-01 | 2025-01-01 ([RO 2024 620](https://fedlex.data.admin.ch/eli/oc/2024/620)) |
