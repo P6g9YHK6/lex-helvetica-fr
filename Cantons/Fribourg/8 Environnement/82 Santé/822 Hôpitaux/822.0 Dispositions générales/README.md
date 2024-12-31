@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [822.0.1](822.0.1%20Loi%20sur%20l%27h%C3%B4pital%20fribourgeois%20%28LHFR%29.md) | Loi sur l'hôpital fribourgeois | LHFR | 2003-01-01 | 2019-01-01 ([FR 2018_105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5305/pdf_file)) |
+| [822.0.1](822.0.1%20Loi%20sur%20l%27h%C3%B4pital%20fribourgeois%20%28LHFR%29.md) | Loi sur l'hôpital fribourgeois | LHFR | 2003-01-01 | 2025-01-01 ([FR 2024_055](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9695/pdf_file)) |
 | [822.0.13](822.0.13%20Ordonnance%20relative%20au%20versement%20d%27une%20indemnit%C3%A9%20pour%20la%20reprise%2C%20par%20le%20R%C3%A9seau%20hospitalier%E2%80%A6.md) | Ordonnance relative au versement d'une indemnité pour la reprise, par le Réseau hospitalier fribourgeois, des biens hospitaliers |  | 2007-11-01 | 2007-11-01 |
 | [822.0.21](822.0.21%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance.md) | Ordonnance fixant la liste des hôpitaux et des maisons de naissance |  | 2005-08-01 | 2023-03-01 ([FR 2023_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8989/pdf_file)) |
 | [822.0.3](822.0.3%20Loi%20concernant%20le%20financement%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance%20%28LFiH%29.md) | Loi concernant le financement des hôpitaux et des maisons de naissance | LFiH | 2012-01-01 | 2023-01-01 ([FR 2022_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8847/pdf_file)) |
