@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2020-10-17"
+version_date: "2025-01-11"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -53,13 +53,13 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Elle s’applique également, sous réserve des alinéas 4 et 5 :
 
-- a)  aux personnes morales et autres organismes de droit privé sur lesquels une ou plusieurs des institutions visées à l’alinéa 1 exercent une maîtrise effective par le biais, alternativement : 1° d’une participation majoritaire à leur capital social, 2° d’un subventionnement à hauteur d’un montant égal ou supérieur à 50% de leur budget de fonctionnement, mais au minimum de 50 000 francs, 3° de la délégation en leur sein de représentants en position d’exercer un rôle décisif sur la formation de leur volonté ou la marche de leurs affaires;
+- a)  aux personnes morales et autres organismes de droit privé sur lesquels une ou plusieurs des institutions visées à l’alinéa 1 exercent une maîtrise effective par le biais, alternativement : 1°  d’une participation majoritaire à leur capital social, 2°  d’un subventionnement à hauteur d’un montant égal ou supérieur à 50% de leur budget de fonctionnement, mais au minimum de 50 000 francs, 3°  de la délégation en leur sein de représentants en position d’exercer un rôle décisif sur la formation de leur volonté ou la marche de leurs affaires;
 - b)  aux personnes physiques ou morales et organismes chargés de remplir des tâches de droit public cantonal ou communal, dans les limites de l’accomplissement desdites tâches.
 
 <sup>3</sup> Le traitement de données personnelles par les institutions publiques n'est pas soumis à la présente loi lorsqu'il :
 
 - a)  se limite à la prise de notes à usage personnel;
-- b)  est effectué par le Conseil supérieur de la magistrature, les juridictions et les autres autorités judiciaires en application des lois de procédure pénale, civile, administrative ou d'entraide judiciaire ou d'autres lois régissant leurs activités, aux fins de trancher les causes dont ils sont ou ont été saisis ou de remplir les tâches de surveillance dont ils sont ou ont été investis, sous réserve de l’article 39, alinéa 3;
+- b)  est effectué par le conseil supérieur de la magistrature, les juridictions et les autres autorités judiciaires en application des lois de procédure pénale, civile, administrative ou d'entraide judiciaire ou d'autres lois régissant leurs activités, aux fins de trancher les causes dont ils sont ou ont été saisis ou de remplir les tâches de surveillance dont ils sont ou ont été investis, sous réserve de l’article 39, alinéa 3;
 - c)  intervient dans le cadre des débats du Conseil d'Etat, du Grand Conseil, des commissions parlementaires, des exécutifs communaux, des conseils municipaux et des commissions des conseils municipaux.
 
 <sup>4</sup> Le traitement de données personnelles par une personne physique et morale de droit privé n’est pas non plus soumis à la présente loi.
@@ -71,7 +71,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Dans la présente loi et ses règlements d’application, on entend par :
 
 - a)  données personnelles (ou données), toutes les informations se rapportant à une personne physique ou morale de droit privé, identifiée ou identifiable;
-- b)  données personnelles sensibles, les données personnelles sur : 1° les opinions ou activités religieuses, philosophiques, politiques, syndicales ou culturelles, 2° la santé, la sphère intime ou l'appartenance ethnique, 3° des mesures d'aide sociale, 4° des poursuites ou sanctions pénales ou administratives;
+- b)  données personnelles sensibles, les données personnelles sur : 1°  les opinions ou activités religieuses, philosophiques, politiques, syndicales ou culturelles, 2°  la santé, la sphère intime ou l'appartenance ethnique, 3°  des mesures d'aide sociale, 4°  des poursuites ou sanctions pénales ou administratives;
 - c)  profil de la personnalité, un assemblage de données qui permet d’apprécier les caractéristiques essentielles de la personnalité d’une personne physique;
 - d)  fichier, tout système destiné à réunir, sur quelque support que ce soit, des données personnelles d’un segment de population déterminé, et structuré de manière à permettre de relier les informations recensées aux personnes qu’elles concernent;
 - e)  traitement, toute opération relative à des données personnelles – quels que soient les moyens et procédés utilisés – notamment la collecte, la conservation, l'exploitation, la modification, la communication, l'archivage ou la destruction de données;
@@ -309,7 +309,7 @@ Les autres institutions soumises à la présente loi prennent les mesures néces
 
 <sup>6</sup> Lorsqu’une institution entend rejeter une demande d’accès, elle en informe le requérant en lui indiquant qu’il peut saisir le préposé cantonal. Elle lui confirme son intention par écrit en indiquant le délai figurant à l’article 30, alinéa 2.<sup>(2)</sup>
 
-<sup>7</sup> La consultation sur place d’un document est gratuite. La remise d’une copie intervient contre paiement d’un émolument. Dans les limites fixées par le Conseil d’Etat, la remise d’une copie d’un document se prêtant à une commercialisation peut intervenir au prix du marché.
+<sup>7</sup> La procédure d’accès aux documents est gratuite. Le Conseil d’Etat peut prévoir la perception d’émoluments pour la remise de copie papier, ainsi que lorsque la demande d’accès nécessite un surcroît important de travail. Le Conseil d’Etat règle les modalités et fixe le tarif des émoluments en fonction des frais effectifs et en tenant compte des besoins particuliers. L’autorité informe le requérant au préalable si elle envisage de prélever un émolument et lui en communique le montant.<sup>(16)</sup>
 
 #### Art. 29 Documents archivés <a id="art-29"></a>
 
@@ -915,4 +915,4 @@ Modifications :
 - 7. n. : (d. : 64/3f-g >> 64/3g-h) 64/3f 29.08.2013 01.04.2014
 - 8. n. : 53A, 68/6; n.t. : 53, 54/3; 20.09.2013 16.11.2013 n.t. : 54/1, 55/3 11.12.2013
 
-9\. n. : 4/i 20.09.2013 01.12.2013 10. n. : 48/3 29.11.2013 01.02.2014 11. n.t. : 41/2, 55/2 13.03.2014 01.06.2014 12. n.t. : 54/2, 69/3 phr. 1, 69/3a 23.01.2015 21.03.2015 13. n.t. : 3/1c, 58/2 22.09.2017 01.05.2018 14. n. : 68/7 27.04.2018 30.06.2018 15. n.t. : 54/1, 55/3 21.11.2019 17.10.2020
+9\. n. : 4/i 20.09.2013 01.12.2013 10. n. : 48/3 29.11.2013 01.02.2014 11. n.t. : 41/2, 55/2 13.03.2014 01.06.2014 12. n.t. : 54/2, 69/3 phr. 1, 69/3a 23.01.2015 21.03.2015 13. n.t. : 3/1c, 58/2 22.09.2017 01.05.2018 14. n. : 68/7 27.04.2018 30.06.2018 15. n.t. : 54/1, 55/3 21.11.2019 17.10.2020 16. n.t. : 28/7 01.11.2024 11.01.2025
