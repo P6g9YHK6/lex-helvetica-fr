@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2024-01-01"
+version_date: "2025-01-20"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -232,7 +232,7 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 
 <sup>5</sup> Les délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité incompétente.
 
-### Art. 17A<sup>(25)</sup> <a id="art-17a"></a>
+<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(33)</sup>
 
 ## Chapitre III Etablissement des faits
 
@@ -529,7 +529,9 @@ L’autorité n’est pas tenue d’entendre les parties avant de prendre :
 
 Une notification irrégulière ne peut entraîner aucun préjudice pour les parties.
 
-## Titre III Procédures spéciales et exécution des décisions Chapitre I Demande en reconsidération 
+## Titre III Procédures spéciales et exécution des décisions
+
+## Chapitre I Demande en reconsidération
 
 ### Art. 48 Demande en reconsidération <a id="art-48"></a>
 
@@ -1047,6 +1049,4 @@ Modifications :
 - 20. n. : 89H/5 28.11.2010 01.01.2011
 - 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (18A/6)
 - 22. n. : 10/4, 17A, chap. IA du titre IV, 65A, 27.05.2011 27.09.2011 65B, 65C; n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3;
-- a. : 21A, 63, 89H/5
-- 23. n.t. : 78/c 11.10.2012 01.01.2013
-- 24. n.t. : rectification selon 7B/3, B 2 05 09.09.2013 09.09.2013 (26/2, 78/c, 78/d) 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A 20.09.2013 16.11.2013 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 11.04.2014 14.06.2014 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2; n.t. : 60/1b, 62/3, 65/3 27. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019 31. n. : 63/2f 28.01.2022 01.06.2023 32. n. : 65D; n.t. : chap. IA du titre IV 27.01.2023 01.01.2024
+- a. : 21A, 63, 89H/5 23. n.t. : 78/c 11.10.2012 01.01.2013 24. n.t. : rectification selon 7B/3, B 2 05 09.09.2013 09.09.2013 (26/2, 78/c, 78/d) 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A 20.09.2013 16.11.2013 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 11.04.2014 14.06.2014 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2; n.t. : 60/1b, 62/3, 65/3 27. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019 31. n. : 63/2f 28.01.2022 01.06.2023 32. n. : 65D; n.t. : chap. IA du titre IV 27.01.2023 01.01.2024 33. n. : 17/6 01.11.2024 20.01.2025

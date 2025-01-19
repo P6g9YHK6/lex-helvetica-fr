@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2025-01-01"
+version_date: "2025-01-20"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1243,9 +1243,11 @@ Les testaments déposés en mains du juge de paix, des notaires ou reçus par eu
 
 ### Art. 233 Computation des délais <a id="art-233"></a>
 
-<sup>1</sup> Dans tous les délais fixés par le présente loi, le jour de la date de l’acte n’est point compté.
+<sup>1</sup> Dans tous les délais fixés par la présente loi, le jour de la date de l’acte n’est point compté.
 
 <sup>2</sup> Si le dernier jour du délai est un dimanche ou un jour de fête légale, il n’est également pas compté.
+
+<sup>3</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(263)</sup>
 
 ### Art. 234 Vacations <a id="art-234"></a>
 
@@ -1925,7 +1927,7 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 <sup>6</sup> Les véhicules vétérans ne sont pas soumis aux surtaxes prévues à l’article 415, alinéas 4 et 5.
 
-### Art. 415A<sup>(264)</sup> <a id="art-415a"></a>
+### Art. 415A<sup>(265)</sup> <a id="art-415a"></a>
 
 <sup>1</sup> Les corbillards, véhicules cellulaires et véhicules d’habitation sont exclus du champ d'application de l'article 415. Ils sont taxés selon l'article 416.
 
@@ -2017,11 +2019,11 @@ L'impôt sur les ambulances est de 128 francs.
 
 <sup>1</sup> L’impôt est payable en une fois par période annuelle, avant le 1<sup>er</sup> janvier.
 
-<sup>2</sup> Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2025.<sup>(263)</sup>
+<sup>2</sup> Pour l'année civile 2025, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2025.<sup>(264)</sup>
 
-<sup>3</sup> Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2026.<sup>(263)</sup>
+<sup>3</sup> Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2026.<sup>(264)</sup>
 
-<sup>4</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.<sup>(263)</sup>
+<sup>4</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.<sup>(264)</sup>
 
 ### Art. 424 Dégrèvement <a id="art-424"></a>
 
@@ -2242,20 +2244,14 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 ## Modification du 13 décembre 2024
 
-<sup>6</sup> L'article 415A est applicable à partir de la période annuelle débutant au 1<sup>er</sup> janvier 2025.<sup>(264)</sup>
+<sup>6</sup> L'article 415A est applicable à partir de la période annuelle débutant au 1<sup>er</sup> janvier 2025.<sup>(265)</sup>
 
 <sup>7</sup> Pendant les périodes annuelles débutant le 1<sup>er</sup> janvier 2025, le 1<sup>er</sup> janvier 2026 et le 1<sup>er</sup> janvier 2027, l’impôt annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1<sup>er</sup> janvier 2025 ne peut excéder au total 200% de la charge fiscale qui aurait résulté d’un impôt calculé de la manière suivante :
 
-- a)  un barème de base dépendant de la puissance effective du moteur de la voiture calculée en kilowatts (kW) serait appliqué comme suit : 1° jusqu’à 31 kW                                                              182 fr.
-
-2° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW                                                             5,50 fr. 3° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW                                                              22 fr. 4° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW                                                              33 fr. 5° en sus, par tranche ou fraction de tranche de 5 kW          44 fr.
-
+- a)  un barème de base dépendant de la puissance effective du moteur de la voiture calculée en kilowatts (kW) serait appliqué comme suit : 1° jusqu’à 31 kW                                                              182 fr. 2° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW                                                             5,50 fr. 3° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW                                                              22 fr. 4° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW                                                              33 fr. 5° en sus, par tranche ou fraction de tranche de 5 kW          44 fr.
 - b)  pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant;
-- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur    bonus/malus 1° ≤ 120 g/km            0,5                                    bonus de 50% 2° > 120 g/km et ≤ 200 g/km           1                                      bonus de 0% 3° > 200 g/km            1,5                                    malus de 50%
-
-Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
-
-- d)  pour les voitures de tourisme dont les émissions de CO<sup>2</sup>ne sont pas répertoriées, le système de coefficient multiplicateur de la lettre c ne s’appliquerait pas.<sup>(264)</sup>
+- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur    bonus/malus 1° ≤ 120 g/km            0,5                                    bonus de 50% 2° > 120 g/km et ≤ 200 g/km           1                                      bonus de 0% 3° > 200 g/km            1,5                                    malus de 50% Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
+- d)  pour les voitures de tourisme dont les émissions de CO<sup>2</sup>ne sont pas répertoriées, le système de coefficient multiplicateur de la lettre c ne s’appliquerait pas.<sup>(265)</sup>
 
 ## Modification du 3 mars 2024
 
@@ -2352,4 +2348,4 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 - a. : 312, 313/3, 313/4, 314/4 246.  n. : (d. : 295A/4 >> 295A/5) 295A/4 23.09.2016 19.11.2016 247.  n.t. : 421 13.10.2016 01.07.2017 248.  n.t. : titre III de la 1<sup>re</sup> partie, 217/5, 27.04.2018 01.01.2019 219/1, 219/3, 263/2, 263/3, 287/a, 288;
 - a. : chap. II du titre III de la 1<sup>re</sup> partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286 249.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021 255.  n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (266) 256.  n. : 426/2d 28.01.2022 01.11.2022 257.  n. : (d. : 76/5-7 >> 76/6-8) 76/5; 04.11.2022 01.01.2025 n.t. : 84/1g 258.  n. : 459/3, 459/4, 459/5; 11.05.2023 01.01.2024 n.t. : 291, 292/4, titre III de la 2<sup>e</sup> partie, 301, 302, 303, 304;
 - a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C 259.  n.t. : 377/d 23.06.2023 01.01.2025 260.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 261.  n.t. : 377/c 01.09.2023 01.01.2024 262.  n. : 416/4, 418/4, 459/8; 03.03.2024 01.01.2025 n.t. : 415;
-- a. : 426/2c 263.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 264.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024
+- a. : 426/2c 263.  n. : 233/3 01.11.2024 20.01.2025 264.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 265.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024
