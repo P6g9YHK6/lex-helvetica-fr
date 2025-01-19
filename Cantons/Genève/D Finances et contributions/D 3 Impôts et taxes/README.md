@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2025-01-01 |
+| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2025-01-20 |
 | [D 3 05.04](D%203%2005.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%E2%80%A6%20%28RDLCP%29.md) | Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques | RDLCP | 2005-01-01 | 2025-01-01 |
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
 | [D 3 05.16](D%203%2005.16%20R%C3%A8glement%20concernant%20l%E2%80%99adaptation%20de%20certaines%20contributions%20au%20co%C3%BBt%20de%20la%20vie%20%28RACV%29.md) | Règlement concernant l’adaptation de certaines contributions au coût de la vie | RACV | 1999-11-04 | 2019-09-11 |
@@ -24,7 +24,7 @@
 | [D 3 08.10](D%203%2008.10%20R%C3%A8glement%20provisoire%20relatif%20%C3%A0%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20selon%20le%20droit%20f%C3%A9d%C3%A9ral%20harmonis%C3%A9%20%28RPLDD%29.md) | Règlement provisoire relatif à l'imposition d'après la dépense selon le droit fédéral harmonisé | RPLDD | 2016-01-01 | 2016-01-01 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2025-01-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2025-01-01 |
-| [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2025-01-01 |
+| [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2025-01-20 |
 | [D 3 17.05](D%203%2017.05%20R%C3%A8glement%20d%27application%20de%20l%27article%2012%2C%20alin%C3%A9a%201%2C%20lettre%20k%2C%20de%20la%20loi%20de%20proc%C3%A9dure%20fiscale%20%28RPFisc-12%29.md) | Règlement d'application de l'article 12, alinéa 1, lettre k, de la loi de procédure fiscale | RPFisc-12 | 2018-03-24 | 2018-03-24 |
 | [D 3 17.07](D%203%2017.07%20R%C3%A8glement%20d%27application%20de%20l%27article%2029A%20de%20la%20loi%20de%20proc%C3%A9dure%20fiscale%20%28RPFisc-29A%29.md) | Règlement d'application de l'article 29A de la loi de procédure fiscale | RPFisc-29A | 2024-03-06 | 2024-03-06 |
 | [D 3 18](D%203%2018%20Loi%20relative%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28LPGIP%29.md) | Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales | LPGIP | 2009-01-01 | 2025-01-01 |
@@ -36,10 +36,10 @@
 | [D 3 20.01](D%203%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%E2%80%A6%20%28RISP%29.md) | Règlement d’application de la loi sur l’imposition à la source des personnes physiques et morales | RISP | 2005-01-01 | 2024-01-01 |
 | [D 3 20.02](D%203%2020.02%20R%C3%A8glement%20fixant%20les%20bar%C3%A8mes%20d%27imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%20et%20morales%20%28RISP-Bar%C3%A8mes%29.md) | Règlement fixant les barèmes d'imposition à la source des personnes physiques et morales | RISP-Barèmes | 2021-01-01 | 2025-01-01 |
 | [D 3 20.03](D%203%2020.03%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20%C3%A0%20la%20source%20%28RCIS%29.md) | Règlement instituant une commission consultative en matière d'impôt à la source | RCIS | 2008-02-28 | 2023-08-29 |
-| [D 3 25](D%203%2025%20Loi%20sur%20les%20droits%20de%20succession%20%28LDS%29.md) | Loi sur les droits de succession | LDS | 2004-06-01 | 2023-12-09 |
+| [D 3 25](D%203%2025%20Loi%20sur%20les%20droits%20de%20succession%20%28LDS%29.md) | Loi sur les droits de succession | LDS | 2004-06-01 | 2025-01-20 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 25.09](D%203%2025.09%20Bar%C3%A8me%20pour%20le%20calcul%20des%20droits%20de%20succession%20%28BCDS%29.md) | Barème pour le calcul des droits de succession | BCDS | 2004-06-01 | 2004-06-01 |
-| [D 3 30](D%203%2030%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LDE%29.md) | Loi sur les droits d’enregistrement | LDE | 2005-01-01 | 2023-12-09 |
+| [D 3 30](D%203%2030%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LDE%29.md) | Loi sur les droits d’enregistrement | LDE | 2005-01-01 | 2025-01-20 |
 | [D 3 30.03](D%203%2030.03%20R%C3%A8glement%20d%E2%80%99application%20de%20l%27article%208A%20de%20la%20loi%20sur%20les%20droits%20d%27enregistrement%20%28RDE%29.md) | Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement | RDE | 2005-03-01 | 2024-03-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 2023-08-29 |
 | [D 3 35.01](D%203%2035.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20dation%20en%20paiement%20%28RDatP%29.md) | Règlement d’application de la loi sur la dation en paiement | RDatP | 2002-06-06 | 2023-08-29 |
