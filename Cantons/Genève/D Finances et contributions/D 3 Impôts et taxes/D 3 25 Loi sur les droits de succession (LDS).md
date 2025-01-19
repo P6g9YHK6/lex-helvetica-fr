@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2023-12-09"
+version_date: "2025-01-20"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -853,6 +853,8 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 <sup>5</sup> Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent.<sup>(35)</sup>
 
+<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(46)</sup>
+
 ### Art. 72 Prolongation de délais <a id="art-72"></a>
 
 <sup>1</sup> La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
@@ -937,9 +939,9 @@ Modifications et commentaire :
 | 37. n.t. : 48 | 18.11.2011 01.01.2012 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (72/4) | 21.02.2012 21.02.2012 |
 | 39. n.t. : 6A/1b, 17/9, 31/1d, 33/5b, 45/2, 48/1, 54/2 | 11.10.2012 01.01.2013 |
-| 40. n.t. : 1/1; n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 9/3, 10/5, 14/3, 15/1, 15/2, 15/3, 15/4, 15/7, 15/8, 15/9, 15/10, 26, 29/2, 30/1, 30/2, 30/4 phr. 1, 31/1 phr. 1, 32/4, 33/1, 33/3 phr. 1, 33/3 in fine, 33/5 phr. 1, 34/1, 35/1 phr. 1, 36/1, 37/1, 38 (note), 38, 40, 41/1a, 42/1, 42/3, 43/1, 44/2, 45/1, 47/1 phr. 1, 47/3, 51/2, 58/2, 59/2, 60/5, 61/3, 62/2, 63/1, 65/1, 66/1, 70/1c, 73/1c, | 27.04.2018 01.01.2019 |
+| 40. n.t. : 1/1; n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 9/3, 10/5, 14/3, 15/1, 15/2, 15/3, 15/4, 15/7, 15/8, 15/9, 15/10, 26, 29/2, 30/1, 30/2, 30/4 phr. 1, 31/1 phr. 1, 32/4, 33/1, 33/3 phr. 1, 33/3 in fine, 33/5 phr. 1, 34/1, 35/1 phr. 1, 36/1, 37/1, 38 (note), 38, 40, | 27.04.2018 01.01.2019 |
 
-73/1d;
+41/1a, 42/1, 42/3, 43/1, 44/2, 45/1, 47/1 phr. 1, 47/3, 51/2, 58/2, 59/2, 60/5, 61/3, 62/2, 63/1, 65/1, 66/1, 70/1c, 73/1c, 73/1d;
 
 - a. : 39
 
@@ -949,3 +951,4 @@ Modifications et commentaire :
 | 43. n.t. : 49 | 15.05.2019 01.01.2020 |
 | 44. n.t. : rectification selon 7C/1, B 2 05 (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) | 29.08.2023 29.08.2023 |
 | 45. n.t. : 6/2 | 13.10.2023 09.12.2023 |
+| 46. n. : 71/6 | 01.11.2024 20.01.2025 |
