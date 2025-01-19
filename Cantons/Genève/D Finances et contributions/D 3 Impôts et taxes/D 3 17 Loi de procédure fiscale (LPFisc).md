@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2025-01-01"
+version_date: "2025-01-20"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -540,6 +540,8 @@ Le contribuable ou le débiteur de la prestation imposable peut s’opposer à u
 
 <sup>3</sup> Passé le délai de 30 jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
 
+<sup>4</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(45)</sup>
+
 #### Art. 42 Compétence du département <a id="art-42"></a>
 
 <sup>1</sup> Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
@@ -1006,8 +1008,12 @@ Modifications et commentaire :
 | 33. n.: 34/1e; n.t. : 34/2; a. : 34/4 | 04.11.2016 01.01.2017 |
 | 34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1; n.t. : 12/1k | 25.01.2018 24.03.2018 |
 | 35. n.t. : 62/10 | 27.04.2018 01.01.2019 |
-| a.   annulation de la loi 11803 (ad 34/1e, 34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) | — — |
+| a.   annulation de la loi 11803 (ad 34/1e, 34/2, 34/4) | — — |
+
+(Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
+
 | 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/1f) | 18.02.2019 18.02.2019 |
+|---|---|
 | 37. n. : 29/3; n.t. : 39/1 | 19.05.2019 01.01.2020 |
 | 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 | 16.01.2020 01.01.2021 |
 | 39. n.t. : 12/1 phr. 1, 12/1u | 28.01.2021 27.03.2021 |
@@ -1016,3 +1022,4 @@ Modifications et commentaire :
 | 42. n.t. : 12/1 phr. 1, 12/1i | 23.06.2023 01.01.2025 |
 | 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 29.08.2023 29.08.2023 |
 | 44. n.t. : 29/2, 31/3 | 13.10.2023 01.01.2024 |
+| 45. n. : 41/4 | 01.11.2024 20.01.2025 |
