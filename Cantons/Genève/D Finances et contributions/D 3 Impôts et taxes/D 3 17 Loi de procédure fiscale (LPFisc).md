@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2025-01-01"
+version_date: "2025-01-20"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -540,6 +540,8 @@ Le contribuable ou le débiteur de la prestation imposable peut s’opposer à u
 
 <sup>3</sup> Passé le délai de 30 jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
 
+<sup>4</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(45)</sup>
+
 #### Art. 42 Compétence du département <a id="art-42"></a>
 
 <sup>1</sup> Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
@@ -983,12 +985,8 @@ Modifications et commentaire :
 - 11. n.: 12/1t; n.t. : 12/1 phr. 1 26.06.2008 01.02.2010
 - 12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 18.09.2008 01.01.2009 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
 - a. : 45, 46, 47, 48, 52/4
-- 13. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (12/1f, 12/1n)
-- 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009
-- 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2<sup>e</sup> partie
-- 16. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012 17. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (12/1a)
 
-18\. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 23.09.2010 07.12.2010 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 01.01.2011 01.01.2011 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2<sup>e</sup> partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2<sup>e</sup> partie, 53 (note), 53, 54 (note),
+13\. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (12/1f, 12/1n) 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2<sup>e</sup> partie 16. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012 17. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (12/1a) 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 23.09.2010 07.12.2010 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 01.01.2011 01.01.2011 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2<sup>e</sup> partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2<sup>e</sup> partie, 53 (note), 53, 54 (note),
 
 - 54)
 
@@ -997,4 +995,4 @@ Modifications et commentaire :
 | a.   annulation de la loi 11803 (ad 34/1e, | — | — |
 |---|---|---|
 
-34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024
+34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024 45. n. : 41/4 01.11.2024 20.01.2025
