@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2023-12-09"
+version_date: "2025-01-20"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -849,6 +849,8 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 <sup>5</sup> Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 32, 60 et 72 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent.<sup>(35)</sup>
 
+<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(46)</sup>
+
 ### Art. 72 Prolongation de délais <a id="art-72"></a>
 
 <sup>1</sup> La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
@@ -907,10 +909,7 @@ Modifications et commentaire :
 - a. : 17/2 (d. : 17/3-6 >> 17/2-5)
 - 12. n.t. : 48 07.05.1981 01.01.1982
 - 13. n. : 10A, (d. : 73/1b-c >> 73/1c-d) 73/1b; 15.09.1983 12.11.1983 n.t. : 10
-- 14. n.t. : 73/1a 01.12.1983 01.01.1984
-- 15. n.t. : 45/2, 46/11, 68/4, 71/5 10.04.1987 01.08.1987
-- 16. n.t. : 5/2, 12/6b, 46/1 04.11.1988 01.01.1989
-- 17. a. : 74/b 25.11.1988 21.01.1989 18. n.t. : 6/1f, 6/1g, 6/1h, 6/1i 09.11.1990 12.01.1991 19. n. : 61A; 12.02.1993 01.01.1995 n.t. : 49, 62, 70/1 phr. 1;
+- 14. n.t. : 73/1a 01.12.1983 01.01.1984 15. n.t. : 45/2, 46/11, 68/4, 71/5 10.04.1987 01.08.1987 16. n.t. : 5/2, 12/6b, 46/1 04.11.1988 01.01.1989 17. a. : 74/b 25.11.1988 21.01.1989 18. n.t. : 6/1f, 6/1g, 6/1h, 6/1i 09.11.1990 12.01.1991 19. n. : 61A; 12.02.1993 01.01.1995 n.t. : 49, 62, 70/1 phr. 1;
 - a. : 61/2, 65/5, 67/3, 68/5
 
 20\. n.t. : 6/1j 17.09.1993 13.11.1993 21. n.t. : dénomination du département (38, 28.04.1994 25.06.1994 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 22. n.t. : 33/5b 26.01.1996 23.03.1996 23. n.t. : 46/6, 46/7, 46/11, 46/13, 46/14, 26.04.1996 01.01.1997 46/15 24. n.t. : 6/3, 68/1; 11.06.1999 01.01.2000 a. : 68/2 (d. : 68/3-4 >> 68/2-3) 25. n.t. : 5/3 22.09.2000 01.01.2001 26. n.t. : 30/3, 30/4b, 44/1b, 71/5, 74/a; 04.10.2001 01.01.2002 a. : 46, 50/6 (sous-note), 50/6 27. n. : 6A, 12/13e, 08.02.2004 01.06.2004 (d. : 17/1-8 >> 17/2-9) 17/1; n.t. : 5/1, 7/1a, 17 (note), 17/2, 17/4, 17/5, 22, 23/2;
@@ -921,4 +920,4 @@ Modifications et commentaire :
 
 - a. : 39
 
-41\. n.t. : rectification selon 7C/1, B 2 05 (38, 04.09.2018 04.09.2018 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 42. n.t. : rectification selon 7C/1, B 2 05 (8/2, 18.02.2019 18.02.2019 59 (note), 59/1, 59/2) 43. n.t. : 49 15.05.2019 01.01.2020 44. n.t. : rectification selon 7C/1, B 2 05 (38, 29.08.2023 29.08.2023 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 45. n.t. : 6/2 13.10.2023 09.12.2023
+41\. n.t. : rectification selon 7C/1, B 2 05 (38, 04.09.2018 04.09.2018 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 42. n.t. : rectification selon 7C/1, B 2 05 (8/2, 18.02.2019 18.02.2019 59 (note), 59/1, 59/2) 43. n.t. : 49 15.05.2019 01.01.2020 44. n.t. : rectification selon 7C/1, B 2 05 (38, 29.08.2023 29.08.2023 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 45. n.t. : 6/2 13.10.2023 09.12.2023 46. n. : 71/6 01.11.2024 20.01.2025

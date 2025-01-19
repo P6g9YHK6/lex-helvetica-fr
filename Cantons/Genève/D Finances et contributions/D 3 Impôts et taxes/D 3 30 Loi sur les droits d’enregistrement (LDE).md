@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2023-12-09"
+version_date: "2025-01-20"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1791,6 +1791,8 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 <sup>5</sup> Les délais fixés par la présente loi ne peuvent être prolongés, sous réserve des dispositions des articles 162 et 184 de la présente loi ou en cas de décès de la partie à laquelle ils s’appliquent.<sup>(55)</sup>
 
+<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(68)</sup>
+
 ### Art. 184 Prolongation de délais <a id="art-184"></a>
 
 <sup>1</sup> La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
@@ -1847,11 +1849,11 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1970.
 
 <sup>3</sup> Le droit de vente prévu à l’article 33 est également réduit de moitié dans les cas prévus à l’article 42, alinéa 5, de la loi sur l’imposition des personnes morales, du 23 septembre 1994, si le transfert de l’immeuble à l’actionnaire est inscrit au Registre foncier au plus tard le 31 décembre 2003.<sup>(37)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur D 3 30 L sur les droits d’enregistrement 09.10.1969 01.01.1970 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-Modifications et commentaire :
+### D 3 30 L sur les droits d’enregistrement 09.10.1969 01.01.1970
 
-- 1. n.t. : 180/1; a. : 179/6, 179/7 29.05.1970 21.06.1971
+Modifications et commentaire : 1. n.t. : 180/1; a. : 179/6, 179/7 29.05.1970 21.06.1971
 
 | 2. n.t. : 28/1d selon statuts approuvés par | 20.11.1970 | — |
 |---|---|---|
@@ -1889,4 +1891,4 @@ fait de la caducité de 48/2 23. n. : 167A; 12.02.1993 01.01.1995 n.t. : 168, 17
 
 - a. : 153
 
-62\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 14.05.2019 14.05.2019 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d) 64. n.t. : 160, 174 15.05.2019 01.01.2020 65. n.t. : 91 07.10.2021 01.01.2022 66. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 67. n.t. : 6/u, 28/2 13.10.2023 09.12.2023
+62\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 14.05.2019 14.05.2019 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d) 64. n.t. : 160, 174 15.05.2019 01.01.2020 65. n.t. : 91 07.10.2021 01.01.2022 66. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 67. n.t. : 6/u, 28/2 13.10.2023 09.12.2023 68. n. : 183/6 01.11.2024 20.01.2025
