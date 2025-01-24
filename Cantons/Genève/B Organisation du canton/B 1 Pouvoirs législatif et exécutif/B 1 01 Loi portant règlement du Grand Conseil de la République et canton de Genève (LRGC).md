@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2025-01-01"
+version_date: "2025-01-25"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -1080,7 +1080,7 @@ Après que le procès-verbal a été approuvé, la minute en est signée par le 
 
 <sup>4</sup> Si cette correspondance concerne un point précis de l’ordre du jour, elle figurera à ce point du Mémorial.
 
-<sup>5</sup> Un député, appuyé par 20 collègues, peut demander la lecture d’une lettre. Si celle-ci concerne un point précis de l’ordre du jour, elle sera lue à ce point. Aucun débat ne peut être ouvert à la suite de cette lecture.
+<sup>5</sup> Un député, appuyé par 20 collègues, peut demander la lecture d’une lettre n’excédant pas 2 500 signes, espaces non compris. Si celle-ci concerne un point précis de l’ordre du jour, elle sera lue à ce point. Aucun débat ne peut être ouvert à la suite de cette lecture.<sup>(157)</sup>
 
 <sup>6</sup> Après 10 ans, la correspondance est déposée aux Archives d’Etat de Genève<sup>(103)</sup>.
 
@@ -2860,3 +2860,4 @@ Modifications :
 | 154.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 | 22.03.2024 22.03.2024 |
 | 155.  n.t. : 18 | 30.05.2024 24.08.2024 |
 | 156.  n.t. : 192/3, 201A/7 | 21.06.2024 14.09.2024 |
+| 157.  n.t. : 103/5 | 21.11.2024 25.01.2025 |
