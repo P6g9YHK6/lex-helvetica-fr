@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -32,8 +32,6 @@
 | [152.512.05](152.512.05%20Arr%C3%AAt%C3%A9%20concernant%20le%20groupe%20de%20confiance%20de%20l%27Etat%20de%20Neuch%C3%A2tel.md) | Arrêté concernant le groupe de confiance de l'Etat de Neuchâtel |  | 1999-02-24 | 2021-05-25 |
 | [152.513](152.513%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20dans%E2%80%A6%20%28RSten%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement | RSten | 2006-01-01 | 2024-03-01 |
 | [152.513.1](152.513.1%20Arr%C3%AAt%C3%A9%20pr%C3%A9cisant%20le%20statut%20du%20personnel%20enseignant%20des%20institutions%20pour%20enfants%20et%20adolescents.md) | Arrêté précisant le statut du personnel enseignant des institutions pour enfants et adolescents |  | 1997-01-01 | 2024-03-01 |
-| [152.513.2](152.513.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20chef%20de%20laboratoire%2C%20de%20chef%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de chef de laboratoire, de chef de bureau de construction ou de bureau de calcul à la division supérieure de l'Ecole d'ingénieurs du canton de Neuchâtel ETS |  | 1984-11-14 | 2024-03-01 |
 | [152.513.3](152.513.3%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20ma%C3%AEtre%20titulaire%20de%20laboratoire%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de maître titulaire de laboratoire ou de bureau de construction des écoles professionnelles et des écoles de métiers |  | 1990-08-01 | 2024-03-01 |
-| [152.513.41](152.513.41%20Arr%C3%AAt%C3%A9%20concernant%20les%20obligations%20horaires%20li%C3%A9es%20%C3%A0%20la%20fonction%20de%20ma%C3%AEtre%20de%20th%C3%A9orie%20titulaire%20d%27un%E2%80%A6.md) | Arrêté concernant les obligations horaires liées à la fonction de maître de théorie titulaire d'un laboratoire d'informatique dans les établissements d'enseignement professionnel |  | 1996-08-01 | 2024-03-01 |
 | [152.513.42](152.513.42%20Arr%C3%AAt%C3%A9%20concernant%20les%20assistantes%20ou%20assistants%20techniques%20et%20les%20responsables%20de%20domaine%20du%20Centre%E2%80%A6.md) | Arrêté concernant les assistantes ou assistants techniques et les responsables de domaine du Centre de formation professionnelle neuchâtelois |  | 1998-01-28 | 2022-07-01 |
 | [152.513.7](152.513.7%20Arr%C3%AAt%C3%A9%20concernant%20le%20statut%20des%20enseignants%20porteurs%20d%27un%20titre%20HES%20reconnu.md) | Arrêté concernant le statut des enseignants porteurs d'un titre HES reconnu |  | 2002-08-01 | 2024-03-01 |
