@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -26,4 +26,3 @@
 | [841.251](841.251%20D%C3%A9cret%20autorisant%20la%20prolongation%20de%20la%20dur%C3%A9e%20de%20validit%C3%A9%20des%20d%C3%A9crets%20adopt%C3%A9s%20apr%C3%A8s%20la%20fin%E2%80%A6.md) | Décret autorisant la prolongation de la durée de validité des décrets adoptés après la fin de l'année 1953 et concernant l'aide à la construction de logements à loyer modeste |  | 1983-06-20 | 1983-06-20 |
 | [841.26](841.26%20D%C3%A9cret%20concernant%20l%27encouragement%20%C3%A0%20la%20construction%20de%20logements.md) | Décret concernant l'encouragement à la construction de logements |  | 2005-05-31 | 2024-03-01 |
 | [841.300](841.300%20R%C3%A8glement%20d%27application%20des%20d%C3%A9crets%20concernant%20l%27aide%20%C3%A0%20la%20construction%20de%20logements%20%C3%A0%20loyer%E2%80%A6.md) | Règlement d'application des décrets concernant l'aide à la construction de logements à loyer modeste des 24 mai 1954, 12 février 1957, 21 mai 1959, 23 octobre 1961, 13 avril 1965 et 25 mars 1968 |  | 2004-06-01 | 2024-03-01 |
-| [841.301](841.301%20Arr%C3%AAt%C3%A9%20portant%20r%C3%A9vision%20du%20r%C3%A8glement%20d%27application%20des%20d%C3%A9crets%20concernant%20l%27aide%20%C3%A0%20la%20construction%E2%80%A6.md) | Arrêté portant révision du règlement d'application des décrets concernant l'aide à la construction de logements à loyer modeste des 24 mai 1954, 12 février 1957, 21 mai 1959, 23 octobre 1961, 13 avril 1965 et 25 mars 1968 |  | 1979-02-15 | 2024-03-01 |
