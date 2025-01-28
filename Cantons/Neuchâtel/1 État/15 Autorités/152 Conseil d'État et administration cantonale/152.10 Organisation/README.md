@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -12,7 +12,6 @@
 | [152.100.0](152.100.0%20Arr%C3%AAt%C3%A9%20fixant%20les%20attributions%20et%20l%27organisation%20des%20d%C3%A9partements%20et%20de%20la%20chancellerie%20d%27Etat.md) | Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat |  | 2006-01-01 | 2024-06-01 |
 | [152.100.00](152.100.00%20R%C3%A8glement%20protocolaire%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel.md) | Règlement protocolaire de la République et Canton de Neuchâtel |  | 2003-07-07 | 2023-01-01 |
 | [152.100.001](152.100.001%20R%C3%A8glement%20sur%20l%27organisation%20du%20Conseil%20d%27Etat.md) | Règlement sur l'organisation du Conseil d'Etat |  | 2005-03-16 | 2008-06-01 |
-| [152.100.002](152.100.002%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20de%20la%20r%C3%A9forme%20de%20l%27Etat.md) | Arrêté sur l'organisation de la réforme de l'Etat |  | 2006-03-08 | 2024-03-01 |
 | [152.100.003](152.100.003%20R%C3%A8glement%20de%20gestion%20op%C3%A9rationnelle%20des%20services%20de%20l%27administration%20cantonale%E2%80%A6%20%28R%C3%A8glement%20GestionNE%29.md) | Règlement de gestion opérationnelle des services de l'administration cantonale neuchâteloise | Règlement GestionNE | 2013-01-01 | 2024-07-01 |
 | [152.100.01](152.100.01%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20l%E2%80%99%C3%A9conomie%2C%20de%20la%20s%C3%A9curit%C3%A9%20et%20de%20la%20culture%20%28RO-DESC%29.md) | Règlement d’organisation du Département de l’économie, de la sécurité et de la culture | RO-DESC | 2006-02-20 | 2024-03-01 |
 | [152.100.02](152.100.02%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20l%E2%80%99emploi%20et%20de%20la%20coh%C3%A9sion%20sociale%20%28RO-DECS%29.md) | Règlement d’organisation du Département de l’emploi et de la cohésion sociale | RO-DECS | 2010-04-01 | 2024-03-01 |
