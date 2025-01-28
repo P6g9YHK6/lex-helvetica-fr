@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [601.01](601.01%20Arr%C3%AAt%C3%A9%20fixant%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitation%20accord%C3%A9s%20par%20l%27Etat.md) | Arrêté fixant des conditions pour le calcul des subsides d'exploitation accordés par l'Etat |  | 1994-01-01 | 2024-03-01 |
 | [601.02](601.02%20Arr%C3%AAt%C3%A9%20pr%C3%A9cisant%20le%20champ%20d%27application%20de%20la%20LFinEC%20aux%20%C3%A9tablissements%20autonomes%20de%20droit%20public%E2%80%A6.md) | Arrêté précisant le champ d'application de la LFinEC aux établissements autonomes de droit public relevant de l'Etat |  | 2015-01-01 | 2024-06-01 |
 | [601.03](601.03%20Arr%C3%AAt%C3%A9%20concernant%20le%20pilotage%20des%20investissements%20de%20l%27Etat.md) | Arrêté concernant le pilotage des investissements de l'Etat |  | 2012-03-26 | 2012-03-26 |
-| [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20%C5%93uvre%20de%20la%20LFinEC%20et%20du%20RLFinEC.md) | Arrêté concernant la mise en œuvre de la LFinEC et du RLFinEC |  | 1992-01-01 | 2017-02-01 |
 | [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCFI%29.md) | Loi sur le contrôle des finances | LCCFI | 2007-01-01 | 2025-01-01 |
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2024-06-01 |
 | [601.50](601.50%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20des%20finances.md) | Règlement sur le contrôle des finances |  | 2005-01-01 | 2024-03-01 |
@@ -27,7 +26,6 @@
 | [601.720](601.720%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20les%20march%C3%A9s%20publics%20%28RELCMP%29.md) | Règlement d’exécution de la loi cantonale sur les marchés publics | RELCMP | 2005-05-25 | 2013-08-01 |
 | [601.73](601.73%20Arr%C3%AAt%C3%A9%20concernant%20les%20publications%20sur%20le%20site%20Internet%20des%20collectivit%C3%A9s%20publiques%20suisses%E2%80%A6%20%28Asimap%29.md) | Arrêté concernant les publications sur le site Internet des collectivités publiques suisses consacré aux marchés publics | Asimap | 2008-01-28 | 2013-08-01 |
 | [601.74](601.74%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20d%27une%20commission%20de%20coordination%20pour%20la%20planification%20des%20march%C3%A9s%20publics%E2%80%A6.md) | Arrêté portant création d'une commission de coordination pour la planification des marchés publics dans le secteur de la construction |  | 2010-06-28 | 2013-08-01 |
-| [601.75](601.75%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20l%27autorit%C3%A9%20comp%C3%A9tente%20pour%20prononcer%20une%20sanction%20selon%20l%27article%2013%20de%20la%20loi%E2%80%A6%20%28LTN%29.md) | Arrêté désignant l'autorité compétente pour prononcer une sanction selon l'article 13 de la loi sur le travail au noir (LTN) |  | 2016-07-01 | 2021-05-25 |
 | [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 2023-01-01 |
 | [601.80](601.80%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20subventions%20%28RELSub%29.md) | Règlement d'exécution de la loi sur les subventions | RELSub | 2003-02-05 | 2024-03-01 |
 | [601.9](601.9%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%E2%80%99accord-cadre%20pour%20la%20collaboration%E2%80%A6%20%28ACI%29.md) | Décret portant adhésion du canton de Neuchâtel à l’accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges (ACI) |  | 2006-08-23 | 2006-08-23 |
