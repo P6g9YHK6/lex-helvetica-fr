@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [814.01](814.01%20Ordonnance%20portant%20application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%E2%80%99environnement.md) | Ordonnance portant application de la loi fédérale sur la protection de l’environnement |  | 2002-01-01 | 2024-06-01 |
-| [814.015](814.015%20Loi%20sur%20les%20d%C3%A9chets%20et%20les%20sites%20pollu%C3%A9s%20%28Loi%20sur%20les%20d%C3%A9chets%2C%20LDSP%29.md) | Loi sur les déchets et les sites pollués | Loi sur les déchets, LDSP | 2004-01-01 | 2021-03-01 |
+| [814.015](814.015%20Loi%20sur%20les%20d%C3%A9chets%20et%20les%20sites%20pollu%C3%A9s%20%28Loi%20sur%20les%20d%C3%A9chets%2C%20LDSP%29.md) | Loi sur les déchets et les sites pollués | Loi sur les déchets, LDSP | 2004-01-01 | 2025-02-01 |
 | [814.015.61](814.015.61%20Arr%C3%AAt%C3%A9%20concernant%20l%27alimentation%20du%20fonds%20pour%20la%20gestion%20des%20d%C3%A9chets.md) | Arrêté concernant l'alimentation du fonds pour la gestion des déchets |  | 2000-01-01 | 2021-01-01 |
 | [814.02](814.02%20Ordonnance%20concernant%20les%20mesures%20de%20lutte%20contre%20la%20pollution%20de%20l%27air%20par%20des%20poussi%C3%A8res%20fines.md) | Ordonnance concernant les mesures de lutte contre la pollution de l'air par des poussières fines |  | 2007-01-01 | 2007-01-01 |
 | [814.12](814.12%20Ordonnance%20sur%20la%20protection%20des%20sols.md) | Ordonnance sur la protection des sols |  | 2008-01-01 | 2017-09-12 |
