@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [340.07.1](340.07.1%20R%C3%A8glement%20sur%20le%20droit%20disciplinaire%20applicable%20aux%20personnes%20d%C3%A9tenues%20avant%20jugement%E2%80%A6%20%28RDD%29.md) | Règlement sur le droit disciplinaire applicable aux personnes détenues avant jugement et condamnées | RDD | 2007-10-05 | 2020-01-01 |
 | [340.07.2](340.07.2%20R%C3%A8glement%20sur%20le%20droit%20disciplinaire%20applicable%20aux%20personnes%20mineures%20et%20aux%20jeunes%E2%80%A6%20%28RDDMin-VD%29.md) | Règlement sur le droit disciplinaire applicable aux personnes mineures et aux jeunes adultes détenus provisoirement ou faisant l'objet d'une condamnation prononcée en vertu du droit pénal des mineurs et détenues dans l'Etablissement de détention concordataire du Canton de Vaud | RDDMin-VD | 2014-06-20 | 2014-06-20 |
 | [340.07.3](340.07.3%20R%C3%A8glement%20sur%20le%20statut%20des%20personnes%20d%C3%A9tenues%20plac%C3%A9es%20dans%20un%20%C3%A9tablissement%20de%20d%C3%A9tention%20pour%E2%80%A6%20%28RSDMin%29.md) | Règlement sur le statut des personnes détenues placées dans un établissement de détention pour mineurs | RSDMin | 2014-05-19 | 2019-01-01 |
+| [340.11.6](340.11.6%20R%C3%A8glement%20sur%20les%20agents%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9e%20intervenant%20dans%20les%20%C3%A9tablissements%20p%C3%A9nitentiaires%20%28Rs%C3%A9cEP%29.md) | Règlement sur les agents de sécurité privée intervenant dans les établissements pénitentiaires | RsécEP | 2025-02-01 | 2025-02-01 |
