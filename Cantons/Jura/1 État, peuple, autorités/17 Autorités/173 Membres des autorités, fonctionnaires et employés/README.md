@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2023-08-01 |
+| [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2025-02-01 |
 | [173.111](173.111%20Ordonnance%20sur%20le%20personnel%20de%20l%27Etat%20%28OPer%29.md) | Ordonnance sur le personnel de l'Etat | OPer | 2012-01-01 | 2024-11-01 |
 | [173.113.2](173.113.2%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20I%E2%80%99Economie%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de I’Economie et de la Coopération concernant l’engagement d’employés de I’Etat financé totalement par le Fonds de I’assurance-chômage |  | 1997-02-19 | 1997-02-19 |
 | [173.113.3](173.113.3%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20l%E2%80%99Education%20concernant%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de l’Education concernant l’engagement d’employés de l’Etat, rattachés à la section d’archéologie et de paléontologie de l’Office cantonal de la culture, dont le financement est assuré par la Confédération dans le cadre du projet A16 |  | 2006-01-01 | 2006-01-01 |
