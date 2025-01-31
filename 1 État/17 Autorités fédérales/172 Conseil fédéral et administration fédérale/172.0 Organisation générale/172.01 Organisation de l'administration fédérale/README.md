@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [172.010.58](172.010.58%20Ordonnance%20sur%20la%20coordination%20de%20la%20transformation%20num%C3%A9rique%20et%20la%20gouvernance%20de%20l%27informatique%E2%80%A6.md) | Ordonnance du 25 novembre 2020 sur la coordination de la transformation numérique et la gouvernance de l'informatique dans l'administration fédérale (Ordonnance sur la transformation numérique et l'informatique, OTNI) | OTNI | 2021-01-01 | 2024-07-01 ([RO 2024 224](https://fedlex.data.admin.ch/eli/oc/2024/224)) |
 | [172.010.59](172.010.59%20Ordonnance%20sur%20les%20syst%C3%A8mes%20de%20gestion%20des%20donn%C3%A9es%20d%27identification%20et%20les%20services%20d%27annuaires%E2%80%A6%20%28OIAM%29.md) | Ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d'identification et les services d'annuaires de la Confédération (OIAM) | OIAM | 2017-01-01 | 2024-01-01 ([RO 2023 738](https://fedlex.data.admin.ch/eli/oc/2023/738)) |
 | [172.010.60](172.010.60%20Ordonnance%20sur%20le%20traitement%20des%20donn%C3%A9es%20dans%20le%20syst%C3%A8me%20de%20gestion%20des%20mandats%20du%20Service%E2%80%A6.md) | Ordonnance du 20 juin 2018 sur le traitement des données dans le système de gestion des mandats du Service linguistique DFAE |  | 2018-08-01 | 2023-09-01 ([RO 2022 568](https://fedlex.data.admin.ch/eli/oc/2022/568)) |
+| [172.010.8](172.010.8%20Ordonnance%20sur%20l%E2%80%99organisation%20de%20crise%20de%20l%E2%80%99administration%20f%C3%A9d%C3%A9rale%20%28OCAF%29.md) | Ordonnance du 20 décembre 2024 sur l’organisation de crise de l’administration fédérale (OCAF) | OCAF | 2025-02-01 | 2025-02-01 ([RO 2025 6](https://fedlex.data.admin.ch/eli/oc/2025/6)) |
 | [172.018](172.018%20Ordonnance%20concernant%20l%27ex%C3%A9cution%2C%20dans%20les%20pays%20en%20d%C3%A9veloppement%2C%20de%20programmes%20et%20de%20projets%E2%80%A6.md) | Ordonnance du 14 août 1991 concernant l'exécution, dans les pays en développement, de programmes et de projets en faveur de l'environnement global |  | 1991-08-15 | 2022-01-01 ([RO 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [172.019](172.019%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99utilisation%20des%20moyens%20%C3%A9lectroniques%20pour%20l%E2%80%99ex%C3%A9cution%20des%20t%C3%A2ches%E2%80%A6%20%28LMETA%29.md) | Loi fédérale du 17 mars 2023 sur l’utilisation des moyens électroniques pour l’exécution des tâches des autorités (LMETA) | LMETA | 2024-01-01 | 2024-01-01 ([RO 2023 682](https://fedlex.data.admin.ch/eli/oc/2023/682)) |
 | [172.019.1](172.019.1%20Ordonnance%20sur%20l%E2%80%99utilisation%20de%20moyens%20%C3%A9lectroniques%20pour%20l%E2%80%99ex%C3%A9cution%20des%20t%C3%A2ches%20des%20autorit%C3%A9s%20%28OMETA%29.md) | Ordonnance du 22 novembre 2023 sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités (OMETA) | OMETA | 2024-01-01 | 2024-01-01 ([RO 2023 754](https://fedlex.data.admin.ch/eli/oc/2023/754)) |
