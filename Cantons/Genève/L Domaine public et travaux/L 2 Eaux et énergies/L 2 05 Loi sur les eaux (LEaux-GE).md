@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2024-11-02"
+version_date: "2025-02-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -378,7 +378,9 @@ Le prélèvement de l’eau au moyen d’installations est soumis, quelle que so
 
 L’extraction de matériaux du lit des cours d’eau au moyen d’installations permanentes ou à des fins commerciales ou industrielles est interdite, à moins qu'elle ne nuise pas aux fonctions des cours d'eau et à la sécurité des biens et des personnes.
 
-## Titre IV<sup>(21)</sup> Renaturation des cours d’eau et des rives Chapitre I<sup>(35)</sup> Programme 
+## Titre IV<sup>(21)</sup> Renaturation des cours d’eau et des rives
+
+## Chapitre I<sup>(35)</sup> Programme
 
 ### Art. 43<sup>(21)</sup> But <a id="art-43"></a>
 
@@ -437,7 +439,9 @@ Le fonds cantonal contribue au financement du programme de renaturation; notamme
 
 ## [Art. 49, 50, 51, 52]<sup>(21)</sup>
 
-## Titre V<sup>(21)</sup> Evacuation et traitement des eaux Chapitre I<sup>(19)</sup> Systèmes d’assainissement 
+## Titre V<sup>(21)</sup> Evacuation et traitement des eaux
+
+## Chapitre I<sup>(19)</sup> Systèmes d’assainissement
 
 ### Art. 53<sup>(19)</sup> Notion de système d’assainissement <a id="art-53"></a>
 
@@ -744,10 +748,9 @@ Les propriétaires des installations privées sont responsables vis-à-vis des p
 
 <sup>1</sup> La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants maximums figurent dans le tableau suivant :
 
-Prix au m<sup>3</sup> Consommation d’eau Taxe annuelle
-
-| potable | [fr./an] | supplémentaire |
+| Consommation d’eau | Taxe annuelle | Prix au m3 |
 |---|---|---|
+| potable | [fr./an] | supplémentaire |
 | [m3/an] | [fr./m3] |
 | 0 à 100 | 268 | – |
 | 100 à 500 | 268 | 3,35 |
@@ -767,7 +770,7 @@ Prix au m<sup>3</sup> Consommation d’eau Taxe annuelle
 
 <sup>1</sup> La taxe unique de raccordement est exigible pour toute nouvelle construction ou pour toute construction existante, y compris toute voirie publique, lors de son raccordement au réseau secondaire.
 
-<sup>2</sup> La taxe unique de raccordement est perçue par l’Etat au nom et pour le compte du fonds lors de la délivrance de l’autorisation de construire ou lors du raccordement d’une construction existante au réseau secondaire. Dans les zones de développement industriel gérées par la Fondation pour les terrains industriels de Genève, celle-ci perçoit la taxe de raccordement au nom et pour le compte du fonds.
+<sup>2</sup> La taxe unique de raccordement est fixée par décision du département lors de la délivrance de l’autorisation de construire ou lors du raccordement d’une construction existante au réseau secondaire. Elle est perçue directement par le fonds intercommunal d’assainissement.<sup>(44)</sup>
 
 <sup>3</sup> En cas de changement des conditions ayant prévalu au moment du calcul initial de la taxe, une taxe complémentaire est perçue proportionnellement à l’augmentation des surfaces et/ou des unités de raccordement et/ou du débit maximal rejeté.
 
@@ -802,9 +805,9 @@ La taxe unique de raccordement est constituée des deux composantes suivantes :
 
 <sup>1</sup> La taxe annuelle d’utilisation est exigible pour toute construction nouvelle ou existante, y compris toute voirie publique, dès qu’elle est raccordée au réseau public d’évacuation des eaux.
 
-<sup>2</sup> La taxe d’utilisation du réseau est perçue par les services et entreprises de distribution d’eau au nom et pour le compte du fonds auquel elle est versée.
+<sup>2</sup> La taxe d’utilisation du réseau est perçue par les services et entreprises de distribution d’eau au nom et pour le compte du fonds intercommunal d’assainissement, auquel elle est versée.<sup>(44)</sup>
 
-<sup>3</sup> Pour les voiries publiques, la taxe est perçue par l’Etat au nom et pour le compte du fonds.
+<sup>3</sup> Pour les voiries publiques, la taxe est perçue par le fonds intercommunal d’assainissement.<sup>(44)</sup>
 
 ### Art. 94<sup>(35)</sup> Calcul de la taxe d’utilisation <a id="art-94"></a>
 
@@ -816,7 +819,7 @@ La taxe unique de raccordement est constituée des deux composantes suivantes :
 | [m3/an] | [fr./m3] |
 | 0 à 100 | 128 | – |
 | 100 à 500 | 128 | 1,57 |
-| 500 à 5 000 | 1,19 |
+| 500 à 5 000 | 756 | 1,19 |
 | 5 000 à 20 000 | 6 111 | 1,02 |
 | > 20 000 | 21 411 | 0,90 |
 
@@ -1032,9 +1035,7 @@ A l'exception des cas où la loi prévoit une procédure d'opposition, toute dé
 
 ### Art. 150<sup>(3)</sup> <a id="art-150"></a>
 
-## Titre VII Dispositions transitoires et finales
-
-## Chapitre I Dispositions transitoires
+## Titre VII Dispositions transitoires et finales Chapitre I Dispositions transitoires 
 
 ### Art. 151 Rétroactivité <a id="art-151"></a>
 
@@ -1106,7 +1107,9 @@ Sont abrogés :
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur 
 
-L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil fédéral le 08.01.1962 Modifications : 1. n.t. : 8/2 phr. 1, 108/2 phr. 2 19.04.1963 31.05.1963 2. a. : 131, 132, 133/1, 133/2 (d. : 133/3 >> 06.12.1968 01.03.1969 133), 134, 135, 138, 139, 140, 141, 142, 144, 145, 146, 147 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 09.10.1969 22.11.1969 149;
+L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil fédéral le 08.01.1962 Modifications :
+
+1\. n.t. : 8/2 phr. 1, 108/2 phr. 2 19.04.1963 31.05.1963 2. a. : 131, 132, 133/1, 133/2 (d. : 133/3 >> 06.12.1968 01.03.1969 133), 134, 135, 138, 139, 140, 141, 142, 144, 145, 146, 147 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 09.10.1969 22.11.1969 149;
 
 - a. : 150 4. n.t. : section 2 du chap. IV du titre V, 29.05.1970 21.06.1971 137/1;
 - a. : 137/3, section 3 du chap IV du titre V, 143, 148 5. n.t. : 78, 114; a. : 80 11.01.1974 23.02.1974 6. n.t. : 26 12.12.1975 24.01.1976 7. n.t. : 122/1 phr. 1 04.06.1976 01.01.1977 8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 >> 24.06.1977 06.08.1977 71/2-3) 9. n.t. : 49/2, 59/2, 60 06.12.1979 19.01.1980 10. n.t. : 122/1 phr. 1, 122/2 21.04.1983 18.06.1983 11. n.t. : 25 05.06.1987 01.08.1987 12. n.t. : 108/2 14.04.1988 11.06.1988 13. n. : 32A, 32B; 17.06.1988 13.08.1988 n.t. : 3, chap. III du titre I, 5, 26/2, 30, 31, 32, 33/2, 36, 37/1, 47/2, 72, 108, 109, 113/2;
@@ -1117,4 +1120,4 @@ L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil f�
 - a. : chap. I du titre I, chap. II du titre I, chap. III du titre I, titre IV A, 49, 50, 51, 52, 107, 108, 109, 110, 111, 112, 113, 114, 149 22. n.t. : 44/1 05.12.2003 31.01.2004 23. a. : 155/b 17.03.2006 16.05.2006 24. n.t. : rectification selon 7C/1, B 2 05 (15) 30.05.2006 30.05.2006 25. n. : 34 (note); 25.01.2007 01.01.2008 n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a;
 - a. : 34/5, 55/3f, 85, 86, 87, 96, 98 26. n. : 11A; n.t. : 47/b 23.03.2007 01.01.2008 27. n.t. : section 1 du chap. IV du titre VI, 18.09.2008 01.01.2009 130 28. n.t. : rectification selon 7C/1, B 2 05 (7/1, 18.05.2010 18.05.2010 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/4, 15/6, 19/1, 33/5, 38, 39/1 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1, 66/2, 67/1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 152, 154A) 29. a. : 137 26.09.2010 01.01.2011 30. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. IV du titre VI, 130);
 - a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI) 31. a. : 128/2 27.05.2011 27.09.2011 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2012 15.05.2012 (19/3, 45/1) 33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 03.06.2013 03.06.2013 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A) 34. n.t. : 46, 47/a; a. : 48 04.10.2013 01.01.2014 35. n. : chap. I du titre IV, chap. II du titre IV, 29.11.2013 01.01.2015 chap. IIA du titre V, 63A, 63B, 63C, section 1 du chap. IV du titre V, 85, 85A, section 2 du chap. IV du titre V, 86, 87, section 3 du chap. IV du titre V, sous-section 1 de la section 3 du chap. IV du titre V, sous-section 2 de la section 3 du chap. IV du titre V, sous-section 3 de la section 3 du chap. IV du titre V, 96, 98, 154C; n.t. : 45/2, 46/1, 47/c, 58/2, 60 (note), 60/1, 64 (note), 64/2, 76 (note), 76/1, chap. IV du titre V, 84, 88, 89, 90, 91, 92, 93, 94, 95, 97, 129/2;
-- a. : paragraphe 1 du chap. IV du titre V, paragraphe 2 du chap. IV du titre V, paragraphe 3 du chap. IV du titre V, chap. V du titre V 36. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; 22.09.2017 18.11.2017 n.t. : 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7) 42. n.t. : 15/4; 01.09.2023 04.11.2023 a. : 15/5 (d. : 15/6-8 >> 15/5-7) 43. n. : (d. : 1/1e-f >> 1/1f-g) 1/1e, 27A; 30.08.2024 02.11.2024 n.t. : titre III
+- a. : paragraphe 1 du chap. IV du titre V, paragraphe 2 du chap. IV du titre V, paragraphe 3 du chap. IV du titre V, chap. V du titre V 36. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; 22.09.2017 18.11.2017 n.t. : 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7) 42. n.t. : 15/4; 01.09.2023 04.11.2023 a. : 15/5 (d. : 15/6-8 >> 15/5-7) 43. n. : (d. : 1/1e-f >> 1/1f-g) 1/1e, 27A; 30.08.2024 02.11.2024 n.t. : titre III 44. n.t. : 89/2, 93/2, 93/3 01.11.2024 01.02.2025
