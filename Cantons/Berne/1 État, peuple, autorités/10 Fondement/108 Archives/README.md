@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [108.1](108.1%20Loi%20sur%20l%27archivage%20%28LArch%29.md) | Loi sur l'archivage | LArch | 2010-01-01 | 2024-01-01 ([BE 23-073](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4523/pdf_file)) |
+| [108.1](108.1%20Loi%20sur%20l%27archivage%20%28LArch%29.md) | Loi sur l'archivage | LArch | 2010-01-01 | 2025-02-01 ([BE 25-001](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4711/pdf_file)) |
 | [108.111](108.111%20Ordonnance%20sur%20l%27archivage%20%28OArch%29.md) | Ordonnance sur l'archivage | OArch | 2010-01-01 | 2021-07-01 ([BE 21-033](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3859/pdf_file)) |
