@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2025-01-01"
+version_date: "2025-02-15"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -331,7 +331,16 @@ Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés,
 
 <sup>2</sup> Sont notamment considérées comme revenus provenant d’institutions de prévoyance professionnelle les prestations de caisses de prévoyance, des assurances d’épargne et de groupe ainsi que des polices de librepassage.
 
-<sup>3</sup> Les revenus provenant de rentes viagères et les autres revenus périodiques provenant de contrats d'entretien viager sont imposables à raison de 40%.
+<sup>3</sup> Les assurances de rentes viagères ainsi que les contrats de rentes viagères et d’entretien viager sont imposables à raison de leur part de rendement. Celle-ci se détermine comme suit :
+
+- a)  pour les prestations garanties provenant d’assurances de rentes viagères soumises à la loi fédérale sur le contrat d’assurance, du 2 avril 1908, le taux d’intérêt technique maximal (m) défini conformément à l’article 36, alinéa 1, de la loi fédérale sur la surveillance des entreprises d’assurance, du 17 décembre 2004, qui était applicable à la conclusion du contrat est déterminant pendant toute la durée de celui-ci : 1°  si le taux d’intérêt est supérieur à zéro, la part de rendement se calcule au moyen de la formule suivante, en arrondissant le résultat au pourcentage entier le plus proche :
+
+2°  si le taux d’intérêt est nul ou négatif, la part de rendement est de 0%;
+
+- b)  pour les prestations excédentaires réalisées sur les assurances de rentes viagères qui sont soumises à la loi fédérale sur le contrat d’assurance, du 2 avril 1908, elle est de 70%;
+- c)  pour les prestations provenant d’assurances de rentes viagères étrangères ou de contrats de rentes viagères ou d’entretien viager, le rendement annualisé, augmenté de 0,5 point de pourcentage, des obligations émises par la Confédération pour une période de 10 ans (r) au cours de l’année fiscale concernée et des 9 années précédentes est déterminant : 1°  si le rendement est supérieur à zéro, la part de rendement se calcule au moyen de la formule suivante, en arrondissant le résultat au pourcentage entier le plus proche :
+
+2°  si le rendement est nul ou négatif, la part de rendement est de 0%.<sup>(35)</sup>
 
 <sup>4</sup> L'article 27, lettre b, est réservé.
 
@@ -444,7 +453,7 @@ Sont déduites du revenu la pension alimentaire versée au conjoint divorcé, s�
 Sont déduits du revenu :
 
 - a)  les intérêts des dettes échus pendant la période déterminante à concurrence du rendement de la fortune augmenté de 50 000 francs, à l'exclusion des intérêts des prêts qu'une société de capitaux accorde à une personne physique la touchant de près ou ayant une participation déterminante à son capital et dont les conditions diffèrent de façon importante des clauses habituellement convenues dans les relations d'affaires entre tiers; dans ce cas, seule la part excédentaire n’est pas déductible. L'article 30, lettre j, demeure réservé;
-- b)  les charges durables et 40% des rentes viagères versées par le débirentier;
+- b)  les charges durables et la part de rendement au sens de l’article 25, alinéa 3, lettre c, des prestations fondées sur des contrats de rentes viagères ou d’entretien viager;<sup>(35)</sup>
 - c)  les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
 - d)  les frais nécessaires à l’entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d’assurances relatives à ces immeubles et les frais d’administration par des tiers. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes.
 
@@ -536,14 +545,15 @@ Lorsqu’une personne est à charge de plusieurs contribuables, la déduction es
 
 Déduction
 
-Revenu déterminant simple majorée (un époux (deux époux rentier) rentiers)
+Revenu déterminant
 
-| 0 fr. | à | 57 500 fr.      10 000 fr. | 11 500 fr. |
-|---|---|---|---|
-| 57 501 fr. | à | 65 200 fr.        8 000 fr. | 9 200 fr. |
-| 65 201 fr. | à | 73 600 fr.        6 000 fr. | 6 900 fr. |
-| 73 601 fr. | à | 82 200 fr.        4 000 fr. | 4 600 fr. |
-| 82 201 fr. | à | 92 000 fr.        2 000 fr. | 2 300 fr. |
+| simple (un époux rentier) | majorée (deux époux rentiers) | | | |
+|---|---|---|---|---|
+| 0 fr. | à | 57 500 fr. | 10 000 fr. | 11 500 fr. |
+| 57 501 fr. | à | 65 200 fr. | 8 000 fr. | 9 200 fr. |
+| 65 201 fr. | à | 73 600 fr. | 6 000 fr. | 6 900 fr. |
+| 73 601 fr. | à | 82 200 fr. | 4 000 fr. | 4 600 fr. |
+| 82 201 fr. | à | 92 000 fr. | 2 000 fr. | 2 300 fr. |
 
 <sup>2</sup> Peuvent faire valoir la même déduction d'un montant maximal de 10 000 francs, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de fait remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, et dont ils assurent pour l'essentiel l'entretien.
 
@@ -562,9 +572,7 @@ Revenu déterminant Déduction
 
 #### Art. 41 Taux de l’impôt <a id="art-41"></a>
 
-<sup>1</sup> L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après :
-
-Taux de Revenu déterminant la tranche
+<sup>1</sup> L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après : Taux de Revenu déterminant la tranche
 
 | 0 fr. | à | 17 493 fr. | 0,00% |
 |---|---|---|---|
@@ -800,12 +808,11 @@ tranche
 | 888 470 fr. à      1 110 586 fr. | 3,19‰ | 708,55 fr. | 2 904,20 fr. | 2,62‰ |
 | 1 110 587 fr. à     1 332 703 fr. | 3,40‰ | 755,20 fr. | 3 659,40 fr. | 2,75‰ |
 | 1 332 704 fr. à     1 665 879 fr. | 3,61‰ | 1 202,75 fr. | 4 862,15 fr. | 2,92‰ |
+| 3,83‰ | tendant vers |
 
-3,83‰ plus de 1 665 879 fr. tendant vers 3,83‰<sup>(27)</sup>
+plus de 1 665 879 fr. 3,83‰<sup>(27)</sup>
 
-<sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
-
-Impôt Taux réel du Taux de la
+<sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun. Impôt Taux réel du Taux de la
 
 | Tranches | maximum | Impôt total |
 |---|---|---|
@@ -825,8 +832,9 @@ tranche
 | 1 110 587 fr. à     1 332 703 fr. | 0,6800‰ | 151,05 fr. | 469,65 fr. | 0,3524‰ |
 | 1 332 704 fr. à     1 665 879 fr. | 0,7225‰ | 240,70 fr. | 710,35 fr. | 0,4264‰ |
 | 1 665 880 fr. à     3 331 758 fr. | 0,9563‰ | 1 593,10 fr. | 2 303,45 fr. | 0,6914‰ |
+| 1,1475‰ | tendant vers |
 
-1,1475‰ plus de 3 331 758 fr. tendant vers 1,1475‰<sup>(27)</sup>
+plus de 3 331 758 fr. 1,1475‰<sup>(27)</sup>
 
 Il n'est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -1042,3 +1050,4 @@ Modifications et commentaires :
 | 32. n.t. : 30/d | 13.10.2023 01.01.2024 |
 | 33. n.t. : 34/d | 23.11.2023 01.01.2024 |
 | 34. n.t. : 41/1 | 24.11.2024 01.01.2025 |
+| 35. n.t. : 25/3, 34/b | 13.12.2024 15.02.2025 |
