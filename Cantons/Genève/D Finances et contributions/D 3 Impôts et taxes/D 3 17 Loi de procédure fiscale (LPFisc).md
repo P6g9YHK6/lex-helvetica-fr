@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2025-01-20"
+version_date: "2025-02-15"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -361,7 +361,7 @@ Il doit signer personnellement la déclaration et la remettre au département, a
 
 - a)  l’employeur, sur ses prestations au travailleur;
 - b)  les créanciers et les débiteurs, sur l’état, le montant, les intérêts des dettes et créances, ainsi que sur les sûretés dont elles sont assorties;
-- c)  les assureurs, sur la valeur de rachat des assurances et sur les prestations payées ou dues en vertu de contrats d’assurance;
+- c)  les assureurs, sur la valeur de rachat des assurances et sur les prestations payées ou dues en vertu de contrats d’assurance; pour les assurances de rentes viagères soumises à la loi fédérale sur le contrat d’assurance, du 2 avril 1908, ils doivent fournir en outre une attestation sur l’année de la conclusion du contrat, sur le montant de la rente viagère garantie, sur la part totale de rendement imposable au sens de l’article 25, alinéa 3, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, ainsi que sur les prestations excédentaires et la part de rendement provenant de ces prestations au sens de l’article 25, alinéa 3, lettre b, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009;<sup>(46)</sup>
 - d)  les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et autres personnes qui ont ou avaient la possession ou l’administration de la fortune du contribuable, sur cette fortune et ses revenus;
 - e)  les personnes qui sont ou étaient en relation d’affaires avec le contribuable, sur leurs prétentions et prestations réciproques.
 
@@ -995,4 +995,4 @@ Modifications et commentaire :
 | a.   annulation de la loi 11803 (ad 34/1e, | — | — |
 |---|---|---|
 
-34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024 45. n. : 41/4 01.11.2024 20.01.2025
+34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024 45. n. : 41/4 01.11.2024 20.01.2025 46. n.t. : 32/1c 13.12.2024 15.02.2025
