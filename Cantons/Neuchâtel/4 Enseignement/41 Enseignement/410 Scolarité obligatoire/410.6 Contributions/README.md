@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
@@ -10,6 +10,3 @@
 |---|---|---|---|---|
 | [410.610](410.610%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9colages%20dans%20les%20%C3%A9coles%20publiques%20du%20canton.md) | Arrêté concernant les écolages dans les écoles publiques du canton |  | 2005-01-01 | 2024-03-01 |
 | [410.610.2](410.610.2%20Arr%C3%AAt%C3%A9%20instituant%20un%20partenariat%20flexible%20entre%20entreprises%20et%20institutions%20formatrices%E2%80%A6.md) | Arrêté instituant un partenariat flexible entre entreprises et institutions formatrices et les établissements scolaires |  | 2020-08-17 | 2022-08-01 |
-| [410.610.4](410.610.4%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20prise%20en%20charge%20par%20l%27Etat%20d%27%C3%A9colages%20incombant%20aux%20communes.md) | Arrêté relatif à la prise en charge par l'Etat d'écolages incombant aux communes |  | 1993-02-01 | 2024-03-01 |
-| [410.612](410.612%20Arr%C3%AAt%C3%A9%20concernant%20le%20remboursement%20des%20contributions%20communales%20en%20mati%C3%A8re%20d%27enseignement.md) | Arrêté concernant le remboursement des contributions communales en matière d'enseignement |  | 1992-08-01 | 2024-03-01 |
-| [410.613](410.613%20Arr%C3%AAt%C3%A9%20fixant%20la%20taxe%20forfaitaire%20annuelle%20pour%20les%20lyc%C3%A9es%20cantonaux%20%28Lyc%C3%A9e%20Blaise-Cendrars%2C%20Lyc%C3%A9e%E2%80%A6.md) | Arrêté fixant la taxe forfaitaire annuelle pour les lycées cantonaux (Lycée Blaise-Cendrars, Lycée Denis-de- Rougemont, Lycée Jean-Piaget) |  | 2021-08-16 | 2021-08-16 |

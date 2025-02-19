@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -15,7 +15,3 @@
 | [832.104](832.104%20Arr%C3%AAt%C3%A9%20concernant%20la%20reconnaissance%20des%20institutions%20pour%20enfants%20atteints%20de%20d%C3%A9ficience%20physique%E2%80%A6.md) | Arrêté concernant la reconnaissance des institutions pour enfants atteints de déficience physique ou mentale ou de troubles du comportement |  | 1982-05-26 | 2024-03-01 |
 | [832.105](832.105%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20pour%20les%20organes%20de%20contr%C3%B4le%20des%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20relevant%E2%80%A6.md) | Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de la formation et des finances |  | 2008-01-01 | 2024-03-01 |
 | [832.107](832.107%20Arr%C3%AAt%C3%A9%20concernant%20la%20gestion%20de%20la%20qualit%C3%A9%20dans%20les%20institutions%20sociales%20%28AGEQIS%29.md) | Arrêté concernant la gestion de la qualité dans les institutions sociales | AGEQIS | 2017-01-01 | 2017-06-01 |
-| [832.12](832.12%20D%C3%A9cret%20concernant%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Décret concernant la Fondation François-Louis Borel |  | 1968-01-12 | 1968-01-12 |
-| [832.121](832.121%20Acte%20constitutif%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Acte constitutif de la Fondation François-Louis Borel |  | 1968-12-06 | 1968-12-06 |
-| [832.122](832.122%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Arrêté concernant l'organisation de la Fondation François-Louis Borel |  | 1969-10-10 | 1969-10-10 |
-| [832.142](832.142%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20collective%20de%20travail%20pour%20m%C3%A9decins-assistant-e-s%20et%20chef-fe-s%E2%80%A6.md) | Arrêté approuvant la convention collective de travail pour médecins-assistant-e-s et chef-fe-s de clinique |  | 2003-04-23 | 2003-04-23 |
