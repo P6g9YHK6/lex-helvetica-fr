@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [901.02](901.02%20Loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20politique%20r%C3%A9gionale%20%28LELPR%29.md) | Loi d'exécution de la loi fédérale sur la politique régionale | LELPR | 2008-01-01 | 2016-11-01 |
 | [901.020](901.020%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20politique%20r%C3%A9gionale%20%28RALELPR%29.md) | Règlement d'application de la loi d'exécution de la loi fédérale sur la politique régionale | RALELPR | 2009-10-01 | 2021-05-25 |
-| [901.11](901.11%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20comp%C3%A9tence%20en%20mati%C3%A8re%20d%27octroi%20des%20aides%20aux%20investissements%20dans%20les%20r%C3%A9gions%E2%80%A6.md) | Arrêté relatif à la compétence en matière d'octroi des aides aux investissements dans les régions de montagne |  | 1999-07-05 | 2021-05-25 |
