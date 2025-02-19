@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2025-01-01 |
-| [410.100](410.100%20R%C3%A8glement%20concernant%20les%20fonds%20sp%C3%A9ciaux%20existant%20dans%20les%20lyc%C3%A9es%20et%20les%20%C3%A9tablissements%E2%80%A6.md) | Règlement concernant les fonds spéciaux existant dans les lycées et les établissements de la formation professionnelle |  | 2009-01-01 | 2024-03-01 |
 | [410.101](410.101%20R%C3%A8glement%20du%20cycle%203%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Règlement du cycle 3 de la scolarité obligatoire |  | 2015-08-17 | 2024-08-19 |
 | [410.102](410.102%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2007-10-25 | 2007-10-25 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20concernant%20le%20subventionnement%20des%20classes%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant le subventionnement des classes dans la scolarité obligatoire |  | 2005-12-21 | 2024-03-01 |
@@ -18,22 +17,13 @@
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20scolarisation%20des%20%C3%A9l%C3%A8ves%20relevant%20du%20domaine%20de%20l%E2%80%99asile%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté relatif à la scolarisation des élèves relevant du domaine de l’asile et des élèves sans-papiers dans la scolarité obligatoire |  | 1993-02-01 | 2024-03-01 |
 | [410.109](410.109%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20place%20d%E2%80%99une%20structure%20de%20suivi%20scolaire%20pour%20les%20enfants%20et%20adolescents%E2%80%A6.md) | Arrêté concernant la mise en place d’une structure de suivi scolaire pour les enfants et adolescents hospitalisés |  | 2011-08-01 | 2024-03-01 |
 | [410.110](410.110%20Arr%C3%AAt%C3%A9%20concernant%20le%20soutien%20imm%C3%A9diat%20et%20temporaire.md) | Arrêté concernant le soutien immédiat et temporaire |  | 2017-08-14 | 2024-03-01 |
-| [410.115](410.115%20Arr%C3%AAt%C3%A9%20relatif%20aux%20droits%20d%27auteurs%20factur%C3%A9s%20%C3%A0%20l%27Etat.md) | Arrêté relatif aux droits d'auteurs facturés à l'Etat |  | 2005-01-01 | 2023-12-15 |
 | [410.131](410.131%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Loi sur l'enseignement secondaire supérieur |  | 2005-05-31 | 2024-03-01 |
 | [410.131.0](410.131.0%20D%C3%A9cret%20concernant%20la%20r%C3%A9organisation%20de%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Décret concernant la réorganisation de l'enseignement secondaire supérieur |  | 2005-01-01 | 2005-01-01 |
-| [410.131.3](410.131.3%20Directive%20concernant%20l%E2%80%99admission%20au%20secondaire%202%20des%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20priv%C3%A9es%20suisses%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Directive concernant l’admission au secondaire 2 des élèves des écoles privées suisses et des élèves scolarisés à domicile |  | 2019-03-22 | 2022-08-01 |
 | [410.131.5](410.131.5%20Arr%C3%AAt%C3%A9%20concernant%20les%20mesures%20pour%20les%20personnes%20vivant%20avec%20un%20handicap%20dans%20la%20formation%E2%80%A6.md) | Arrêté concernant les mesures pour les personnes vivant avec un handicap dans la formation postobligatoire |  | 2008-01-01 | 2024-08-19 |
 | [410.131.6](410.131.6%20R%C3%A8glement%20transitoire%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20concernant%20l%E2%80%99adoption%E2%80%A6%20%28REFOSCOS%29.md) | Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale | REFOSCOS | 2008-01-01 | 2024-12-18 |
-| [410.131.7](410.131.7%20Arr%C3%AAt%C3%A9%20de%20ratification%20de%20deux%20conventions%20tarifaires%20pour%20la%20formation%20scolaire%20sp%C3%A9ciale.md) | Arrêté de ratification de deux conventions tarifaires pour la formation scolaire spéciale |  | 2008-01-23 | 2024-03-01 |
 | [410.132](410.132%20R%C3%A8glement%20de%20la%20CDIP%20sur%20la%20reconnaissance%20des%20certificats%20de%20maturit%C3%A9%20gymnasiale%20%28RRM%29.md) | Règlement de la CDIP sur la reconnaissance des certificats de maturité gymnasiale | RRM | 1995-08-01 | 2018-08-01 |
-| [410.132.1](410.132.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20grilles%20horaires%20de%20la%20maturit%C3%A9%20gymnasiale.md) | Arrêté concernant les grilles horaires de la maturité gymnasiale |  | 1998-08-01 | 2024-03-01 |
-| [410.178](410.178%20D%C3%A9cret%20portant%20adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27harmonisation%20de%20la%20scolarit%C3%A9%E2%80%A6%20%28HarmoS%29.md) | Décret portant adhésion à l'accord intercantonal sur l'harmonisation de la scolarité obligatoire (HarmoS) |  | 2009-08-13 | 2009-08-13 |
-| [410.179](410.179%20D%C3%A9cret%20portant%20adh%C3%A9sion%20%C3%A0%20la%20convention%20scolaire%20romande%20%28CSR%29.md) | Décret portant adhésion à la convention scolaire romande (CSR) |  | 2009-08-13 | 2009-08-13 |
-| [410.180](410.180%20Loi%20portant%20adh%C3%A9sion%20au%20concordat%20intercantonal%20sur%20la%20coordination%20scolaire.md) | Loi portant adhésion au concordat intercantonal sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
 | [410.181](410.181%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-02-02 | 1971-02-02 |
-| [410.182](410.182%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention%20intercantonale%20concernant%20l%27Ecole%20romande%20de%20psychomotricit%C3%A9%20%28ERP%29.md) | Arrêté ratifiant la convention intercantonale concernant l'Ecole romande de psychomotricité (ERP) |  | 1995-05-30 | 1995-05-30 |
 | [410.190](410.190%20Convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves.md) | Convention concernant le changement de domicile des élèves |  | 1907-12-07 | 1907-12-07 |
 | [410.191](410.191%20Annexe%20%C3%A0%20la%20convention%20concernant%20le%20changement%20de%20domicile%20des%20%C3%A9l%C3%A8ves.md) | Annexe à la convention du 7 décembre 1907 concernant le changement de domicile des élèves |  | 1929-10-11 | 1929-10-11 |
-| [410.192](410.192%20Arr%C3%AAt%C3%A9%20ratifiant%20la%20convention%20intercantonale%20r%C3%A9glant%20la%20fr%C3%A9quentation%20d%27une%20%C3%A9cole%20situ%C3%A9e%20dans%20un%E2%80%A6.md) | Arrêté ratifiant la convention intercantonale réglant la fréquentation d'une école située dans un canton autre que celui de domicile |  | 2005-12-12 | 2005-12-12 |
 | [410.192.0](410.192.0%20Convention%20intercantonale%20r%C3%A9glant%20la%20fr%C3%A9quentation%20d%27une%20%C3%A9cole%20situ%C3%A9e%20dans%20un%20canton%20autre%20que%20celui%E2%80%A6.md) | Convention intercantonale réglant la fréquentation d'une école située dans un canton autre que celui de domicile |  | 2005-12-12 | 2019-08-01 |
 | [410.194](410.194%20Arr%C3%AAt%C3%A9%20concernant%20l%27acc%C3%A8s%20aux%20prestations%20du%20Service%20de%20l%27enseignement%20obligatoire%20et%20du%20Service%E2%80%A6.md) | Arrêté concernant l'accès aux prestations du Service de l'enseignement obligatoire et du Service de la formation professionnelle et des lycées par le guichet sécurisé unique |  | 2009-08-31 | 2024-03-01 |
