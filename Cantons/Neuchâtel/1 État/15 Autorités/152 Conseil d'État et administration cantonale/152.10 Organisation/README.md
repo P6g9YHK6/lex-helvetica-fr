@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -21,11 +21,7 @@
 | [152.100.05](152.100.05%20R%C3%A8glement%20d%E2%80%99organisation%20du%20D%C3%A9partement%20de%20la%20formation%20et%20des%20finances%20%28RO-DFFI%29.md) | Règlement d’organisation du Département de la formation et des finances | RO-DFFI | 2003-12-17 | 2024-03-06 |
 | [152.100.06](152.100.06%20R%C3%A8glement%20d%E2%80%99organisation%20de%20la%20chancellerie%20d%E2%80%99%C3%89tat%20%28RO-CHAN%29.md) | Règlement d’organisation de la chancellerie d’État | RO-CHAN | 2003-07-01 | 2024-03-01 |
 | [152.100.08](152.100.08%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20%C3%A0%20la%20chancellerie%20la%20comp%C3%A9tence%20de%20faire%20opposition%20aux%20commandements%20de%20payer%E2%80%A6.md) | Arrêté déléguant à la chancellerie la compétence de faire opposition aux commandements de payer notifiés à l'Etat |  | 1996-04-03 | 1996-04-03 |
-| [152.100.09](152.100.09%20Arr%C3%AAt%C3%A9%20instituant%20une%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md) | Arrêté instituant une Conférence des secrétaires généraux |  | 1999-02-17 | 2015-03-01 |
 | [152.100.1](152.100.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9organisation%20et%20la%20gestion%20des%20achats%20effectu%C3%A9s%20par%E2%80%A6%20%28arr%C3%AAt%C3%A9%20sur%20les%20achats%29.md) | Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes | arrêté sur les achats | 2010-03-10 | 2018-03-14 |
-| [152.100.2](152.100.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20impressions%20par%20les%20unit%C3%A9s%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant les impressions par les unités de l’administration cantonale |  | 2010-01-01 | 2014-09-01 |
-| [152.100.3](152.100.3%20Arr%C3%AAt%C3%A9%20concernant%20la%20gestion%20des%20v%C3%A9hicules%20de%20l%27Etat.md) | Arrêté concernant la gestion des véhicules de l'Etat |  | 2015-02-16 | 2021-05-25 |
 | [152.100.30](152.100.30%20Arr%C3%AAt%C3%A9%20relatif%20au%20tarif%20horaire%20des%20%C3%A9moluments%20%28ATHE%29.md) | Arrêté relatif au tarif horaire des émoluments | ATHE | 2020-04-01 | 2020-04-01 |
 | [152.100.4](152.100.4%20Arr%C3%AAt%C3%A9%20concernant%20la%20relocalisation%20de%20services%20et%20la%20cr%C3%A9ation%20de%20centres%20de%20comp%C3%A9tences%E2%80%A6%20%28Vitamine%29.md) | Arrêté concernant la relocalisation de services et la création de centres de compétences au sein de l’administration cantonale (Vitamine) |  | 2021-03-01 | 2021-03-01 |
 | [152.100.5](152.100.5%20Arr%C3%AAt%C3%A9%20concernant%20le%20plan%20de%20mobilit%C3%A9%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant le plan de mobilité de l’administration cantonale |  | 2023-06-01 | 2024-05-01 |
-| [152.105](152.105%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20coordination%20et%20la%20mise%20en%20%C5%93uvre%20de%20la%20strat%C3%A9gie%20de%20politique%20fonci%C3%A8re%E2%80%A6.md) | Arrêté relatif à la coordination et la mise en œuvre de la stratégie de politique foncière et immobilière cantonale |  | 2018-04-01 | 2024-03-01 |
