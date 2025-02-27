@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2025-02-01"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -409,7 +409,7 @@ La représentation conventionnelle des parties est réservée aux avocats qui, e
 
 <sup>2</sup> Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose.
 
-<sup>3</sup> Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte<sup>(2)</sup>.
+<sup>3</sup> Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou de l’office de protection de l’adulte<sup>(21)</sup>.
 
 <sup>4</sup> Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procèsverbal est signé par le juge et par son greffier.
 
@@ -1835,4 +1835,4 @@ Modifications :
 | 19. a. : 17/2 | 27.01.2023 01.01.2024 |
 | 20. n.t. : chap. II du titre V, 205/3c; a. : 147/1d 10° (d. : 147/1d 11°-17° >> 147/1d 10°-16°), section 1 du chap. II du titre V, section 2 du chap. II du titre V (d. : sous-sections 1-3 de la section 1 du chap. II du titre V >> sections 1-3 du chap. II du titre V), 170, 171, 172, 173, | 21.06.2024 01.02.2025 |
 
-174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185
+174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185 21. n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (36/3)
