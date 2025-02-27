@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2025-02-15"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -714,9 +714,9 @@ Cette estimation est diminuée de 4% par année d'occupation continue par le mê
 
 <sup>4</sup> L’évaluation des autres immeubles est faite individuellement, périodiquement, de manière non échelonnée à l’échelle du canton par des commissions d’experts diplômés en matière d’évaluation immobilière, externes à l’administration. Les membres de ces commissions sont désignés par le Conseil d’Etat sur proposition pour moitié du département chargé de l’administration fiscale cantonale et pour moitié des groupements de propriétaires.
 
-<sup>5</sup> A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition par le contribuable. Cette évaluation est indexée, chaque année, à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
+<sup>5</sup> A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition par le contribuable.<sup>(36)</sup>
 
-<sup>6</sup> Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur de succession retenue par le département pour la perception des droits d’enregistrement et de succession correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4. Cette valeur fiscale est indexée annuellement à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
+<sup>6</sup> Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur de succession retenue par le département pour la perception des droits d’enregistrement et de succession correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4.<sup>(36)</sup>
 
 <sup>7</sup> L’adaptation de la valeur d’estimation en vertu de l’alinéa 6 est suspendue jusqu’à la prochaine évaluation en vertu de l’alinéa 4 :
 
@@ -807,9 +807,8 @@ tranche
 | 888 470 fr. à      1 110 586 fr. | 3,19‰ | 708,55 fr. | 2 904,20 fr. | 2,62‰ |
 | 1 110 587 fr. à     1 332 703 fr. | 3,40‰ | 755,20 fr. | 3 659,40 fr. | 2,75‰ |
 | 1 332 704 fr. à     1 665 879 fr. | 3,61‰ | 1 202,75 fr. | 4 862,15 fr. | 2,92‰ |
-| 3,83‰ | tendant vers |
 
-plus de 1 665 879 fr. 3,83‰<sup>(27)</sup>
+3,83‰ tendant vers plus de 1 665 879 fr. 3,83‰<sup>(27)</sup>
 
 <sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun. Impôt Taux réel du Taux de la
 
@@ -831,9 +830,8 @@ tranche
 | 1 110 587 fr. à     1 332 703 fr. | 0,6800‰ | 151,05 fr. | 469,65 fr. | 0,3524‰ |
 | 1 332 704 fr. à     1 665 879 fr. | 0,7225‰ | 240,70 fr. | 710,35 fr. | 0,4264‰ |
 | 1 665 880 fr. à     3 331 758 fr. | 0,9563‰ | 1 593,10 fr. | 2 303,45 fr. | 0,6914‰ |
-| 1,1475‰ | tendant vers |
 
-plus de 3 331 758 fr. 1,1475‰<sup>(27)</sup>
+1,1475‰ tendant vers plus de 3 331 758 fr. 1,1475‰<sup>(27)</sup>
 
 Il n'est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -1030,9 +1028,11 @@ Modifications et commentaires :
 - 13. n. : 72/14 ; n.t. : 35 21.09.2018 01.01.2019
 - 14. n.t. : 39/2c 15.05.2019 01.01.2020
 - 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 19.05.2019 01.01.2020 49/4; n.t. : 19B/1, 22/2, 22/3, 23/1b
+- 16. n.t. : 27/k 13.09.2019 01.01.2019
+- 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1
 
-16\. n.t. : 27/k 13.09.2019 01.01.2019 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1 21. n.t. : 39/2b 30.10.2020 01.01.2023 22. n. : 27/n 12.11.2021 01.02.2022 23. n. : (d. : 27/l-n >> 27/n-p) 27/l, 27/m, 02.09.2022 01.01.2023 72/16; n.t. : 27/f, 27/k, 27/n, 36A, 67/2, 72/8;
+21\. n.t. : 39/2b 30.10.2020 01.01.2023 22. n. : 27/n 12.11.2021 01.02.2022 23. n. : (d. : 27/l-n >> 27/n-p) 27/l, 27/m, 02.09.2022 01.01.2023 72/16; n.t. : 27/f, 27/k, 27/n, 36A, 67/2, 72/8;
 
 - a. : 26/e (d. : 26/f >> 26/e)
 
-24\. n. : 30/l; n.t. : 38 23.09.2022 01.01.2023 25. n. : 29A, 72/17; n.t. : 67/2 14.10.2022 01.01.2024 26. n. : (d. : 39/2c >> 39/2d) 39/2c; 14.10.2022 01.01.2024 n.t. : 39/2b (sous-note), 39/2d 27. n. : 52A, 72/18; 04.11.2022 01.01.2025 n.t. : 52, 59/1 tableau, 59/2 tableau 28. n. : (d. : 67/4 >> 67/5) 67/4; 27.01.2023 01.01.2024 n.t. : 67/2, 67/5 29. a. : 30/i 11.05.2023 01.01.2024 30. n.t. : rectification selon 7C/1, B 2 05 (5/4) 29.08.2023 29.08.2023 31. n. : 41/4; n.t. : 24/2, 44A/1, 45/3 01.09.2023 01.01.2024 32. n.t. : 30/d 13.10.2023 01.01.2024 33. n.t. : 34/d 23.11.2023 01.01.2024 34. n.t. : 41/1 24.11.2024 01.01.2025 35. n.t. : 25/3, 34/b 13.12.2024 15.02.2025
+24\. n. : 30/l; n.t. : 38 23.09.2022 01.01.2023 25. n. : 29A, 72/17; n.t. : 67/2 14.10.2022 01.01.2024 26. n. : (d. : 39/2c >> 39/2d) 39/2c; 14.10.2022 01.01.2024 n.t. : 39/2b (sous-note), 39/2d 27. n. : 52A, 72/18; 04.11.2022 01.01.2025 n.t. : 52, 59/1 tableau, 59/2 tableau 28. n. : (d. : 67/4 >> 67/5) 67/4; 27.01.2023 01.01.2024 n.t. : 67/2, 67/5 29. a. : 30/i 11.05.2023 01.01.2024 30. n.t. : rectification selon 7C/1, B 2 05 (5/4) 29.08.2023 29.08.2023 31. n. : 41/4; n.t. : 24/2, 44A/1, 45/3 01.09.2023 01.01.2024 32. n.t. : 30/d 13.10.2023 01.01.2024 33. n.t. : 34/d 23.11.2023 01.01.2024 34. n.t. : 41/1 24.11.2024 01.01.2025 35. n.t. : 25/3, 34/b 13.12.2024 15.02.2025 36. a. : 52/5 phr. 2, 52/5 phr. 3, 52/6 phr. 2, 28.02.2025 28.02.2025 52/6 phr. 3 (Arrêt TF 9C_606/2024)
