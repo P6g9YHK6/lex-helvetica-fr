@@ -4,15 +4,13 @@ nr: "D 3 10"
 title: "Loi sur les estimations fiscales de certains immeubles"
 short: "LEFI"
 link: "https://www.lexfind.ch/fe/de/tol/31678"
-version_date: "2025-01-01"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur les estimations fiscales de certains immeubles (LEFI) 
+# Loi sur les estimations fiscales de certains immeubles (LEFI) 
 
 du 4 novembre 2022
 
@@ -30,9 +28,7 @@ La durée de validité des estimations de la valeur fiscale des immeubles visés
 
 <sup>1</sup> La valeur fiscale actuelle de ces immeubles au 31 décembre de l’année qui précède l’entrée en vigueur de la présente loi est majorée de 12% et reconduite pour la 1<sup>re</sup> période fiscale qui suit l’entrée en vigueur de la présente loi.
 
-## Indexation
-
-<sup>2</sup> A compter de la 2<sup>e</sup> période fiscale qui suit l’entrée en vigueur de la présente loi, la valeur fiscale visée à l’alinéa 1 est indexée, chaque année, à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
+<sup>2</sup> <sup>(1)</sup>
 
 ### Art. 3 Valeur fiscale actuelle <a id="art-3"></a>
 
@@ -74,4 +70,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur D 3 10 L sur les estimations fiscales de 04.11.2022 01.01.2025 certains immeubles 
 
-Modification :  néant
+Modification :
+
+- 1. a. : 2/2 (Arrêt TF 9C_606/2024) 28.02.2025 28.02.2025
