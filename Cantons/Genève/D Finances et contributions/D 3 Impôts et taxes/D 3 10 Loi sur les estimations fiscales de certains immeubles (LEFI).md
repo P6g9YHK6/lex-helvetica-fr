@@ -4,15 +4,13 @@ nr: "D 3 10"
 title: "Loi sur les estimations fiscales de certains immeubles"
 short: "LEFI"
 link: "https://www.lexfind.ch/fe/de/tol/31678"
-version_date: "2025-01-01"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur les estimations fiscales de certains immeubles (LEFI) 
+# Loi sur les estimations fiscales de certains immeubles (LEFI) 
 
 du 4 novembre 2022
 
@@ -30,15 +28,13 @@ La durée de validité des estimations de la valeur fiscale des immeubles visés
 
 <sup>1</sup> La valeur fiscale actuelle de ces immeubles au 31 décembre de l’année qui précède l’entrée en vigueur de la présente loi est majorée de 12% et reconduite pour la 1<sup>re</sup> période fiscale qui suit l’entrée en vigueur de la présente loi.
 
-### Indexation
+<sup>2</sup> <sup>(1)</sup>
 
-<sup>2</sup> A compter de la 2<sup>e</sup> période fiscale qui suit l’entrée en vigueur de la présente loi, la valeur fiscale visée à l’alinéa 1 est indexée, chaque année, à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
-
-#### Art. 3 Valeur fiscale actuelle <a id="art-3"></a>
+### Art. 3 Valeur fiscale actuelle <a id="art-3"></a>
 
 La valeur fiscale actuelle au sens de l’article 2, alinéa 1, est celle qui est déterminante au 31 décembre de l’année qui précède l’entrée en vigueur de la présente loi. Elle comprend, le cas échéant, la majoration prévue par la loi prorogeant jusqu’à fin décembre 1984 la durée de validité des estimations actuelles de certains immeubles, du 21 mars 1974, et celles figurant dans les lois sur les estimations fiscales de certains immeubles, du 12 mars 1981, du 14 janvier 1993 et du 22 novembre 2018.
 
-#### Art. 4 Exceptions <a id="art-4"></a>
+### Art. 4 Exceptions <a id="art-4"></a>
 
 La majoration de l’article 2, alinéa 1, ne s’applique pas aux valeurs fiscales actuelles suivantes :
 
@@ -47,7 +43,7 @@ La majoration de l’article 2, alinéa 1, ne s’applique pas aux valeurs fisca
 - c)  celles qui ont été fixées en application de l’article 52, alinéa 3, dans son ancienne teneur du 27 septembre 2009, de la loi sur l’imposition des personnes physiques, à la suite d’une aliénation ou d’une dévolution intervenues après le 31 décembre de la 11<sup>e</sup> année qui précède l’entrée en vigueur de la présente loi;
 - d)  celles dont l’adaptation au sens de la lettre c ci-dessus a été suspendue en application de l’article 52, alinéa 4, dans son ancienne teneur du 27 septembre 2009, de la loi sur l’imposition des personnes physiques.
 
-#### Art. 5 Réclamation et recours Majoration  <a id="art-5"></a>
+### Art. 5 Réclamation et recours Majoration  <a id="art-5"></a>
 
 <sup>1</sup> Lorsque la valeur de l’immeuble n’a pas augmenté de manière correspondante, le contribuable peut demander la réduction ou la suppression de la majoration visée à l’article 2, alinéa 1, par la voie de la réclamation et des recours prévus aux articles 39 à 54 de la loi de procédure fiscale, du 4 octobre 2001.
 
@@ -74,4 +70,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur D 3 10 L sur les estimations fiscales de 04.11.2022 01.01.2025 certains immeubles 
 
-Modification :  néant
+Modification :
+
+- 1. a. : 2/2 (Arrêt TF 9C_606/2024) 28.02.2025 28.02.2025
