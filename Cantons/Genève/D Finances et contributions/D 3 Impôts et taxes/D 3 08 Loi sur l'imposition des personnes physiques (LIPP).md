@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2025-02-15"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -707,9 +707,9 @@ L'évaluation des immeubles situés dans le canton est faite d'après les princi
 
 <sup>4</sup> L’évaluation des autres immeubles est faite individuellement, périodiquement, de manière non échelonnée à l’échelle du canton par des commissions d’experts diplômés en matière d’évaluation immobilière, externes à l’administration. Les membres de ces commissions sont désignés par le Conseil d’Etat sur proposition pour moitié du département chargé de l’administration fiscale cantonale et pour moitié des groupements de propriétaires.
 
-<sup>5</sup> A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition par le contribuable. Cette évaluation est indexée, chaque année, à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
+<sup>5</sup> A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition par le contribuable.<sup>(36)</sup>
 
-<sup>6</sup> Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur de succession retenue par le département pour la perception des droits d’enregistrement et de succession correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4. Cette valeur fiscale est indexée annuellement à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
+<sup>6</sup> Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur de succession retenue par le département pour la perception des droits d’enregistrement et de succession correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4.<sup>(36)</sup>
 
 <sup>7</sup> L’adaptation de la valeur d’estimation en vertu de l’alinéa 6 est suspendue jusqu’à la prochaine évaluation en vertu de l’alinéa 4 :
 
@@ -1029,3 +1029,4 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2010, à l’excepti
 | 33. n.t. : 34/d | 23.11.2023 01.01.2024 |
 | 34. n.t. : 41/1 | 24.11.2024 01.01.2025 |
 | 35. n.t. : 25/3, 34/b | 13.12.2024 15.02.2025 |
+| 36. a. : 52/5 phr. 2, 52/5 phr. 3, 52/6 phr. 2, 52/6 phr. 3 (Arrêt TF 9C_606/2024) | 28.02.2025 28.02.2025 |
