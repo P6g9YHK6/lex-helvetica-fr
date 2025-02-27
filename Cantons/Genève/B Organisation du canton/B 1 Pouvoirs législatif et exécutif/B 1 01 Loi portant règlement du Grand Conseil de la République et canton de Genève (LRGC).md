@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2025-01-25"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -1589,14 +1589,6 @@ Le postulat est inscrit à l’ordre du jour de la première session qui suit le
 
 ##### Art. 162<sup>(105)</sup> <a id="art-162"></a>
 
-#### Chapitre XA<sup>(102)</sup>
-
-#### [Art. 162A, 162B]<sup>(102)</sup>
-
-##### Art. 162C<sup>(55)</sup> <a id="art-162c"></a>
-
-#### [Art. 162D, 162E]<sup>(102)</sup>
-
 ### Chapitre XI Question écrite
 
 #### Art. 163<sup>(102)</sup> Définition <a id="art-163"></a>
@@ -1699,8 +1691,6 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 - e)  la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 - f)   l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;<sup>(126)</sup>
 - g)  l'activité de la commission consultative de la diversité biologique.<sup>(126)</sup>
-
-#### Art. 173A<sup>(113)</sup> <a id="art-173a"></a>
 
 #### Art. 174<sup>(65)</sup> Procédure applicable à un rapport divers <a id="art-174"></a>
 
@@ -2121,7 +2111,6 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 - a)  aux assurances sociales fédérales et cantonales, y compris l’ensemble du régime des allocations familiales;
 - b)  à l’aide sociale individuelle sous toutes les formes prévues par la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023;<sup>(148)</sup>
-- c) <sup>(78)</sup>
 - d)  aux activités et au financement des établissements publics et des institutions privées qui concourent à la réalisation de la politique sociale du canton.<sup>(12)</sup>
 
 #### Section 4 Commission des finances
@@ -2188,10 +2177,6 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 <sup>1</sup> La commission de contrôle de gestion établit chaque année son rapport qu’elle adresse au Grand Conseil.
 
 <sup>2</sup> Le rapport approuvé par le Grand Conseil est mis à la disposition du public.
-
-##### Section 4B<sup>(72)</sup>
-
-##### [Art. 201D, 201E]<sup>(72)</sup>
 
 #### Section 5 Commission fiscale
 
@@ -2482,7 +2467,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>2</sup> La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 
-<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
+<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de la réinsertion et du suivi pénal<sup>(158)</sup> qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
 
 ##### Art. 228A<sup>(34)</sup> Visites inopinées <a id="art-228a"></a>
 
@@ -2495,7 +2480,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 <sup>3</sup> La délégation peut se rendre en tout temps dans les établissements suivants, après avoir avisé :
 
 - a)  pour la prison, le directeur ou le membre du conseil de direction consigné;
-- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;<sup>(71)</sup>
+- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de la réinsertion et du suivi pénal<sup>(158)</sup>;
 - c)  pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs.<sup>(91)</sup>
 
 <sup>4</sup> Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent.
@@ -2512,7 +2497,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>7</sup> La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant<sup>(125)</sup> de la police ou, à défaut, le commissaire<sup>(125)</sup> de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.<sup>(80)</sup>
 
-<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures.
+<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de la réinsertion et du suivi pénal<sup>(158)</sup>.
 
 <sup>9</sup> Le procès-verbal est tenu par un membre de la délégation.
 
@@ -2710,9 +2695,17 @@ Modifications :
 - 5. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A
 - 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1, 198/2
 - 7. n.t. : 214 26.01.1990 24.03.1990
-- 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
+- 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222
+- 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
+- 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
+- 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991
+- 12. n.t. : 200B/2 16.02.1992 10.03.1992
+- 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
+- 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1
+- 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224
+- 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2
 
-10\. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+18\. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215
 
@@ -2761,4 +2754,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n.t. : 200B/2b 23.06.2023 01.01.2025 149.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 150.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 151.  n.t. : 2/j 25.01.2024 23.03.2024 152.  n. : 115B; n.t. : 107A/3, 107A/5 29.02.2024 11.05.2024 153.  n.t. : 140, 141 21.03.2024 01.06.2024 154.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024 155.  n.t. : 18 30.05.2024 24.08.2024 156.  n.t. : 192/3, 201A/7 21.06.2024 14.09.2024 157.  n.t. : 103/5 21.11.2024 25.01.2025
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n.t. : 200B/2b 23.06.2023 01.01.2025 149.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 150.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 151.  n.t. : 2/j 25.01.2024 23.03.2024 152.  n. : 115B; n.t. : 107A/3, 107A/5 29.02.2024 11.05.2024 153.  n.t. : 140, 141 21.03.2024 01.06.2024 154.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024 155.  n.t. : 18 30.05.2024 24.08.2024 156.  n.t. : 192/3, 201A/7 21.06.2024 14.09.2024 157.  n.t. : 103/5 21.11.2024 25.01.2025 158.  n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (228/3, 228A/3b, 228A/8)
