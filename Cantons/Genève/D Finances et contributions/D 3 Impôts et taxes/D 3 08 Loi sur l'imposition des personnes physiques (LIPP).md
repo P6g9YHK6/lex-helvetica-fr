@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2025-02-15"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -715,9 +715,9 @@ Cette estimation est diminuée de 4% par année d'occupation continue par le mê
 
 <sup>4</sup> L’évaluation des autres immeubles est faite individuellement, périodiquement, de manière non échelonnée à l’échelle du canton par des commissions d’experts diplômés en matière d’évaluation immobilière, externes à l’administration. Les membres de ces commissions sont désignés par le Conseil d’Etat sur proposition pour moitié du département chargé de l’administration fiscale cantonale et pour moitié des groupements de propriétaires.
 
-<sup>5</sup> A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition par le contribuable. Cette évaluation est indexée, chaque année, à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
+<sup>5</sup> A défaut d’évaluation selon l’alinéa 4, l’évaluation des autres immeubles correspond à leur prix d’acquisition par le contribuable.<sup>(36)</sup>
 
-<sup>6</sup> Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur de succession retenue par le département pour la perception des droits d’enregistrement et de succession correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4. Cette valeur fiscale est indexée annuellement à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut toutefois pas excéder 1%.
+<sup>6</sup> Lorsqu’un immeuble est aliéné à titre gratuit, ou dévolu pour cause de mort, la valeur d’aliénation ou la valeur de succession retenue par le département pour la perception des droits d’enregistrement et de succession correspond à la valeur fiscale jusqu’à la prochaine évaluation en vertu de l’alinéa 4.<sup>(36)</sup>
 
 <sup>7</sup> L’adaptation de la valeur d’estimation en vertu de l’alinéa 6 est suspendue jusqu’à la prochaine évaluation en vertu de l’alinéa 4 :
 
@@ -808,9 +808,8 @@ tranche
 | 888 470 fr. à      1 110 586 fr. | 3,19‰ | 708,55 fr. | 2 904,20 fr. | 2,62‰ |
 | 1 110 587 fr. à     1 332 703 fr. | 3,40‰ | 755,20 fr. | 3 659,40 fr. | 2,75‰ |
 | 1 332 704 fr. à     1 665 879 fr. | 3,61‰ | 1 202,75 fr. | 4 862,15 fr. | 2,92‰ |
-| 3,83‰ | tendant vers |
 
-plus de 1 665 879 fr. 3,83‰<sup>(27)</sup>
+3,83‰ tendant vers plus de 1 665 879 fr. 3,83‰<sup>(27)</sup>
 
 <sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun. Impôt Taux réel du Taux de la
 
@@ -832,9 +831,8 @@ tranche
 | 1 110 587 fr. à     1 332 703 fr. | 0,6800‰ | 151,05 fr. | 469,65 fr. | 0,3524‰ |
 | 1 332 704 fr. à     1 665 879 fr. | 0,7225‰ | 240,70 fr. | 710,35 fr. | 0,4264‰ |
 | 1 665 880 fr. à     3 331 758 fr. | 0,9563‰ | 1 593,10 fr. | 2 303,45 fr. | 0,6914‰ |
-| 1,1475‰ | tendant vers |
 
-plus de 3 331 758 fr. 1,1475‰<sup>(27)</sup>
+1,1475‰ tendant vers plus de 3 331 758 fr. 1,1475‰<sup>(27)</sup>
 
 Il n'est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -1051,3 +1049,4 @@ Modifications et commentaires :
 | 33. n.t. : 34/d | 23.11.2023 01.01.2024 |
 | 34. n.t. : 41/1 | 24.11.2024 01.01.2025 |
 | 35. n.t. : 25/3, 34/b | 13.12.2024 15.02.2025 |
+| 36. a. : 52/5 phr. 2, 52/5 phr. 3, 52/6 phr. 2, 52/6 phr. 3 (Arrêt TF 9C_606/2024) | 28.02.2025 28.02.2025 |

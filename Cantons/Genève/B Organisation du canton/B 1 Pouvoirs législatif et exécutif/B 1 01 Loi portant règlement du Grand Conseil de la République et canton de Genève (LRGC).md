@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2025-01-25"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -1589,14 +1589,6 @@ Le postulat est inscrit à l’ordre du jour de la première session qui suit le
 
 ##### Art. 162<sup>(105)</sup> <a id="art-162"></a>
 
-#### Chapitre XA<sup>(102)</sup>
-
-#### [Art. 162A, 162B]<sup>(102)</sup> <a id="art-162a"></a>
-
-##### Art. 162C<sup>(55)</sup> <a id="art-162c"></a>
-
-#### [Art. 162D, 162E]<sup>(102)</sup> <a id="art-162d"></a>
-
 ### Chapitre XI Question écrite
 
 #### Art. 163<sup>(102)</sup> Définition <a id="art-163"></a>
@@ -1699,8 +1691,6 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 - e)  la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 - f)   l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;<sup>(126)</sup>
 - g)  l'activité de la commission consultative de la diversité biologique.<sup>(126)</sup>
-
-#### Art. 173A<sup>(113)</sup> <a id="art-173a"></a>
 
 #### Art. 174<sup>(65)</sup> Procédure applicable à un rapport divers <a id="art-174"></a>
 
@@ -2121,7 +2111,6 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 - a)  aux assurances sociales fédérales et cantonales, y compris l’ensemble du régime des allocations familiales;
 - b)  à l’aide sociale individuelle sous toutes les formes prévues par la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023;<sup>(148)</sup>
-- c) <sup>(78)</sup>
 - d)  aux activités et au financement des établissements publics et des institutions privées qui concourent à la réalisation de la politique sociale du canton.<sup>(12)</sup>
 
 #### Section 4 Commission des finances
@@ -2188,10 +2177,6 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 <sup>1</sup> La commission de contrôle de gestion établit chaque année son rapport qu’elle adresse au Grand Conseil.
 
 <sup>2</sup> Le rapport approuvé par le Grand Conseil est mis à la disposition du public.
-
-##### Section 4B<sup>(72)</sup>
-
-##### [Art. 201D, 201E]<sup>(72)</sup> <a id="art-201d"></a>
 
 #### Section 5 Commission fiscale
 
@@ -2482,7 +2467,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>2</sup> La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 
-<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
+<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de la réinsertion et du suivi pénal<sup>(158)</sup> qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
 
 ##### Art. 228A<sup>(34)</sup> Visites inopinées <a id="art-228a"></a>
 
@@ -2495,7 +2480,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 <sup>3</sup> La délégation peut se rendre en tout temps dans les établissements suivants, après avoir avisé :
 
 - a)  pour la prison, le directeur ou le membre du conseil de direction consigné;
-- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;<sup>(71)</sup>
+- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de la réinsertion et du suivi pénal<sup>(158)</sup>;
 - c)  pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs.<sup>(91)</sup>
 
 <sup>4</sup> Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent.
@@ -2512,7 +2497,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>7</sup> La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant<sup>(125)</sup> de la police ou, à défaut, le commissaire<sup>(125)</sup> de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.<sup>(80)</sup>
 
-<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures.
+<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de la réinsertion et du suivi pénal<sup>(158)</sup>.
 
 <sup>9</sup> Le procès-verbal est tenu par un membre de la délégation.
 
@@ -2711,7 +2696,7 @@ Modifications :
 | 5. n. : section 18 du chap. II du titre IV, 230A | 06.10.1989 02.12.1989 |
 | 6. n.t. : section 1 du chap. II du titre IV, 198/1, 198/2 | 01.12.1989 27.01.1990 |
 | 7. n.t. : 214 | 26.01.1990 24.03.1990 |
-| 8. n.t. : section 14 du chap. II du titre IV, | 01.03.1990 28.04.1990 |
+| 8. n.t. : section 14 du chap. II du titre IV, 222 | 01.03.1990 28.04.1990 |
 | 9. n. : section 3A du chap. II du titre IV, section 3B du chap. II du titre IV, 200A, 200B | 21.06.1990 18.08.1990 |
 | 10. n.t. : section 14 du chap. II du titre IV, 222/1 | 20.06.1991 17.08.1991 |
 | 11. n.t. : 107/3, 108/1 | 20.06.1991 17.08.1991 |
@@ -2861,3 +2846,4 @@ Modifications :
 | 155.  n.t. : 18 | 30.05.2024 24.08.2024 |
 | 156.  n.t. : 192/3, 201A/7 | 21.06.2024 14.09.2024 |
 | 157.  n.t. : 103/5 | 21.11.2024 25.01.2025 |
+| 158.  n.t. : rectification selon 7C/1, B 2 05 (228/3, 228A/3b, 228A/8) | 28.02.2025 28.02.2025 |

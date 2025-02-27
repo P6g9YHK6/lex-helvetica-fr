@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2024-02-27"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -157,7 +157,7 @@ Chaque établissement au bénéfice d'une autorisation d'exploitation est tenu n
 
 <sup>4</sup> La médecin répondante ou le médecin répondant s’entretient librement avec les résidantes et résidants, leur entourage et le personnel de l’établissement. Elle ou il veille en particulier à s’assurer de l’existence d’éventuelles directives anticipées ou de la volonté des résidantes et résidants relativement à leur fin de vie.
 
-<sup>5</sup> Sa fonction fait l’objet d’un cahier des charges dont les points essentiels sont fixés par le département, après consultation de l’association faîtière des médecins répondants du secteur des établissements médico-sociaux.
+<sup>5</sup> Sa fonction fait l’objet d’un cahier des charges dont les points essentiels sont fixés par le département, après consultation de l’association faîtière des médecins répondants du secteur des structures pour seniors<sup>(13)</sup>.
 
 <sup>6</sup> La médecin répondante ou le médecin répondant collabore étroitement avec le service du médecin cantonal sur les thématiques de prévention et du contrôle des infections, en particulier lors d’épidémies potentielles ou avérées.
 
@@ -455,3 +455,4 @@ Modifications :
 | 10. n. : 42/9; n.t. : 27 | 25.02.2022 30.04.2022 |
 | 11. n. : 5/1h, 5/1i, 5/3, 5A, 7/2e, (d. : 9/2 >> 9/3) 9/2, 11/3, 36/4; n.t. : 1, 2, 3/1, chap. II, 4, 8/b, 8/c, 9/3, 10/1, 10/3, 12/1, 12/2, 13, 14, 15 phr. 1, 15/c, 15/d, 16, 18, section 4 du chap. II, 19, 22, 23 (note), 23/1, 23/2, 24, 25, 26, 27/3, 28/1, 29/1, 31/1, 33/3, 34/2c, 35C/4, 36/3, 37/3b, 37/3c | 14.12.2023 14.12.2023 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (5A/1) | 27.02.2024 27.02.2024 |
+| 13. n.t. : rectification selon 7C/1, B 2 05 (14/5) | 28.02.2025 28.02.2025 |
