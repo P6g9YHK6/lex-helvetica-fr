@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2024-05-07"
+version_date: "2025-02-28"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -35,8 +35,6 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 #### Art. 1A<sup>(2)</sup> Secret <a id="art-1a"></a>
 
 Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou fichiers de police ne peut être communiqué à des tiers, à l’exception des autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal suisse, du 21 décembre 1937).
-
-#### Art. 1B<sup>(14)</sup> <a id="art-1b"></a>
 
 #### Art. 2 Consultation des dossiers <a id="art-2"></a>
 
@@ -97,7 +95,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 - g)  l’office cantonal de la protection de la population et des affaires militaires<sup>(24)</sup> en exécution des prescriptions légales fédérales;
 - h)  les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 - i)   les communes genevoises pour les naturalisations;
-- j)   le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et le service de protection de l’adulte, en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur l’enfance et la jeunesse, du 1<sup>er</sup> mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(32)</sup>
+- j)   le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et l’office de protection de l’adulte<sup>(40)</sup>, en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur l’enfance et la jeunesse, du 1<sup>er</sup> mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(32)</sup>
 - k)  les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(17)</sup>
 - l)   le service de la consommation et des affaires vétérinaires.<sup>(20)</sup>
 
@@ -241,3 +239,4 @@ Modifications :
 | 37. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 31.08.2021 31.08.2021 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 29.08.2023 29.08.2023 |
 | 39. n.t. : rectification selon 7C/1, B 2 05 (7/2) | 07.05.2024 07.05.2024 |
+| 40. n.t. : rectification selon 7C/1, B 2 05 (4/1j) | 28.02.2025 28.02.2025 |
