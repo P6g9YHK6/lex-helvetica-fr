@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [951.01](951.01%20LOI%20organisant%20la%20Banque%20Cantonale%20Vaudoise%20%28LBCV%29.md) | LOI organisant la Banque Cantonale Vaudoise | LBCV | 2002-11-01 | 2021-03-01 |
+| [951.01](951.01%20LOI%20organisant%20la%20Banque%20Cantonale%20Vaudoise%20%28LBCV%29.md) | LOI organisant la Banque Cantonale Vaudoise | LBCV | 2002-11-01 | 2025-03-01 |
