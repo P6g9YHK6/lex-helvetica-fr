@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.426.1](0.426.1%20Convention%20sur%20CAB%20International%20%28avec%20liste%29.md) | Convention du 8 juillet 1986 sur CAB International (avec liste) |  | 2000-10-25 | 2020-06-30 ([RO 2003 1058](https://fedlex.data.admin.ch/eli/oc/2003/185)) |
+| [0.426.1](0.426.1%20Convention%20sur%20CAB%20International%20%28avec%20liste%29.md) | Convention du 8 juillet 1986 sur CAB International (avec liste) |  | 2000-10-25 | 2025-03-19 ([RO 2025 189](https://fedlex.data.admin.ch/eli/oc/2025/189)) |
