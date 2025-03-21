@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [L 5 05](L%205%2005%20Loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28LCI%29.md) | Loi sur les constructions et les installations diverses | LCI | 2004-10-26 | 2024-11-02 |
+| [L 5 05](L%205%2005%20Loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28LCI%29.md) | Loi sur les constructions et les installations diverses | LCI | 2004-10-26 | 2025-03-22 |
 | [L 5 05.01](L%205%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28RCI%29.md) | Règlement d’application de la loi sur les constructions et les installations diverses | RCI | 2005-08-06 | 2025-02-26 |
 | [L 5 05.03](L%205%2005.03%20R%C3%A8glement%20sur%20les%20chantiers%20%28RChant%29.md) | Règlement sur les chantiers | RChant | 2002-09-12 | 2025-01-22 |
 | [L 5 05.06](L%205%2005.06%20R%C3%A8glement%20concernant%20l%27accessibilit%C3%A9%20des%20constructions%20et%20installations%20diverses%20%28RACI%29.md) | Règlement concernant l'accessibilité des constructions et installations diverses | RACI | 1994-01-01 | 2024-05-15 |
