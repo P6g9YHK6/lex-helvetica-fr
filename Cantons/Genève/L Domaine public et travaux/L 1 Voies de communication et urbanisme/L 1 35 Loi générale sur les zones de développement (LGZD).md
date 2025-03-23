@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2024-11-02"
+version_date: "2025-03-24"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -193,7 +193,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 ## Logements destinés à la vente
 
-- b)  les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général. Les logements destinés à la vente sont réservés aux personnes assujetties à l’impôt sur le revenu résidant à Genève depuis 4 années au moins; les logements doivent être occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :<sup>(55)</sup> 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu de travail ou un état de santé ne permettant plus le maintien dans le logement,
+- b)  les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements destinés à la vente doivent être occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :<sup>(b)</sup> 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu de travail ou un état de santé ne permettant plus le maintien dans le logement,
 
 2° le fait que le propriétaire du bien-fonds ait reçu le ou les appartements concernés en paiement du prix du terrain pour permettre la construction de logements prévus sur son bien-fonds ou une circonstance d’échange analogue, 3° une situation sur le marché du logement ne permettant pas de trouver un acquéreur au prix contrôlé et admis par l’Etat;<sup>(44)</sup>
 
@@ -351,7 +351,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur L 1 35 L générale sur les zones de 29.06.1957 09.08.1957 développement 
 
-Modifications et commentaire :
+Modifications et commentaires :
 
 | 1. n.t. : 1, 7 | 23.06.1961 07.05.1961 |
 |---|---|
@@ -410,3 +410,4 @@ Modifications et commentaire :
 | 53. n.t. : rectification selon 7C/1, B 2 05 (3/7) | 24.05.2023 24.05.2023 |
 | 54. n.t. : 6A | 21.03.2024 01.06.2024 |
 | 55. n.t. : 5/1b phr. 1 | 30.08.2024 02.11.2024 |
+| b.   annulation de la loi 13036 (ad 5/1b phr. 1) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/16/2025) | 24.03.2025 24.03.2025 |
