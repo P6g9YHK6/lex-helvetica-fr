@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [622.1](622.1%20Loi%20cantonale%20sur%20le%20Contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi cantonale sur le Contrôle des finances | LCCF | 2004-09-01 | 2023-01-01 ([BE 22-086](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4271/pdf_file)) |
+| [622.1](622.1%20Loi%20cantonale%20sur%20le%20Contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi cantonale sur le Contrôle des finances | LCCF | 2004-09-01 | 2025-03-30 ([BE 25-034](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4775/pdf_file)) |
