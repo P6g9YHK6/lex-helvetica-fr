@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [152.511.102](152.511.102%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20les%20modalit%C3%A9s%20de%20validation%20et%20de%20r%C3%A9mun%C3%A9ration%20du%20service%20de%20piquet%20dans%E2%80%A6.md) | Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale |  | 2010-01-01 | 2025-01-01 |
 | [152.511.103](152.511.103%20R%C3%A8glement%20sur%20la%20fixation%20et%20l%27%C3%A9volution%20des%20traitements%20du%20personnel%20policier%20et%20administratif%E2%80%A6.md) | Règlement sur la fixation et l'évolution des traitements du personnel policier et administratif transféré à la Police neuchâteloise |  | 2014-01-01 | 2014-01-01 |
 | [152.511.104](152.511.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2015-01-01 | 2024-03-01 |
+| [152.511.105](152.511.105%20R%C3%A8glement%20concernant%20la%20protection%20de%20la%20sant%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20du%20travail%20au%20sein%20de%20l%E2%80%99administration%E2%80%A6.md) | Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale |  | 2025-04-01 | 2025-04-01 |
 | [152.511.106](152.511.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20subvention%20aux%20abonnements%20de%20transports%20publics.md) | Arrêté concernant la subvention aux abonnements de transports publics |  | 2017-01-01 | 2024-03-01 |
 | [152.511.108](152.511.108%20D%C3%A9cret%20portant%20sur%20la%20limitation%20de%20l%27effectif%20du%20personnel%20de%20l%27%C3%89tat.md) | Décret portant sur la limitation de l'effectif du personnel de l'État |  | 2017-01-01 | 2024-03-01 |
 | [152.511.14](152.511.14%20Arr%C3%AAt%C3%A9%20r%C3%A8glementant%20les%20places%20d%27apprentissage%20offertes%20au%20sein%20de%20l%27administration%20cantonale.md) | Arrêté règlementant les places d'apprentissage offertes au sein de l'administration cantonale |  | 2010-06-14 | 2020-01-01 |
