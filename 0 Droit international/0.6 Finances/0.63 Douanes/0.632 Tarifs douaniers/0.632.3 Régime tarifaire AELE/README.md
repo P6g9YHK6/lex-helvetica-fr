@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
+![Actes: 64](https://img.shields.io/badge/Actes-64-A3261F)
 
 ## Actes
 
@@ -52,6 +52,7 @@
 | [0.632.315.491.1](0.632.315.491.1%20Arrangement%20sous%20la%20forme%20d%27un%20%C3%A9change%20de%20lettres%20avec%20le%20Royaume%20du%20Maroc%20relatif%20au%20commerce%E2%80%A6%20%281997%29.md) | Arrangement sous la forme d'un échange de lettres du 19 juin 1997 entre la Confédération suisse et le Royaume du Maroc relatif au commerce des produits agricoles (avec annexes) |  | 1999-12-01 | 1999-12-01 ([RO 2003 3152](https://fedlex.data.admin.ch/eli/oc/2003/432)) |
 | [0.632.315.631.1](0.632.315.631.1%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20les%20%C3%89tats-Unis%20du%20Mexique%20%28avec%20acte%20fin.%E2%80%A6%20%282000%29.md) | Accord de libre-échange du 27 novembre 2000 entre les États de l'AELE et les États-Unis du Mexique (avec acte fin., prot. d'entente et annexes) |  | 2001-07-01 | 2012-05-01 ([RO 2003 2230](https://fedlex.data.admin.ch/eli/oc/2003/332)) |
 | [0.632.315.631.11](0.632.315.631.11%20Accord%20agricole%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%282000%29.md) | Accord agricole du 27 novembre 2000 entre la Confédération suisse et les États-Unis du Mexique (avec annexes, appendices et déclaration commune) |  | 2001-07-01 | 2012-09-01 ([RO 2003 2230](https://fedlex.data.admin.ch/eli/oc/2003/332)) |
+| [0.632.315.651](0.632.315.651%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%E2%80%99AELE%20et%20la%20R%C3%A9publique%20de%20Moldova%20%282023%29.md) | Accord de libre-échange du 27 juin 2023 entre les États de l’AELE et la République de Moldova |  | 2025-04-01 | 2025-04-01 ([RO 2025 219](https://fedlex.data.admin.ch/eli/oc/2025/219)) |
 | [0.632.315.731](0.632.315.731%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20le%20Mont%C3%A9n%C3%A9gro%20%282011%29.md) | Accord de libre-échange du 14 novembre 2011 entre les États de l'AELE et le Monténégro (avec annexes) |  | 2012-09-01 | 2022-04-01 ([RO 2021 644](https://fedlex.data.admin.ch/eli/oc/2021/644)) |
 | [0.632.315.731.1](0.632.315.731.1%20Accord%20agricole%20avec%20le%20Mont%C3%A9n%C3%A9gro%20%282011%29.md) | Accord agricole du 14 novembre 2011 entre la Confédération suisse et le Monténégro (avec annexes) |  | 2012-09-01 | 2022-04-01 ([RO 2021 644](https://fedlex.data.admin.ch/eli/oc/2021/644)) |
 | [0.632.315.981](0.632.315.981%20Accord%20sous%20forme%20d%27%C3%A9change%20de%20lettres%20avec%20le%20Royaume%20de%20Norv%C3%A8ge%20concernant%20le%20cumul%E2%80%A6%20%282017%29.md) | Accord du 21 juin 2017 sous forme d'échange de lettres entre la Confédération suisse et le Royaume de Norvège concernant le cumul de l'origine entre l'Union européenne, la Confédération suisse, le Royaume de Norvège et la République de Turquie dans le cadre du Système généralisé de préférences |  | 2019-02-01 | 2019-02-01 ([RO 2019 461](https://fedlex.data.admin.ch/eli/oc/2019/83)) |
