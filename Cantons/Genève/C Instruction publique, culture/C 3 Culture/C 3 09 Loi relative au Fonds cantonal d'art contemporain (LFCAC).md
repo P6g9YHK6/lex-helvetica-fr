@@ -4,7 +4,7 @@ nr: "C 3 09"
 title: "Loi relative au Fonds cantonal d'art contemporain"
 short: "LFCAC"
 link: "https://www.lexfind.ch/fe/de/tol/31858"
-version_date: "2024-01-01"
+version_date: "2025-04-23"
 type: "Loi"
 in_force_since: "2010-07-06"
 source_format: "pdf"
@@ -20,7 +20,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Buts <a id="art-1"></a>
 
-Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché à l’office cantonal de la culture et du sport<sup>(4)</sup> du département de la cohésion sociale<sup>(3)</sup> (ci-après : département), et qui a pour buts :
+Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché au département chargé de la culture<sup>(6)</sup> (ci-après : département), et qui a pour buts :
 
 - a)  de promouvoir et soutenir la création actuelle dans les domaines de l’art contemporain et du design dans le canton de Genève et sa région;
 - b)  de contribuer à la qualité artistique des édifices et espaces publics ainsi qu'à la mise en valeur des sites et paysages;
@@ -31,13 +31,13 @@ Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds prop
 
 <sup>1</sup> Le montant de l'attribution budgétaire annuelle pour les activités décrites à l'article 3 est inscrit au budget de la politique publique concernée. Le montant de l'attribution est dans la règle de 1 500 000 francs; il n'est accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre du vote du budget annuel.<sup>(1)</sup>
 
-<sup>2</sup> L’office cantonal de la culture et du sport<sup>(4)</sup> gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.<sup>(1)</sup>
+<sup>2</sup> Le département<sup>(6)</sup> gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.<sup>(1)</sup>
 
-<sup>3</sup> La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence de l’office cantonal de la culture et du sport<sup>(4)</sup>.
+<sup>3</sup> La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du département<sup>(6)</sup>.
 
 ## Art. 3 Utilisation des crédits alloués <a id="art-3"></a>
 
-<sup>1</sup> Les crédits alloués à l’office cantonal de la culture et du sport<sup>(4)</sup> pour le Fonds sont destinés à l'accomplissement des buts décrits à l'article 1.
+<sup>1</sup> Les crédits alloués au département<sup>(6)</sup> pour le Fonds sont destinés à l'accomplissement des buts décrits à l'article 1.
 
 <sup>2</sup> Ils sont notamment utilisés pour :
 
@@ -56,7 +56,7 @@ Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds prop
 
 <sup>2</sup> L'attribution de bourses peut également se faire sur concours.
 
-<sup>3</sup> Les jurys appelés à juger les concours sont désignés par l’office cantonal de la culture et du sport<sup>(4)</sup> pour chaque concours.
+<sup>3</sup> Les jurys appelés à juger les concours sont désignés par le département<sup>(6)</sup> pour chaque concours.
 
 ## Art. 5 Commission consultative <a id="art-5"></a>
 
@@ -77,13 +77,13 @@ Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds prop
 
 ## Art. 6 Règlement interne <a id="art-6"></a>
 
-L’office cantonal de la culture et du sport<sup>(4)</sup> édicte un règlement interne pour assurer le bon fonctionnement des travaux de la commission.
+Le département<sup>(6)</sup> édicte un règlement interne pour assurer le bon fonctionnement des travaux de la commission.
 
 ## Art. 7 Gestion du Fonds <a id="art-7"></a>
 
-<sup>1</sup> Le Fonds dépend de l’office cantonal de la culture et du sport<sup>(4)</sup>.
+<sup>1</sup> Le Fonds dépend du département<sup>(6)</sup>.
 
-<sup>2</sup> L’office cantonal de la culture et du sport<sup>(4)</sup> :
+<sup>2</sup> Le département<sup>(6)</sup> :
 
 - a)  a la compétence exclusive pour toute acquisition d'œuvre d'art pour le compte de l'Etat;
 - b)  assume les tâches administratives et scientifiques liées à l'accomplissement des buts énoncés à l'article 1;
@@ -96,9 +96,9 @@ L’office cantonal de la culture et du sport<sup>(4)</sup> édicte un règlemen
 
 ## Art. 8 Soutien aux communes <a id="art-8"></a>
 
-<sup>1</sup> Les communes peuvent solliciter l’office cantonal de la culture et du sport<sup>(4)</sup> pour un conseil d'ordre artistique, une aide technique, ou un appui financier pour tout projet de commande publique.
+<sup>1</sup> Les communes peuvent solliciter le département<sup>(6)</sup> pour un conseil d'ordre artistique, une aide technique, ou un appui financier pour tout projet de commande publique.
 
-<sup>2</sup> La commune intéressée adresse un dossier de projet à l’office cantonal de la culture et du sport<sup>(4)</sup>, qui en saisit la commission pour préavis.
+<sup>2</sup> La commune intéressée adresse un dossier de projet au département<sup>(6)</sup>, qui en saisit la commission pour préavis.
 
 <sup>3</sup> Le département décide de l'octroi et du montant de l'aide, compte tenu, notamment, de la capacité financière de la commune.
 
@@ -110,9 +110,11 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 Modifications :
 
-| 1. n.t. : 2/1, 2/2 | 04.10.2013 01.01.2014 |
-|---|---|
+- 1. n.t. : 2/1, 2/2 04.10.2013 01.01.2014
+
 | 2. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2) | 01.01.2017 01.01.2017 |
+|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1) | 04.09.2018 04.09.2018 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2) | 15.11.2018 15.11.2018 |
 | 5. n.t. : 3/2b, 3/2e, 3/2f, 3/2g | 01.09.2023 01.01.2024 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2) | 23.04.2025 23.04.2025 |
