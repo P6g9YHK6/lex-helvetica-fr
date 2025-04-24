@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -17,6 +17,8 @@
 | [D 1 05.20](D%201%2005.20%20R%C3%A8glement%20sur%20la%20tr%C3%A9sorerie%20de%20l%27Etat%20%28RTE%29.md) | Règlement sur la trésorerie de l'Etat | RTE | 2014-01-01 | 2023-08-29 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2023-08-29 |
+| [D 1 07](D%201%2007%20Loi%20relative%20aux%20aides%20financi%C3%A8res%20extraordinaires%20de%20l%E2%80%99Etat%20destin%C3%A9es%20aux%20organisations%20non%E2%80%A6%20%28LAFONG%29.md) | Loi relative aux aides financières extraordinaires de l’Etat destinées aux organisations non gouvernementales à Genève touchées par le gel de l'aide internationale | LAFONG | 2025-04-25 | 2025-04-25 |
+| [D 1 07.01](D%201%2007.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20relative%20aux%20aides%20financi%C3%A8res%20extraordinaires%20de%20l%27Etat%E2%80%A6%20%28RAFONG%29.md) | Règlement d'application de la loi relative aux aides financières extraordinaires de l'Etat destinées aux organisations non gouvernementales à Genève touchées par le gel de l'aide internationale | RAFONG | 2025-04-25 | 2025-04-25 |
 | [D 1 09](D%201%2009%20Loi%20sur%20la%20surveillance%20de%20l%E2%80%99Etat%20%28LSurv%29.md) | Loi sur la surveillance de l’Etat | LSurv | 2014-06-01 | 2022-03-26 |
 | [D 1 09.01](D%201%2009.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20surveillance%20de%20l%27Etat%20%28RSurv%29.md) | Règlement d'application de la loi sur la surveillance de l'Etat | RSurv | 2017-08-05 | 2021-10-27 |
 | [D 1 11](D%201%2011%20Loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28LIAF%29.md) | Loi sur les indemnités et les aides financières | LIAF | 2006-01-01 | 2023-07-01 |
