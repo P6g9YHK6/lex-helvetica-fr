@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2021-01-01 ([VS 2020-103](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/980/pdf_file)) |
+| [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2025-05-01 ([VS RO/AGS 2025-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2762/pdf_file)) |
 | [800.10](800.10%20Loi%20sur%20les%20%C3%A9tablissements%20et%20institutions%20sanitaires%20%28LEIS%29.md) | Loi sur les établissements et institutions sanitaires | LEIS | 2004-07-16 | 2023-04-15 ([VS RO/AGS 2023-044](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2092/pdf_file)) |
 | [800.100](800.100%20Ordonnance%20sur%20l%27H%C3%B4pital%20du%20Valais.md) | Ordonnance sur l'Hôpital du Valais |  | 2012-01-01 | 2018-01-01 ([VS 2018-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/410/pdf_file)) |
 | [800.101](800.101%20Ordonnance%20sur%20la%20composition%20de%20l%27H%C3%B4pital%20du%20Valais.md) | Ordonnance sur la composition de l'Hôpital du Valais |  | 2017-01-01 | 2020-04-01 ([VS 2020-093](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/962/pdf_file)) |
