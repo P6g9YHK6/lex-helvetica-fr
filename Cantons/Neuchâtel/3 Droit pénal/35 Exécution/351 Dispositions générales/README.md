@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [351.0](351.0%20Loi%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20des%20mesures%20pour%20les%20personnes%20adultes%20%28LPMPA%29.md) | Loi sur l'exécution des peines et des mesures pour les personnes adultes | LPMPA | 2008-01-01 | 2024-03-13 |
+| [351.0](351.0%20Loi%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20des%20mesures%20pour%20les%20personnes%20adultes%20%28LPMPA%29.md) | Loi sur l'exécution des peines et des mesures pour les personnes adultes | LPMPA | 2008-01-01 | 2025-05-01 |
 | [351.01](351.01%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99ex%C3%A9cution%20des%20peines%20et%20des%20mesures%20pour%20les%20personnes%20adultes%20%28APMPA%29.md) | Arrêté sur l’exécution des peines et des mesures pour les personnes adultes | APMPA | 2008-01-01 | 2023-10-30 |
 | [351.4](351.4%20Arr%C3%AAt%C3%A9%20d%E2%80%99application%20en%20mati%C3%A8re%20d%E2%80%99ex%C3%A9cution%20des%20expulsions%20p%C3%A9nales.md) | Arrêté d’application en matière d’exécution des expulsions pénales |  | 2017-03-08 | 2017-03-08 |
