@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [802.310](802.310%20Loi%20sur%20le%20Centre%20neuch%C3%A2telois%20de%20psychiatrie%20%28LCNP%29.md) | Loi sur le Centre neuchâtelois de psychiatrie | LCNP | 2005-05-31 | 2023-01-01 |
+| [802.310](802.310%20Loi%20sur%20le%20Centre%20neuch%C3%A2telois%20de%20psychiatrie%20%28LCNP%29.md) | Loi sur le Centre neuchâtelois de psychiatrie | LCNP | 2005-05-31 | 2025-05-01 |

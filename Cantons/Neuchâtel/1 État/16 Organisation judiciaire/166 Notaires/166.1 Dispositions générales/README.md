@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [166.10](166.10%20Loi%20sur%20le%20notariat%20%28LN%29.md) | Loi sur le notariat | LN | 2002-06-01 | 2015-04-01 |
-| [166.101](166.101%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat%20%28RELN%29.md) | Règlement d'exécution de la loi sur le notariat | RELN | 1998-01-01 | 2024-01-01 |
+| [166.101](166.101%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat%20%28RELN%29.md) | Règlement d'exécution de la loi sur le notariat | RELN | 1998-01-01 | 2025-05-01 |
 | [166.101.1](166.101.1%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20les%20autorit%C3%A9s%20cantonales%20en%20mati%C3%A8re%20de%20notariat.md) | Arrêté concernant les émoluments perçus par les autorités cantonales en matière de notariat |  | 1998-01-01 | 2018-05-05 |
 | [166.101.3](166.101.3%20R%C3%A8glement%20organique%20du%20Conseil%20notarial.md) | Règlement organique du Conseil notarial |  | 1999-02-10 | 2021-05-25 |
 | [166.102](166.102%20R%C3%A8glement%20sur%20la%20formation%20des%20stagiaires%20notaires.md) | Règlement sur la formation des stagiaires notaires |  | 2006-01-01 | 2021-05-25 |
