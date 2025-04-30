@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 short: "LBCN"
 link: "https://www.lexfind.ch/fe/de/tol/10500"
-version_date: "2023-01-01"
+version_date: "2025-05-01"
 type: "Loi"
 in_force_since: "1999-01-01"
 source_format: "pdf"
@@ -185,11 +185,15 @@ Les organes de la banque sont:
 
 <sup>1</sup> Le conseil d'administration se compose d'un président et de six administrateurs nommés par le Conseil d'Etat au début de chaque période administrative.
 
-<sup>2</sup> Son président et ses membres sont immédiatement rééligibles. L'âge limite est fixé à 70 ans.
+<sup>2</sup> Son président et ses membres sont immédiatement rééligibles. La durée totale des mandats est limitée à douze années consécutives.
 
 <sup>3</sup> Les membres du Conseil d’administration doivent disposer des compétences requises pour exercer leur mandat.
 
-[^art_16-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+<sup>4</sup> La composition du Conseil d’administration est représentative de la population, notamment quant à l’âge et au genre.
+
+[^art_16-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 18 février 2025 (FO 2025 N° 10) avec effet au 1er mai 2025 
+
+#### b) compétences
 
 ##### Art. 17[^art_17-1] <a id="art-17"></a>
 
