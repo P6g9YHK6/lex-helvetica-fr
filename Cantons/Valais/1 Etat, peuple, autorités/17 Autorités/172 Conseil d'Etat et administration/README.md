@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.010](172.010%20Ordonnance%20sur%20les%20attributions%20de%20la%20pr%C3%A9sidence%20et%20des%20d%C3%A9partements.md) | Ordonnance sur les attributions de la présidence et des départements |  | 2006-04-01 | 2021-05-01 ([VS 2021-098](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1510/pdf_file)) |
+| [172.010](172.010%20Ordonnance%20sur%20les%20attributions%20de%20la%20pr%C3%A9sidence%20et%20des%20d%C3%A9partements.md) | Ordonnance sur les attributions de la présidence et des départements |  | 2006-04-01 | 2025-05-01 ([VS RO/AGS 2025-061](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2796/pdf_file)) |
 | [172.011](172.011%20R%C3%A8glement%20sur%20le%20Conseil%20d%27Etat.md) | Règlement sur le Conseil d'Etat |  | 1997-05-01 | 2016-09-09 |
 | [172.050](172.050%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27Administration%20cantonale.md) | Règlement sur l'organisation de l'Administration cantonale |  | 2004-01-01 | 2018-08-01 ([VS 2018-039](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/460/pdf_file)) |
 | [172.10](172.10%20Loi%20sur%20la%20statistique%20publique%20cantonale%20%28LStat%29.md) | Loi sur la statistique publique cantonale | LStat | 2023-01-01 | 2023-01-01 ([VS RO/AGS 2022-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1846/pdf_file)) |
