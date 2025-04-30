@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [520.11](520.11%20Ordonnance%20sur%20la%20protection%20civile%20%28OPCi%29.md) | Ordonnance du 11 novembre 2020 sur la protection civile (OPCi) | OPCi | 2021-01-01 | 2024-01-01 ([RO 2023 647](https://fedlex.data.admin.ch/eli/oc/2023/647)) |
 | [520.12](520.12%20Ordonnance%20sur%20la%20protection%20de%20la%20population%20%28OProP%29.md) | Ordonnance du 11 novembre 2020 sur la protection de la population (OProP) | OProP | 2021-01-01 | 2025-01-01 ([RO 2024 775](https://fedlex.data.admin.ch/eli/oc/2024/775)) |
 | [520.13](520.13%20Ordonnance%20r%C3%A9glant%20la%20coordination%20du%20service%20m%C3%A9t%C3%A9orologique.md) | Ordonnance du 21 août 2013 réglant la coordination du service météorologique |  | 2013-10-01 | 2013-10-01 ([RO 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
+| [520.151](520.151%20Ordonnance%20sur%20la%20coordination%20dans%20le%20domaine%20du%20service%20sanitaire%20%28OCSS%29.md) | Ordonnance du 21 mars 2025 sur la coordination dans le domaine du service sanitaire (OCSS) | OCSS | 2025-05-01 | 2025-05-01 ([RO 2025 201](https://fedlex.data.admin.ch/eli/oc/2025/201)) |
 | [520.16](520.16%20Ordonnance%20sur%20la%20coordination%20des%20transports%20en%20situation%20exceptionnelle%20%28OCTSE%29.md) | Ordonnance du 19 juin 2024 sur la coordination des transports en situation exceptionnelle (OCTSE) | OCTSE | 2024-08-01 | 2024-08-01 ([RO 2024 342](https://fedlex.data.admin.ch/eli/oc/2024/342)) |
 | [520.17](520.17%20Ordonnance%20sur%20l%27%C3%89tat-major%20f%C3%A9d%C3%A9ral%20Protection%20de%20la%20population%20%28OEMFP%29.md) | Ordonnance du 2 mars 2018 sur l'État-major fédéral Protection de la population (OEMFP) | OEMFP | 2018-04-01 | 2023-01-01 ([RO 2022 570](https://fedlex.data.admin.ch/eli/oc/2022/570)) |
 | [520.20](520.20%20Ordonnance%20sur%20la%20r%C3%A9quisition%20de%20constructions%20prot%C3%A9g%C3%A9es%20et%20de%20lits%20pour%20la%20ma%C3%AEtrise%E2%80%A6%20%28ORCPL%29.md) | Ordonnance du 11 mars 2016 sur la réquisition de constructions protégées et de lits pour la maîtrise de situations d'urgence en matière d'asile (ORCPL) | ORCPL | 2016-04-01 | 2024-01-01 ([RO 2023 541](https://fedlex.data.admin.ch/eli/oc/2023/541)) |
