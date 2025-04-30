@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [0.423.136.1](0.423.136.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20EPOS%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.137](0.423.137%20Statuts%20du%20consortium%20pour%20une%20infrastructure%20europ%C3%A9enne%20de%20recherche%20consacr%C3%A9e%20au%20syst%C3%A8me%E2%80%A6%20%28ERIC%20ICOS%29.md) | Statuts du consortium pour une infrastructure européenne de recherche consacrée au système intégré d’observation du carbone du 20 novembre 2015 (ERIC ICOS) |  | 2023-08-02 | 2023-08-02 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.137.1](0.423.137.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20ICOS%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.139.3](0.423.139.3%20Statuts%20de%20l%E2%80%99ERIC%20CLARIN%20%282025%29.md) | Statuts de l’ERIC CLARIN du 1<sup>er</sup> juin 2025 |  | 2025-05-01 | 2025-05-01 ([RO 2025 457](https://fedlex.data.admin.ch/eli/oc/2025/457)) |
 | [0.423.139.31](0.423.139.31%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20CLARIN%20ERIC%20%282025%29.md) | Déclaration de la Suisse du 16 avril 2025 sur son adhésion à CLARIN ERIC |  | 2025-05-01 | 2025-05-01 ([RO 2025 436](https://fedlex.data.admin.ch/eli/oc/2025/436)) |
 | [0.423.14](0.423.14%20Accord%20avec%20l%E2%80%99Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relatif%20%C3%A0%20la%20participation%20scientifique%E2%80%A6%20%282024%29.md) | Accord du 6 juin 2024 entre la Confédération suisse et l’Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse dès 2024 |  | 2024-01-01 | 2024-11-27 ([RO 2024 766](https://fedlex.data.admin.ch/eli/oc/2024/766)) |
 | [0.423.31](0.423.31%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20d%C3%A9veloppement%20et%20de%20mise%20au%20point%20de%20syst%C3%A8mes%E2%80%A6%20%281976%29.md) | Accord d'exécution du 20 décembre 1976 relatif à un programme de développement et de mise au point de systèmes de chauffage et de climatisation solaires (avec annexes) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
