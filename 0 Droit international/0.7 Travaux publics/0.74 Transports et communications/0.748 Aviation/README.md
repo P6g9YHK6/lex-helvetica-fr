@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 200](https://img.shields.io/badge/Actes-200-A3261F)
+![Actes: 201](https://img.shields.io/badge/Actes-201-A3261F)
 
 ## Actes
 
@@ -104,6 +104,7 @@
 | [0.748.127.194.74](0.748.127.194.74%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20kirghize%20relatif%20au%20trafic%20a%C3%A9rien%20%282002%29.md) | Accord du 25 octobre 2002 entre le Conseil fédéral suisse et le Gouvernement de la République kirghize relatif au trafic aérien (avec annexe) |  | 2006-07-03 | 2006-07-03 ([RO 2006 3885](https://fedlex.data.admin.ch/eli/oc/2006/582)) |
 | [0.748.127.194.75](0.748.127.194.75%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kosovo%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282010%29.md) | Accord du 30 novembre 2010 entre le Conseil fédéral suisse et le Gouvernement de la République du Kosovo relatif aux services aériens réguliers (avec annexe) |  | 2011-02-08 | 2011-02-08 ([RO 2011 911](https://fedlex.data.admin.ch/eli/oc/2011/136)) |
 | [0.748.127.194.76](0.748.127.194.76%20Accord%20de%20trafic%20a%C3%A9rien%20avec%20le%20Gouvernement%20de%20l%27%C3%89tat%20du%20Kowe%C3%AFt%20%282010%29.md) | Accord du 28 juin 2010 de trafic aérien entre le Conseil fédéral suisse et le Gouvernement de l'État du Koweït (avec annexe) |  | 2013-09-29 | 2015-05-27 ([RO 2015 1581](https://fedlex.data.admin.ch/eli/oc/2015/311)) |
+| [0.748.127.194.81](0.748.127.194.81%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20populaire%20lao%20relatif%20aux%20services%E2%80%A6%20%282024%29.md) | Accord du 26 juillet 2024 entre le Conseil fédéral suisse et le Gouvernement de la République démocratique populaire lao relatif aux services aériens réguliers |  | 2025-05-12 | 2025-05-12 ([RO 2025 358](https://fedlex.data.admin.ch/eli/oc/2025/358)) |
 | [0.748.127.194.81](0.748.127.194.81%20Accord%20entre%20la%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20Lao%20relatif%E2%80%A6%20%281999%29.md) | Accord du 15 décembre 1999 entre la Conseil fédéral suisse et le Gouvernement de la République populaire Lao relatif au trafic aérien de lignes (avec annexe) |  | 2004-12-27 | 2004-12-27 ([RO 2005 357](https://fedlex.data.admin.ch/eli/oc/2005/47)) |
 | [0.748.127.194.87](0.748.127.194.87%20Accord%20avec%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 21 mai 1993 entre la Confédération suisse et la République de Lettonie relatif au trafic aérien de lignes (avec annexe) |  | 1997-04-16 | 1997-04-16 ([RO 2001 1915](https://fedlex.data.admin.ch/eli/oc/2001/294)) |
 | [0.748.127.194.89](0.748.127.194.89%20Accord%20de%20trafic%20a%C3%A9rien%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Liban%20%282003%29.md) | Accord du 10 juin 2003 de trafic aérien entre le Conseil fédéral suisse et le Gouvernement de la République du Liban (avec annexes) |  | 2004-12-22 | 2004-12-22 ([RO 2005 1649](https://fedlex.data.admin.ch/eli/oc/2005/265)) |
