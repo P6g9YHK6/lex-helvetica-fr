@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [121.3](121.3%20Ordonnance%20sur%20la%20surveillance%20des%20activit%C3%A9s%20de%20renseignement%20%28OSRens%29.md) | Ordonnance du 16 août 2017 sur la surveillance des activités de renseignement (OSRens) | OSRens | 2017-09-01 | 2024-01-01 ([RO 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [122](122%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20interdisant%20le%20groupe%20Al-Qa%C3%AFda%20et%20les%20organisations%20apparent%C3%A9es%20%282011%29.md) | Ordonnance de l'Assemblée fédérale du 23 décembre 2011 interdisant le groupe Al-Qaïda et les organisations apparentées |  | 2012-01-01 | 2012-01-01 ([RO 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
 | [122](122%20Ordonnance%20interdisant%20le%20groupe%20%C2%ABAl-Qa%C3%AFda%C2%BB%20et%20les%20organisations%20apparent%C3%A9es%20%282001%29.md) | Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées |  | 2001-11-08 | 2010-01-01 ([RO 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
+| [122.1](122.1%20Loi%20f%C3%A9d%C3%A9rale%20interdisant%20le%20Hamas%20et%20les%20organisations%20apparent%C3%A9es.md) | Loi fédérale du 20 décembre 2024 interdisant le Hamas et les organisations apparentées |  | 2025-05-15 | 2025-05-15 ([RO 2025 269](https://fedlex.data.admin.ch/eli/oc/2025/269)) |
 | [122.2](122.2%20Ordonnance%20interdisant%20le%20groupe%20%C2%ABEtat%20islamique%C2%BB%20et%20les%20organisations%20apparent%C3%A9es.md) | Ordonnance du 8 octobre 2014 interdisant le groupe «Etat islamique» et les organisations apparentées |  | 2014-10-09 | 2014-10-09 ([RO 2014 3255](https://fedlex.data.admin.ch/eli/oc/2014/555)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales%20pour%E2%80%A6.md) | Ordonnance du 24 juin 2015 sur l'engagement d'entreprises de sécurité privées par des autorités fédérales pour l'exécution de tâches en matière de protection (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2015-09-01 | 2015-10-20 ([RO 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [128](128%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20%28Loi%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%2C%20LSI%29.md) | Loi fédérale du 18 décembre 2020 sur la sécurité de l’information (Loi sur la sécurité de l’information, LSI) | LSI | 2022-05-01 | 2025-04-01 ([RO 2024 257](https://fedlex.data.admin.ch/eli/oc/2024/257)) |
