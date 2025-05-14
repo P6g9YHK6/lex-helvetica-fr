@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,6 +15,5 @@
 | [946.202.21](946.202.21%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20produits%20chimiques%20utilisables%20%C3%A0%20des%20fins%20civiles%20et%20militaires%E2%80%A6.md) | Ordonnance du 21 août 2013 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh) | OCPCh | 2013-10-01 | 2022-01-01 ([RO 2021 445](https://fedlex.data.admin.ch/eli/oc/2021/445)) |
 | [946.202.3](946.202.3%20Ordonnance%20sur%20l%27exportation%20et%20le%20courtage%20de%20biens%20destin%C3%A9s%20%C3%A0%20la%20surveillance%20d%27Internet%E2%80%A6%20%28OSIC%29.md) | Ordonnance du 25 novembre 2020 sur l'exportation et le courtage de biens destinés à la surveillance d'Internet et des communications mobiles (OSIC) | OSIC | 2021-01-01 | 2021-07-01 ([RO 2021 295](https://fedlex.data.admin.ch/eli/oc/2021/295)) |
 | [946.202.8](946.202.8%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20d%27inspections%20avant%20exp%C3%A9dition.md) | Ordonnance du 17 mai 1995 concernant l'exécution d'inspections avant expédition |  | 1995-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [946.203](946.203%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20personnes%20et%20entit%C3%A9s%20li%C3%A9es%20%C3%A0%20Oussama%20ben%20Laden%E2%80%A6.md) | Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban |  | 2000-10-03 | 2023-06-01 ([RO 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.206](946.206%20Ordonnance%20instituant%20des%20mesures%20%C3%A9conomiques%20envers%20la%20R%C3%A9publique%20d%27Irak.md) | Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak |  | 1990-08-07 | 2023-06-01 ([RO 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.209.2](946.209.2%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Zimbabwe.md) | Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe |  | 2002-03-20 | 2025-03-05 ([RO 2025 141](https://fedlex.data.admin.ch/eli/oc/2025/141)) |
