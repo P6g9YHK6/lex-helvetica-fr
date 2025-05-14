@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [121.1](121.1%20Ordonnance%20sur%20le%20service%20de%20renseignement%20%28Ordonnance%20sur%20le%20renseignement%2C%20ORens%29.md) | Ordonnance du 16 août 2017 sur le service de renseignement (Ordonnance sur le renseignement, ORens) | ORens | 2017-09-01 | 2024-01-01 ([RO 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
 | [121.2](121.2%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20et%20les%20syst%C3%A8mes%20de%20stockage%20de%20donn%C3%A9es%20du%20Service%E2%80%A6%20%28OSIS-SRC%29.md) | Ordonnance du 16 août 2017 sur les systèmes d'information et les systèmes de stockage de données du Service de renseignement de la Confédération (OSIS-SRC) | OSIS-SRC | 2017-09-01 | 2024-01-01 ([RO 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [121.3](121.3%20Ordonnance%20sur%20la%20surveillance%20des%20activit%C3%A9s%20de%20renseignement%20%28OSRens%29.md) | Ordonnance du 16 août 2017 sur la surveillance des activités de renseignement (OSRens) | OSRens | 2017-09-01 | 2024-01-01 ([RO 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
+| [122.1](122.1%20Loi%20f%C3%A9d%C3%A9rale%20interdisant%20le%20Hamas%20et%20les%20organisations%20apparent%C3%A9es.md) | Loi fédérale du 20 décembre 2024 interdisant le Hamas et les organisations apparentées |  | 2025-05-15 | 2025-05-15 ([RO 2025 269](https://fedlex.data.admin.ch/eli/oc/2025/269)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales%20pour%E2%80%A6.md) | Ordonnance du 24 juin 2015 sur l'engagement d'entreprises de sécurité privées par des autorités fédérales pour l'exécution de tâches en matière de protection (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2015-09-01 | 2015-10-20 ([RO 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [128](128%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20%28Loi%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%2C%20LSI%29.md) | Loi fédérale du 18 décembre 2020 sur la sécurité de l’information (Loi sur la sécurité de l’information, LSI) | LSI | 2022-05-01 | 2025-04-01 ([RO 2024 257](https://fedlex.data.admin.ch/eli/oc/2024/257)) |
 | [128.1](128.1%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20dans%20l%E2%80%99administration%20f%C3%A9d%C3%A9rale%20et%20l%E2%80%99arm%C3%A9e%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 8 novembre 2023 sur la sécurité de l’information dans l’administration fédérale et l’armée (Ordonnance sur la sécurité de l’information, OSI) | OSI | 2024-01-01 | 2025-05-01 ([RO 2025 235](https://fedlex.data.admin.ch/eli/oc/2025/235)) |
