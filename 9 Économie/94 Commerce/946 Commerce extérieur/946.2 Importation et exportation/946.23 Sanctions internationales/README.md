@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [946.231](946.231%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27application%20de%20sanctions%20internationales%20%28Loi%20sur%20les%20embargos%2C%20LEmb%29.md) | Loi fédérale du 22 mars 2002 sur l'application de sanctions internationales (Loi sur les embargos, LEmb) | LEmb | 2003-01-01 | 2023-07-01 ([RO 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [946.231.07](946.231.07%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%E2%80%99encontre%20de%20personnes%20et%20groupes%20li%C3%A9s%20aux%20Taliban.md) | Ordonnance du 21 mars 2025 instituant des mesures à l’encontre de personnes et groupes liés aux Taliban |  | 2025-05-15 | 2025-05-15 ([RO 2025 193](https://fedlex.data.admin.ch/eli/oc/2025/193)) |
+| [946.231.08](946.231.08%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%E2%80%99encontre%20de%20personnes%2C%20groupes%2C%20entreprises%20et%20entit%C3%A9s%20li%C3%A9s%E2%80%A6.md) | Ordonnance du 21 mars 2025 instituant des mesures à l’encontre de personnes, groupes, entreprises et entités liés aux organisations EIIL (Daech) et Al-Qaïda |  | 2025-05-15 | 2025-05-15 ([RO 2025 194](https://fedlex.data.admin.ch/eli/oc/2025/194)) |
 | [946.231.09](946.231.09%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%E2%80%99encontre%20des%20personnes%20et%20entit%C3%A9s%20qui%20soutiennent%20le%20Hamas%E2%80%A6.md) | Ordonnance du 10 avril 2024 instituant des mesures à l’encontre des personnes et entités qui soutiennent le Hamas ou le Djihad islamique palestinien |  | 2024-04-10 | 2024-07-09 ([RO 2024 346](https://fedlex.data.admin.ch/eli/oc/2024/346)) |
 | [946.231.10](946.231.10%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20certaines%20personnes%20en%20rapport%20avec%20l%27attentat%E2%80%A6.md) | Ordonnance du 21 décembre 2005 instituant des mesures à l'encontre de certaines personnes en rapport avec l'attentat contre Rafik Hariri |  | 2006-01-10 | 2024-03-15 ([RO 2024 107](https://fedlex.data.admin.ch/eli/oc/2024/107)) |
 | [946.231.11](946.231.11%20Ordonnance%20sur%20le%20commerce%20international%20des%20diamants%20bruts%20%28Ordonnance%20sur%20les%20diamants%29.md) | Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants) |  | 2003-01-01 | 2025-01-21 ([RO 2025 33](https://fedlex.data.admin.ch/eli/oc/2025/33)) |
