@@ -9,8 +9,8 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [I 3 11](I%203%2011%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%E2%80%99argent%20%28LaLJAr%29.md) | Loi d’application de la loi fédérale sur les jeux d’argent | LaLJAr | 2021-01-01 | 2021-01-01 |
+| [I 3 11.01](I%203%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%27argent%20%28RaLJAr%29.md) | Règlement d'application de la loi d'application de la loi fédérale sur les jeux d'argent | RaLJAr | 2025-05-21 | 2025-05-21 |
 | [I 3 13](I%203%2013%20Loi%20sur%20les%20maisons%20de%20jeu%20%28LMJeu%29.md) | Loi sur les maisons de jeu | LMJeu | 2019-01-01 | 2021-01-01 |
-| [I 3 15.03](I%203%2015.03%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20loteries%20et%20les%20paris%20professionnels%2C%20ainsi%E2%80%A6%20%28RaLLP%29.md) | Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres | RaLLP | 1994-01-01 | 2024-05-07 |
 | [I 3 15.09](I%203%2015.09%20R%C3%A8glement%20sur%20l%27aide%20au%20sport%20%28RASport%29.md) | Règlement sur l'aide au sport | RASport | 1996-01-01 | 2023-08-29 |
 | [I 3 16](I%203%2016%20Concordat%20sur%20les%20jeux%20d%E2%80%99argent%20au%20niveau%20suisse%20%28CJA%29.md) | Concordat sur les jeux d’argent au niveau suisse | CJA | 2021-01-01 | 2021-01-01 |
 | [I 3 16.0](I%203%2016.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20sur%20les%20jeux%20d%E2%80%99argent%20au%20niveau%20suisse%20%28L-CJA%29.md) | Loi autorisant le Conseil d’Etat à adhérer au concordat sur les jeux d’argent au niveau suisse | L-CJA | 2020-07-18 | 2020-07-18 |
