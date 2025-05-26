@@ -13,4 +13,4 @@
 | [161.13](161.13%20R%C3%A8glement%20de%20la%20tenue%20vestimentaire%20aux%20audiences.md) | Règlement de la tenue vestimentaire aux audiences |  | 1981-01-12 | 2011-03-22 |
 | [161.2](161.2%20Loi%20sur%20l%27assistance%20judiciaire%20%28LAJ%29.md) | Loi sur l'assistance judiciaire | LAJ | 2019-07-01 | 2025-01-01 |
 | [161.3](161.3%20Loi%20sur%20la%20m%C3%A9diation%20civile%20et%20p%C3%A9nale%20%28LMCP%29.md) | Loi sur la médiation civile et pénale | LMCP | 2025-01-01 | 2025-01-01 |
-| [161.30](161.30%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20m%C3%A9diation%20civile%20et%20p%C3%A9nale%20%28RLMCP%29.md) | Règlement d’exécution de la loi sur la médiation civile et pénale | RLMCP | 2025-01-01 | 2025-01-01 |
+| [161.30](161.30%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20m%C3%A9diation%20civile%20et%20p%C3%A9nale%20%28RLMCP%29.md) | Règlement d’exécution de la loi sur la médiation civile et pénale | RLMCP | 2025-01-01 | 2025-05-27 |
