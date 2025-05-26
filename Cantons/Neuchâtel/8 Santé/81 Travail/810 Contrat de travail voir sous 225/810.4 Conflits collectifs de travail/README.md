@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [810.40](810.40%20R%C3%A8glement%20concernant%20l%27office%20cantonal%20de%20conciliation%20en%20mati%C3%A8re%20de%20conflits%20collectifs%20du%20travail.md) | Règlement concernant l'office cantonal de conciliation en matière de conflits collectifs du travail |  | 1990-02-21 | 2021-05-25 |
+| [810.40](810.40%20R%C3%A8glement%20concernant%20l%27office%20cantonal%20de%20conciliation%20en%20mati%C3%A8re%20de%20conflits%20collectifs%20du%20travail.md) | Règlement concernant l'office cantonal de conciliation en matière de conflits collectifs du travail |  | 1990-02-21 | 2025-05-27 |
