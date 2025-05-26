@@ -3,7 +3,7 @@ canton: "NE"
 nr: "340"
 title: "Arrêté concernant le casier judiciaire et le contrôle cantonal des condamnations"
 link: "https://www.lexfind.ch/fe/de/tol/9982"
-version_date: "2021-05-25"
+version_date: "2025-05-27"
 type: "Autre"
 in_force_since: "1996-02-01"
 source_format: "pdf"
@@ -23,9 +23,9 @@ arrête:
 
 ## Art. 1[^art_1-1] <a id="art-1"></a>
 
-La tenue du casier judiciaire prévue par l'article premier de l'ordonnance fédérale du 21 décembre 1973 et la tenue du contrôle cantonal des condamnations institue en application de l'article 22 de la même ordonnance, sont placés sous la direction et la surveillance du Département de l’économie, de la sécurité et de la culture (ci-après: le département).
+La tenue du casier judiciaire prévue par l'article premier de l'ordonnance fédérale du 21 décembre 1973 et la tenue du contrôle cantonal des condamnations institue en application de l'article 22 de la même ordonnance, sont placés sous la direction et la surveillance du Département de la sécurité, de la digitalisation et de la culture (ci-après: le département).
 
-[^art_1-1]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat. 
+[^art_1-1]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat. 
 
 ## Art. 2[^art_2-1] <a id="art-2"></a>
 
