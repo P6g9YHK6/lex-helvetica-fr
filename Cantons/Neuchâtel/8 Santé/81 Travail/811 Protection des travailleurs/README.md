@@ -16,4 +16,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [811.40](811.40%20Arr%C3%AAt%C3%A9%20concernant%20les%20conditions%20d%27engagement%20ainsi%20que%20la%20fixation%20du%20nombre%20par%20%C3%A9tablissement%E2%80%A6.md) | Arrêté concernant les conditions d'engagement ainsi que la fixation du nombre par établissement des danseuses de cabaret |  | 2004-06-23 | 2021-05-25 |
+| [811.40](811.40%20Arr%C3%AAt%C3%A9%20concernant%20les%20conditions%20d%27engagement%20ainsi%20que%20la%20fixation%20du%20nombre%20par%20%C3%A9tablissement%E2%80%A6.md) | Arrêté concernant les conditions d'engagement ainsi que la fixation du nombre par établissement des danseuses de cabaret |  | 2004-06-23 | 2025-05-27 |
