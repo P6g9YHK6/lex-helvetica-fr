@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -14,8 +14,6 @@
 | [I 1 10.03](I%201%2010.03%20R%C3%A8glement%20d%27application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20l%27indication%20des%20prix%20%28RaPrix%29.md) | Règlement d'application des dispositions fédérales sur l'indication des prix | RaPrix | 2015-04-22 | 2024-05-07 |
 | [I 1 15.04](I%201%2015.04%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20m%C3%A9trologie%20%28RaLM%C3%A9tr%29.md) | Règlement d’application de la loi fédérale sur la métrologie | RaLMétr | 2002-02-14 | 2024-05-07 |
 | [I 1 25](I%201%2025%20Loi%20relative%20%C3%A0%20Timelab%20%E2%80%93%20Fondation%20du%20laboratoire%20d%E2%80%99horlogerie%20et%20de%20microtechnique%20de%20Gen%C3%A8ve%20%28LTLHM%29.md) | Loi relative à Timelab – Fondation du laboratoire d’horlogerie et de microtechnique de Genève | LTLHM | 1959-10-23 | 2018-11-17 |
-| [I 1 25.04](I%201%2025.04%20R%C3%A8glement%20concernant%20l%27organisation%20du%20bureau%20de%20contr%C3%B4le%20facultatif%20des%20montres%20de%20Gen%C3%A8ve%E2%80%A6%20%28RBCFM%29.md) | Règlement concernant l'organisation du bureau de contrôle facultatif des montres de Genève, poinçon de Genève | RBCFM | 2004-10-12 | 2004-10-12 |
-| [I 1 25.08](I%201%2025.08%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20facultatif%20des%20montres%20de%20Gen%C3%A8ve%20%28RCFM%29.md) | Règlement sur le contrôle facultatif des montres de Genève | RCFM | 1994-01-06 | 1994-01-06 |
 | [I 1 35.02](I%201%2035.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20itin%C3%A9rant%20%28RaLFCI%29.md) | Règlement d'application de la loi fédérale sur le commerce itinérant | RaLFCI | 2003-01-01 | 2024-05-07 |
 | [I 1 36](I%201%2036%20Loi%20en%20faveur%20du%20d%C3%A9veloppement%20de%20l%E2%80%99%C3%A9conomie%20et%20de%20l%E2%80%99emploi%20%28LD%C3%A9vEco%29.md) | Loi en faveur du développement de l’économie et de l’emploi | LDévEco | 2005-03-01 | 2024-05-07 |
 | [I 1 36.03](I%201%2036.03%20R%C3%A8glement%20instituant%20les%20entit%C3%A9s%20charg%C3%A9es%20du%20d%C3%A9veloppement%20de%20l%27employabilit%C3%A9%20%28RECDE%29.md) | Règlement instituant les entités chargées du développement de l'employabilité | RECDE | 2023-03-08 | 2025-05-21 |
