@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 248](https://img.shields.io/badge/Actes-248-A3261F)
+![Actes: 249](https://img.shields.io/badge/Actes-249-A3261F)
 
 ## Domaines
 
@@ -77,6 +77,7 @@
 | [0.142.112.279](0.142.112.279%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Cameroun%20en%20mati%C3%A8re%20de%20migration%20%282014%29.md) | Accord du 26 septembre 2014 de coopération entre le Conseil fédéral suisse et le Gouvernement de la République du Cameroun en matière de migration (avec annexes) |  | 2014-09-26 | 2021-04-02 ([RO 2021 241](https://fedlex.data.admin.ch/eli/oc/2021/241)) |
 | [0.142.112.327](0.142.112.327%20Protocole%20d%27entente%20entre%2C%20d%27une%20part%2C%20le%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%2C%20d%27autre%20part%2C%20le%20minist%C3%A8re%E2%80%A6%20%282007%29.md) | Protocole d'entente du 6 février 2007 entre, d'une part, le Conseil fédéral suisse et, d'autre part, le ministère des Affaires étrangères et du Commerce international du Canada relatif à un programme de mobilité des jeunes |  | 2007-02-06 | 2007-02-06 ([RO 2007 705](https://fedlex.data.admin.ch/eli/oc/2007/140)) |
 | [0.142.112.452](0.142.112.452%20%C3%89change%20de%20lettres%20avec%20le%20Chili%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281948%29.md) | Échange de lettres du 17 novembre 1948 entre la Suisse et le Chili concernant la suppression réciproque du visa |  | 1949-01-01 | 1990-07-01 ([RO 1990 903](https://fedlex.data.admin.ch/eli/oc/1990/903_903_903)) |
+| [0.142.112.453](0.142.112.453%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20relatif%20%C3%A0%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282024%29.md) | Accord du 19 janvier 2024 entre le Conseil fédéral suisse et le Gouvernement de la République du Chili relatif à la suppression réciproque de l’obligation de visa pour les titulaires d’un passeport diplomatique, d’un passeport officiel ou d’un passeport de service |  | 2025-05-30 | 2025-05-30 ([RO 2025 339](https://fedlex.data.admin.ch/eli/oc/2025/339)) |
 | [0.142.112.457](0.142.112.457%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%282008%29.md) | Accord du 22 décembre 2008 entre le Conseil fédéral suisse et le Gouvernement de la République du Chili relatif à l'échange de stagiaires |  | 2010-12-18 | 2010-12-18 ([RO 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.459](0.142.112.459%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20Prot.%29.md) | Accord du 23 novembre 2006 entre le Conseil fédéral suisse et le Gouvernement de la République du Chili relatif à la réadmission de personnes en situation irrégulière (Accord de réadmission) (avec Prot.) |  | 2016-06-30 | 2016-06-30 ([RO 2016 2277](https://fedlex.data.admin.ch/eli/oc/2016/366)) |
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
