@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [L 2 30.03](L%202%2030.03%20Arr%C3%AAt%C3%A9%20fixant%20le%20prix%20moyen%20du%20m%C3%A9gajoule%20par%20agent%20%C3%A9nerg%C3%A9tique%20%28ArPMAE%29.md) | Arrêté fixant le prix moyen du mégajoule par agent énergétique | ArPMAE | 2010-08-05 | 2012-01-01 |
 | [L 2 30.08](L%202%2030.08%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20questions%20%C3%A9nerg%C3%A9tiques%20%28RCCQE%29.md) | Règlement de la commission consultative sur les questions énergétiques | RCCQE | 2002-06-20 | 2014-06-04 |
 | [L 2 30.09](L%202%2030.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20commission%20consultative%20du%20r%C3%A9seau%20de%20distribution%20de%20chaleur%20%C3%A0%20partir%E2%80%A6%20%28RCadiom%29.md) | Règlement relatif à la commission consultative du réseau de distribution de chaleur à partir de l’usine des Cheneviers | RCadiom | 2014-06-01 | 2014-06-01 |
+| [L 2 32](L%202%2032%20Loi%20pour%20une%20production%20hydro%C3%A9lectrique%20locale%20%28LPHL%29.md) | Loi pour une production hydroélectrique locale | LPHL | 2025-05-31 | 2025-05-31 |
 | [L 2 35](L%202%2035%20Loi%20sur%20l%E2%80%99organisation%20des%20Services%20industriels%20de%20Gen%C3%A8ve%20%28LSIG%29.md) | Loi sur l’organisation des Services industriels de Genève | LSIG | 2005-02-22 | 2025-01-01 |
 | [L 2 35.06](L%202%2035.06%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%203%20membres%20du%20conseil%20d%E2%80%99administration%20des%20Services%E2%80%A6%20%28RCASIM%29.md) | Règlement concernant l’élection de 3 membres du conseil d’administration des Services industriels de Genève par les conseillers municipaux du canton, à l’exception de ceux de la Ville de Genève | RCASIM | 1998-10-22 | 2020-05-09 |
 | [L 2 35.10](L%202%2035.10%20R%C3%A8glement%20d%27application%20de%20l%27article%201A%20de%20la%20loi%20sur%20l%27organisation%20des%20Services%20industriels%E2%80%A6%20%28RSIG-1A%29.md) | Règlement d'application de l'article 1A de la loi sur l'organisation des Services industriels de Genève | RSIG-1A | 2009-01-01 | 2011-01-01 |
