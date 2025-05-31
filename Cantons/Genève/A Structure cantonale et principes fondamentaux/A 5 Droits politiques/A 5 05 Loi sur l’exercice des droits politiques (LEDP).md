@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2024-01-01"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -361,9 +361,9 @@ Lorsque les périodes d’affichage pour des votations et des élections sont, a
 
 ### Chapitre VII Organisation, aménagement du local de vote et matériel de vote
 
-#### Art. 32<sup>(9)</sup> Désignation des présidents et vice-présidents <a id="art-32"></a>
+#### Art. 32<sup>(90)</sup> Désignation des présidences et vice-présidences <a id="art-32"></a>
 
-Lors de la session d’automne, le Conseil municipal, sur proposition du Conseil administratif ou du maire, désigne pour l’année à venir et selon les directives du service des votations et élections<sup>(34)</sup>, les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
+Lors de la session d’automne, le conseil municipal, sur proposition du conseil administratif, désigne pour l’année à venir et selon les directives du service des votations et élections les présidences et vice-présidences titulaires, ainsi que leurs suppléantes ou suppléants, de chaque arrondissement électoral de la commune.
 
 #### Art. 33<sup>(9)</sup> Choix <a id="art-33"></a>
 
@@ -437,7 +437,7 @@ Les jurés sont chargés du contrôle de l’identité des électeurs et de la s
 
 <sup>2</sup> Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
 
-<sup>3</sup> La récolte des signatures aux abords du local de vote est soumise à autorisation du département des institutions et du numérique<sup>(90)</sup>.
+<sup>3</sup> La récolte des signatures aux abords du local de vote est soumise à autorisation du département des institutions et du numérique<sup>(91)</sup>.
 
 #### [Art. 46, 47]<sup>(9)</sup>
 
@@ -929,7 +929,7 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 
 <sup>1</sup> Les auteurs d’une demande de référendum ou d’initiative doivent, avant de procéder à la quête des signatures :
 
-- a)  informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
+- a)  informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le conseil administratif de leur commune;<sup>(90)</sup>
 - b)  désigner un mandataire chargé d’agir en leur nom et auquel les communications officielles sont adressées valablement;
 - c)  soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures;<sup>(16)</sup>
 - d)  pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale, 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale.<sup>(7)</sup>
@@ -1108,35 +1108,33 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 <sup>2</sup> Le Conseil d’Etat entre en fonction le 1<sup>er</sup> juin. La prestation de serment a lieu entre le 15 mai et le 1<sup>er</sup> juin.
 
-##### § 3 Conseillers administratifs, maires et adjoints <a id="art-3-2"></a>
+##### § 3<sup>(90)</sup> Membres des conseils administratifs <a id="art-3-2"></a>
 
-##### Art. 103 Mode et date <a id="art-103"></a>
+##### Art. 103<sup>(90)</sup> Mode et date <a id="art-103"></a>
 
-<sup>1</sup> L’élection des conseillers administratifs, des maires et des adjoints a lieu conformément aux articles 53, 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012. Les conseillers administratifs, maires et adjoints entrent en fonction le 1<sup>er</sup> juin. La prestation de serment a lieu entre le 15 mai et le 1<sup>er</sup> juin.<sup>(53)</sup>
+<sup>1</sup> L’élection des conseillères et des conseillers administratifs a lieu conformément aux articles 53, 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012. Les membres des conseils administratifs entrent en fonction le 1<sup>er</sup> juin. La prestation de serment a lieu entre le 15 mai et le 1<sup>er</sup> juin.
 
-<sup>2</sup> Les candidats doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.<sup>(67)</sup>
+<sup>2</sup> Les personnes candidates doivent être choisies parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
-<sup>3</sup> Les magistrats sortants sont immédiatement rééligibles.
+<sup>3</sup> Les membres des conseils administratifs sortants sont immédiatement rééligibles.
 
 ##### Démission
 
-<sup>4</sup> Ils sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont élus.
+<sup>4</sup> Elles ou ils sont considérés comme démissionnaires lorsqu’elles ou ils cessent d’être électrices ou électeurs dans la commune où elles ou ils sont élus.
 
-###### Art. 104 Présentation du bulletin de vote <a id="art-104"></a>
-
-L’élection des maires et des adjoints se fait sur le même bulletin qui précise à quelle fonction chaque candidat est présenté.
+###### Art. 104<sup>(90)</sup> <a id="art-104"></a>
 
 ###### Art. 105<sup>(53)</sup> <a id="art-105"></a>
 
 ###### Art. 106 Incompatibilité pour cause de parenté <a id="art-106"></a>
 
-<sup>1</sup> Ne peuvent être élus simultanément dans une même commune aux fonctions de conseiller administratif, de maire et d’adjoint : des conjoints, des partenaires enregistrés, des parents en ligne directe, des frères et des sœurs, ainsi que des alliés au premier degré.<sup>(37)</sup>
+<sup>1</sup> Ne peuvent être élus simultanément dans une même commune aux fonctions de conseillère ou de conseiller administratif : des conjoints, des partenaires enregistrés, des parents en ligne directe, des frères et des sœurs, ainsi que des personnes alliées au premier degré.<sup>(90)</sup>
 
-<sup>2</sup> En cas d’incompatibilité, le candidat ayant obtenu le plus de suffrages est élu.
+<sup>2</sup> En cas d’incompatibilité, la personne candidate ayant obtenu le plus de suffrages est élue.<sup>(90)</sup>
 
 <sup>3</sup> En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.<sup>(64)</sup>
 
-<sup>4</sup> Le Conseil d’Etat déclare d’office démissionnaire le conseiller administratif, maire ou adjoint qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même démissionné.<sup>(64)</sup>
+<sup>4</sup> Le Conseil d’Etat déclare d’office démissionnaire la conseillère ou le conseiller administratif qui se trouve dans un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de soi-même démissionné.<sup>(90)</sup>
 
 ###### § 4<sup>(53)</sup> <a id="art-4-2"></a>
 
@@ -1438,13 +1436,13 @@ Le Grand Conseil prononce d’office la démission d’un député qui se trouve
 
 L’élection des membres des conseils municipaux a lieu, conformément aux articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur l’administration des communes, du 13 avril 1984, au cours de la période allant du 1<sup>er</sup> mars au 30 avril.
 
-##### Art. 172 Choix des candidats <a id="art-172"></a>
+##### Art. 172<sup>(90)</sup> Choix des candidats <a id="art-172"></a>
 
-<sup>1</sup> Les conseillers municipaux doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.<sup>(67)</sup>
+<sup>1</sup> Les membres des conseils municipaux doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
-<sup>2</sup> Les conseillers d’Etat et le chancelier ne sont pas éligibles.
+<sup>2</sup> Les conseillères et conseillers d’Etat et la chancelière ou le chancelier d’Etat ne sont pas éligibles.
 
-<sup>3</sup> Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de conseiller administratif ou de maire.
+<sup>3</sup> Les membres des conseils municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électrices ou électeurs dans la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de conseillère ou de conseiller administratif.
 
 ##### Art. 173<sup>(53)</sup> <a id="art-173"></a>
 
@@ -1504,9 +1502,9 @@ Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du
 
 - b) <sup>(9)</sup>
 - c)  concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin, 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4° distribue des bulletins de vote dans les locaux de vote, 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
-- d)  concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup> 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup>
+- d)  concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup>
 
-3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
+2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup> 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
 
 ##### Art. 184 Jurés électoraux <a id="art-184"></a>
 
@@ -1610,13 +1608,7 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 - a. approuvée par le Conseil fédéral le 17.03.1993
 
-Modifications :
-
-- 1. n.t. : 2/d 16.09.1983 01.01.1984
-- 2. a. : 169 17.01.1985 16.03.1985
-- 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146
-
-5\. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
+Modifications : 1. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03.1985 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
 
 - a. : 2, 4, 7, 16, 35, 44, 46, 47, 49/2, 59/3, 60, 61/2, 61/3, 68, 69, 70, 71/3, 97, 157, 174, 183/a 4°, 183/a 7°, 183/b
 
@@ -1660,4 +1652,8 @@ Modifications :
 
 - a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
 
-74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, 31.01.2019 09.02.2019 (d. : 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2 85. n. : (d. : 53/4-5 >> 53/5-6) 53/4 28.01.2022 01.06.2023 86. n. : 116A/4 20.05.2022 20.08.2022 87. n. : 29B, 29C, 29D, 29E, 29F, 187A, 14.10.2022 10.12.2022 193/9, 193/10; n.t. : 28, 29A, 83C/1 88. n.t. : 24/2; a. : 149/2 14.10.2022 10.12.2022 89. n.t. : 120/2, 140/1, 140/2; a. : 121 03.11.2022 01.01.2024 90. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3)
+74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, 31.01.2019 09.02.2019 (d. : 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2 85. n. : (d. : 53/4-5 >> 53/5-6) 53/4 28.01.2022 01.06.2023 86. n. : 116A/4 20.05.2022 20.08.2022 87. n. : 29B, 29C, 29D, 29E, 29F, 187A, 14.10.2022 10.12.2022 193/9, 193/10; n.t. : 28, 29A, 83C/1 88. n.t. : 24/2; a. : 149/2 14.10.2022 10.12.2022 89. n.t. : 120/2, 140/1, 140/2; a. : 121 03.11.2022 01.01.2024 90. n.t. : 32, 86/1a, paragraphe 3 de la 03.03.2023 01.06.2025 section 2 du chap. II du titre II, 103, 106/1, 106/2, 106/4, 172;
+
+- a. : 104
+
+91\. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3)
