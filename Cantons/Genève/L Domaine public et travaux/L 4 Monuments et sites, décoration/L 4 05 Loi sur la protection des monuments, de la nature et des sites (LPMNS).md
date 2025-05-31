@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2024-05-11"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -62,7 +62,7 @@ Sont protégés conformément à la présente loi :
 
 Les représentants de l’autorité compétente peuvent visiter et examiner, moyennant un avertissement préalable donné en temps utile, tout immeuble visé à l’article 4.
 
-### Art. 6A<sup>(46)</sup> Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse (ISOS) <a id="art-6a"></a>
+### Art. 6A<sup>(47)</sup> Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse (ISOS) <a id="art-6a"></a>
 
 <sup>1</sup> L’avis du canton, requis conformément à l’article 5 de la loi fédérale sur la protection de la nature et du paysage, du 1<sup>er</sup> juillet 1966, est donné après consultation des communes, de la commission des monuments, de la nature et des sites et des associations d’importance cantonale concernées.
 
@@ -393,7 +393,7 @@ Le Conseil d’Etat tient compte, dans l’application de la présente loi, des 
 
 <sup>2</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan de site concernant leur territoire en procédant conformément à l’alinéa 3.
 
-<sup>3</sup> Le conseil administratif, le maire, élabore à cet effet, en liaison avec le département et la commission des monuments, de la nature et des sites, un projet de plan de site. Sur préavis du conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 40.
+<sup>3</sup> Le conseil administratif élabore à cet effet, en liaison avec le département et la commission des monuments, de la nature et des sites, un projet de plan de site. Sur préavis du conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 40.<sup>(46)</sup>
 
 <sup>4</sup> Le Conseil d’Etat est également tenu d’engager la procédure prévue à l’article 40, lorsqu’il est saisi d’un avantprojet joint à une demande émanant du Grand Conseil.
 
@@ -806,4 +806,4 @@ n.t. : 12, 13/1, 17, 62/4b, 63
 - 9. n.t. : 40/6 06.05.1988 02.07.1988
 - 10. n.t. : 62/4 phr. 1, 62/4a, 62/4b 09.04.1992 13.06.1992 11. n.t. : 24, 62/4b 11.02.1993 17.04.1993 12. n. : 39A, (d. : 40/8-11 >> 40/9-12) 40/8; 29.04.1993 26.06.1993 n.t. : 40/1, 40/6, 40/7 13. n.t. : 40 23.01.1998 21.03.1998 14. n. : 56/4 05.11.1998 31.12.1998 15. n.t. : 46/2c 17.12.1998 27.02.1999 16. n.t. : 40/6, 62, 63 11.06.1999 01.01.2000 17. n. : (d. : 7/2-4 >> 7/4-6) 7/2, 7/3, 7/7, 7/8, 16.03.2000 13.03.2000 (d. : 9/1-4 >> 9/2-5) 9/1, (d. : 38/3 >> 38/4) 38/3, 68/2; n.t. : 1/b, 4 18. n. : 39A/4; n.t. : 39A/1, 7/1 19.05.2000 20.07.2000 19. a. : 36/2f 09.06.2000 20.10.2000 20. n. : 15/4; n.t. : 15/1, 15/3, 17/1 06.04.2001 02.06.2001 21. n. : 10/3, 12/5, chap. XI, 70, 71, 72, 73, 17.05.2001 14.07.2001 74, 75, 76, 77; n.t. : 5/2, 7/3, 7/4, 7/5, 9/4, 9/5, 12/4, 13/1;
 - a. : 68 22. n. : section 1 du chap. VI, section 2 du 02.05.2002 29.06.2002 chap. VI, 42A, 42B, 42C, 42D, 42E, 42F, 42G, 42H 23. n. : (d. : 7/2-8 >> 7/3-9) 7/2; 23.01.2004 20.03.2004 n.t. : 10/3, 13/1 24. a. : 39 01.04.2004 29.05.2004 25. n.t. : 46/2c 21.10.2004 01.01.2005 26. n.t. : section 2 du chap. VI, 42A, 42B/1, 28.04.2005 28.06.2005 42B/6, 42D 27. n. : (d. : 7/4-9 >> 7/5-10) 7/4, 39; 20.05.2005 04.08.2005 n.t. : 7/2, 10/3, 62/3, 63;
-- a. : 39A 28. n.t. : 56/4 17.11.2006 27.01.2007 29. n.t. : 42/2b 21.09.2007 01.01.2008 30. n.t. : 22/1 13.12.2007 12.02.2008 31. n.t. : 42H/2, 62/2 18.09.2008 01.01.2009 32. n.t. : 46/2c, 49 02.07.2010 31.08.2010 33. a. : 62/1 26.09.2010 01.01.2011 34. n.t. : 21 28.11.2010 01.01.2011 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 01.01.2011 01.01.2011 12/4, 62/2, 62/3, 62/5) 36. n.t. : 21 11.10.2012 01.01.2013 37. n. : 1/f 16.11.2012 12.01.2013 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 04.10.2013 01.01.2014 39. n. : 47/4 24.01.2014 04.02.2015 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3 15.10.2015 19.12.2015 41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49; 22.09.2017 18.11.2017 a. : 42E, 47/4 42. n.t. : 24/1, 24/2 26.04.2018 09.03.2019 43. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (24/2, 24/4, 24/5) 44. n. : chap. VA, section 1 du chap. VA, 13.03.2020 18.07.2020 41A, 41B, 41C, 41D, section 2 du chap. VA, 41E, 41F, 41G, section 3 du chap. VA, 41H, 41I, 41J; n.t. : 1/a 45. n. : 38/5 25.02.2022 30.04.2022 46. n. : 6A 01.03.2024 11.05.2024
+- a. : 39A 28. n.t. : 56/4 17.11.2006 27.01.2007 29. n.t. : 42/2b 21.09.2007 01.01.2008 30. n.t. : 22/1 13.12.2007 12.02.2008 31. n.t. : 42H/2, 62/2 18.09.2008 01.01.2009 32. n.t. : 46/2c, 49 02.07.2010 31.08.2010 33. a. : 62/1 26.09.2010 01.01.2011 34. n.t. : 21 28.11.2010 01.01.2011 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 01.01.2011 01.01.2011 12/4, 62/2, 62/3, 62/5) 36. n.t. : 21 11.10.2012 01.01.2013 37. n. : 1/f 16.11.2012 12.01.2013 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 04.10.2013 01.01.2014 39. n. : 47/4 24.01.2014 04.02.2015 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3 15.10.2015 19.12.2015 41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49; 22.09.2017 18.11.2017 a. : 42E, 47/4 42. n.t. : 24/1, 24/2 26.04.2018 09.03.2019 43. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (24/2, 24/4, 24/5) 44. n. : chap. VA, section 1 du chap. VA, 13.03.2020 18.07.2020 41A, 41B, 41C, 41D, section 2 du chap. VA, 41E, 41F, 41G, section 3 du chap. VA, 41H, 41I, 41J; n.t. : 1/a 45. n. : 38/5 25.02.2022 30.04.2022 46. n.t. : 39/3 03.03.2023 01.06.2025 47. n. : 6A 01.03.2024 11.05.2024

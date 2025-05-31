@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -64,7 +64,7 @@ La loi règle l’acquisition et la perte de la nationalité genevoise.
 
 <sup>2</sup> La devise est « Post tenebras lux ».
 
-### Art. 7A<sup>(20)</sup> Hymne <a id="art-7a"></a>
+### Art. 7A<sup>(21)</sup> Hymne <a id="art-7a"></a>
 
 L’hymne officiel de la République et canton de Genève est le « Cé qu’è lainô » en arpitan genevois.
 
@@ -156,7 +156,7 @@ Toute personne a droit à la liberté personnelle, à la sécurité ainsi qu’�
 
 <sup>2</sup> Toute personne a le droit d’être protégée contre l’emploi abusif des données qui la concernent.
 
-### Art. 21A<sup>(16)</sup> Droit à l’intégrité numérique <a id="art-21a"></a>
+### Art. 21A<sup>(17)</sup> Droit à l’intégrité numérique <a id="art-21a"></a>
 
 <sup>1</sup> Toute personne a le droit à la sauvegarde de son intégrité numérique.
 
@@ -278,7 +278,7 @@ La liberté d’association est garantie.
 
 Le droit au logement est garanti. Toute personne dans le besoin a droit d’être logée de manière appropriée.
 
-### Art. 38A<sup>(15)</sup> Droit à l’alimentation <a id="art-38a"></a>
+### Art. 38A<sup>(16)</sup> Droit à l’alimentation <a id="art-38a"></a>
 
 Le droit à l’alimentation est garanti. Toute personne a droit à une alimentation adéquate, ainsi que d’être à l’abri de la faim.
 
@@ -423,7 +423,7 @@ Le corps électoral communal élit :
 
 ### Art. 56 Initiative constitutionnelle <a id="art-56"></a>
 
-<sup>1</sup> 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.<sup>(19)</sup>
+<sup>1</sup> 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.<sup>(20)</sup>
 
 <sup>2</sup> La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une initiative partiellement formulée est considérée comme non formulée.
 
@@ -431,7 +431,7 @@ Le corps électoral communal élit :
 
 ### Art. 57 Initiative législative <a id="art-57"></a>
 
-<sup>1</sup> 1,5% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.<sup>(19)</sup>
+<sup>1</sup> 1,5% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.<sup>(20)</sup>
 
 <sup>2</sup> L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
 
@@ -503,7 +503,7 @@ Si le corps électoral accepte une initiative non formulée, le Grand Conseil es
 
 ### Art. 67 Référendum facultatif <a id="art-67"></a>
 
-<sup>1</sup> Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 1,5% des titulaires des droits politiques.<sup>(19)</sup>
+<sup>1</sup> Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 1,5% des titulaires des droits politiques.<sup>(20)</sup>
 
 <sup>2</sup> Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits politiques :
 
@@ -516,7 +516,7 @@ Si le corps électoral accepte une initiative non formulée, le Grand Conseil es
 
 <sup>1</sup> Les signatures à l’appui d’une demande de référendum doivent être déposées dans un délai de 40 jours dès la publication de l’acte.
 
-<sup>2</sup> Ce délai est suspendu jusqu'au 15<sup>e</sup> jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23 décembre au 3 janvier inclus.<sup>(18)</sup>
+<sup>2</sup> Ce délai est suspendu jusqu'au 15<sup>e</sup> jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23 décembre au 3 janvier inclus.<sup>(19)</sup>
 
 ### Art. 69 Budget <a id="art-69"></a>
 
@@ -536,7 +536,7 @@ Le référendum est exclu contre la loi annuelle sur les dépenses et les recett
 
 - a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
 - b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(19)</sup>
+- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(20)</sup>
 
 <sup>2</sup> La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 
@@ -588,7 +588,7 @@ Si le corps électoral accepte une initiative ou un contreprojet non formulé, l
 
 - a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
 - b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(19)</sup>
+- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.<sup>(20)</sup>
 
 <sup>2</sup> L’article 68 est applicable.
 
@@ -1054,8 +1054,7 @@ Les communes sont soumises à la surveillance du Conseil d’Etat, qui veille à
 <sup>2</sup> Il est composé :
 
 - a)  d’un conseil administratif de 5 membres dans les communes de plus de 50 000 habitants;
-- b)  d’un conseil administratif de 3 membres dans les communes de plus de 3 000 habitants;
-- c)  d’un maire et de 2 adjoints dans les autres communes.
+- b)  d’un conseil administratif de 3 membres dans les autres communes.<sup>(14)</sup>
 
 <sup>3</sup> Il est élu tous les 5 ans au système majoritaire. Le premier tour a lieu simultanément à l’élection du conseil municipal.
 
@@ -1110,9 +1109,7 @@ Les communes sont soumises à la surveillance du Conseil d’Etat, qui veille à
 
 <sup>3</sup> Il soutient les mesures d’hospitalité, de concertation, de sensibilisation et d’éducation permettant d’assurer une bonne entente au sein de la population.
 
-## Titre VI Tâches et finances publiques
-
-## Chapitre I Dispositions générales
+## Titre VI Tâches et finances publiques Chapitre I Dispositions générales 
 
 ### Art. 148 Principes <a id="art-148"></a>
 
@@ -1276,13 +1273,13 @@ L’Etat assure un libre accès aux rives du lac et des cours d’eau dans le re
 
 <sup>1</sup> L’approvisionnement et la distribution d’eau et d’électricité, ainsi que l’évacuation et le traitement des eaux usées, constituent un monopole cantonal dans la mesure permise par le droit fédéral.
 
-<sup>2</sup> L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.<sup>(14)</sup>
+<sup>2</sup> L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.<sup>(15)</sup>
 
-<sup>3</sup> Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans les réseaux non structurants, ainsi que le traitement des déchets.<sup>(14)</sup>
+<sup>3</sup> Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans les réseaux non structurants, ainsi que le traitement des déchets.<sup>(15)</sup>
 
-<sup>4</sup> Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des entreprises.<sup>(14)</sup>
+<sup>4</sup> Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des entreprises.<sup>(15)</sup>
 
-<sup>5</sup> Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat.<sup>(14)</sup>
+<sup>5</sup> Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat.<sup>(15)</sup>
 
 ### Art. 169 Energie nucléaire <a id="art-169"></a>
 
@@ -1560,7 +1557,7 @@ L’offre de places d’accueil de jour pour les enfants en âge préscolaire es
 
 ## Section 11 Cohésion sociale
 
-### Art. 205<sup>(17)</sup> Famille <a id="art-205"></a>
+### Art. 205<sup>(18)</sup> Famille <a id="art-205"></a>
 
 <sup>1</sup> L'Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et économique des familles.
 
@@ -1600,7 +1597,7 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 <sup>2</sup> Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 
-### Art. 210A<sup>(21)</sup> Lutte contre les discriminations et la haine <a id="art-210a"></a>
+### Art. 210A<sup>(22)</sup> Lutte contre les discriminations et la haine <a id="art-210a"></a>
 
 <sup>1</sup> L’Etat met en œuvre une politique de lutte contre les discriminations et la haine.
 
@@ -1702,7 +1699,9 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
 
-## Titre VII Dispositions finales et transitoires Chapitre I Dispositions générales 
+## Titre VII Dispositions finales et transitoires
+
+## Chapitre I Dispositions générales
 
 ### Art. 224 Entrée en vigueur <a id="art-224"></a>
 
@@ -1825,16 +1824,17 @@ vigueur)
 
 IV, 115A, 115B; n.t. : 65
 
-| 14. n. : (d. : 168/2-4 >> 168/3-5) 168/2; | 13.02.2022 | 01.01.2025 |
+| 14. n.t. : 141/2b; a. : 141/2c | 28.11.2021 | 01.06.2025 |
 |---|---|---|
+| 15. n. : (d. : 168/2-4 >> 168/3-5) 168/2; | 13.02.2022 | 01.01.2025 |
 
 n.t. : 168/3
 
-| 15. n. : 38A | 18.06.2023 | 08.07.2023 |
+| 16. n. : 38A | 18.06.2023 | 08.07.2023 |
 |---|---|---|
-| 16. n. : 21A | 18.06.2023 | 08.07.2023 |
-| 17. n.t. : 205 | 18.06.2023 | 08.07.2023 |
-| 18. n.t. : 68/2 | 03.03.2024 | 23.03.2024 |
-| 19. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 03.03.2024 | 23.03.2024 |
-| 20. n. : 7A | 03.03.2024 | 23.03.2024 |
-| 21. n. : 210A | 09.06.2024 | 06.07.2024 |
+| 17. n. : 21A | 18.06.2023 | 08.07.2023 |
+| 18. n.t. : 205 | 18.06.2023 | 08.07.2023 |
+| 19. n.t. : 68/2 | 03.03.2024 | 23.03.2024 |
+| 20. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 03.03.2024 | 23.03.2024 |
+| 21. n. : 7A | 03.03.2024 | 23.03.2024 |
+| 22. n. : 210A | 09.06.2024 | 06.07.2024 |

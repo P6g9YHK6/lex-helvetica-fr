@@ -4,15 +4,13 @@ nr: "A 4 05"
 title: "Loi sur le droit de cité genevois"
 short: "LDCG"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2024-09-01"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur le droit de cité genevois (LDCG) 
+# Loi sur le droit de cité genevois (LDCG) 
 
 du 2 mars 2023
 
@@ -129,7 +127,9 @@ Le droit de cité genevois et la nationalité suisse s'acquièrent et se perdent
 
 <sup>2</sup> Les autres autorités cantonales et communales, les autorités judiciaires cantonales, ainsi que celles chargées de l’assistance publique communiquent, gratuitement et sans délai, aux autorités chargées de l’application de la présente loi, sur demande de celles-ci, toutes les données qui sont nécessaires à l’accomplissement de leurs tâches légales.
 
-## Titre II Acquisition du droit de cité genevois et de la nationalité suisse Chapitre I Acquisition par le seul effet de la loi 
+## Titre II Acquisition du droit de cité genevois et de la nationalité suisse
+
+## Chapitre I Acquisition par le seul effet de la loi
 
 ### Art. 9 Enfant <a id="art-9"></a>
 
@@ -139,7 +139,7 @@ L’acquisition du droit de cité genevois et de la nationalité suisse par le s
 
 <sup>1</sup> L’enfant mineur de filiation inconnue trouvé sur le territoire du canton acquiert le droit de cité genevois et le droit de cité de la commune dans laquelle elle ou il a été trouvé, et par là même la nationalité suisse.
 
-<sup>2</sup> Après avis du conseil administratif ou de la ou du maire, le Conseil d’Etat accorde, par arrêté, le droit de cité genevois ainsi que le droit de cité communal.
+<sup>2</sup> Après avis de l’exécutif de la commune concernée, le Conseil d’Etat accorde, par arrêté, le droit de cité genevois ainsi que le droit de cité communal.<sup>(1)</sup>
 
 ## Chapitre II Acquisition par décision de l’autorité cantonale
 
@@ -326,9 +326,9 @@ Les conditions matérielles à l’octroi d’une naturalisation ordinaire sont 
 
 <sup>1</sup> La personne étrangère doit obtenir, sous forme de préavis, le consentement de la commune qu'il a choisie.
 
-<sup>2</sup> Pour la personne étrangère de moins de 25 ans, le consentement est délivré par le Conseil administratif ou la ou le maire et communiqué au département.
+<sup>2</sup> Pour la personne étrangère de moins de 25 ans, le consentement est délivré par l’exécutif de la commune concernée et communiqué au département.<sup>(1)</sup>
 
-<sup>3</sup> Pour la personne étrangère de plus de 25 ans, le consentement est donné par le Conseil municipal ou, sur délégation, par le Conseil administratif ou la ou le maire, conformément à l’article 30, alinéa 1, lettre x, de la loi sur l’administration des communes, du 13 avril 1984.
+<sup>3</sup> Pour la personne étrangère de plus de 25 ans, le consentement est donné par le Conseil municipal ou, sur délégation, par l'exécutif communal, conformément à l’article 30A, alinéa 1, lettre g, de la loi sur l’administration des communes, du 13 avril 1984.<sup>(1)</sup>
 
 <sup>4</sup> Le cas échéant, le Conseil municipal se prononce à huis clos et en présence de la majorité des membres du Conseil; chaque membre du Conseil municipal doit être informé, au moins 5 jours ouvrables à l'avance, des noms des personnes requérantes et de la date à laquelle la séance a lieu. Le Conseil municipal transmet au département le contenu de son préavis.
 
@@ -578,13 +578,13 @@ La citoyenne ou le citoyen genevois peut demander d’acquérir :
 
 <sup>3</sup> La personne mineure genevoise qui présente une demande de droit de cité communal à titre individuel doit apporter la preuve du consentement de ses deux parents, en cas d’autorité parentale conjointe. La réserve prévue à l’alinéa 2 est également applicable.
 
-### Art. 56 Procédure <a id="art-56"></a>
+### Art. 56<sup>(1)</sup> Procédure <a id="art-56"></a>
 
-La personne requérante présente sa requête auprès du Conseil administratif ou de la ou du maire de la commune concernée.
+La personne requérante présente sa requête auprès de l’exécutif de la commune concernée.
 
-### Art. 57 Octroi du droit de cité communal <a id="art-57"></a>
+### Art. 57<sup>(1)</sup> Octroi du droit de cité communal <a id="art-57"></a>
 
-Le Conseil administratif ou la ou le maire examine si la personne requérante remplit les conditions prévues à l’article 54 et décide de l’octroi du droit de cité communal.
+L’exécutif de la commune concernée examine si la personne requérante remplit les conditions prévues à l’article 54 et décide de l’octroi du droit de cité communal.
 
 ### Art. 58 Emolument <a id="art-58"></a>
 
@@ -592,13 +592,13 @@ Le Conseil administratif ou la ou le maire examine si la personne requérante re
 
 <sup>2</sup> Toutefois, aucun émolument ne peut être exigé de la citoyenne ou du citoyen genevois qui est domicilié sur le territoire de la commune et y a vécu pendant 10 ans au moins, dont les 5 dernières années de manière ininterrompue.
 
-### Art. 59 Communication <a id="art-59"></a>
+### Art. 59<sup>(1)</sup> Communication <a id="art-59"></a>
 
-La décision de l’octroi du droit de cité communal est communiquée par le Conseil administratif ou la ou le maire au service état civil, naturalisations et légalisations.
+La décision de l’octroi du droit de cité communal est communiquée par l’exécutif communal au service compétent en matière d'état civil.
 
-### Art. 60 Refus <a id="art-60"></a>
+### Art. 60<sup>(1)</sup> Refus <a id="art-60"></a>
 
-Le Conseil administratif ou la ou le maire qui refuse le droit de cité communal communique par écrit sa décision à la personne concernée.
+L’exécutif communal qui refuse le droit de cité communal communique par écrit sa décision à la personne concernée.
 
 ### Art. 61 Réintégration <a id="art-61"></a>
 
@@ -614,23 +614,23 @@ La citoyenne ou le citoyen genevois qui acquiert le droit de cité d’une autre
 
 ### Art. 63 Par décision de l’autorité communale <a id="art-63"></a>
 
-<sup>1</sup> La citoyenne ou le citoyen genevois peut, si elle ou il conserve au moins un droit de cité communal, demander au Conseil administratif ou à la ou au maire de la commune concernée d’être libéré du droit de cité communal, si elle ou il est domicilié en dehors de la commune.
+<sup>1</sup> La citoyenne ou le citoyen genevois peut, si elle ou il conserve au moins un droit de cité communal, demander à l’exécutif de la commune concernée d’être libéré du droit de cité communal, si elle ou il est domicilié en dehors de la commune.<sup>(1)</sup>
 
-<sup>2</sup> Le Conseil administratif ou la ou le maire libère la personne requérante, de même que ses enfants mineurs et sa conjointe ou son conjoint ou sa ou son partenaire enregistré, sous réserve de leur accord formel, de son droit de cité communal.
+<sup>2</sup> L’exécutif libère la personne requérante, de même que ses enfants mineurs et sa conjointe ou son conjoint ou sa ou son partenaire enregistré, sous réserve de leur accord formel, de son droit de cité communal.<sup>(1)</sup>
 
 <sup>3</sup> Aucune taxe n’est perçue.
 
 ### Art. 64 Procédure <a id="art-64"></a>
 
-<sup>1</sup> La personne requérante présente sa requête au Conseil administratif ou à la ou au maire de la commune de laquelle elle entend renoncer au droit de cité.
+<sup>1</sup> La personne requérante présente sa requête à l’exécutif de la commune de laquelle elle entend renoncer au droit de cité.<sup>(1)</sup>
 
 <sup>2</sup> Sur demande expresse de la personne requérante, les enfants mineurs qui sont soumis à l’exercice exclusif de son autorité parentale sont compris dans sa libération s’ils remplissent les autres conditions légales. Le consentement de l’autre parent est nécessaire si la personne requérante ne bénéficie pas de l’exercice exclusif de l’autorité parentale. Les décisions de l’autorité de protection de l’enfant sont réservées.
 
 <sup>3</sup> La citoyenne ou le citoyen genevois mineur qui présente une demande de libération du droit de cité communal doit apporter la preuve du consentement de ses deux parents, en cas d’autorité parentale conjointe. Les décisions de l’autorité de protection de l’enfant sont réservées.
 
-### Art. 65 Communication et effets <a id="art-65"></a>
+### Art. 65<sup>(1)</sup> Communication et effets <a id="art-65"></a>
 
-La décision de libération du droit de cité communal est communiquée par le Conseil administratif ou la ou le maire de la commune concernée au service état civil, naturalisations et légalisations et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par l’exécutif de la commune concernée au service compétent en matière d'état civil et prend effet à cette date.
 
 ## Titre V Dispositions finales et transitoires
 
@@ -662,4 +662,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur A 4 05 L sur le droit de cité genevois 02.03.2023 01.09.2024 
 
-Modification :  néant
+Modifications :
+
+- 1. n.t. : 10/2, 30/2, 30/3, 56, 57, 59, 60, 17.11.2023 01.06.2025 63/1, 63/2, 64/1, 65

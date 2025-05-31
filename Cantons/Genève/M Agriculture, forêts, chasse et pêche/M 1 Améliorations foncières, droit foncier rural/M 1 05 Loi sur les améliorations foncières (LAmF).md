@@ -4,7 +4,7 @@ nr: "M 1 05"
 title: "Loi sur les améliorations foncières"
 short: "LAmF"
 link: "https://www.lexfind.ch/fe/de/tol/31495"
-version_date: "2018-09-04"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -46,7 +46,7 @@ Les projets d’améliorations foncières doivent tenir compte de la protection 
 
 ## Représentation
 
-<sup>2</sup> Le Conseil d’Etat, le conseil administratif ou le maire représentent respectivement l’Etat ou la commune pour toutes les opérations d’améliorations foncières.
+<sup>2</sup> Le Conseil d’Etat ou le conseil administratif représentent respectivement l’Etat ou la commune pour toutes les opérations d’améliorations foncières.<sup>(12)</sup>
 
 ### Art. 6 Initiatives <a id="art-6"></a>
 
@@ -193,7 +193,7 @@ Lorsqu’un groupe de propriétaires estime que la constitution d’un syndicat 
 
 ### Art. 27 Convocation <a id="art-27"></a>
 
-<sup>1</sup> Tous les propriétaires des immeubles situés à l’intérieur du périmètre provisoire sont convoqués par lettre recommandée en assemblée générale, par le maire de la commune où se trouve la majeure partie des terrains situés dans le périmètre ou par le département.
+<sup>1</sup> Tous les propriétaires des immeubles situés à l’intérieur du périmètre provisoire sont convoqués par lettre recommandée en assemblée générale, par le conseil administratif de la commune où se trouve la majeure partie des terrains situés dans le périmètre ou par le département.<sup>(12)</sup>
 
 <sup>2</sup> La convocation est publiée dans la Feuille d’avis officielle et affichée au pilier public.
 
@@ -648,7 +648,7 @@ Les dispositions relatives au remaniement parcellaire agricole s’appliquent pa
 
 <sup>2</sup> Les communes peuvent répartir tout ou partie de la dépense entre les propriétaires directement intéressés.
 
-<sup>3</sup> La liste des propriétaires indiquant la part contributive de chaque propriétaire, certifiée exacte par le maire de la commune, peut être soumise à la ratification du Conseil d’Etat et, dans ce cas, elle vaut titre exécutoire pour la rentrée des sommes non payées.
+<sup>3</sup> La liste des propriétaires indiquant la part contributive de chaque propriétaire, certifiée exacte par le conseil administratif de la commune, peut être soumise à la ratification du Conseil d’Etat et, dans ce cas, elle vaut titre exécutoire pour la rentrée des sommes non payées.<sup>(12)</sup>
 
 <sup>4</sup> Les propriétaires sont tenus de tolérer les travaux d’entretien et de réparation jugés nécessaires.
 
@@ -707,4 +707,4 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 - a. approuvée par le Conseil fédéral le 15.12.1987 Modifications :
 - 1. a. : 90, 91 16.12.1993 12.02.1994
 - 2. n.t. : 86/1 20.05.1999 15.11.1999
-- 3. n.t. : 98 11.06.1999 01.01.2000 4. a. : 92, 97, 98, 99, 100 18.09.2008 01.01.2009 5. n. : 12/3 19.09.2008 25.11.2008 6. n.t. : rectification selon 7C/1, B 2 05 (10) 11.11.2008 11.11.2008 7. n.t. : 73/5, 82 28.11.2010 01.01.2011 8. n.t. : rectification selon 7C/1, B 2 05 (7/2, 01.01.2011 01.01.2011 74/1) 9. n.t. : 73/5, 82 11.10.2012 01.01.2013 10. n.t. : rectification selon 7C/1, B 2 05 (10) 15.05.2014 15.05.2014 11. n.t. : rectification selon 7C/1, B 2 05 (10) 04.09.2018 04.09.2018
+- 3. n.t. : 98 11.06.1999 01.01.2000 4. a. : 92, 97, 98, 99, 100 18.09.2008 01.01.2009 5. n. : 12/3 19.09.2008 25.11.2008 6. n.t. : rectification selon 7C/1, B 2 05 (10) 11.11.2008 11.11.2008 7. n.t. : 73/5, 82 28.11.2010 01.01.2011 8. n.t. : rectification selon 7C/1, B 2 05 (7/2, 01.01.2011 01.01.2011 74/1) 9. n.t. : 73/5, 82 11.10.2012 01.01.2013 10. n.t. : rectification selon 7C/1, B 2 05 (10) 15.05.2014 15.05.2014 11. n.t. : rectification selon 7C/1, B 2 05 (10) 04.09.2018 04.09.2018 12. n.t. : 5/2, 27/1, 88/3 03.03.2023 01.06.2025

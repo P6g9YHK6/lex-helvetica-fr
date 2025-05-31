@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2023-08-29"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -40,7 +40,7 @@ Les notaires doivent être domiciliés dans le canton de Genève; ils exercent l
 
 ### Art. 4 Incompatibilités <a id="art-4"></a>
 
-<sup>1</sup> Les fonctions de notaire sont incompatibles avec celles de conseillère ou de conseiller d’Etat, d’avocate ou d’avocat, d’huissière ou d’huissier judiciaire, de magistrate ou de magistrat titulaire ou suppléant du pouvoir judiciaire et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique.<sup>(22)</sup> Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département des institutions et du numérique<sup>(23)</sup> (ci-après : département).<sup>(10)</sup>
+<sup>1</sup> Les fonctions de notaire sont incompatibles avec celles de conseillère ou de conseiller d’Etat, d’avocate ou d’avocat, d’huissière ou d’huissier judiciaire, de magistrate ou de magistrat titulaire ou suppléant du pouvoir judiciaire et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique.<sup>(22)</sup> Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département des institutions et du numérique<sup>(24)</sup> (ci-après : département).<sup>(10)</sup>
 
 <sup>2</sup> Il est interdit aux notaires :
 
@@ -73,7 +73,7 @@ A l’égard des parties, le notaire a un devoir de conseil. Les parties ont dro
 
 <sup>1</sup> Le notaire ne peut recevoir des actes dans lesquels lui-même, son conjoint, son partenaire enregistré, ses parents ou alliés, en ligne directe à tous les degrés et en ligne collatérale jusqu’au degré d’oncle ou de neveu inclusivement, sont parties, ou qui contiennent quelque disposition en sa faveur ou en faveur de l’une des personnes ci-dessus énumérées. Il ne peut être chargé par une autorité judiciaire d’exécuter aucun mandat dans les circonstances qui viennent d’être décrites.<sup>(8)</sup>
 
-<sup>2</sup> La même interdiction s’applique aux actes dans lesquels sont parties son pupille, une personne morale dont il est administrateur, associé, gérant ou représentant, une commune dont il est conseiller administratif, maire ou adjoint, les membres d’une hoirie dans laquelle il remplit la fonction d’exécuteur testamentaire pour les actes concernant cette hoirie, ainsi qu’aux actes qui contiennent des dispositions en faveur de ces personnes ou entités. Le notaire peut cependant instrumenter une disposition de dernière volonté le désignant en qualité d’exécuteur testamentaire.
+<sup>2</sup> La même interdiction s’applique aux actes dans lesquels sont parties son pupille, une personne morale dont il est administrateur, associé, gérant ou représentant, une commune dont il est membre du conseil administratif, les membres d’une hoirie dans laquelle il remplit la fonction d’exécuteur testamentaire pour les actes concernant cette hoirie, ainsi qu’aux actes qui contiennent des dispositions en faveur de ces personnes ou entités. Le notaire peut cependant instrumenter une disposition de dernière volonté le désignant en qualité d’exécuteur testamentaire.<sup>(23)</sup>
 
 ### Art. 10 Protection du secret des actes <a id="art-10"></a>
 
@@ -396,4 +396,5 @@ E 6 05      L sur le notariat 25.11.1988 21.01.1989 Modifications :
 - 20. n.t. : rectification selon 7C/1, B 2 05 (4/1) 14.05.2019 14.05.2019
 - 21. n.t. : rectification selon 7C/1, B 2 05 (4/1) 31.08.2021 31.08.2021
 - 22. n.t. : 4/1 phr. 1 19.05.2022 01.11.2022
-- 23. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023
+- 23. n.t. : 9/2 03.03.2023 01.06.2025
+- 24. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023
