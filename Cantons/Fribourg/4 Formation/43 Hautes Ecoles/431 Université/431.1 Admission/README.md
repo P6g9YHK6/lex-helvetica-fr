@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [431.1.15](431.1.15%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%27%C3%A9tudes%20au%20niveau%20bachelor%20en%20sciences%20du%20sport%E2%80%A6.md) | Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2026/27 |  | 2011-10-11 | 2024-12-16 ([FR 2024_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10863/pdf_file)) |
 | [431.1.16](431.1.16%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%27%C3%A9tudes%20en%20Master%20of%20Medicine%20%28MMed%29%20%C3%A0%20l%27Universit%C3%A9%E2%80%A6.md) | Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2027/28 |  | 2010-03-15 | 2025-02-10 ([FR 2025_010](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10907/pdf_file)) |
 | [431.1.17](431.1.17%20Ordonnance%20limitant%20le%20nombre%20d%27admissions%20au%20Master%20of%20Arts%20sp%C3%A9cialis%C3%A9%20en%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%E2%80%A6.md) | Ordonnance limitant le nombre d'admissions au Master of Arts spécialisé en pédagogie spécialisée: orientation enseignement spécialisé francophone à l'Université de Fribourg pour l'année académique 2023/24 |  | 2023-06-26 | 2023-06-26 ([FR 2023_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9091/pdf_file)) |
+| [431.1.18](431.1.18%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%27%C3%A9tudes%20en%20Master%20of%20Medicine%20%28MMed%29%20%C3%A0%20l%27Universit%C3%A9%E2%80%A6.md) | Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2028/29 |  | 2025-06-01 | 2025-06-01 ([FR 2025_027](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10971/pdf_file)) |
