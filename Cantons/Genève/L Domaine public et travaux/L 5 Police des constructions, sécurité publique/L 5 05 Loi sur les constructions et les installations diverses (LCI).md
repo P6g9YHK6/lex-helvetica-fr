@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2025-03-22"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -54,7 +54,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Pompes à chaleur
 
-<sup>8</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(82)</sup>
+<sup>8</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(83)</sup>
 
 <sup>9</sup> La mise en place d’une pompe à chaleur, à l’extérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
 
@@ -63,11 +63,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c)  elle ne porte pas atteinte à des intérêts publics prépondérants, notamment en matière de protection du patrimoine;
 - d)  elle est installée par des professionnels certifiés;
 - e)  elle respecte les prescriptions fédérales et cantonales en matière de protection contre le bruit, notamment la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986;
-- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(82)</sup>
+- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(83)</sup>
 
-<sup>10</sup> Le département précise les conditions énumérées à l’alinéa 9.<sup>(82)</sup>
+<sup>10</sup> Le département précise les conditions énumérées à l’alinéa 9.<sup>(83)</sup>
 
-<sup>11</sup> Les installations visées aux alinéas 8 et 9 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(82)</sup>
+<sup>11</sup> Les installations visées aux alinéas 8 et 9 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(83)</sup>
 
 ##### Art. 2 Demande d’autorisation <a id="art-2"></a>
 
@@ -79,7 +79,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>4</sup> Le département peut exiger, aux frais du requérant, un piquetage sommaire de la construction ou de l’installation projetée et, dans certains cas, la pose de gabarits.
 
-<sup>5</sup> La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le permis d’occuper.<sup>(78)</sup>
+<sup>5</sup> La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le permis d’occuper.<sup>(79)</sup>
 
 ##### Art. 3 Procédure d’autorisation Publication  <a id="art-3"></a>
 
@@ -118,7 +118,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>9</sup> Les communes et les organismes intéressés consultés doivent formuler leur préavis dans un délai de 15 jours; toutefois, les départements consultés se déterminent, en règle générale, sans délai. A l'échéance du délai de 15 jours, le département peut statuer, considérant que le défaut de réponse équivaut à une approbation sans réserve.<sup>(57)</sup>
 
-<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. Le refus doit être motivé.<sup>(80)</sup>
+<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. Le refus doit être motivé.<sup>(81)</sup>
 
 #### Procédure par annonce de travaux
 
@@ -138,7 +138,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>2</sup> Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit.
 
-<sup>3</sup> Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou renseignements complémentaires motivée par le département ne suspend pas le délai.<sup>(80)</sup>
+<sup>3</sup> Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou renseignements complémentaires motivée par le département ne suspend pas le délai.<sup>(81)</sup>
 
 <sup>4</sup> Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux.
 
@@ -216,7 +216,7 @@ ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt
 
 <sup>2</sup> Toutefois les logements habités ne peuvent être visités que si cela est nécessaire pour contrôler l’application de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des travaux y sont ou y ont été exécutés.
 
-<sup>3</sup> Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un commissaire<sup>(65)</sup> de police ou du maire de la commune pour faire ouvrir les locaux.
+<sup>3</sup> Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un commissaire de police ou d’un membre du conseil administratif de la commune pour faire ouvrir les locaux.<sup>(78)</sup>
 
 <sup>4</sup> Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
 
@@ -1247,7 +1247,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 #### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la santé et des mobilités<sup>(79)</sup>.
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la santé et des mobilités<sup>(80)</sup>.
 
 #### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -1538,4 +1538,4 @@ Modifications :
 
 - a. : 150
 
-43\. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021) 76. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (123) 77. n. : 106/5; n.t. : 106/4 25.11.2022 28.01.2023 78. n. : 2/5 12.05.2023 08.07.2023 79. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (123) 80. n.t. : 3/10, 4/3 25.01.2024 23.03.2024 81. n. : section 8 du chap. V du titre II, 57A, 30.08.2024 02.11.2024 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] 82. n. : 1/8, 1/9, 1/10, 1/11 24.01.2025 22.03.2025
+43\. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021) 76. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (123) 77. n. : 106/5; n.t. : 106/4 25.11.2022 28.01.2023 78. n.t. : 8/3 03.03.2023 01.06.2025 79. n. : 2/5 12.05.2023 08.07.2023 80. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (123) 81. n.t. : 3/10, 4/3 25.01.2024 23.03.2024 82. n. : section 8 du chap. V du titre II, 57A, 30.08.2024 02.11.2024 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] 83. n. : 1/8, 1/9, 1/10, 1/11 24.01.2025 22.03.2025
