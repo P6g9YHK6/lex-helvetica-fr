@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2024-01-26"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -42,7 +42,7 @@ Les agents de la police municipale sont des agents qualifiés qui peuvent être 
 
 ### Art. 4 Rattachement organique <a id="art-4"></a>
 
-<sup>1</sup> Les agents de la police municipale sont engagés par les communes et soumis à l'autorité du maire ou du Conseil administratif, devant lequel ils prêtent serment.
+<sup>1</sup> Les agents de la police municipale sont engagés par les communes et soumis à l’autorité du conseil administratif, devant lequel ils prêtent serment.<sup>(12)</sup>
 
 <sup>2</sup> Ils peuvent être temporairement subordonnés à la police dans les cas prévus par la loi.
 
@@ -70,7 +70,7 @@ Les agents de la police municipale sont des agents qualifiés qui peuvent être 
 
 <sup>1</sup> Sous la surveillance du département, la police peut engager temporairement des agents de la police municipale pour une opération spécifique, en rapport avec l'exercice de leurs missions.
 
-<sup>2</sup> Le département sollicite préalablement l'accord du maire ou du conseiller administratif en charge.
+<sup>2</sup> Le département sollicite préalablement l’accord de la conseillère ou du conseiller administratif en charge.<sup>(12)</sup>
 
 <sup>3</sup> En cas de nécessité particulière et urgente, l'engagement des agents de la police municipale par la police peut exceptionnellement avoir lieu sans que l'accord préalable de l'autorité communale ait été requis; cette dernière est alors aussitôt informée.
 
@@ -88,13 +88,13 @@ Lors des engagements mixtes et des engagements sous commandement cantonal, les a
 
 <sup>1</sup> Les agents de la police municipale exercent leurs attributions sur l’ensemble du territoire de leur commune; en vertu d’accords intercommunaux, soumis à consultation préalable du département, leur compétence peut être étendue à tout ou partie du territoire d’une ou de plusieurs autres communes.
 
-<sup>2</sup> Deux ou plusieurs communes limitrophes peuvent, par une convention soumise à consultation préalable du département, constituer un corps intercommunal de police municipale. En pareil cas, les agents de la police municipale sont soumis à l’autorité des maires ou des Conseils administratifs des communes concernées.
+<sup>2</sup> Deux ou plusieurs communes limitrophes peuvent, par une convention soumise à consultation préalable du département, constituer un corps intercommunal de police municipale. En pareil cas, les agents de la police municipale sont soumis à l’autorité des conseils administratifs des communes concernées.<sup>(12)</sup>
 
 <sup>3</sup> Lorsqu’ils sont subordonnés à la police cantonale, la compétence des agents de la police municipale s’étend à l’ensemble du territoire du canton.
 
 ### Art. 10 Compétence matérielle <a id="art-10"></a>
 
-Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1°  la sécurité, la propreté et la salubrité publiques, 2°  la tranquillité publique et l'exercice des libertés publiques, 3°  l'affichage public, les enseignes et les réclames, 4°  la circulation routière, 5°  la police rurale, 6°  les mesures à prendre pour combattre les épizooties, 7°  la surveillance des chiens, 8°  l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement;<sup>(7)</sup>
+Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1° la sécurité, la propreté et la salubrité publiques, 2° la tranquillité publique et l'exercice des libertés publiques, 3° l'affichage public, les enseignes et les réclames, 4° la circulation routière, 5° la police rurale, 6° les mesures à prendre pour combattre les épizooties, 7° la surveillance des chiens, 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement;<sup>(7)</sup>
 
 - b)  les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer.<sup>(3)</sup>
 
@@ -104,15 +104,15 @@ Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  l
 
 <sup>2</sup> Dans ces mêmes limites, ils sont compétents pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2 CPP).
 
-<sup>3</sup> Toutefois, seuls les commissaires de police au sens des articles 6, alinéa 3, et 12 de la loi sur la police, du 9 septembre 2014, sont compétents pour :<sup>(13)</sup> a)  ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217,
+<sup>3</sup> Toutefois, seuls les commissaires de police au sens des articles 6, alinéa 3, et 12 de la loi sur la police, du 9 septembre 2014, sont compétents pour :<sup>(14)</sup> a)  ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217,
 
 - al. 2, CPP);
 - b)  prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
 
-<sup>4</sup> Sans préjudice des règles de compétence internes définies par le Conseil administratif ou le maire compétent, le Conseil d’Etat peut réserver par règlement la compétence pour ordonner ou exécuter d’autres mesures de contrainte à des agents de la police municipale (art. 198, al. 2, CPP) qui :
+<sup>4</sup> Sans préjudice des règles de compétence internes définies par le conseil administratif compétent, le Conseil d’Etat peut réserver par règlement la compétence pour ordonner ou exécuter d’autres mesures de contrainte à des agents de la police municipale (art. 198, al. 2, CPP) qui :
 
 - a)  sont titulaires d’un grade ou d’une fonction déterminés; ou
-- b)  bénéficient d’une formation déterminée.<sup>(8)</sup>
+- b)  bénéficient d’une formation déterminée.<sup>(12)</sup>
 
 ### Art. 11<sup>(4)</sup> Contrôle d'identité et fouille sommaire de sécurité <a id="art-11"></a>
 
@@ -128,7 +128,7 @@ Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  l
 
 <sup>4</sup> Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible.
 
-<sup>5</sup> Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient.<sup>(12)</sup>
+<sup>5</sup> Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient.<sup>(13)</sup>
 
 <sup>6</sup> Ils peuvent prononcer une mesure d’éloignement au sens de l’article 53 de la loi sur la police, du 9 septembre 2014.<sup>(5)</sup>
 
@@ -166,7 +166,7 @@ Les communes peuvent avoir des gardes auxiliaires en matière de police rurale.
 
 <sup>1</sup> Les contrôleurs municipaux du stationnement et les gardes auxiliaires sont à la charge des communes. Ils ne sont pas armés. Leur nomination doit être approuvée par le département. Pour les gardes auxiliaires, le département consulte au préalable le département chargé de l'agriculture et de la nature.
 
-<sup>2</sup> Ils sont engagés par les communes et soumis à l'autorité du maire ou du Conseil administratif.
+<sup>2</sup> Ils sont engagés par les communes et soumis à l’autorité du conseil administratif.<sup>(12)</sup>
 
 ### Art. 16 Compétence territoriale <a id="art-16"></a>
 
@@ -215,5 +215,6 @@ Modifications :
 | 9. n.t. : rectification selon 7C/1, B 2 05 (3/3) | 20.11.2016 20.11.2016 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (10A/3 phr. 1) | 15.04.2017 15.04.2017 |
 | 11. n.t. : rectification selon 7C/1, B 2 05 (11A/a) | 15.11.2022 15.11.2022 |
-| 12. n.t. : 11/5 | 23.03.2023 01.07.2023 |
-| 13. n.t. : 10A/3 phr. 1 | 26.01.2024 26.01.2024 |
+| 12. n.t. : 4/1, 6/2, 9/2, 10A/4, 15/2 | 03.03.2023 01.06.2025 |
+| 13. n.t. : 11/5 | 23.03.2023 01.07.2023 |
+| 14. n.t. : 10A/3 phr. 1 | 26.01.2024 26.01.2024 |

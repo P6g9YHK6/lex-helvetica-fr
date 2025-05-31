@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2025-03-22"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -54,7 +54,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Pompes à chaleur
 
-<sup>8</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(82)</sup>
+<sup>8</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(83)</sup>
 
 <sup>9</sup> La mise en place d’une pompe à chaleur, à l’extérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
 
@@ -63,11 +63,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c)  elle ne porte pas atteinte à des intérêts publics prépondérants, notamment en matière de protection du patrimoine;
 - d)  elle est installée par des professionnels certifiés;
 - e)  elle respecte les prescriptions fédérales et cantonales en matière de protection contre le bruit, notamment la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986;
-- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(82)</sup>
+- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(83)</sup>
 
-<sup>10</sup> Le département précise les conditions énumérées à l’alinéa 9.<sup>(82)</sup>
+<sup>10</sup> Le département précise les conditions énumérées à l’alinéa 9.<sup>(83)</sup>
 
-<sup>11</sup> Les installations visées aux alinéas 8 et 9 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(82)</sup>
+<sup>11</sup> Les installations visées aux alinéas 8 et 9 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(83)</sup>
 
 ##### Art. 2 Demande d’autorisation <a id="art-2"></a>
 
@@ -79,7 +79,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>4</sup> Le département peut exiger, aux frais du requérant, un piquetage sommaire de la construction ou de l’installation projetée et, dans certains cas, la pose de gabarits.
 
-<sup>5</sup> La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le permis d’occuper.<sup>(78)</sup>
+<sup>5</sup> La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le permis d’occuper.<sup>(79)</sup>
 
 ##### Art. 3 Procédure d’autorisation Publication  <a id="art-3"></a>
 
@@ -118,7 +118,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>9</sup> Les communes et les organismes intéressés consultés doivent formuler leur préavis dans un délai de 15 jours; toutefois, les départements consultés se déterminent, en règle générale, sans délai. A l'échéance du délai de 15 jours, le département peut statuer, considérant que le défaut de réponse équivaut à une approbation sans réserve.<sup>(57)</sup>
 
-<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. Le refus doit être motivé.<sup>(80)</sup>
+<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. Le refus doit être motivé.<sup>(81)</sup>
 
 #### Procédure par annonce de travaux
 
@@ -138,7 +138,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>2</sup> Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit.
 
-<sup>3</sup> Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou renseignements complémentaires motivée par le département ne suspend pas le délai.<sup>(80)</sup>
+<sup>3</sup> Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou renseignements complémentaires motivée par le département ne suspend pas le délai.<sup>(81)</sup>
 
 <sup>4</sup> Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux.
 
@@ -216,7 +216,7 @@ ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt
 
 <sup>2</sup> Toutefois les logements habités ne peuvent être visités que si cela est nécessaire pour contrôler l’application de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des travaux y sont ou y ont été exécutés.
 
-<sup>3</sup> Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un commissaire<sup>(65)</sup> de police ou du maire de la commune pour faire ouvrir les locaux.
+<sup>3</sup> Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un commissaire de police ou d’un membre du conseil administratif de la commune pour faire ouvrir les locaux.<sup>(78)</sup>
 
 <sup>4</sup> Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
 
@@ -1247,7 +1247,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 #### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la santé et des mobilités<sup>(79)</sup>.
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la santé et des mobilités<sup>(80)</sup>.
 
 #### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -1605,8 +1605,9 @@ Modifications :
 | 75. a. : 1/1h, 156/4 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2021) | 15.04.2021 15.04.2021 |
 | 76. n.t. : rectification selon 7C/1, B 2 05 (123) | 31.08.2021 31.08.2021 |
 | 77. n. : 106/5; n.t. : 106/4 | 25.11.2022 28.01.2023 |
-| 78. n. : 2/5 | 12.05.2023 08.07.2023 |
-| 79. n.t. : rectification selon 7C/1, B 2 05 (123) | 29.08.2023 29.08.2023 |
-| 80. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
-| 81. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
-| 82. n. : 1/8, 1/9, 1/10, 1/11 | 24.01.2025 22.03.2025 |
+| 78. n.t. : 8/3 | 03.03.2023 01.06.2025 |
+| 79. n. : 2/5 | 12.05.2023 08.07.2023 |
+| 80. n.t. : rectification selon 7C/1, B 2 05 (123) | 29.08.2023 29.08.2023 |
+| 81. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
+| 82. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
+| 83. n. : 1/8, 1/9, 1/10, 1/11 | 24.01.2025 22.03.2025 |

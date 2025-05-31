@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2025-01-01"
+version_date: "2025-06-01"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -64,7 +64,7 @@ La loi règle l’acquisition et la perte de la nationalité genevoise.
 
 <sup>2</sup> La devise est « Post tenebras lux ».
 
-### Art. 7A[^m20] Hymne <a id="art-7a"></a>
+### Art. 7A[^m21] Hymne <a id="art-7a"></a>
 
 L’hymne officiel de la République et canton de Genève est le « Cé qu’è lainô » en arpitan genevois.
 
@@ -156,7 +156,7 @@ Toute personne a droit à la liberté personnelle, à la sécurité ainsi qu’�
 
 <sup>2</sup> Toute personne a le droit d’être protégée contre l’emploi abusif des données qui la concernent.
 
-### Art. 21A[^m16] Droit à l’intégrité numérique <a id="art-21a"></a>
+### Art. 21A[^m17] Droit à l’intégrité numérique <a id="art-21a"></a>
 
 <sup>1</sup> Toute personne a le droit à la sauvegarde de son intégrité numérique.
 
@@ -278,7 +278,7 @@ La liberté d’association est garantie.
 
 Le droit au logement est garanti. Toute personne dans le besoin a droit d’être logée de manière appropriée.
 
-### Art. 38A[^m15] Droit à l’alimentation <a id="art-38a"></a>
+### Art. 38A[^m16] Droit à l’alimentation <a id="art-38a"></a>
 
 Le droit à l’alimentation est garanti. Toute personne a droit à une alimentation adéquate, ainsi que d’être à l’abri de la faim.
 
@@ -423,7 +423,7 @@ Le corps électoral communal élit :
 
 #### Art. 56 Initiative constitutionnelle <a id="art-56"></a>
 
-<sup>1</sup> 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.[^m19]
+<sup>1</sup> 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution.[^m20]
 
 <sup>2</sup> La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une initiative partiellement formulée est considérée comme non formulée.
 
@@ -431,7 +431,7 @@ Le corps électoral communal élit :
 
 #### Art. 57 Initiative législative <a id="art-57"></a>
 
-<sup>1</sup> 1,5% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.[^m19]
+<sup>1</sup> 1,5% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres.[^m20]
 
 <sup>2</sup> L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
 
@@ -503,7 +503,7 @@ Si le corps électoral accepte une initiative non formulée, le Grand Conseil es
 
 #### Art. 67 Référendum facultatif <a id="art-67"></a>
 
-<sup>1</sup> Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 1,5% des titulaires des droits politiques.[^m19]
+<sup>1</sup> Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 1,5% des titulaires des droits politiques.[^m20]
 
 <sup>2</sup> Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits politiques :
 
@@ -516,7 +516,7 @@ Si le corps électoral accepte une initiative non formulée, le Grand Conseil es
 
 <sup>1</sup> Les signatures à l’appui d’une demande de référendum doivent être déposées dans un délai de 40 jours dès la publication de l’acte.
 
-<sup>2</sup> Ce délai est suspendu jusqu'au 15<sup>e</sup> jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23 décembre au 3 janvier inclus.[^m18]
+<sup>2</sup> Ce délai est suspendu jusqu'au 15<sup>e</sup> jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23 décembre au 3 janvier inclus.[^m19]
 
 #### Art. 69 Budget <a id="art-69"></a>
 
@@ -536,7 +536,7 @@ Le référendum est exclu contre la loi annuelle sur les dépenses et les recett
 
 - a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
 - b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m19]
+- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m20]
 
 <sup>2</sup> La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 
@@ -588,7 +588,7 @@ Si le corps électoral accepte une initiative ou un contreprojet non formulé, l
 
 - a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
 - b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m19]
+- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m20]
 
 <sup>2</sup> L’article 68 est applicable.
 
@@ -1056,8 +1056,7 @@ Les communes sont soumises à la surveillance du Conseil d’Etat, qui veille à
 <sup>2</sup> Il est composé :
 
 - a)  d’un conseil administratif de 5 membres dans les communes de plus de 50 000 habitants;
-- b)  d’un conseil administratif de 3 membres dans les communes de plus de 3 000 habitants;
-- c)  d’un maire et de 2 adjoints dans les autres communes.
+- b)  d’un conseil administratif de 3 membres dans les autres communes.[^m14]
 
 <sup>3</sup> Il est élu tous les 5 ans au système majoritaire. Le premier tour a lieu simultanément à l’élection du conseil municipal.
 
@@ -1278,13 +1277,13 @@ L’Etat assure un libre accès aux rives du lac et des cours d’eau dans le re
 
 <sup>1</sup> L’approvisionnement et la distribution d’eau et d’électricité, ainsi que l’évacuation et le traitement des eaux usées, constituent un monopole cantonal dans la mesure permise par le droit fédéral.
 
-<sup>2</sup> L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.[^m14]
+<sup>2</sup> L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.[^m15]
 
-<sup>3</sup> Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans les réseaux non structurants, ainsi que le traitement des déchets.[^m14]
+<sup>3</sup> Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans les réseaux non structurants, ainsi que le traitement des déchets.[^m15]
 
-<sup>4</sup> Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des entreprises.[^m14]
+<sup>4</sup> Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des entreprises.[^m15]
 
-<sup>5</sup> Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat.[^m14]
+<sup>5</sup> Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat.[^m15]
 
 ##### Art. 169 Energie nucléaire <a id="art-169"></a>
 
@@ -1562,7 +1561,7 @@ L’offre de places d’accueil de jour pour les enfants en âge préscolaire es
 
 #### Section 11 Cohésion sociale
 
-##### Art. 205[^m17] Famille <a id="art-205"></a>
+##### Art. 205[^m18] Famille <a id="art-205"></a>
 
 <sup>1</sup> L'Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et économique des familles.
 
@@ -1602,7 +1601,7 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 <sup>2</sup> Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument destiné à la couverture des frais.
 
-##### Art. 210A[^m21] Lutte contre les discriminations et la haine <a id="art-210a"></a>
+##### Art. 210A[^m22] Lutte contre les discriminations et la haine <a id="art-210a"></a>
 
 <sup>1</sup> L’Etat met en œuvre une politique de lutte contre les discriminations et la haine.
 
@@ -1803,9 +1802,13 @@ Bulletin officiel de l’Assemblée constituante genevoise (tomes I à XXVIII)
 
 Modifications et commentaire :
 
-| a. ad 229/2, 231 : (autre date d’entrée en vigueur) | 14.10.2012 | 14.10.2012 |
+| a. ad 229/2, 231 : (autre date d’entrée en | 14.10.2012 | 14.10.2012 |
 |---|---|---|
+
+vigueur)
+
 | 1. n.t. : 222/2 | 28.02.2016 | 30.03.2016 |
+|---|---|---|
 | 2. n. : 192A | 05.06.2016 | 02.07.2016 |
 | 3. n.t. : 55/5 | 25.09.2016 | 22.10.2016 |
 | 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 24.09.2017 | 21.10.2017 |
@@ -1818,14 +1821,15 @@ Modifications et commentaire :
 | 11. n. : 228/3; a. : 48/4 | 29.11.2020 | 19.12.2020 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (174A (note), 174A/1) | 27.03.2021 | 27.03.2021 |
 | 13. n. : 46/2e, section 5 du chap. II du titre IV, 115A, 115B; n.t. : 65 | 28.11.2021 | 01.06.2023 |
-| 14. n. : (d. : 168/2-4 >> 168/3-5) 168/2; n.t. : 168/3 | 13.02.2022 | 01.01.2025 |
-| 15. n. : 38A | 18.06.2023 | 08.07.2023 |
-| 16. n. : 21A | 18.06.2023 | 08.07.2023 |
-| 17. n.t. : 205 | 18.06.2023 | 08.07.2023 |
-| 18. n.t. : 68/2 | 03.03.2024 | 23.03.2024 |
-| 19. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 03.03.2024 | 23.03.2024 |
-| 20. n. : 7A | 03.03.2024 | 23.03.2024 |
-| 21. n. : 210A | 09.06.2024 | 06.07.2024 |
+| 14. n.t. : 141/2b; a. : 141/2c | 28.11.2021 | 01.06.2025 |
+| 15. n. : (d. : 168/2-4 >> 168/3-5) 168/2; n.t. : 168/3 | 13.02.2022 | 01.01.2025 |
+| 16. n. : 38A | 18.06.2023 | 08.07.2023 |
+| 17. n. : 21A | 18.06.2023 | 08.07.2023 |
+| 18. n.t. : 205 | 18.06.2023 | 08.07.2023 |
+| 19. n.t. : 68/2 | 03.03.2024 | 23.03.2024 |
+| 20. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 03.03.2024 | 23.03.2024 |
+| 21. n. : 7A | 03.03.2024 | 23.03.2024 |
+| 22. n. : 210A | 09.06.2024 | 06.07.2024 |
 
 [^m1]: 1. n.t. : 222/2 (28.02.2016, 30.03.2016)
 [^m2]: 2. n. : 192A (05.06.2016, 02.07.2016)
@@ -1839,11 +1843,12 @@ Modifications et commentaire :
 [^m11]: 11. n. : 228/3; a. : 48/4 (29.11.2020, 19.12.2020)
 [^m12]: 12. n.t. : rectification selon 7C/1, B 2 05 (174A (note), 174A/1) (27.03.2021, 27.03.2021)
 [^m13]: 13. n. : 46/2e, section 5 du chap. II du titre IV, 115A, 115B; n.t. : 65 (28.11.2021, 01.06.2023)
-[^m14]: 14. n. : (d. : 168/2-4 >> 168/3-5) 168/2; n.t. : 168/3 (13.02.2022, 01.01.2025)
-[^m15]: 15. n. : 38A (18.06.2023, 08.07.2023)
-[^m16]: 16. n. : 21A (18.06.2023, 08.07.2023)
-[^m17]: 17. n.t. : 205 (18.06.2023, 08.07.2023)
-[^m18]: 18. n.t. : 68/2 (03.03.2024, 23.03.2024)
-[^m19]: 19. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 (03.03.2024, 23.03.2024)
-[^m20]: 20. n. : 7A (03.03.2024, 23.03.2024)
-[^m21]: 21. n. : 210A (09.06.2024, 06.07.2024)
+[^m14]: 14. n.t. : 141/2b; a. : 141/2c (28.11.2021, 01.06.2025)
+[^m15]: 15. n. : (d. : 168/2-4 >> 168/3-5) 168/2; n.t. : 168/3 (13.02.2022, 01.01.2025)
+[^m16]: 16. n. : 38A (18.06.2023, 08.07.2023)
+[^m17]: 17. n. : 21A (18.06.2023, 08.07.2023)
+[^m18]: 18. n.t. : 205 (18.06.2023, 08.07.2023)
+[^m19]: 19. n.t. : 68/2 (03.03.2024, 23.03.2024)
+[^m20]: 20. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 (03.03.2024, 23.03.2024)
+[^m21]: 21. n. : 7A (03.03.2024, 23.03.2024)
+[^m22]: 22. n. : 210A (09.06.2024, 06.07.2024)
