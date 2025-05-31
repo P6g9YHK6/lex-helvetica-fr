@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2021-09-25"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -142,7 +142,7 @@ L’office fédéral compétent est tenu au courant de l’avancement des étude
 
 ### Consultation publique
 
-<sup>5</sup> Le projet de plan directeur localisé est soumis par l’autorité initiatrice à une consultation publique de 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Les maires ou les conseils administratifs des communes voisines concernées sont également consultés.
+<sup>5</sup> Le projet de plan directeur localisé est soumis par l’autorité initiatrice à une consultation publique de 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Les conseils administratifs des communes voisines concernées sont également consultés.<sup>(80)</sup>
 
 ### Observations
 
@@ -295,7 +295,7 @@ Les dispositions résultant des plans et règlements visés aux articles 12 et 1
 
 <sup>3</sup> Les communes peuvent également en tout temps solliciter du Grand Conseil la modification des limites de zones concernant leur territoire, lorsque les conditions de l’article 21, alinéa 2, de la loi fédérale sont réunies.
 
-<sup>4</sup> Le conseil administratif, le maire, élabore à cet effet, en liaison avec le département, un avant-projet de loi. Sur préavis du conseil municipal, exprimé sous forme de résolution, cet avant-projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 16, aboutissant au dépôt d’un projet de loi au Grand Conseil.
+<sup>4</sup> Le conseil administratif élabore à cet effet, en liaison avec le département, un avant-projet de loi. Sur préavis du conseil municipal, exprimé sous forme de résolution, cet avant-projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 16, aboutissant au dépôt d’un projet de loi au Grand Conseil.<sup>(80)</sup>
 
 #### Proposition du Grand Conseil
 
@@ -323,7 +323,7 @@ Les propriétaires domiciliés à l’étranger, ceux dont l’adresse est incon
 
 #### Projet de loi
 
-<sup>5</sup> Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à l’audition du conseil administratif ou du maire de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune.<sup>(71)</sup>
+<sup>5</sup> Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à l’audition du conseil administratif de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune.<sup>(80)</sup>
 
 #### Opposition
 
@@ -410,7 +410,7 @@ En conformité de l’article 12, alinéa 2, lettre a, le territoire du canton e
 
 <sup>7</sup> Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m<sup>2</sup>, le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces constructions et installations, en dérogeant au besoin aux normes de la 5<sup>e</sup> zone.<sup>(79)</sup>
 
-<sup>8</sup> L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de l’enquête publique. Le silence de la commune vaut approbation sans réserve.<sup>(79)</sup>
+<sup>8</sup> L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du conseil administratif de la commune concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de l’enquête publique. Le silence de la commune vaut approbation sans réserve.<sup>(80)</sup>
 
 ##### Art. 21<sup>(1)</sup> Constructions <a id="art-21"></a>
 
@@ -801,9 +801,7 @@ Modifications et commentaire :
 - 3. n. : 34; 14.04.1988 11.06.1988 n.t. : 13/1, 14, 17/1, 19/2b, 29/c, 29/d, 29/e, 29/f, 32, titre V
 - a. ad 32/1 : plans à disposition au service des plans de zones et de l’information du département de l’aménagement, de l’équipement et du logement
 - 4. n. : 29/h 27.01.1989 01.04.1989
-- 5. n. : 22/2, 22/3 05.10.1989 02.12.1989
-- 6. n. : 26A; n.t. : 22/1; a. : 26/3 05.10.1989 02.12.1989
-- 7. n.t. : dénomination du département 25.01.1990 24.03.1990 (20/3)
+- 5. n. : 22/2, 22/3 05.10.1989 02.12.1989 6. n. : 26A; n.t. : 22/1; a. : 26/3 05.10.1989 02.12.1989 7. n.t. : dénomination du département 25.01.1990 24.03.1990 (20/3)
 
 8\. n.t. : 17/2 14.09.1990 10.11.1990 9. n. : 29/i 04.12.1992 27.02.1993 10. n.t. : 22/1 15.01.1993 13.03.1993 11. n. : 30A, 30B; a. : 19/6 11.02.1993 17.04.1993 12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6 29.04.1993 26.06.1993 13. n. : 19/6; n.t. : 19/1, 19/2 17.09.1993 13.11.1993 14. n.t. : 22/3 18.02.1994 23.04.1994 15. n.t. : dénomination du département (2/4, 28.04.1994 25.06.1994 4/2a, 34) 16. n.t. : 22/1, 22/2 23.06.1994 13.08.1994 17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; 21.10.1994 17.12.1994 n.t. : 24/4 18. n.t. : 28 21.10.1994 01.04.1995 19. n.t. : 19/3 24.03.1995 20.05.1995 20. n.t. : 19/2 24.03.1995 20.05.1995 21. n.t. : 22/2 24.03.1995 20.05.1995 22. n. : 29/j 04.05.1995 01.07.1995 23. n. : 3/3; n.t. : 3/1, 13 02.10.1997 01.01.1998 24. n. : 16/7, 35; n.t. : 13, 34 23.01.1998 21.03.1998 25. n. : 13/1h, 13/2; n.t. : 13/1e 04.12.1998 06.02.1999 26. n.t. : 23/1, 23/2; a. : 23/3, 23/4 20.05.1999 15.11.1999 27. n.t. : 16/5, 30B/8, 35/3 11.06.1999 01.01.2000 28. n. : 13/I, 15/2, 20/4; n.t. : 35/1 28.10.1999 01.01.2000 29. n.t. : 20/2 17.03.2000 13.05.2000 30. n. : 15A/5; n.t. : 15A/1, 16/1, 16/4 31.08.2000 28.10.2000 31. n. : 13/3 30.08.2001 27.10.2001 32. n. : 13/1j 22.03.2002 18.05.2002 33. n. : 11A; a. : 13/2 30.05.2002 27.07.2002 34. n. : 13/1k, 29/2, 29/3, 29/4 15.11.2002 11.01.2003 35. n. : chap. I du titre II, chap. II du titre II, 29.11.2002 25.01.2003 11bis, 36; n.t. : titre II 36. n. : 2°cons., 27A, 27B, 27C, 27D; 28.03.2003 24.05.2003 n.t. : 22/1, 26, 27;
 
@@ -821,4 +819,4 @@ Modifications et commentaire :
 
 - a. : 30D/3 (d. : 30D/4 >> 30D/3)
 
-77\. n. : 12A 24.11.2019 21.12.2019 78. n.t. : 10/3 01.10.2020 28.11.2020 79. n. : (d. : 20/4-7 >> 20/5-8) 20/4; 01.07.2021 25.09.2021 n.t. : 15/2, 20/3, 30H/2
+77\. n. : 12A 24.11.2019 21.12.2019 78. n.t. : 10/3 01.10.2020 28.11.2020 79. n. : (d. : 20/4-7 >> 20/5-8) 20/4; 01.07.2021 25.09.2021 n.t. : 15/2, 20/3, 30H/2 80. n.t. : 10/5, 15A/4, 16/5, 20/8 03.03.2023 01.06.2025
