@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2023-05-24"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Elaboration du projet de plan localisé de quartier par la commune
 
-<sup>3</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le Conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d'un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernés. Sur préavis du Conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 5.<sup>(44)</sup>
+<sup>3</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le conseil administratif élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d’un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernées. Sur préavis du conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 5.<sup>(52)</sup>
 
 ## Proposition du Grand Conseil
 
@@ -68,7 +68,7 @@ Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’amé
 
 <sup>5</sup> Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation.<sup>(44)</sup>
 
-<sup>6</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023<sup>(52)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(44)</sup>
+<sup>6</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023<sup>(53)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(44)</sup>
 
 ## Déclaration d’utilité publique
 
@@ -440,4 +440,5 @@ Modifications :
 | 49. n.t. : rectification selon 7C/1, B 2 05 (5/10, 10/3, 15D/a) | 21.02.2017 21.02.2017 |
 | 50. a. : 4 | 10.06.2018 30.06.2018 |
 | 51. n.t. : rectification selon 7C/1, B 2 05 (1/2 (sous-note), 1/2, 5/4, 5/5, 5/6) | 04.09.2018 04.09.2018 |
-| 52. n.t. : rectification selon 7C/1, B 2 05 (3/6) | 24.05.2023 24.05.2023 |
+| 52. n.t. : 1/3 | 03.03.2023 01.06.2025 |
+| 53. n.t. : rectification selon 7C/1, B 2 05 (3/6) | 24.05.2023 24.05.2023 |

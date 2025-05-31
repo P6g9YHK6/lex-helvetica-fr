@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2024-08-27"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -36,13 +36,13 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la convention de La 
 
 ### Art. 3 Officiers et suppléants <a id="art-3"></a>
 
-<sup>1</sup> Les officiers de l’état civil et leurs suppléants sont nommés par le Conseil d’Etat, sur présentation des conseils administratifs ou des maires.
+<sup>1</sup> Les officiers de l’état civil et leurs suppléants sont nommés par le Conseil d’Etat, sur présentation des conseils administratifs.<sup>(22)</sup>
 
 <sup>2</sup> <sup>(3)</sup>
 
 <sup>3</sup> Le Conseil d’Etat sanctionne disciplinairement les personnes employées dans les offices de l’état civil qui contreviennent intentionnellement ou par négligence aux devoirs de leur charge; les peines applicables sont celles prévues par l’article 47, alinéa 2, du code civil.<sup>(9)</sup>
 
-<sup>4</sup> Il peut révoquer, d’office ou sur proposition des conseils administratifs ou des maires, les officiers d’état civil et suppléants qui ne remplissent plus les conditions d’éligibilité, qui se sont montrés incapables d’exercer leur fonction ou dont le comportement est inconciliable avec celle-ci.
+<sup>4</sup> Il peut révoquer, d’office ou sur proposition des conseils administratifs, les officiers d’état civil et leurs suppléants qui ne remplissent plus les conditions d’éligibilité, qui se sont montrés incapables d’exercer leur fonction ou dont le comportement est inconciliable avec celle-ci.<sup>(22)</sup>
 
 ### Art. 4 Obligations des communes <a id="art-4"></a>
 
@@ -50,13 +50,13 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 
 ### Art. 5<sup>(3)</sup> Autorité de surveillance <a id="art-5"></a>
 
-Le département des institutions et du numérique<sup>(22)</sup> (ci-après : département) constitue l’autorité de surveillance de l’état civil.
+Le département des institutions et du numérique<sup>(23)</sup> (ci-après : département) constitue l’autorité de surveillance de l’état civil.
 
 ### Art. 6<sup>(14)</sup> Délégation de compétence <a id="art-6"></a>
 
 La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (autorisations pour la célébration du mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l'un des départements.
 
-### Art. 7<sup>(3)</sup> Attributions du département des institutions et du numérique<sup>(22)</sup> <a id="art-7"></a>
+### Art. 7<sup>(3)</sup> Attributions du département des institutions et du numérique<sup>(23)</sup> <a id="art-7"></a>
 
 Le département est l’autorité compétente dans les cas suivants :
 
@@ -72,7 +72,7 @@ Le département est l’autorité de police, au sens de l’ordonnance fédéral
 
 ### Art. 9<sup>(7)</sup> Conservation de documents <a id="art-9"></a>
 
-Le service état civil et légalisations<sup>(22)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
+Le service état civil et légalisations<sup>(23)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
 
 ### Art. 10 Règlement d’exécution <a id="art-10"></a>
 
@@ -82,9 +82,9 @@ Le Conseil d’Etat édicte le règlement d’exécution en matière d’état c
 
 #### Art. 10A<sup>(21)</sup> Autorité compétente <a id="art-10a"></a>
 
-<sup>1</sup> Le service état civil et légalisations<sup>(23)</sup> est l’autorité compétente pour prononcer l’adoption (art. 268, al. 1, CC).
+<sup>1</sup> Le service état civil et légalisations<sup>(24)</sup> est l’autorité compétente pour prononcer l’adoption (art. 268, al. 1, CC).
 
-<sup>2</sup> La compétence du service état civil et légalisations<sup>(23)</sup> en matière d’adoption s’étend aux adoptions devant être prononcées en Suisse, conformément à la Convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
+<sup>2</sup> La compétence du service état civil et légalisations<sup>(24)</sup> en matière d’adoption s’étend aux adoptions devant être prononcées en Suisse, conformément à la Convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale, du 29 mai 1993.
 
 #### Art. 10B<sup>(21)</sup> Dispositions d’application <a id="art-10b"></a>
 
@@ -148,5 +148,6 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1954 et abroge, dès
 | 19. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 31.08.2021 31.08.2021 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (9) | 01.11.2022 01.11.2022 |
 | 21. n. : (d. : chap. II-III >> chap. III-IV) chap. II, 10A, 10B; n.t. : cons. | 27.01.2023 01.09.2023 |
-| 22. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note), 9) | 29.08.2023 29.08.2023 |
-| 23. n.t. : rectification selon 7C/1, B 2 05 (10A/1, 10A/2) | 27.08.2024 27.08.2024 |
+| 22. n.t. : 3/1, 3/4 | 03.03.2023 01.06.2025 |
+| 23. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note), 9) | 29.08.2023 29.08.2023 |
+| 24. n.t. : rectification selon 7C/1, B 2 05 (10A/1, 10A/2) | 27.08.2024 27.08.2024 |

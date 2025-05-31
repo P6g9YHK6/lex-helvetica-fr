@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2025-03-24"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -29,9 +29,8 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 - a)  d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
 - b)  des conditions particulières applicables au projet, conformément aux articles 3A, 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de développement de la 5<sup>e</sup> zone résidentielle. L’article 59, alinéas 4 et 5, de la loi sur les constructions et les installations diverses, du 14 avril 1988, est toutefois réservé.<sup>(51)</sup>
 
-<sup>2</sup> En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de quartier :
+<sup>2</sup> En dérogation à l’alinéa 1, lettre a, le Conseil d’Etat peut, après consultation du conseil administratif de la commune, renoncer à l’établissement d’un plan localisé de quartier :<sup>(53)</sup> a)  dans les périmètres de développement de la 5<sup>e</sup> zone résidentielle;
 
-- a)  dans les périmètres de développement de la 5<sup>e</sup> zone résidentielle;
 - b)  en zone de développement affectée à de l'équipement public;
 - c)  dans les quartiers de développement déjà fortement urbanisés;
 - d)  pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
@@ -89,7 +88,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>6</sup> Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation.<sup>(40)</sup>
 
-<sup>7</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023<sup>(53)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(40)</sup>
+<sup>7</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023<sup>(54)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(40)</sup>
 
 ## Déclaration d’utilité publique
 
@@ -215,7 +214,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 ## Elaboration du projet de plan localisé de quartier par la commune
 
-<sup>2</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le Conseil administratif, le maire, élabore, en liaison avec le département<sup>(49)</sup> et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d'un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernés. Sur préavis du Conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6.<sup>(40)</sup>
+<sup>2</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le conseil administratif élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d’un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernées. Sur préavis du conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6.<sup>(53)</sup>
 
 ## Proposition du Grand Conseil
 
@@ -289,7 +288,7 @@ L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis
 
 <sup>16</sup> Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat.<sup>(45)</sup>
 
-### Art. 6A<sup>(54)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
+### Art. 6A<sup>(55)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
 
 L’édification de logements au sens des articles 4A ou 4B de la présente loi ou en zone de développement 4B est déclarée d’utilité publique au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
 
@@ -407,7 +406,8 @@ Modifications et commentaires :
 | 50. n. : 12/8; n.t. : 4A | 28.08.2020 01.01.2021 |
 | 51. n. : 12/9; n.t. : 2/1b | 01.10.2020 28.11.2020 |
 | 52. n.t. : 4A/2 | 20.05.2022 20.08.2022 |
-| 53. n.t. : rectification selon 7C/1, B 2 05 (3/7) | 24.05.2023 24.05.2023 |
-| 54. n.t. : 6A | 21.03.2024 01.06.2024 |
-| 55. n.t. : 5/1b phr. 1 | 30.08.2024 02.11.2024 |
+| 53. n.t. : 2/2 phr. 1, 5A/2 | 03.03.2023 01.06.2025 |
+| 54. n.t. : rectification selon 7C/1, B 2 05 (3/7) | 24.05.2023 24.05.2023 |
+| 55. n.t. : 6A | 21.03.2024 01.06.2024 |
+| 56. n.t. : 5/1b phr. 1 | 30.08.2024 02.11.2024 |
 | b.   annulation de la loi 13036 (ad 5/1b phr. 1) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/16/2025) | 24.03.2025 24.03.2025 |

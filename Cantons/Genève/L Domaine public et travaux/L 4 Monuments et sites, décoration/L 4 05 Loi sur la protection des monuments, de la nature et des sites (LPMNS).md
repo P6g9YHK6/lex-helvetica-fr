@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2024-05-11"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -62,7 +62,7 @@ Sont protégés conformément à la présente loi :
 
 Les représentants de l’autorité compétente peuvent visiter et examiner, moyennant un avertissement préalable donné en temps utile, tout immeuble visé à l’article 4.
 
-#### Art. 6A<sup>(46)</sup> Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse (ISOS) <a id="art-6a"></a>
+#### Art. 6A<sup>(47)</sup> Inventaire fédéral des sites construits d’importance nationale à protéger en Suisse (ISOS) <a id="art-6a"></a>
 
 <sup>1</sup> L’avis du canton, requis conformément à l’article 5 de la loi fédérale sur la protection de la nature et du paysage, du 1<sup>er</sup> juillet 1966, est donné après consultation des communes, de la commission des monuments, de la nature et des sites et des associations d’importance cantonale concernées.
 
@@ -393,7 +393,7 @@ Le Conseil d’Etat tient compte, dans l’application de la présente loi, des 
 
 <sup>2</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan de site concernant leur territoire en procédant conformément à l’alinéa 3.
 
-<sup>3</sup> Le conseil administratif, le maire, élabore à cet effet, en liaison avec le département et la commission des monuments, de la nature et des sites, un projet de plan de site. Sur préavis du conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 40.
+<sup>3</sup> Le conseil administratif élabore à cet effet, en liaison avec le département et la commission des monuments, de la nature et des sites, un projet de plan de site. Sur préavis du conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 40.<sup>(46)</sup>
 
 <sup>4</sup> Le Conseil d’Etat est également tenu d’engager la procédure prévue à l’article 40, lorsqu’il est saisi d’un avant-projet joint à une demande émanant du Grand Conseil.
 
@@ -837,4 +837,5 @@ Modifications et commentaires :
 | 43. n.t. : rectification selon 7C/1, B 2 05 (24/2, 24/4, 24/5) | 03.09.2019 03.09.2019 |
 | 44. n. : chap. VA, section 1 du chap. VA, 41A, 41B, 41C, 41D, section 2 du chap. VA, 41E, 41F, 41G, section 3 du chap. VA, 41H, 41I, 41J; n.t. : 1/a | 13.03.2020 18.07.2020 |
 | 45. n. : 38/5 | 25.02.2022 30.04.2022 |
-| 46. n. : 6A | 01.03.2024 11.05.2024 |
+| 46. n.t. : 39/3 | 03.03.2023 01.06.2025 |
+| 47. n. : 6A | 01.03.2024 11.05.2024 |

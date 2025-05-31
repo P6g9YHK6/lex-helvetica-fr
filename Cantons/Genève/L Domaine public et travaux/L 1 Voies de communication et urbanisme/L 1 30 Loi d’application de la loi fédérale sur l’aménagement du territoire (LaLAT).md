@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2021-09-25"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -142,7 +142,7 @@ L’office fédéral compétent est tenu au courant de l’avancement des étude
 
 ### Consultation publique
 
-<sup>5</sup> Le projet de plan directeur localisé est soumis par l’autorité initiatrice à une consultation publique de 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Les maires ou les conseils administratifs des communes voisines concernées sont également consultés.
+<sup>5</sup> Le projet de plan directeur localisé est soumis par l’autorité initiatrice à une consultation publique de 30 jours annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Les conseils administratifs des communes voisines concernées sont également consultés.<sup>(80)</sup>
 
 ### Observations
 
@@ -295,7 +295,7 @@ Les dispositions résultant des plans et règlements visés aux articles 12 et 1
 
 <sup>3</sup> Les communes peuvent également en tout temps solliciter du Grand Conseil la modification des limites de zones concernant leur territoire, lorsque les conditions de l’article 21, alinéa 2, de la loi fédérale sont réunies.
 
-<sup>4</sup> Le conseil administratif, le maire, élabore à cet effet, en liaison avec le département, un avant-projet de loi. Sur préavis du conseil municipal, exprimé sous forme de résolution, cet avant-projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 16, aboutissant au dépôt d’un projet de loi au Grand Conseil.
+<sup>4</sup> Le conseil administratif élabore à cet effet, en liaison avec le département, un avant-projet de loi. Sur préavis du conseil municipal, exprimé sous forme de résolution, cet avant-projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 16, aboutissant au dépôt d’un projet de loi au Grand Conseil.<sup>(80)</sup>
 
 #### Proposition du Grand Conseil
 
@@ -323,7 +323,7 @@ Les propriétaires domiciliés à l’étranger, ceux dont l’adresse est incon
 
 #### Projet de loi
 
-<sup>5</sup> Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à l’audition du conseil administratif ou du maire de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune.<sup>(71)</sup>
+<sup>5</sup> Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à l’audition du conseil administratif de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune.<sup>(80)</sup>
 
 #### Opposition
 
@@ -410,7 +410,7 @@ En conformité de l’article 12, alinéa 2, lettre a, le territoire du canton e
 
 <sup>7</sup> Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m<sup>2</sup>, le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces constructions et installations, en dérogeant au besoin aux normes de la 5<sup>e</sup> zone.<sup>(79)</sup>
 
-<sup>8</sup> L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de l’enquête publique. Le silence de la commune vaut approbation sans réserve.<sup>(79)</sup>
+<sup>8</sup> L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du conseil administratif de la commune concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de l’enquête publique. Le silence de la commune vaut approbation sans réserve.<sup>(80)</sup>
 
 ##### Art. 21<sup>(1)</sup> Constructions <a id="art-21"></a>
 
@@ -877,3 +877,4 @@ Modifications et commentaire :
 | 77. n. : 12A | 24.11.2019 21.12.2019 |
 | 78. n.t. : 10/3 | 01.10.2020 28.11.2020 |
 | 79. n. : (d. : 20/4-7 >> 20/5-8) 20/4; n.t. : 15/2, 20/3, 30H/2 | 01.07.2021 25.09.2021 |
+| 80. n.t. : 10/5, 15A/4, 16/5, 20/8 | 03.03.2023 01.06.2025 |
