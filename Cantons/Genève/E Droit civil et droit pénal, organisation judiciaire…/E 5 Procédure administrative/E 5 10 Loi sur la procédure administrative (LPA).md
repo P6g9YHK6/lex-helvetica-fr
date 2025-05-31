@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2025-01-20"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -144,7 +144,7 @@ Toute personne peut porter à la connaissance des autorités des faits susceptib
 
 <sup>1</sup> En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant qu’organes au nom et pour le compte du département auquel ils sont rattachés.
 
-<sup>2</sup> Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.<sup>(29)</sup>
+<sup>2</sup> Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif.<sup>(33)</sup>
 
 <sup>3</sup> L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de recours à une juridiction administrative.
 
@@ -232,7 +232,7 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 
 <sup>5</sup> Les délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité incompétente.
 
-<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(33)</sup>
+<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(34)</sup>
 
 ### Chapitre III Etablissement des faits
 
@@ -1066,4 +1066,5 @@ Modifications :
 | 30. n. : 20A, 28A; n.t. : 28/3 | 06.06.2019 07.09.2019 |
 | 31. n. : 63/2f | 28.01.2022 01.06.2023 |
 | 32. n. : 65D; n.t. : chap. IA du titre IV | 27.01.2023 01.01.2024 |
-| 33. n. : 17/6 | 01.11.2024 20.01.2025 |
+| 33. n.t. : 12/2 | 03.03.2023 01.06.2025 |
+| 34. n. : 17/6 | 01.11.2024 20.01.2025 |
