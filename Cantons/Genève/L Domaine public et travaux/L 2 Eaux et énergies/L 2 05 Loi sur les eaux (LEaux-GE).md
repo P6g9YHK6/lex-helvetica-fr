@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2025-02-01"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -28,9 +28,9 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - b)  de régler la gestion quantitative des cours d'eau;
 - c)  de définir et de gérer l'espace nécessaire aux cours d'eau;
 - d)  de veiller à une utilisation parcimonieuse de l'eau;
-- e)  d’assurer l’accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques;<sup>(43)</sup>
-- f)   d'assurer la protection des cours d'eau et favoriser leur amélioration;<sup>(43)</sup>
-- g)  de gérer les systèmes d'évacuation et de traitement des eaux.<sup>(43)</sup>
+- e)  d’assurer l’accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques;<sup>(44)</sup>
+- f)   d'assurer la protection des cours d'eau et favoriser leur amélioration;<sup>(44)</sup>
+- g)  de gérer les systèmes d'évacuation et de traitement des eaux.<sup>(44)</sup>
 
 <sup>2</sup> Elle constitue la loi d'application de la législation sur les eaux, plus particulièrement la loi fédérale sur la protection des eaux, du 24 janvier 1991, de la loi fédérale sur l'aménagement des cours d'eau, du 21 juin 1991, et de la loi fédérale sur l’utilisation des forces hydrauliques, du 22 décembre 1916.
 
@@ -180,13 +180,13 @@ Le canton assure la protection contre les crues au sens de l'article 6 de la loi
 - b)  des constructions ou installations en relation avec le cours d'eau;
 - c)  la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du terrain naturel.
 
-<sup>4</sup> Ces dérogations doivent être approuvées par le département et faire l’objet d’une consultation de la commune.<sup>(42)</sup>
+<sup>4</sup> Ces dérogations doivent être approuvées par le département et faire l’objet d’une consultation de la commune.<sup>(43)</sup>
 
-<sup>5</sup> Ces dérogations peuvent être assorties de charges ou conditions.<sup>(42)</sup>
+<sup>5</sup> Ces dérogations peuvent être assorties de charges ou conditions.<sup>(43)</sup>
 
-<sup>6</sup> Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département<sup>(41)</sup> peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.<sup>(42)</sup>
+<sup>6</sup> Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département<sup>(41)</sup> peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.<sup>(43)</sup>
 
-<sup>7</sup> Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(42)</sup>
+<sup>7</sup> Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.<sup>(43)</sup>
 
 ## Chapitre II<sup>(21)</sup> Qualité et quantité des eaux
 
@@ -262,7 +262,7 @@ Les dragages de la rade sont à la charge des Services industriels de Genève.
 
 Les propriétaires riverains prennent à leur charge l’étude et l’exécution d’aménagements et d’éventuelles protections contre les érosions après avoir obtenu les autorisations nécessaires au sens de l’article 7 de la présente loi. L’entretien des aménagements est à la charge de l’autorité ou des particuliers qui les ont établis. Les travaux d’entretien sont réalisés de façon à garantir les fonctions écologiques du cours d’eau.
 
-## Titre III<sup>(43)</sup> Utilisation de l’eau et accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques 
+## Titre III<sup>(44)</sup> Utilisation de l’eau et accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques 
 
 ### Art. 27<sup>(21)</sup> Usage commun <a id="art-27"></a>
 
@@ -270,7 +270,7 @@ Les propriétaires riverains prennent à leur charge l’étude et l’exécutio
 
 <sup>2</sup> Les nappes d’eau souterraine du domaine public sont soustraites à l’usage commun.
 
-### Art. 27A<sup>(43)</sup> Accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques <a id="art-27a"></a>
+### Art. 27A<sup>(44)</sup> Accès aux secteurs de baignade des rives du lac, propriété des collectivités publiques <a id="art-27a"></a>
 
 <sup>1</sup> Les secteurs de baignade des rives du lac, propriété des collectivités publiques, sont accessibles au public en principe gratuitement. Un accès différencié en fonction du domicile est prohibé.
 
@@ -770,7 +770,7 @@ Les propriétaires des installations privées sont responsables vis-à-vis des p
 
 <sup>1</sup> La taxe unique de raccordement est exigible pour toute nouvelle construction ou pour toute construction existante, y compris toute voirie publique, lors de son raccordement au réseau secondaire.
 
-<sup>2</sup> La taxe unique de raccordement est fixée par décision du département lors de la délivrance de l’autorisation de construire ou lors du raccordement d’une construction existante au réseau secondaire. Elle est perçue directement par le fonds intercommunal d’assainissement.<sup>(44)</sup>
+<sup>2</sup> La taxe unique de raccordement est fixée par décision du département lors de la délivrance de l’autorisation de construire ou lors du raccordement d’une construction existante au réseau secondaire. Elle est perçue directement par le fonds intercommunal d’assainissement.<sup>(45)</sup>
 
 <sup>3</sup> En cas de changement des conditions ayant prévalu au moment du calcul initial de la taxe, une taxe complémentaire est perçue proportionnellement à l’augmentation des surfaces et/ou des unités de raccordement et/ou du débit maximal rejeté.
 
@@ -805,9 +805,9 @@ La taxe unique de raccordement est constituée des deux composantes suivantes :
 
 <sup>1</sup> La taxe annuelle d’utilisation est exigible pour toute construction nouvelle ou existante, y compris toute voirie publique, dès qu’elle est raccordée au réseau public d’évacuation des eaux.
 
-<sup>2</sup> La taxe d’utilisation du réseau est perçue par les services et entreprises de distribution d’eau au nom et pour le compte du fonds intercommunal d’assainissement, auquel elle est versée.<sup>(44)</sup>
+<sup>2</sup> La taxe d’utilisation du réseau est perçue par les services et entreprises de distribution d’eau au nom et pour le compte du fonds intercommunal d’assainissement, auquel elle est versée.<sup>(45)</sup>
 
-<sup>3</sup> Pour les voiries publiques, la taxe est perçue par le fonds intercommunal d’assainissement.<sup>(44)</sup>
+<sup>3</sup> Pour les voiries publiques, la taxe est perçue par le fonds intercommunal d’assainissement.<sup>(45)</sup>
 
 ### Art. 94<sup>(35)</sup> Calcul de la taxe d’utilisation <a id="art-94"></a>
 
@@ -819,7 +819,7 @@ La taxe unique de raccordement est constituée des deux composantes suivantes :
 | [m3/an] | [fr./m3] |
 | 0 à 100 | 128 | – |
 | 100 à 500 | 128 | 1,57 |
-| 500 à 5 000 | 756 | 1,19 |
+| 500 à 5 000 | 1,19 |
 | 5 000 à 20 000 | 6 111 | 1,02 |
 | > 20 000 | 21 411 | 0,90 |
 
@@ -987,7 +987,7 @@ Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont soli
 
 <sup>2</sup> <sup>(31)</sup>
 
-<sup>3</sup> Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département<sup>(33)</sup>, pour les créances de l’Etat, et à la requête du maire pour les communes, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+<sup>3</sup> Le recouvrement est poursuivi à la requête de la conseillère ou du conseiller d’Etat chargé du département, pour les créances de l’Etat, et à la requête du conseil administratif pour les communes, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.<sup>(42)</sup>
 
 <sup>4</sup> Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
 
@@ -1153,4 +1153,4 @@ L 2 05      L sur les eaux 05.07.1961 18.08.1961 a. approuvée par le Conseil f�
 
 - a. : paragraphe 1 du chap. IV du titre V, paragraphe 2 du chap. IV du titre V, paragraphe 3 du chap. IV du titre V, chap. V du titre V
 
-36\. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; 22.09.2017 18.11.2017 n.t. : 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7) 42. n.t. : 15/4; 01.09.2023 04.11.2023 a. : 15/5 (d. : 15/6-8 >> 15/5-7) 43. n. : (d. : 1/1e-f >> 1/1f-g) 1/1e, 27A; 30.08.2024 02.11.2024 n.t. : titre III 44. n.t. : 89/2, 93/2, 93/3 01.11.2024 01.02.2025
+36\. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (15/3 phr. 1, 15/6) 37. n.t. : 63C/6 15.10.2015 19.12.2015 38. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017 39. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (46/1) 40. n. : (d. : 15/5-7 >> 15/6-8) 15/5; 22.09.2017 18.11.2017 n.t. : 15/4 41. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/3 phr. 1, 15/7) 42. n.t. : 128/3 03.03.2023 01.06.2025 43. n.t. : 15/4; 01.09.2023 04.11.2023 a. : 15/5 (d. : 15/6-8 >> 15/5-7) 44. n. : (d. : 1/1e-f >> 1/1f-g) 1/1e, 27A; 30.08.2024 02.11.2024 n.t. : titre III 45. n.t. : 89/2, 93/2, 93/3 01.11.2024 01.02.2025

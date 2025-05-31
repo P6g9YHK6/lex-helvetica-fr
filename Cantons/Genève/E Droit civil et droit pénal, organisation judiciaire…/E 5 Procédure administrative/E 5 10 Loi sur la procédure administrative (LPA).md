@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2025-01-20"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -144,7 +144,7 @@ Toute personne peut porter à la connaissance des autorités des faits susceptib
 
 <sup>1</sup> En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant qu’organes au nom et pour le compte du département auquel ils sont rattachés.
 
-<sup>2</sup> Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.<sup>(29)</sup>
+<sup>2</sup> Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif.<sup>(33)</sup>
 
 <sup>3</sup> L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de recours à une juridiction administrative.
 
@@ -232,7 +232,7 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 
 <sup>5</sup> Les délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité incompétente.
 
-<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(33)</sup>
+<sup>6</sup> Lorsqu’un acte notifié par envoi postal normal est reçu un samedi, un dimanche ou un jour férié prévu par le droit fédéral ou le droit cantonal, la communication de l’acte est réputée avoir lieu le premier jour ouvrable qui suit.<sup>(34)</sup>
 
 ### Chapitre III Etablissement des faits
 
@@ -1053,4 +1053,4 @@ Modifications :
 - 22. n. : 10/4, 17A, chap. IA du titre IV, 65A, 27.05.2011 27.09.2011 65B, 65C; n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3;
 - a. : 21A, 63, 89H/5
 
-23\. n.t. : 78/c 11.10.2012 01.01.2013 24. n.t. : rectification selon 7B/3, B 2 05 09.09.2013 09.09.2013 (26/2, 78/c, 78/d) 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A 20.09.2013 16.11.2013 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 11.04.2014 14.06.2014 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2; n.t. : 60/1b, 62/3, 65/3 27. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019 31. n. : 63/2f 28.01.2022 01.06.2023 32. n. : 65D; n.t. : chap. IA du titre IV 27.01.2023 01.01.2024 33. n. : 17/6 01.11.2024 20.01.2025
+23\. n.t. : 78/c 11.10.2012 01.01.2013 24. n.t. : rectification selon 7B/3, B 2 05 09.09.2013 09.09.2013 (26/2, 78/c, 78/d) 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A 20.09.2013 16.11.2013 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 11.04.2014 14.06.2014 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2; n.t. : 60/1b, 62/3, 65/3 27. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019 31. n. : 63/2f 28.01.2022 01.06.2023 32. n. : 65D; n.t. : chap. IA du titre IV 27.01.2023 01.01.2024 33. n.t. : 12/2 03.03.2023 01.06.2025 34. n. : 17/6 01.11.2024 20.01.2025
