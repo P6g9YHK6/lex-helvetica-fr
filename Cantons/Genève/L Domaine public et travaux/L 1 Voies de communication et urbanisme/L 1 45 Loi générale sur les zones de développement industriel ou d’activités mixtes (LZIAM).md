@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2019-09-03"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -84,9 +84,8 @@ Le règlement directeur des zones de développement industriel ou d’activités
 
 <sup>2</sup> Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département du territoire<sup>(17)</sup> (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.<sup>(6)</sup>
 
-<sup>3</sup> En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
+<sup>3</sup> En dérogation à l’alinéa 1, lettre a, le Conseil d’Etat peut, après consultation du conseil administratif de la commune, renoncer à l’établissement d’un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :<sup>(19)</sup> a)  dans les secteurs de développement déjà fortement bâtis;
 
-- a)  dans les secteurs de développement déjà fortement bâtis;
 - b)  pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
 - c)  pour des projets de constructions ou installations conformes au 1<sup>er</sup> prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges accepté par le département<sup>(17)</sup>.
 
@@ -306,3 +305,4 @@ Modifications :
 | 16. n. : 3A, 3B, (d. : 5/2 >> 5/3) 5/2, 5A, 7A, 7B, 10/2, 12/8, 20/4, 20/5, 20/6; n.t. : 2/1l, 2/2, 6, 7, 12/3, 12/4b, 12/4c, 17; a. : 4/1b 1° | 06.04.2017 03.06.2017 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 4/3c, 5A/2) | 04.09.2018 04.09.2018 |
 | 18. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/4 phr. 1, 12/4d, 12/5) | 03.09.2019 03.09.2019 |
+| 19. n.t. : 4/3 phr. 1 | 03.03.2023 01.06.2025 |
