@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2025-03-24"
+version_date: "2025-06-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -29,9 +29,8 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 - a)  d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
 - b)  des conditions particulières applicables au projet, conformément aux articles 3A, 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de développement de la 5<sup>e</sup> zone résidentielle. L’article 59, alinéas 4 et 5, de la loi sur les constructions et les installations diverses, du 14 avril 1988, est toutefois réservé.<sup>(51)</sup>
 
-<sup>2</sup> En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de quartier :
+<sup>2</sup> En dérogation à l’alinéa 1, lettre a, le Conseil d’Etat peut, après consultation du conseil administratif de la commune, renoncer à l’établissement d’un plan localisé de quartier :<sup>(53)</sup> a)  dans les périmètres de développement de la 5<sup>e</sup> zone résidentielle;
 
-- a)  dans les périmètres de développement de la 5<sup>e</sup> zone résidentielle;
 - b)  en zone de développement affectée à de l'équipement public;
 - c)  dans les quartiers de développement déjà fortement urbanisés;
 - d)  pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
@@ -89,7 +88,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>6</sup> Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation.<sup>(40)</sup>
 
-<sup>7</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023<sup>(53)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(40)</sup>
+<sup>7</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023<sup>(54)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(40)</sup>
 
 ## Déclaration d’utilité publique
 
@@ -215,7 +214,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 ## Elaboration du projet de plan localisé de quartier par la commune
 
-<sup>2</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le Conseil administratif, le maire, élabore, en liaison avec le département<sup>(49)</sup> et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d'un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernés. Sur préavis du Conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6.<sup>(40)</sup>
+<sup>2</sup> Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le conseil administratif élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier, dans le cadre d’un processus de concertation avec les particuliers intéressés à développer le périmètre, les habitants, propriétaires et voisins du quartier ainsi que les associations concernées. Sur préavis du conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 6.<sup>(53)</sup>
 
 ## Proposition du Grand Conseil
 
@@ -289,7 +288,7 @@ L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis
 
 <sup>16</sup> Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat.<sup>(45)</sup>
 
-### Art. 6A<sup>(54)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
+### Art. 6A<sup>(55)</sup> Déclaration d’utilité publique <a id="art-6a"></a>
 
 L’édification de logements au sens des articles 4A ou 4B de la présente loi ou en zone de développement 4B est déclarée d’utilité publique au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. La déclaration d’utilité publique s’applique uniquement à la levée des servitudes de restriction à bâtir.
 
@@ -353,7 +352,42 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 
 Modifications et commentaires :
 
-1\. n.t. : 1, 7 23.06.1961 07.05.1961 2. n. : 8, 9, 10; n.t. : 5 16.11.1962 30.12.1962 3. n.t. : intitulé de la loi, 1, 2, 6 12.12.1964 22.01.1965 4. n.t. : 7 29.05.1970 21.06.1971 5. n.t. : 5 25.02.1972 08.04.1972 6. n.t. : 6/1 25.04.1974 01.07.1974 7. n. : 5/3; n.t. : 5/2 04.12.1977 01.01.1978 8. n. : 11; n.t. : intitulé de la loi, 1, 2, 3, 6 19.05.1978 01.07.1978 9. n.t. : 3, 6/4 24.02.1983 23.04.1983 10. n. : 2A; n.t. : 1, 2, 3, 4, 5, 6 18.09.1987 26.11.1987 11. n.t. : 7, 11/2 14.04.1988 11.06.1988 12. n.t. : 6/7 06.05.1988 02.07.1988 13. n. : 5A 15.09.1989 11.11.1989 14. n. : (d. : 5A >> 6A) 5A, 29.04.1993 26.06.1993 (d. : 6/9-12 >> 6/10-13) 6/9; n.t. : 6/1, 6/2, 6/3, 6/4, 6/7, 6/8, 6/10 15. n.t. : dénomination du département 28.04.1994 25.06.1994 (2A/1, 5/2, 7) 16. n.t. : 2A/2, 6 23.01.1998 21.03.1998 17. n.t. : 6/6 11.06.1999 01.01.2000 18. n. : 3/3c; n.t. : 3/3a 16.03.2000 13.05.2000 19. n.t. : 2 06.04.2001 02.06.2001 20. n. : 12; n.t. : 3, 4/4 30.08.2001 27.10.2001 21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15); 27.06.2003 23.08.2003 n.t. : (d. : 6/11 >> 6/13) 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 6/10, 6/11, 6/12 22. n.t. : 2/2, 6/13; a. : 2A 01.04.2004 29.05.2004 23. n.t. : 3/4 01.04.2004 29.05.2004 24. n. : (d. : 3/5-11 >> 3/6-12) 3/5, 27.08.2004 26.10.2004 (d. : 12/1 >> 12/2) 12/1; n.t. : 3/3, 3/11, 3/12 25. n.t. : rectification selon 7C/1, B 2 05 (3, 30.05.2006 30.05.2006 5A, 7) 26. n. : 4A 24.05.2007 31.07.2007 27. n. : 2/3, 12/3; n.t. : 2/2 18.09.2009 24.11.2009 28. n. : 3/1f; n.t. : 3/5 07.03.2010 05.08.2010 29. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12) 30. n.t. : 2/1b 19.11.2010 18.01.2011 31. n. : 2/4, 4B 23.06.2011 30.08.2011 32. n.t. : rectification selon 7C/1, B 2 05 (3/6) 15.05.2012 15.05.2012 33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 03.09.2012 03.09.2012 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) 34. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (11/2) 35. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5 16.05.2013 15.03.2014 36. n.t. : rectification selon 7C/1, B 2 05 11.11.2013 11.11.2013 (12/2) 37. n. : 9/2, 9/3, 9/4, 12/4; 14.03.2014 14.03.2014 n.t. : 5/1b, 9 (note), 12 (note) 38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 15.05.2014 15.05.2014 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) 39. n.t. : rectification selon 7C/1, B 2 05 (5/2) 01.09.2014 01.09.2014 a.   annulation de la loi 11141 15.01.2015 15.01.2015 (ad 5/1b, 9 (note), 9/2, 9/3, 9/4, 12 (note), 12/4) (Arrêt TF 1C_223/2014, 1C_225/2014, 1C_289/2014) 40. n. : 3/1g, (d. : 3/2-12 >> 3/3-13) 3/2, 23.01.2015 21.03.2015 (d. : 3/7-13 >> 3/8-14) 3/7, 4/5, 12/5; n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 5A/2, 12/2;
+- 1. n.t. : 1, 7 23.06.1961 07.05.1961
+- 2. n. : 8, 9, 10; n.t. : 5 16.11.1962 30.12.1962
+- 3. n.t. : intitulé de la loi, 1, 2, 6 12.12.1964 22.01.1965
+- 4. n.t. : 7 29.05.1970 21.06.1971
+- 5. n.t. : 5 25.02.1972 08.04.1972
+- 6. n.t. : 6/1 25.04.1974 01.07.1974
+- 7. n. : 5/3; n.t. : 5/2 04.12.1977 01.01.1978
+- 8. n. : 11; n.t. : intitulé de la loi, 1, 2, 3, 6 19.05.1978 01.07.1978
+- 9. n.t. : 3, 6/4 24.02.1983 23.04.1983
+- 10. n. : 2A; n.t. : 1, 2, 3, 4, 5, 6 18.09.1987 26.11.1987
+- 11. n.t. : 7, 11/2 14.04.1988 11.06.1988
+- 12. n.t. : 6/7 06.05.1988 02.07.1988
+- 13. n. : 5A 15.09.1989 11.11.1989
+- 14. n. : (d. : 5A >> 6A) 5A, 29.04.1993 26.06.1993 (d. : 6/9-12 >> 6/10-13) 6/9; n.t. : 6/1, 6/2, 6/3, 6/4, 6/7, 6/8, 6/10
+- 15. n.t. : dénomination du département 28.04.1994 25.06.1994 (2A/1, 5/2, 7)
+- 16. n.t. : 2A/2, 6 23.01.1998 21.03.1998
+- 17. n.t. : 6/6 11.06.1999 01.01.2000
+- 18. n. : 3/3c; n.t. : 3/3a 16.03.2000 13.05.2000
+- 19. n.t. : 2 06.04.2001 02.06.2001
+- 20. n. : 12; n.t. : 3, 4/4 30.08.2001 27.10.2001
+- 21. n. : 5A/3, (d. : 6/12-13 >> 6/14-15); 27.06.2003 23.08.2003 n.t. : (d. : 6/11 >> 6/13) 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 6/10, 6/11, 6/12
+- 22. n.t. : 2/2, 6/13; a. : 2A 01.04.2004 29.05.2004
+- 23. n.t. : 3/4 01.04.2004 29.05.2004
+- 24. n. : (d. : 3/5-11 >> 3/6-12) 3/5, 27.08.2004 26.10.2004 (d. : 12/1 >> 12/2) 12/1; n.t. : 3/3, 3/11, 3/12
+- 25. n.t. : rectification selon 7C/1, B 2 05 (3, 30.05.2006 30.05.2006 5A, 7)
+- 26. n. : 4A 24.05.2007 31.07.2007
+- 27. n. : 2/3, 12/3; n.t. : 2/2 18.09.2009 24.11.2009
+- 28. n. : 3/1f; n.t. : 3/5 07.03.2010 05.08.2010
+- 29. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
+- 30. n.t. : 2/1b 19.11.2010 18.01.2011
+- 31. n. : 2/4, 4B 23.06.2011 30.08.2011
+- 32. n.t. : rectification selon 7C/1, B 2 05 (3/6) 15.05.2012 15.05.2012
+- 33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 03.09.2012 03.09.2012 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7)
+- 34. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (11/2)
+
+35\. n. : 2A; n.t. : 3/3 phr. 1; a. : 3/5 16.05.2013 15.03.2014 36. n.t. : rectification selon 7C/1, B 2 05 11.11.2013 11.11.2013 (12/2) 37. n. : 9/2, 9/3, 9/4, 12/4; 14.03.2014 14.03.2014 n.t. : 5/1b, 9 (note), 12 (note) 38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 15.05.2014 15.05.2014 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) 39. n.t. : rectification selon 7C/1, B 2 05 (5/2) 01.09.2014 01.09.2014 a.   annulation de la loi 11141 15.01.2015 15.01.2015 (ad 5/1b, 9 (note), 9/2, 9/3, 9/4, 12 (note), 12/4) (Arrêt TF 1C_223/2014, 1C_225/2014, 1C_289/2014) 40. n. : 3/1g, (d. : 3/2-12 >> 3/3-13) 3/2, 23.01.2015 21.03.2015 (d. : 3/7-13 >> 3/8-14) 3/7, 4/5, 12/5; n.t. : 2/3, 3/1a, 3/1c, 3/1e, 3/3b, 3/5, 3/6, 3/8, 3/13, 3/14, 4/1d, 4/4, 5A/1, 5A/2, 12/2;
 
 - a. : 12/1
 
@@ -361,4 +395,4 @@ Modifications et commentaires :
 
 - a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c (d. : 4/1b, 4/1d >> 4/1a-b), 4/3 (d. : 4/4-5 >> 4/3-4)
 
-44\. n. : 8A; n.t. : 5/1b, 9 22.09.2016 19.11.2016 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2; 23.09.2016 19.11.2016 n.t. : 6/4, 6/5, 6/6, 6/11 46. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (6/10 phr. 1, 6/10a, 6/10c) 47. n.t. : 4A/4 12.05.2017 29.07.2017 48. n.t. : 4B 10.06.2018 30.06.2018 49. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7) 50. n. : 12/8; n.t. : 4A 28.08.2020 01.01.2021 51. n. : 12/9; n.t. : 2/1b 01.10.2020 28.11.2020 52. n.t. : 4A/2 20.05.2022 20.08.2022 53. n.t. : rectification selon 7C/1, B 2 05 (3/7) 24.05.2023 24.05.2023 54. n.t. : 6A 21.03.2024 01.06.2024 55. n.t. : 5/1b phr. 1 30.08.2024 02.11.2024 b.   annulation de la loi 13036 24.03.2025 24.03.2025 (ad 5/1b phr. 1) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/16/2025)
+44\. n. : 8A; n.t. : 5/1b, 9 22.09.2016 19.11.2016 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2; 23.09.2016 19.11.2016 n.t. : 6/4, 6/5, 6/6, 6/11 46. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (6/10 phr. 1, 6/10a, 6/10c) 47. n.t. : 4A/4 12.05.2017 29.07.2017 48. n.t. : 4B 10.06.2018 30.06.2018 49. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7) 50. n. : 12/8; n.t. : 4A 28.08.2020 01.01.2021 51. n. : 12/9; n.t. : 2/1b 01.10.2020 28.11.2020 52. n.t. : 4A/2 20.05.2022 20.08.2022 53. n.t. : 2/2 phr. 1, 5A/2 03.03.2023 01.06.2025 54. n.t. : rectification selon 7C/1, B 2 05 (3/7) 24.05.2023 24.05.2023 55. n.t. : 6A 21.03.2024 01.06.2024 56. n.t. : 5/1b phr. 1 30.08.2024 02.11.2024 b.   annulation de la loi 13036 24.03.2025 24.03.2025 (ad 5/1b phr. 1) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/16/2025)
