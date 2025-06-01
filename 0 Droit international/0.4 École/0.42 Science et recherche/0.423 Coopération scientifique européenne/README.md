@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [0.423.138](0.423.138%20Statuts%20du%20Consortium%20pour%20l%E2%80%99infrastructure%20europ%C3%A9enne%20de%20recherche%20%E2%80%93%20Enqu%C3%AAte%20sociale%E2%80%A6%20%28ERIC%20ESS%29.md) | Statuts du Consortium pour l’infrastructure européenne de recherche – Enquête sociale européenne du 11 juin 2025 (ERIC ESS) |  | 2025-05-05 | 2025-05-05 ([RO 2025 456](https://fedlex.data.admin.ch/eli/oc/2025/456)) |
 | [0.423.138.1](0.423.138.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20ERIC%20ESS%20%282025%29.md) | Déclaration de la Suisse du 16 avril 2025 sur son adhésion à ERIC ESS |  | 2025-05-05 | 2025-05-05 ([RO 2025 423](https://fedlex.data.admin.ch/eli/oc/2025/423)) |
 | [0.423.139.2](0.423.139.2%20Statuts%20de%20l%E2%80%99ERIC%20ACTRIS%20%282025%29.md) | Statuts de l’ERIC ACTRIS du 12 juin 2025 |  | 2025-06-02 | 2025-06-02 ([RO 2025 629](https://fedlex.data.admin.ch/eli/oc/2025/629)) |
+| [0.423.139.21](0.423.139.21%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20l%27ERIC%20ACTRIS%20%282025%29.md) | Déclaration de la Suisse du 16 avril 2025 sur son adhésion à l'ERIC ACTRIS |  | 2025-06-02 | 2025-06-02 ([RO 2025 655](https://fedlex.data.admin.ch/eli/oc/2025/655)) |
 | [0.423.139.3](0.423.139.3%20Statuts%20de%20l%E2%80%99ERIC%20CLARIN%20%282025%29.md) | Statuts de l’ERIC CLARIN du 1<sup>er</sup> juin 2025 |  | 2025-05-01 | 2025-05-01 ([RO 2025 457](https://fedlex.data.admin.ch/eli/oc/2025/457)) |
 | [0.423.139.31](0.423.139.31%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20CLARIN%20ERIC%20%282025%29.md) | Déclaration de la Suisse du 16 avril 2025 sur son adhésion à CLARIN ERIC |  | 2025-05-01 | 2025-05-01 ([RO 2025 436](https://fedlex.data.admin.ch/eli/oc/2025/436)) |
 | [0.423.14](0.423.14%20Accord%20avec%20l%E2%80%99Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relatif%20%C3%A0%20la%20participation%20scientifique%E2%80%A6%20%282024%29.md) | Accord du 6 juin 2024 entre la Confédération suisse et l’Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse dès 2024 |  | 2024-01-01 | 2024-11-27 ([RO 2024 766](https://fedlex.data.admin.ch/eli/oc/2024/766)) |
