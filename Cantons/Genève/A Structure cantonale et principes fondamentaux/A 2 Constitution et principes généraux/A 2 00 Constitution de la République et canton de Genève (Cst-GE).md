@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2025-06-01"
+version_date: "2025-06-14"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -535,8 +535,8 @@ Le référendum est exclu contre la loi annuelle sur les dépenses et les recett
 <sup>1</sup> Peuvent demander au conseil municipal de délibérer sur un objet déterminé :
 
 - a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-- b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m20]
+- b)  5% des titulaires des droits politiques, mais au moins 500 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+- c)  3% des titulaires des droits politiques, mais au moins 1 500 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m23]
 
 <sup>2</sup> La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 
@@ -587,8 +587,8 @@ Si le corps électoral accepte une initiative ou un contreprojet non formulé, l
 <sup>1</sup> Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
 
 - a)  10% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-- b)  5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c)  3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m20]
+- b)  5% des titulaires des droits politiques, mais au moins 500 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+- c)  3% des titulaires des droits politiques, mais au moins 1 500 et au plus 2 400 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques.[^m23]
 
 <sup>2</sup> L’article 68 est applicable.
 
@@ -1830,6 +1830,7 @@ vigueur)
 | 20. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 | 03.03.2024 | 23.03.2024 |
 | 21. n. : 7A | 03.03.2024 | 23.03.2024 |
 | 22. n. : 210A | 09.06.2024 | 06.07.2024 |
+| 23. n.t. : 71/1, 77/1 | 18.05.2025 | 14.06.2025 |
 
 [^m1]: 1. n.t. : 222/2 (28.02.2016, 30.03.2016)
 [^m2]: 2. n. : 192A (05.06.2016, 02.07.2016)
@@ -1852,3 +1853,4 @@ vigueur)
 [^m20]: 20. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 (03.03.2024, 23.03.2024)
 [^m21]: 21. n. : 7A (03.03.2024, 23.03.2024)
 [^m22]: 22. n. : 210A (09.06.2024, 06.07.2024)
+[^m23]: 23. n.t. : 71/1, 77/1 (18.05.2025, 14.06.2025)
