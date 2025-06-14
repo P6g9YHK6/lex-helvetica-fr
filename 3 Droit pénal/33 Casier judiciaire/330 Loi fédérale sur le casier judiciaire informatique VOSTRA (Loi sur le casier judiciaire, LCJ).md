@@ -3,8 +3,8 @@ sr: "330"
 title: "Loi fédérale du 17 juin 2016 sur le casier judiciaire informatique VOSTRA (Loi sur le casier judiciaire, LCJ)"
 short: "LCJ"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20250101/fr"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20250615/fr"
+version_date: "2025-06-15"
 type: "Loi fédérale"
 adopted: "2016-06-17"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Loi sur le casier judiciaire, LCJ)
 
-du 17 juin 2016 (État le 1<sup>er</sup> janvier 2025)
+du 17 juin 2016 (État le 15 juin 2025)
 
 [^preface-1]: <sup>*</sup> Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 
@@ -25,7 +25,7 @@ vu l’art. 123 de la Constitution (Cst.)[^preamble-1], vu le message du Conseil
 
 arrête:
 
-[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [FF **2014** 5525](https://fedlex.data.admin.ch/eli/fga/2014/1229)
 
 ## Titre 1 Objet et définitions
@@ -87,7 +87,7 @@ Au sens de la présente loi, on entend par:
 - p. il communique les avis de récidive et de contrôle émis par le système aux autorités compétentes.
 
 [^art_3-1]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 25 septembre 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_3-2]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_3-2]: [RS **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 
 ### Art. 4 Services de coordination cantonaux <a id="art-4"></a>
 
@@ -127,8 +127,8 @@ Le service de coordination de la justice militaire a les tâches suivantes:
 
 <sup>3</sup> Les autorités visées à l’al. 1, let. a et c, transmettent au Service du casier judiciaire les jugements et les décisions ultérieures qui ont pour objet une interdiction d’exercer une activité, une interdiction de contact ou une interdiction géographique.
 
-[^art_6-1]: [RS **312.1**](https://fedlex.data.admin.ch/eli/cc/2010/226)
-[^art_6-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_6-1]: [RS **312.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6220)
+[^art_6-2]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 
 ### Art. 7 Autorités tenues de transmettre des données en vue de leur saisie <a id="art-7"></a>
 
@@ -286,9 +286,9 @@ Le Conseil fédéral règle la communication de données sous une forme anonymis
 
 <sup>3</sup> Les jugements suisses qui portent sur une contravention relevant du droit fédéral commise par un mineur doivent être saisis si la sanction prononcée est une interdiction d’exercer une activité (art. 16*a*, al. 1, DPMin), une interdiction de contact ou une interdiction géographique (art. 16*a*, al. 2, DPMin).
 
-[^art_18-1]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_18-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_18-3]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_18-1]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_18-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_18-3]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 
 #### Art. 19 Conditions applicables à la saisie des jugements étrangers <a id="art-19"></a>
 
@@ -310,10 +310,10 @@ Les jugements étrangers qui portent sur une infraction commise par un ressortis
   - 2.
 - d.
 
-[^art_19-1]: [RS **0.351.1**](https://fedlex.data.admin.ch/eli/cc/1967/831_871_866)
-[^art_19-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_19-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_19-4]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_19-1]: [RS **0.351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1352)
+[^art_19-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_19-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_19-4]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 
 #### Art. 20 Données relatives au jugement à saisir dans VOSTRA <a id="art-20"></a>
 
@@ -337,8 +337,8 @@ Les jugements étrangers qui portent sur une infraction commise par un ressortis
 
 <sup>5</sup> Le Conseil fédéral définit la nature et la forme des données qui doivent être enregistrées ainsi que les catégories d’infractions à utiliser pour saisir les jugements étrangers.
 
-[^art_20-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_20-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_20-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_20-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 21 Décisions ultérieures <a id="art-21"></a>
 
@@ -391,9 +391,9 @@ Les jugements étrangers qui portent sur une infraction commise par un ressortis
 
 <sup>3</sup> Le Conseil fédéral définit la nature et la forme des données qui doivent être enregistrées ainsi que l’autorité compétente pour enregistrer une délégation de procédure.
 
-[^art_24-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_24-2]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
-[^art_24-3]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_24-1]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+[^art_24-2]: [RS **322.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6248)
+[^art_24-3]: [RS **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
 
 ### Chapitre 2 Données saisies en dehors du système de gestion des données pénales
 
@@ -486,9 +486,9 @@ Le Conseil fédéral fixe les délais de saisie de chaque catégorie de données
 
 <sup>5</sup> Tout jugement annulé est aussitôt éliminé. En cas d’annulation à la suite d’une révision ou du réexamen d’un jugement par défaut, la mention du jugement annulé est admise lorsqu’elle est nécessaire pour calculer le délai au terme duquel le nouveau jugement sera éliminé.
 
-[^art_30-1]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_30-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_30-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_30-1]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_30-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_30-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 31 Élimination des décisions ultérieures, des données système et des copies électroniques <a id="art-31"></a>
 
@@ -599,9 +599,9 @@ Les autres données sont éliminées de VOSTRA comme suit:
 
 <sup>5</sup> Si un nouveau jugement ou une nouvelle décision est rendu à la suite d’une révision, du réexamen d’un jugement par défaut ou de la reprise de la procédure préliminaire, le délai est calculé comme si ce nouveau jugement ou cette nouvelle décision avait été rendu à la date à laquelle l’a été le jugement ou la décision annulé.
 
-[^art_38-1]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_38-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_38-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_38-1]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_38-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_38-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 ##### Art. 39 Extrait 3 destiné aux autorités <a id="art-39"></a>
 
@@ -637,9 +637,9 @@ L’extrait 3 destiné aux autorités permet de consulter les données figurant 
 - f. les jugements figurent sur l’extrait au-delà du délai fixé aux let. a à e si l’extrait contient un autre jugement pour lequel le délai n’est pas écoulé, mais au plus tard jusqu’à l’expiration du délai fixé à l’art. 38, al. 3, let. a à l, exceptionnellement plus longtemps: jusqu’au terme d’une expulsion ordonnée dans le jugement; les jugements visés à la let. d y figurent 10 ans au plus après leur entrée en force, mais exceptionnellement plus longtemps: jusqu’au terme d’une expulsion ordonnée dans le jugement et jusqu’au terme d’une éventuelle interdiction d’exercer une activité au sens de l’art. 67, al. 1, CP ou de l’art. 50, al. 1, CPM ordonnée ultérieurement; les jugements visés à la let. e y figurent 5 ans au plus après que l’interdiction a atteint son terme, y compris lorsque cette dernière a été ordonnée ultérieurement;
 - g. les jugements figurent sur l’extrait au-delà du délai fixé aux let. a à f si une interdiction d’exercer une activité au sens de l’art. 67, al. 1, CP ou de l’art. 50, al. 1, CPM est ordonnée ultérieurement (art. 67*d*, al. 1, CP), aussi longtemps que la nouvelle interdiction a effet.
 
-[^art_40-1]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
-[^art_40-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_40-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_40-1]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
+[^art_40-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_40-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 ##### Art. 41 Extrait destiné aux particuliers <a id="art-41"></a>
 
@@ -664,9 +664,9 @@ L’extrait destiné aux particuliers permet de consulter les données figurant 
 
 <sup>3</sup> Toutes les données se rapportant à un jugement au sens de l’al. 1 figurent sur l’extrait spécial destiné aux particuliers aussi longtemps qu’une interdiction relevant de l’al. 1, let. b ou c, en relation avec ce jugement a effet.
 
-[^art_42-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_42-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_42-3]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_42-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_42-2]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_42-3]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 
 ### Chapitre 2 Droit de consultation des autorités
 
@@ -700,10 +700,10 @@ L’extrait destiné aux particuliers permet de consulter les données figurant 
 
 <sup>2</sup> Les services qui transmettent des informations de police à l’étranger au sens de l’al. 1, let. e, ch. 2, ne sont pas autorisés à transmettre les copies électroniques des jugements et des décisions ultérieures (art. 22, al. 1).
 
-[^art_45-1]: [RS **312.1**](https://fedlex.data.admin.ch/eli/cc/2010/226)
-[^art_45-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_45-3]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_45-4]: [RS **362.2**](https://fedlex.data.admin.ch/eli/cc/2009/815)
+[^art_45-1]: [RS **312.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6220)
+[^art_45-2]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+[^art_45-3]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_45-4]: [RS **362.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6316)
 
 #### Art. 46 Autorités ayant un droit de consultation en ligne de l’extrait 2 destiné aux autorités <a id="art-46"></a>
 
@@ -764,44 +764,46 @@ Les autorités raccordées suivantes peuvent consulter en ligne toutes les donn�
 |---|---|---|
 | - d. les polices cantonales: |  | 1\. pour déceler ou prévenir des infractions, en particulier pour: <br> - – confirmer ou infirmer un soupçon initial en relation avec une menace potentielle <br> - – éviter des enquêtes parallèles <br> - – vérifier la crédibilité d’une personne interrogée <br> - – examiner la réputation d’un informateur <br> - – protéger un agent infiltré ou affecté à une recherche secrète en contrôlant le contexte de la menace, <br> 2\. pour interpréter les données des banques de données policières, <br> 3.[^art_46-17] pour déterminer le risque pour la sécurité dans le cadre de la vérification des antécédents visée à l’art. 108*b* de la loi fédérale du 21 décembre 1948 sur l’aviation[^art_46-18]; |
 | - e.[^art_46-19] les services spécialisés qui mènent les contrôles de sécurité relatifs aux personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information (LSI)[^art_46-20]: |  | - 1. pour évaluer le risque dans le cadre de contrôles de sécurité relatifs aux personnes au sens de la LSI, <br> - 2. pour évaluer le potentiel d’abus ou de dangerosité au sens de la loi du 3 février 1995 sur l’armée[^art_46-21], <br> - 3. pour évaluer le risque dans le cadre d’autres contrôles prévus dans la législation spéciale; |
-| - f. le Secrétariat d’État aux migrations: |  | 1\. pour mener les procédures de naturalisation et d’annulation de naturalisation au niveau fédéral, <br> 2\. pour prendre les décisions relevant de la LEI pour lesquelles des données pénales sont nécessaires, <br> 3\. pour prendre les décisions relevant de la loi du 26 juin 1998 sur l’asile (LAsi)[^art_46-22] pour lesquelles des données pénales sont nécessaires; |
+| - f. le Secrétariat d’État aux migrations: |  | 1\. pour mener les procédures de naturalisation et d’annulation de naturalisation au niveau fédéral, <br> 2\. pour prendre les décisions relevant de la LEI pour lesquelles des données pénales sont nécessaires, <br> 3\. pour prendre les décisions relevant de la loi du 26 juin 1998 sur l’asile (LAsi)[^art_46-22] pour lesquelles des données pénales sont nécessaires, <br> 4.[^art_46-23] pour examiner les autorisations de voyage ETIAS; |
 | - g. les autorités cantonales chargées de l’octroi du droit de cité cantonal: |  | pour mener les procédures d’octroi du droit de cité et d’annulation de naturalisations au niveau cantonal; |
 | - h. les services cantonaux des migrations: |  | pour prendre les décisions relevant de la LEI pour lesquelles des données pénales sont nécessaires; |
-| - i. le Groupement Défense:[^art_46-23] |  | 1\. pour prendre les décisions de non-recrutement, d’admission au recrutement, d’exclusion de l’armée ou de réintégration dans l’armée, de dégradation, et pour examiner l’aptitude à une promotion ou à une nomination, en application de la loi du 3 février 1995 sur l’armée (LAAM)[^art_46-24], <br> 2\. pour examiner les motifs empêchant la remise de l’arme personnelle en application de la LAAM; |
+| - i. le Groupement Défense:[^art_46-24] |  | 1\. pour prendre les décisions de non-recrutement, d’admission au recrutement, d’exclusion de l’armée ou de réintégration dans l’armée, de dégradation, et pour examiner l’aptitude à une promotion ou à une nomination, en application de la loi du 3 février 1995 sur l’armée (LAAM)[^art_46-25], <br> 2\. pour examiner les motifs empêchant la remise de l’arme personnelle en application de la LAAM; |
 | - j. les commandements de police chargés des contrôles de sécurité relatifs aux policiers et aux candidats à des postes de policier en vertu du droit cantonal: |  | pour contrôler les policiers et les candidats à des postes de policier en vue d’un recrutement, d’une nomination, d’une promotion, d’une rétrogradation, d’une exclusion ou d’une réintégration; |
 | - k. les services cantonaux chargés d’autoriser des prestations de sécurité privées: |  | pour octroyer les autorisations nécessaires aux personnes qui fournissent des prestations de sécurité privées, pour retirer ces autorisations, et pour autoriser l’exercice de l’activité d’entreprise de sécurité; |
-| - l. l’autorité fédérale chargée de l’exécution de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger (LPSP)[^art_46-25]: |  | pour contrôler les personnes responsables d’une entreprise au sens de l’art. 2 LPSP ou les personnes qui fournissent des prestations de sécurité privées à l’étranger; |
-| - m. l’Office fédéral de la statistique: |  | pour traiter des données conformément à la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^art_46-26], en particulier pour: <br> - – compléter les données concernant une personne <br> - – assurer la qualité en cas de communication à double de jugements; |
+| - l. l’autorité fédérale chargée de l’exécution de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger (LPSP)[^art_46-26]: |  | pour contrôler les personnes responsables d’une entreprise au sens de l’art. 2 LPSP ou les personnes qui fournissent des prestations de sécurité privées à l’étranger; |
+| - m. l’Office fédéral de la statistique: |  | pour traiter des données conformément à la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^art_46-27], en particulier pour: <br> - – compléter les données concernant une personne <br> - – assurer la qualité en cas de communication à double de jugements; |
 | - n. les services centraux des cantons chargés des communications en vue de l’effacement des profils d’ADN et autres données signalétiques: |  | pour examiner si les conditions sont réunies pour l’effacement des profils d’ADN au sens des art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN et des données signalétiques au sens de l’art. 354 CP; |
-| - o. l’Organe d’exécution du service civil: |  | 1\. pour prononcer l’exclusion du service civil ou l’interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)[^art_46-27], <br> 2\. pour examiner la réputation pour certaines affectations en vertu de la LSC. |
+| - o. l’Organe d’exécution du service civil[^art_46-28]: |  | 1\. pour prononcer l’exclusion du service civil ou l’interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)[^art_46-29], <br> 2\. pour examiner la réputation pour certaines affectations en vertu de la LSC. |
 
-[^art_46-1]: [RS **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
-[^art_46-2]: [RS **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
-[^art_46-3]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_46-4]: [RS **362.2**](https://fedlex.data.admin.ch/eli/cc/2009/815)
-[^art_46-5]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_46-6]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_46-7]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_46-8]: [RS **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
-[^art_46-9]: [RS **312.2**](https://fedlex.data.admin.ch/eli/cc/2012/814)
+[^art_46-1]: [RS **360**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6300)
+[^art_46-2]: [RS **955.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11599)
+[^art_46-3]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_46-4]: [RS **362.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6316)
+[^art_46-5]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_46-6]: [RS **120**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4735)
+[^art_46-7]: [RS **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
+[^art_46-8]: [RS **363**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6319)
+[^art_46-9]: [RS **312.2**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6221)
 [^art_46-10]: Introduit par l’annexe ch. 6 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 23 janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352), [443](https://fedlex.data.admin.ch/eli/oc/2022/443), [684](https://fedlex.data.admin.ch/eli/oc/2022/684); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_46-11]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
-[^art_46-12]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_46-11]: [RS **941.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11231)
+[^art_46-12]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 [^art_46-13]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 [^art_46-14]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 [^art_46-15]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 [^art_46-16]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 [^art_46-17]: Introduit par le ch. I 12 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 23 janv. 2023 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 321](https://fedlex.data.admin.ch/eli/oc/2022/321), [681](https://fedlex.data.admin.ch/eli/oc/2022/681); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_46-18]: [RS **748.0**](https://fedlex.data.admin.ch/eli/cc/1950/471_491_479)
+[^art_46-18]: [RS **748.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9033)
 [^art_46-19]: Nouvelle teneur selon l’annexe 1 ch. 16 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2765](https://fedlex.data.admin.ch/eli/fga/2017/647)).
-[^art_46-20]: [RS **128**](https://fedlex.data.admin.ch/eli/cc/2022/232)
-[^art_46-21]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
-[^art_46-22]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_46-23]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
-[^art_46-24]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
-[^art_46-25]: [RS **935.41**](https://fedlex.data.admin.ch/eli/cc/2015/450)
-[^art_46-26]: [RS **431.01**](https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080)
-[^art_46-27]: [RS **824.0**](https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445)
+[^art_46-20]: [RS **128**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40013)
+[^art_46-21]: [RS **510.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7242)
+[^art_46-22]: [RS **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
+[^art_46-23]: Introduit par l’annexe ch. 3 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
+[^art_46-24]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
+[^art_46-25]: [RS **510.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7242)
+[^art_46-26]: [RS **935.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11102)
+[^art_46-27]: [RS **431.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6946)
+[^art_46-28]: Depuis le 1<sup>er</sup> janv. 2019: Office fédéral du service civil.
+[^art_46-29]: [RS **824.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9978)
 
 #### Art. 47 Autorités ayant un droit de consultation en ligne de l’extrait 3 destiné aux autorités <a id="art-47"></a>
 
@@ -814,10 +816,10 @@ Les autorités raccordées suivantes peuvent consulter en ligne toutes les donn�
 | - d. l’Autorité fédérale de surveillance en matière de révision: |  | pour octroyer ou retirer des agréments, adresser des avertissements et prendre des mesures à l’encontre des personnes physiques travaillant pour le compte d’une entreprise de révision soumise à la surveillance de l’État; |
 | - e.[^art_47-3] l’autorité fédérale de haute surveillance du registre du commerce: |  | pour effectuer les vérifications en vertu de l’art. 928*a*, al. 2<sup>bis</sup>, du code des obligations (CO)[^art_47-4]. |
 
-[^art_47-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
-[^art_47-2]: [RS **520.1**](https://fedlex.data.admin.ch/eli/cc/2020/887)
+[^art_47-1]: [RS **741.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8613)
+[^art_47-2]: [RS **520.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7590)
 [^art_47-3]: Introduite par le ch. I 5 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4977](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
-[^art_47-4]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_47-4]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 #### Art. 48 Autorités ayant un droit de consultation en ligne de l’extrait 4 destiné aux autorités <a id="art-48"></a>
 
@@ -831,7 +833,7 @@ pour octroyer ou retirer des autorisations et pour mettre sous séquestre et con
 
 pour octroyer ou retirer des autorisations en vertu de la LArm.
 
-[^art_48-1]: [RS **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_48-1]: [RS **514.54**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7530)
 
 #### Art. 49 Autorités ayant un droit de saisie et de consultation en ligne des demandes d’extraits d’un casier judiciaire étranger <a id="art-49"></a>
 
@@ -878,9 +880,9 @@ Les autorités suivantes, non raccordées, peuvent consulter sur demande écrite
 | - i. les autorités fédérales et cantonales compétentes en matière de grâce: |  | pour conduire des procédures d’octroi des grâces; |
 | - j. les services chargés des décisions en matière de personnel des établissements d’exécution des peines et mesures, de détention provisoire et de détention pour des motifs de sûreté: |  | pour procéder aux contrôles de sécurité relatifs aux agents de détention et aux tiers associés aux tâches d’exécution. |
 
-[^art_51-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_51-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_51-2]: Abrogée par l’annexe 1 ch. 16 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2765](https://fedlex.data.admin.ch/eli/fga/2017/647)).
-[^art_51-3]: [RS **415.0**](https://fedlex.data.admin.ch/eli/cc/2012/460)
+[^art_51-3]: [RS **415.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6814)
 
 #### Art. 52 Droit de consultation des autorités étrangères <a id="art-52"></a>
 
@@ -894,7 +896,7 @@ Les autorités suivantes, non raccordées, peuvent consulter sur demande écrite
 
 <sup>5</sup> Le Département fédéral de justice et police (DFJP) peut édicter des instructions sur la communication d’extraits du casier judiciaire aux autorités étrangères.
 
-[^art_52-1]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_52-1]: [RS **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
 
 #### Art. 53 Droit de consultation des autorités de recours <a id="art-53"></a>
 
@@ -958,10 +960,10 @@ Les autorités de recours statuant sur les décisions des autorités ayant un dr
 
 <sup>5</sup> Si le requérant constate que les données le concernant sont inexactes, il peut faire valoir les droits visés à l’art. 41 de la loi fédérale du 25 septembre 2020 sur la protection des données[^art_57-4].[^art_57-5]
 
-[^art_57-1]: [RS **312.1**](https://fedlex.data.admin.ch/eli/cc/2010/226)
+[^art_57-1]: [RS **312.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6220)
 [^art_57-2]: Nouvelle teneur selon l’annexe 2 ch. 1, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
-[^art_57-3]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
-[^art_57-4]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_57-3]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
+[^art_57-4]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_57-5]: Nouvelle teneur selon l’annexe 2 ch. 2 de la LF du 25 septembre 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Chapitre 4 Communication automatique de données du casier judiciaire à des autorités
@@ -970,7 +972,7 @@ Les autorités de recours statuant sur les décisions des autorités ayant un dr
 
 Le Service du casier judiciaire communique périodiquement à l’Office fédéral de la statistique sous forme électronique les données du casier judiciaire nécessaires à l’établissement de statistiques au sens de la LSF[^art_58-1].
 
-[^art_58-1]: [RS **431.01**](https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080)
+[^art_58-1]: [RS **431.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6946)
 
 #### Art. 59[^art_59-1] Communication au Groupement Défense <a id="art-59"></a>
 
@@ -992,8 +994,8 @@ Le Service du casier judiciaire communique périodiquement à l’Office fédér
 
 [^art_59-1]: Nouvelle teneur selon l’annexe 2 ch. 3, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 [^art_59-2]: Introduite par l’annexe ch. 3 de la LF du 18 mars 2022, en vigueur depuis le 23 janv. 2023 ([RO **2022** 725](https://fedlex.data.admin.ch/eli/oc/2022/725); [FF **2021** 2198](https://fedlex.data.admin.ch/eli/fga/2021/2198)).
-[^art_59-3]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
-[^art_59-4]: [RS **520.1**](https://fedlex.data.admin.ch/eli/cc/2020/887)
+[^art_59-3]: [RS **510.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7242)
+[^art_59-4]: [RS **520.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7590)
 
 #### Art. 60 Communication aux autorités compétentes en matière de circulation routière <a id="art-60"></a>
 
@@ -1001,15 +1003,15 @@ Le Service du casier judiciaire communique périodiquement à l’Office fédér
 
 <sup>2</sup> La communication peut avoir lieu par une interface électronique.
 
-[^art_60-1]: La désignation du système d’information a été adaptée au 1<sup>er</sup> janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles ([RS **170.512.1**](https://fedlex.data.admin.ch/eli/cc/2015/670))
-[^art_60-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_60-3]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_60-1]: La désignation du système d’information a été adaptée au 1<sup>er</sup> janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles ([RS **170.512.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4976))
+[^art_60-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_60-3]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
 
 #### Art. 61 Communication au service de l’Office fédéral de la justice chargé du partage des valeurs patrimoniales confisquées <a id="art-61"></a>
 
 Le Service du casier judiciaire communique au service de l’Office fédéral de la justice chargé du partage des valeurs patrimoniales confisquées les copies électroniques des jugements suisses (art. 22, al. 1) qui lui sont nécessaires pour mener les procédures de partage prévues par la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^art_61-1], lorsque la confiscation de valeurs patrimoniales d’un montant brut de 100 000 francs au moins a été ordonnée.
 
-[^art_61-1]: [RS **312.4**](https://fedlex.data.admin.ch/eli/cc/2004/468)
+[^art_61-1]: [RS **312.4**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6224)
 
 #### Art. 62 Communication aux services cantonaux des migrations et au Secrétariat d’État aux migrations <a id="art-62"></a>
 
@@ -1033,9 +1035,9 @@ Le Service du casier judiciaire communique au service de l’Office fédéral de
 
 [^art_62-1]: Nouvelle teneur selon l’annexe de la LF du 18 déc. 2020, en vigueur depuis le 23 janv. 2023 ([RO **2022** 646](https://fedlex.data.admin.ch/eli/oc/2022/646), [683](https://fedlex.data.admin.ch/eli/oc/2022/683); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_62-2]: Introduit par l’annexe de la LF du 18 déc. 2020, en vigueur depuis le 23 janv. 2023 ([RO **2022** 646](https://fedlex.data.admin.ch/eli/oc/2022/646), [683](https://fedlex.data.admin.ch/eli/oc/2022/683); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
-[^art_62-3]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_62-4]: [RS **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
-[^art_62-5]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_62-3]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_62-4]: [RS **141.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4841)
+[^art_62-5]: [RS **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
 [^art_62-6]: Nouvelle teneur selon l’annexe 2 ch. 2, en vigueur depuis le 23 janv. 2023 ([RO **2022** 600](https://fedlex.data.admin.ch/eli/oc/2022/600)).
 
 #### Art. 63 Communication aux offices cantonaux des armes <a id="art-63"></a>
@@ -1044,7 +1046,7 @@ Le Service du casier judiciaire communique au service de l’Office fédéral de
 
 <sup>2</sup> Les données communiquées ne peuvent être utilisées que si l’exécution de la LArm l’exige.
 
-[^art_63-1]: [RS **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_63-1]: [RS **514.54**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7530)
 
 #### Art. 64 Communication à l’État d’origine <a id="art-64"></a>
 
@@ -1063,8 +1065,8 @@ Le Service du casier judiciaire communique au service de l’Office fédéral de
 
 <sup>6</sup> Le DFJP peut édicter des instructions sur la communication de données aux autorités étrangères.
 
-[^art_64-1]: [RS **0.351.1**](https://fedlex.data.admin.ch/eli/cc/1967/831_871_866)
-[^art_64-2]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_64-1]: [RS **0.351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1352)
+[^art_64-2]: [RS **0.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/3)
 
 #### Art. 64*a*[^art_64a-1] Communication à l’autorité fédérale de haute surveillance du registre du commerce <a id="art-64a"></a>
 
@@ -1073,7 +1075,7 @@ Le Service du casier judiciaire communique au service de l’Office fédéral de
 <sup>2</sup> Les données visées à l’al. 1 sont transmises par une interface électronique entre la base de données centrale des personnes et VOSTRA. Elles sont sélectionnées de manière automatisée sur la base du numéro AVS de la personne concernée.
 
 [^art_64a-1]: Introduit par le ch. I 5 de la LF du 18 mars 2022 sur la lutte contre l’usage abusif de la faillite, en vigueur depuis le 1<sup>er</sup> janv. 2025 ([RO **2023** 628](https://fedlex.data.admin.ch/eli/oc/2023/628); [FF **2019** 4977](https://fedlex.data.admin.ch/eli/fga/2019/1847)).
-[^art_64a-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_64a-2]: [RS **220**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5818)
 
 ## Titre 8 Communication automatique de données à VOSTRA
 
@@ -1087,7 +1089,7 @@ Le Service du casier judiciaire communique au service de l’Office fédéral de
 
 <sup>2</sup> La communication a lieu par une interface électronique entre le registre de l’état civil et VOSTRA. Les données sont sélectionnées et transmises de manière automatisée sur la base du numéro AVS de la personne concernée.
 
-[^art_66-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_66-1]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 
 ## Titre 9 Dispositions finales
 
@@ -1129,7 +1131,7 @@ La modification d’autres actes est réglée dans l’annexe 1.
 
 <sup>6</sup> Les autorités qui saisissent des données dans VOSTRA sont habilitées à enregistrer les copies électroniques des jugements et des décisions ultérieures suisses déjà saisis (art. 22, al. 1) qui ont été prononcés avant l’entrée en vigueur de la présente loi.
 
-[^art_70-1]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_70-1]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207)
 
 ### Art. 71 Dispositions de coordination <a id="art-71"></a>
 
