@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2024-09-01"
+version_date: "2025-06-21"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -147,6 +147,20 @@ Lorsqu’un conseiller d’Etat souhaite s’entourer d’un ou de plusieurs col
 - b)  la commission de gestion du pouvoir judiciaire, soit pour elle son président, pour les membres du personnel du pouvoir judiciaire;<sup>(12)</sup>
 - c)  le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements publics médicaux ou de l'Hospice général.<sup>(12)</sup>
 
+### Art. 9B<sup>(37)</sup> Incompatibilités tenant à la parenté <a id="art-9b"></a>
+
+<sup>1</sup> Le conjoint ou la conjointe, les parents en ligne directe et collatérale jusqu’au 2<sup>e</sup> degré et les alliés en ligne directe et collatérale jusqu’au 2<sup>e</sup> degré inclusivement d’une conseillère ou d’un conseiller d’Etat ainsi que de la chancelière ou du chancelier d’Etat ne peuvent être engagés ou nommés à une fonction établissant entre eux un rapport de subordination direct.
+
+<sup>2</sup> De même, les personnes dont les liens de parenté ou d’alliance sont définis à l’alinéa 1 ne peuvent être engagées ou nommées :
+
+- a)  au sein du secrétariat général du département concerné ou de la chancellerie d’Etat;
+- b)  aux fonctions de directrice générale ou de directeur général d’une direction générale ou d’un office du département concerné;
+- c)  aux fonctions de secrétaire générale ou de secrétaire général, de secrétaire générale adjointe ou de secrétaire général adjoint ou encore de directrice générale ou de directeur général d’une direction générale ou d’un office, lorsqu’elles ou ils seraient ou sont en charge de la mise en œuvre d’une politique publique qui fait l’objet d’une délégation au sens de l’article 39 du règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève, du 15 mars 2023, dans laquelle siège la conseillère ou le conseiller d’Etat concerné.
+
+<sup>3</sup> Si l’entrée en fonction d’une conseillère ou d’un conseiller d’Etat entraîne une incompatibilité au sens des alinéas 1 ou 2, l’affectation du membre du personnel est modifiée.
+
+<sup>4</sup> Pour les engagements et les nominations qui n’ont pas fait l’objet d’une délégation de compétence au sens de l’article 11 de la présente loi, les conseillères et conseillers d’Etat sont tenus d’annoncer si elles ou ils ont une attache du fait par exemple d’un lien de parenté ou d’une amitié. Le Conseil d’Etat évalue si cela constitue un motif de récusation.
+
 ## Titre II Rapports de service
 
 ### Art. 10<sup>(12)</sup> Autorité de nomination et d’engagement <a id="art-10"></a>
@@ -197,9 +211,7 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 
 <sup>4</sup> Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement.<sup>(12)</sup>
 
-## Titre III Sanctions disciplinaires et fin des rapports de service
-
-## Chapitre I Sanctions disciplinaires
+## Titre III Sanctions disciplinaires et fin des rapports de service Chapitre I Sanctions disciplinaires 
 
 ### Art. 16<sup>(12)</sup> Autorités compétentes et sanctions disciplinaires <a id="art-16"></a>
 
@@ -417,8 +429,27 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 <sup>3</sup> Jusqu’au 30 juin 2008, la limitation de la durée de la relation de service prévue à l’article 7, alinéa 2, ne s’applique pas à l’auxiliaire occupant une fonction de conseiller en personnel au sein de l’office cantonal de l’emploi, sanctionnée par une formation spécifique, et dont le poste est financé par la Confédération.<sup>(7)</sup>
 
-## Date Entrée en RSG Intitulé d'adoption vigueur B 5 05 L générale relative au personnel 04.12.1997 01.03.1998 de l’administration cantonale, du pouvoir judiciaire et des 
+## Date Entrée en RSG Intitulé d'adoption vigueur B 5 05 L générale relative au personnel 04.12.1997 01.03.1998 de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux 
 
-## établissements publics médicaux 
+Modifications :
 
-Modifications : 1. n. : 31A 11.06.1999 01.01.2000 2. n. : 2A 29.06.2001 16.08.2001 3. n. : 2A, 2B, 2C; n.t. : 2 04.10.2001 01.12.2001 4. n. : 9A 05.10.2001 01.03.2002 5. n. : (d. : 1/3 >> 1/4) 1/3 20.09.2002 01.08.2003 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b 17.03.2006 16.05.2006 7. n. : 36/3 09.06.2006 29.08.2006 8. n.t. : 15 01.12.2006 30.01.2007 9. n. : 17/4, 17/5, (d. : 20/4 >> 20/5) 20/4, 23.03.2007 31.05.2007 27/7, 33/2; n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3 10. n.t. : 1/4b 13.06.2008 17.03.2009 11. n. : (d. : 3/4 >> 3/6) 3/4, 3/5 25.06.2009 25.08.2009 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, (d. : 2/3-4 >> 26.06.2009 01.06.2010 2/4-5) 2/3, (d. : 9A/5b >> 9A/5c) 9A/5b, (d. : 11/3-4 >> 11/4-5) 11/3, (d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1 13. n.t. : 9A/4 27.08.2009 01.01.2011 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010 15. n.t. : 1 18.03.2010 01.06.2010 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1) 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2) 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022 34. n.t. : 2A/1a 23.03.2023 01.07.2023 35. n.t. : 25/2 23.11.2023 01.09.2024 36. n. : 21A; n.t. : 31/3; a. : 31/2 26.01.2024 11.05.2024
+- 1. n. : 31A 11.06.1999 01.01.2000
+- 2. n. : 2A 29.06.2001 16.08.2001
+- 3. n. : 2A, 2B, 2C; n.t. : 2 04.10.2001 01.12.2001
+- 4. n. : 9A 05.10.2001 01.03.2002
+- 5. n. : (d. : 1/3 >> 1/4) 1/3 20.09.2002 01.08.2003
+- 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b 17.03.2006 16.05.2006
+- 7. n. : 36/3 09.06.2006 29.08.2006
+- 8. n.t. : 15 01.12.2006 30.01.2007
+- 9. n. : 17/4, 17/5, (d. : 20/4 >> 20/5) 20/4, 23.03.2007 31.05.2007 27/7, 33/2; n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3
+- 10. n.t. : 1/4b 13.06.2008 17.03.2009
+- 11. n. : (d. : 3/4 >> 3/6) 3/4, 3/5 25.06.2009 25.08.2009
+- 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, (d. : 2/3-4 >> 26.06.2009 01.06.2010 2/4-5) 2/3, (d. : 9A/5b >> 9A/5c) 9A/5b, (d. : 11/3-4 >> 11/4-5) 11/3, (d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1
+- 13. n.t. : 9A/4 27.08.2009 01.01.2011
+- 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010
+- 15. n.t. : 1 18.03.2010 01.06.2010
+- 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010
+- 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1)
+- 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1)
+- 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2)
+- 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022 34. n.t. : 2A/1a 23.03.2023 01.07.2023 35. n.t. : 25/2 23.11.2023 01.09.2024 36. n. : 21A; n.t. : 31/3; a. : 31/2 26.01.2024 11.05.2024 37. n. : 9B 10.04.2025 21.06.2025
