@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2024-09-01"
+version_date: "2025-06-21"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -148,6 +148,20 @@ Lorsqu’un conseiller d’Etat souhaite s’entourer d’un ou de plusieurs col
 - a)  le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif, technique et manuel de l’administration cantonale;
 - b)  la commission de gestion du pouvoir judiciaire, soit pour elle son président, pour les membres du personnel du pouvoir judiciaire;<sup>(12)</sup>
 - c)  le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements publics médicaux ou de l'Hospice général.<sup>(12)</sup>
+
+### Art. 9B<sup>(37)</sup> Incompatibilités tenant à la parenté <a id="art-9b"></a>
+
+<sup>1</sup> Le conjoint ou la conjointe, les parents en ligne directe et collatérale jusqu’au 2<sup>e</sup> degré et les alliés en ligne directe et collatérale jusqu’au 2<sup>e</sup> degré inclusivement d’une conseillère ou d’un conseiller d’Etat ainsi que de la chancelière ou du chancelier d’Etat ne peuvent être engagés ou nommés à une fonction établissant entre eux un rapport de subordination direct.
+
+<sup>2</sup> De même, les personnes dont les liens de parenté ou d’alliance sont définis à l’alinéa 1 ne peuvent être engagées ou nommées :
+
+- a)  au sein du secrétariat général du département concerné ou de la chancellerie d’Etat;
+- b)  aux fonctions de directrice générale ou de directeur général d’une direction générale ou d’un office du département concerné;
+- c)  aux fonctions de secrétaire générale ou de secrétaire général, de secrétaire générale adjointe ou de secrétaire général adjoint ou encore de directrice générale ou de directeur général d’une direction générale ou d’un office, lorsqu’elles ou ils seraient ou sont en charge de la mise en œuvre d’une politique publique qui fait l’objet d’une délégation au sens de l’article 39 du règlement pour l’organisation du Conseil d’Etat de la République et canton de Genève, du 15 mars 2023, dans laquelle siège la conseillère ou le conseiller d’Etat concerné.
+
+<sup>3</sup> Si l’entrée en fonction d’une conseillère ou d’un conseiller d’Etat entraîne une incompatibilité au sens des alinéas 1 ou 2, l’affectation du membre du personnel est modifiée.
+
+<sup>4</sup> Pour les engagements et les nominations qui n’ont pas fait l’objet d’une délégation de compétence au sens de l’article 11 de la présente loi, les conseillères et conseillers d’Etat sont tenus d’annoncer si elles ou ils ont une attache du fait par exemple d’un lien de parenté ou d’une amitié. Le Conseil d’Etat évalue si cela constitue un motif de récusation.
 
 ## Titre II Rapports de service
 
@@ -419,9 +433,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 <sup>3</sup> Jusqu’au 30 juin 2008, la limitation de la durée de la relation de service prévue à l’article 7, alinéa 2, ne s’applique pas à l’auxiliaire occupant une fonction de conseiller en personnel au sein de l’office cantonal de l’emploi, sanctionnée par une formation spécifique, et dont le poste est financé par la Confédération.<sup>(7)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur B 5 05 L générale relative au personnel 04.12.1997 01.03.1998 de l’administration cantonale, du pouvoir judiciaire et des 
-
-### établissements publics médicaux 
+### Date Entrée en RSG Intitulé d'adoption vigueur B 5 05 L générale relative au personnel 04.12.1997 01.03.1998 de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux 
 
 Modifications :
 
@@ -462,3 +474,4 @@ Modifications :
 | 34. n.t. : 2A/1a | 23.03.2023 01.07.2023 |
 | 35. n.t. : 25/2 | 23.11.2023 01.09.2024 |
 | 36. n. : 21A; n.t. : 31/3; a. : 31/2 | 26.01.2024 11.05.2024 |
+| 37. n. : 9B | 10.04.2025 21.06.2025 |
