@@ -4,7 +4,7 @@ nr: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 short: "LAIG"
 link: "https://www.lexfind.ch/fe/de/tol/31358"
-version_date: "2023-08-29"
+version_date: "2025-06-21"
 type: "Loi"
 in_force_since: "1999-07-31"
 source_format: "pdf"
@@ -95,8 +95,8 @@ Les organes de l'établissement sont définis par la loi sur l’organisation de
 L’établissement est géré, en conformité avec la concession fédérale, par un conseil d’administration formé de :<sup>(2)</sup> a)  1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;<sup>(2)</sup>
 
 - b)  5 membres désignés par le Conseil d’Etat;
-- c)  1 membre désigné en son sein par le Conseil administratif de la commune du Grand-Saconnex;
-- d)  1 membre désigné en son sein par le Conseil administratif de la commune de Meyrin;
+- c)  1 membre désigné par l’exécutif de la commune du Grand-Saconnex;<sup>(20)</sup>
+- d)  1 membre désigné par l’exécutif de la commune de Meyrin;<sup>(20)</sup>
 - e)  2 membres désignés par le Conseil d’Etat, sur proposition de la Conférence des chefs des départements de l’économie publique de la Suisse occidentale;<sup>(15)</sup>
 - f)   1 membre désigné par le Conseil d’Etat, sur proposition des Conseils départementaux des départements français limitrophes;<sup>(17)</sup>
 - g)  3 membres élus par le personnel de l’établissement;<sup>(14)</sup>
@@ -232,7 +232,7 @@ La commission consultative peut donner un avis sur toute question concernant les
 - a)  du conseiller d’Etat chargé de l’Aéroport international de Genève, ou en son absence d’un haut fonctionnaire désigné par lui;
 - b)  de 6 représentants actifs au sein des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de la plateforme aéroportuaire, proposés par l’Association des communes genevoises;
 - c)  de 2 représentants des communes françaises concernées, proposés par la sous-préfecture de Gex;
-- d)  d’un représentant du Pôle métropolitain du genevois français;
+- d)  d’un représentant du Pôle métropolitain du Genevois français;
 - e)  de 2 représentants des associations de protection de l’environnement;
 - f)   de 2 représentants des associations des riverains de la plateforme aéroportuaire;
 - g)  d’un représentant des associations économiques;
@@ -397,4 +397,4 @@ Modifications :
 
 - a. : 13/f (d. : 13/g-j >> 13/f-i)
 
-18\. n. : (d. : chap. VII >> chap. VIII) 13.10.2022 09.06.2023 chap. VII, 40; n.t. : 31 19. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (25/2b)
+18\. n. : (d. : chap. VII >> chap. VIII) 13.10.2022 09.06.2023 chap. VII, 40; n.t. : 31 19. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (25/2b) 20. n.t. : 7/c, 7/d 10.04.2025 21.06.2025
