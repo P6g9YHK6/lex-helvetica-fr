@@ -4,7 +4,7 @@ nr: "A 2 15"
 title: "Loi sur la prestation des serments"
 short: "LSer"
 link: "https://www.lexfind.ch/fe/de/tol/31292"
-version_date: "2025-06-01"
+version_date: "2025-06-21"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -30,11 +30,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> Lorsque la loi n’en dispose pas autrement, le serment est prêté devant le Conseil d’Etat.
 
-<sup>2</sup> Toutefois, lorsque la loi ne désigne pas expressément le Conseil d’Etat, le serment peut être reçu, par délégation, par le chef du département dont relève la personne appelée à prêter serment.
+<sup>2</sup> Toutefois, lorsque la loi ne désigne pas expressément le Conseil d’Etat, le serment peut être reçu, par délégation, par le membre du Conseil d’Etat chargé du département dont relève la personne appelée à prêter serment.<sup>(4)</sup>
 
-<sup>3</sup> Le conseiller d’Etat délégué est assisté du chancelier d’Etat.
-
-<sup>4</sup> Le serment des fonctionnaires et des membres du personnel des administrations municipales est prêté devant le conseil administratif de la commune.<sup>(3)</sup>
+<sup>3</sup> Le serment des fonctionnaires et des membres du personnel des administrations municipales est prêté devant le conseil administratif de la commune.<sup>(4)</sup>
 
 ### Art. 3 Serment des fonctionnaires <a id="art-3"></a>
 
@@ -71,3 +69,4 @@ Modifications :
 - 1. n.t. : 4, 5 05.10.2001 01.03.2002
 - 2. a. : 4/3 09.09.2014 01.05.2016
 - 3. n.t. : 2/4 03.03.2023 01.06.2025
+- 4. n.t. : 2/2; a. : 2/3 (d. : 2/4 >> 2/3) 11.04.2025 21.06.2025
