@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2025-01-01"
+version_date: "2025-06-21"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -105,8 +105,8 @@ L’administration des Services industriels est confiée à un conseil d’admin
 - a)  1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
 - b)  4 membres par le Conseil d’Etat;<sup>(23)</sup>
 - c)  4 membres par le Conseil municipal de la Ville de Genève;
-- d)  1 membre choisi en son sein par le Conseil administratif de la Ville de Genève;
-- e)  3 membres par les conseillers municipaux des autres communes, choisis au sein d’exécutifs communaux, dont un par ceux de la rive droite, un par ceux des communes entre Arve et lac et un par ceux des communes entre Arve et Rhône. Leur mode d’élection est déterminé par un règlement du Conseil d’Etat;
+- d)  1 membre par l’exécutif de la Ville de Genève;<sup>(26)</sup>
+- e)  3 membres par l’Association des communes genevoises, choisis au sein d’exécutifs communaux;<sup>(26)</sup>
 - f)   4 membres faisant partie du personnel des Services industriels, élus par l’ensemble de ce personnel selon les dispositions prévues par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017.<sup>(23)</sup>
 
 #### [Art. 7, 8, 9, 10, 11, 12, 13, 14, 15]<sup>(23)</sup> <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a> <a id="art-10"></a> <a id="art-11"></a> <a id="art-12"></a> <a id="art-13"></a> <a id="art-14"></a> <a id="art-15"></a>
@@ -367,3 +367,4 @@ Modifications et commentaire :
 | 23. n. : (d. : 24/2 >> 24/3) 24/2; n.t. : cons., 1/1 phr. 1, 1/3, 6/b, 6/f, 16, 18/1, 20/1, chap. IIIA, 20A/1, 20A/2, 20B phr. 1, 22/1, 28/1f, 28/2, 38/a, 38/h; a. : 1/8, 1/9, 5A, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18/4, 21, 26/2, 26/3, chap. VI du titre II (d. : chap. VII du titre II >> chap. VI du titre II), 34, 35, 36, 37/a (d. : 37/b-c >> 37/a-b) | 22.09.2017 01.05.2018 |
 | 24. n. : 26/2, 26/3, (d. : 37/a-b >> 37/b-c) 37/a | 23.11.2018 26.01.2019 |
 | 25. n.t. : 38/a | 03.09.2021 01.01.2025 |
+| 26. n.t. : 6/d, 6/e | 10.04.2025 21.06.2025 |

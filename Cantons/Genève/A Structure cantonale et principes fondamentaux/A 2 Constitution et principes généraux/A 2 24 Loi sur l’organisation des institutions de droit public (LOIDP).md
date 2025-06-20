@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2024-01-01"
+version_date: "2025-06-21"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -181,6 +181,12 @@ Chaque institution dispose d’un conseil d’administration, d’un conseil de 
 ##### Limitation de la durée du mandat
 
 <sup>5</sup> Il ne peut pas siéger plus de 15 ans dans le même conseil.
+
+##### Dérogations pour les membres des exécutifs communaux
+
+<sup>6</sup> L’alinéa 4 n’est pas applicable aux membres des exécutifs communaux lorsqu’ils sont désignés par l’Association des communes genevoises ou par des exécutifs communaux, pour autant qu’ils ne siègent pas à un autre titre au sein d’un conseil. Toutefois, les membres des exécutifs communaux ne peuvent siéger dans plus de 3 conseils.<sup>(8)</sup>
+
+<sup>7</sup> Les mandats visés à l’alinéa 6 peuvent être exercés au-delà de la limite fixée à l’alinéa 5, mais au maximum jusqu’à la fin du mandat communal en cours.<sup>(8)</sup>
 
 ###### Art. 15<sup>(6)</sup> Nomination <a id="art-15"></a>
 
@@ -610,3 +616,4 @@ Modifications :
 | 6. n. : 55/9; n.t. : 14/2; | 24.11.2022 28.01.2023 |
 | n. : 15A, 15B, 15C, 15D, 55/10; n.t. : 15 | 13.05.2023 |
 | 7. n.t. : 17/1b; a. : 3/1s (d. : 3/1t-w >> 3/1s-v) | 22.09.2023 01.01.2024 |
+| 8. n. : 14/6, 14/7 | 10.04.2025 21.06.2025 |
