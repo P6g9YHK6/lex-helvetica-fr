@@ -4,7 +4,7 @@ nr: "J 4 18"
 title: "Loi relative à l'office cantonal des assurances sociales"
 short: "LOCAS"
 link: "https://www.lexfind.ch/fe/de/tol/31914"
-version_date: "2025-01-01"
+version_date: "2025-06-21"
 type: "Loi"
 in_force_since: "2012-11-01"
 source_format: "pdf"
@@ -79,7 +79,7 @@ Les organes de l'OCAS sont :
 
 ### Art. 5 Statut des administrateurs <a id="art-5"></a>
 
-<sup>1</sup> Les administrateurs sont désignés par période de quatre ans, renouvelable deux fois. Toute vacance doit être repourvue. Les administrateurs ne peuvent pas se faire remplacer.
+<sup>1</sup> Les administrateurs sont désignés par période de 5 ans, renouvelable deux fois. Toute vacance doit être repourvue. Les administrateurs ne peuvent pas se faire représenter.<sup>(16)</sup>
 
 <sup>2</sup> La responsabilité des administrateurs est régie par la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, tout particulièrement par son article 9.
 
@@ -157,9 +157,9 @@ Le conseil d’administration est investi des pouvoirs les plus étendus pour la
 
 <sup>7</sup> L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.<sup>(8)</sup>
 
-### Art. 11A<sup>(13)</sup> Application de la loi sur l’organisation des institutions de droit public <a id="art-11a"></a>
+### Art. 11A<sup>(16)</sup> Application de la loi sur l’organisation des institutions de droit public <a id="art-11a"></a>
 
-Les articles 14, alinéas 2 et 3, 15 à 17, 19, 20, 21, alinéa 1, 22 à 24, 27 et 28 de la loi sur l'organisation des institutions de droit public, du 22 septembre 2017, s'appliquent.
+Les articles 14, alinéas 1 à 3, 15 à 17, 19, 20, 21, alinéa 1, 22 à 24, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, s’appliquent.
 
 ## Chapitre II Caisse cantonale de compensation
 
@@ -386,4 +386,4 @@ Modifications et commentaire :
 - 8. n.t. : 11/7 27.08.2009 01.01.2011
 - 9. n.t. : rectification selon 7C/1, B 2 05 (6/h, 31.08.2010 31.08.2010 11/3)
 
-10\. n.t. : 27A, 27D/3 26.09.2010 01.01.2011 11. n.t. : 16/1 20.04.2012 16.06.2012 a. changement de la référence de la loi 01.11.2012 01.11.2012 (anc. J 7 04) 12. n.t. : 19 (note), 19/2 18.03.2016 01.01.2017 13. n. : 11A 22.09.2017 01.05.2018 14. n.t. : 13/b 24.11.2022 01.02.2023 15. n. : 23A 23.06.2023 01.01.2025
+10\. n.t. : 27A, 27D/3 26.09.2010 01.01.2011 11. n.t. : 16/1 20.04.2012 16.06.2012 a. changement de la référence de la loi 01.11.2012 01.11.2012 (anc. J 7 04) 12. n.t. : 19 (note), 19/2 18.03.2016 01.01.2017 13. n. : 11A 22.09.2017 01.05.2018 14. n.t. : 13/b 24.11.2022 01.02.2023 15. n. : 23A 23.06.2023 01.01.2025 16. n.t. : 5/1, 11A 10.04.2025 21.06.2025
