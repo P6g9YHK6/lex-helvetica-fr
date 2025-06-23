@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -18,7 +18,6 @@
 | [631.022](631.022%20R%C3%A8glement%20concernant%20la%20d%C3%A9termination%20de%20l%27estimation%E2%80%A6%20%28b%C3%A2timents%20et%20terrains%20non%20agricoles%2C%20REI%29.md) | Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiments et terrains non agricoles) | REI | 2001-01-01 | 2025-05-27 |
 | [631.023](631.023%20R%C3%A8glement%20concernant%20la%20d%C3%A9termination%20de%20l%27estimation%20cadastrale%20des%20immeubles%20%28b%C3%A2timent%E2%80%A6%20%28REIAgr%29.md) | Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiment et terrains affectés à l'économie rurale) | REIAgr | 2001-01-01 | 2025-05-27 |
 | [631.03](631.03%20R%C3%A8glement%20concernant%20la%20perception%20de%20l%27imp%C3%B4t%20cantonal%20direct%2C%20de%20l%27imp%C3%B4t%20communal%20direct%E2%80%A6.md) | Règlement concernant la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes |  | 2006-01-01 | 2025-05-27 |
-| [631.09](631.09%20D%C3%A9cret%20concernant%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20par%20l%27%C3%A9conomie%20priv%C3%A9e%20%28DRCri%29.md) | Décret concernant la constitution de réserves de crise par l'économie privée | DRCri | 2005-05-31 | 2025-05-27 |
 | [631.1](631.1%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%E2%80%A6.md) | Loi d'introduction de la loi fédérale sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 2001-01-01 | 2001-01-01 |
 | [631.10](631.10%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20constitution%20de%20r%C3%A9serves%E2%80%A6.md) | Arrêté d'exécution de la loi d'introduction de la loi fédérale sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 1988-10-01 | 1988-10-01 |
 | [631.2](631.2%20Loi%20sur%20la%20redistribution%20du%20produit%20de%20l%27imp%C3%B4t%20communal%20sur%20le%20b%C3%A9n%C3%A9fice%20et%20le%20capital%20des%20personnes%E2%80%A6.md) | Loi sur la redistribution du produit de l'impôt communal sur le bénéfice et le capital des personnes morales entre les communes |  | 2014-01-01 | 2025-01-01 |

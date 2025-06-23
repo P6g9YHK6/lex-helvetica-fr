@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2025-01-01 |
-| [152.510.0](152.510.0%20Loi%20d%27encouragement%20temporaire%20%C3%A0%20la%20retraite%20anticip%C3%A9e%20pour%20le%20personnel%20soumis%20au%20statut%E2%80%A6.md) | Loi d'encouragement temporaire à la retraite anticipée pour le personnel soumis au statut de la fonction publique |  | 2007-01-01 | 2007-01-01 |
 | [152.511](152.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28RSt%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique | RSt | 2006-01-01 | 2025-05-27 |
 | [152.511.10](152.511.10%20R%C3%A8glement%20concernant%20les%20traitements%20de%20la%20fonction%20publique%20%28RTFP%29.md) | Règlement concernant les traitements de la fonction publique | RTFP | 2005-01-01 | 2025-05-27 |
 | [152.511.100](152.511.100%20Arr%C3%AAt%C3%A9%20adoptant%20le%20tableau%20des%20fonctions%20des%20diff%C3%A9rents%20services%20de%20l%27administration%20cantonale.md) | Arrêté adoptant le tableau des fonctions des différents services de l'administration cantonale |  | 2005-04-20 | 2025-05-27 |
@@ -18,7 +17,6 @@
 | [152.511.104](152.511.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2015-01-01 | 2025-05-27 |
 | [152.511.105](152.511.105%20R%C3%A8glement%20concernant%20la%20protection%20de%20la%20sant%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20du%20travail%20au%20sein%20de%20l%E2%80%99administration%E2%80%A6.md) | Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale |  | 2025-04-01 | 2025-04-01 |
 | [152.511.106](152.511.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20subvention%20aux%20abonnements%20de%20transports%20publics.md) | Arrêté concernant la subvention aux abonnements de transports publics |  | 2017-01-01 | 2025-05-27 |
-| [152.511.108](152.511.108%20D%C3%A9cret%20portant%20sur%20la%20limitation%20de%20l%27effectif%20du%20personnel%20de%20l%27%C3%89tat.md) | Décret portant sur la limitation de l'effectif du personnel de l'État |  | 2017-01-01 | 2025-05-27 |
 | [152.511.14](152.511.14%20Arr%C3%AAt%C3%A9%20relatif%20aux%20apprenti-e-s%20et%20aux%20stagiaires%20pr%C3%A9parant%20une%20maturit%C3%A9%20professionnelle.md) | Arrêté relatif aux apprenti-e-s et aux stagiaires préparant une maturité professionnelle |  | 2010-06-14 | 2020-01-01 |
 | [152.511.15](152.511.15%20Arr%C3%AAt%C3%A9%20fixant%20les%20salaires%20des%20apprentis%20et%20des%20stagiaires%20pr%C3%A9parant%20une%20maturit%C3%A9%20professionnelle%E2%80%A6.md) | Arrêté fixant les salaires des apprentis et des stagiaires préparant une maturité professionnelle dans un des services de l’administration cantonale |  | 2002-08-01 | 2018-08-20 |
 | [152.511.16](152.511.16%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20r%C3%A9mun%C3%A9ration%20des%20%C3%A9tudiants%20ayant%20l%27obligation%20l%C3%A9gale%20ou%20r%C3%A9glementaire%E2%80%A6.md) | Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation de niveau tertiaire |  | 1998-05-13 | 2025-03-01 |
