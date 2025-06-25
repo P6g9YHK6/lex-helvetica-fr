@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2025-06-01"
+version_date: "2025-06-26"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -476,7 +476,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H - 3). (D ≥ 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 (D ≥ H - 3). 5
 
 <sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H - 6).<sup>(41)</sup> (D ≥ 5
 
@@ -1611,3 +1611,4 @@ Modifications :
 | 81. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
 | 82. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
 | 83. n. : 1/8, 1/9, 1/10, 1/11 | 24.01.2025 22.03.2025 |
+| 84. a. : section 8 du chap. V du titre II, 57A, 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025) | 26.06.2025 26.06.2025 |
