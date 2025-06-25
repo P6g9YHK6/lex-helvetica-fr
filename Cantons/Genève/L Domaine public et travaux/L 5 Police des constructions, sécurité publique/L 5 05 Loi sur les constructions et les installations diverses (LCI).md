@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2025-06-01"
+version_date: "2025-06-26"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -1611,3 +1611,4 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 | 81. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
 | 82. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
 | 83. n. : 1/8, 1/9, 1/10, 1/11 | 24.01.2025 22.03.2025 |
+| 84. a. : section 8 du chap. V du titre II, 57A, 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025) | 26.06.2025 26.06.2025 |
