@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [105.235.1-3](105.235.1-3%20Accord%20d%E2%80%99ex%C3%A9cution%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6%20%28Accord%20d%27ex%C3%A9cution%20n%C2%B0%203%29.md) | Accord d’exécution entre le canton de Berne et la République et Canton du Jura relatif au transfert de la commune municipale de Moutier dans le canton du Jura concernant le domaine fiscal | Accord d'exécution n° 3 | 2025-01-01 | 2025-01-01 ([BE 24-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4669/pdf_file)) |
 | [105.235.1-4](105.235.1-4%20Accord%20d%E2%80%99ex%C3%A9cution%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6%20%28Accord%20d%27ex%C3%A9cution%20n%C2%B0%204%29.md) | Accord d’exécution entre le canton de Berne et la République et Canton du Jura relatif au transfert de la commune municipale de Moutier dans le canton du Jura concernant le domaine de l’enseignement obligatoire | Accord d'exécution n° 4 | 2025-07-01 | 2025-07-01 ([BE 25-044](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4797/pdf_file)) |
 | [105.235.1-5](105.235.1-5%20Accord%20d%E2%80%99ex%C3%A9cution%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6%20%28Accord%20d%27ex%C3%A9cution%20n%C2%B0%205%29.md) | Accord d’exécution entre le canton de Berne et la République et Canton du Jura relatif au transfert de la commune municipale de Moutier dans le canton du Jura concernant l’enseignement du degré secondaire II | Accord d'exécution n° 5 | 2025-07-01 | 2025-07-01 ([BE 25-045](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4799/pdf_file)) |
+| [105.235.1-6](105.235.1-6%20Accord%20d%E2%80%99ex%C3%A9cution%20g%C3%A9n%C3%A9ral%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%E2%80%A6%20%28Accord%20d%27ex%C3%A9cution%20n%C2%B0%206%29.md) | Accord d’exécution général entre le canton de Berne et la République et Canton du Jura encadrant l’ensemble des accords d’exécution relatifs au transfert de la commune municipale de Moutier dans le canton du Jura | Accord d'exécution n° 6 | 2025-07-01 | 2025-07-01 ([BE 25-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4801/pdf_file)) |
