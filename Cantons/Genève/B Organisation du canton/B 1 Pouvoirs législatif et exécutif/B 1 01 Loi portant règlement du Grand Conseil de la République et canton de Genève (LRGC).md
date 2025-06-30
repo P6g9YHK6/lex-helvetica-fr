@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2025-02-28"
+version_date: "2025-07-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -1115,8 +1115,6 @@ Les élections ont lieu au scrutin secret.
 
 <sup>1</sup> Les candidatures aux diverses élections doivent être accompagnées d’un curriculum vitae.
 
-<sup>2</sup> Les candidats au pouvoir judiciaire doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.<sup>(114)</sup>
-
 <sup>3</sup> Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :<sup>(91)</sup> a)  un certificat de bonne vie et mœurs;
 
 - b)  une attestation de l’office cantonal des poursuites<sup>(130)</sup>;
@@ -1174,7 +1172,7 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 109<sup>(19)</sup> Bulletins <a id="art-109"></a>
 
-<sup>1</sup> Le président annonce le nom des candidats et, pour les candidats au pouvoir judiciaire, communique le préavis du conseil supérieur de la magistrature.<sup>(114)</sup>
+<sup>1</sup> Le président annonce le nom des candidats.<sup>(158)</sup>
 
 <sup>2</sup> Chaque député présent reçoit un bulletin indiquant la nature et le nombre des offices à repourvoir.
 
@@ -1541,9 +1539,7 @@ A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil 
 
 Le bureau achemine la résolution adoptée par le Grand Conseil à son destinataire.
 
-#### Art. 156 Initiative en matière fédérale <a id="art-156"></a>
-
-#### Compétence
+#### Art. 156 Initiative en matière fédérale Compétence  <a id="art-156"></a>
 
 <sup>1</sup> Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la Constitution fédérale, du 18 avril 1999.<sup>(39)</sup>
 
@@ -2111,6 +2107,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 - a)  aux assurances sociales fédérales et cantonales, y compris l’ensemble du régime des allocations familiales;
 - b)  à l’aide sociale individuelle sous toutes les formes prévues par la loi sur l’aide sociale et la lutte contre la précarité, du 23 juin 2023;<sup>(148)</sup>
+- c) <sup>(78)</sup>
 - d)  aux activités et au financement des établissements publics et des institutions privées qui concourent à la réalisation de la politique sociale du canton.<sup>(12)</sup>
 
 #### Section 4 Commission des finances
@@ -2467,7 +2464,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>2</sup> La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 
-<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de la réinsertion et du suivi pénal<sup>(158)</sup> qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
+<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de la réinsertion et du suivi pénal<sup>(159)</sup> qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
 
 ##### Art. 228A<sup>(34)</sup> Visites inopinées <a id="art-228a"></a>
 
@@ -2480,7 +2477,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 <sup>3</sup> La délégation peut se rendre en tout temps dans les établissements suivants, après avoir avisé :
 
 - a)  pour la prison, le directeur ou le membre du conseil de direction consigné;
-- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de la réinsertion et du suivi pénal<sup>(158)</sup>;
+- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de la réinsertion et du suivi pénal<sup>(159)</sup>;
 - c)  pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs.<sup>(91)</sup>
 
 <sup>4</sup> Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent.
@@ -2497,7 +2494,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>7</sup> La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant<sup>(125)</sup> de la police ou, à défaut, le commissaire<sup>(125)</sup> de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.<sup>(80)</sup>
 
-<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de la réinsertion et du suivi pénal<sup>(158)</sup>.
+<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de la réinsertion et du suivi pénal<sup>(159)</sup>.
 
 <sup>9</sup> Le procès-verbal est tenu par un membre de la délégation.
 
@@ -2789,8 +2786,12 @@ Modifications :
 | 98. n. : (d. : 107/2c >> 107/2d) 107/2c, 107/4; n.t. : 107/2b, 107/3, 107A/1 | 27.05.2011 27.09.2011 |
 | 99. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2 | 23.06.2011 30.08.2011 |
 | 100.  n.t. : rectification selon 7C/1, B 2 05 (200B/2b) | 21.02.2012 21.02.2012 |
-| 101.  n. : section 2A du chap. VII du titre III, 139; n.t. : section 2 du chap. VII du titre III, 137, 138 | 20.04.2012 16.06.2012 |
+| 101.  n. : section 2A du chap. VII du titre III, 139; | 20.04.2012 16.06.2012 |
+
+n.t. : section 2 du chap. VII du titre III, 137, 138
+
 | 102.  n.t. : 163, 164, 165, 166; a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E | 29.06.2012 15.09.2012 |
+|---|---|
 | 103.  n.t. : rectification selon 7C/1, B 2 05 (41/3c, 103/6, 178/2, 189/7) | 04.03.2013 04.03.2013 |
 | 104.  n. : 234/2; n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note); a. : 119, 120 | 21.03.2013 01.06.2013 |
 | 105.  n. : 1/2, 27A, 27B, 95/1a ch. 14, 95/1a ch. 15, 234/3; n.t. : 3, 5/1, 19/1e, 20, 21, 25/1, 95/1a ch. 9 lettre g, 95/1b ch. 7, chap. X du titre III, 157, 158, 159, 160, 161, 188/1, 224A; a. : 95/1a ch. 9 lettre h, 143/a 3°, 162 | 07.06.2013 06.10.2013 |
@@ -2846,4 +2847,5 @@ Modifications :
 | 155.  n.t. : 18 | 30.05.2024 24.08.2024 |
 | 156.  n.t. : 192/3, 201A/7 | 21.06.2024 14.09.2024 |
 | 157.  n.t. : 103/5 | 21.11.2024 25.01.2025 |
-| 158.  n.t. : rectification selon 7C/1, B 2 05 (228/3, 228A/3b, 228A/8) | 28.02.2025 28.02.2025 |
+| 158.  n.t. : 109/1; a. : 107/2 | 23.01.2025 01.07.2025 |
+| 159.  n.t. : rectification selon 7C/1, B 2 05 (228/3, 228A/3b, 228A/8) | 28.02.2025 28.02.2025 |

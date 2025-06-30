@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2025-06-01"
+version_date: "2025-07-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -1154,15 +1154,7 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 <sup>2</sup> Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
-###### Art. 116A<sup>(57)</sup> Préavis <a id="art-116a"></a>
-
-<sup>1</sup> Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.
-
-<sup>2</sup> Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
-
-<sup>3</sup> Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un préavis valable doivent en requérir un. Il fixe ce délai après consultation du conseil supérieur de la magistrature.<sup>(73)</sup>
-
-<sup>4</sup> La présente disposition ne s’applique pas aux procureurs extraordinaires au sens de l’article 82A de la loi sur l’organisation judiciaire, du 26 septembre 2010.<sup>(86)</sup>
+###### Art. 116A<sup>(92)</sup> <a id="art-116a"></a>
 
 ###### Art. 117 Bulletin <a id="art-117"></a>
 
@@ -1224,11 +1216,9 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 <sup>3</sup> Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
 
-<sup>4</sup> Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. L’article 116A, alinéas 1 et 3, de la présente loi est applicable.<sup>(73)</sup>
+<sup>4</sup> Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.<sup>(92)</sup>
 
-<sup>5</sup> Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.<sup>(73)</sup>
-
-<sup>6</sup> Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections<sup>(34)</sup>, au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).<sup>(73)</sup>
+<sup>5</sup> Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections<sup>(34)</sup>, au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).<sup>(92)</sup>
 
 ###### Art. 124<sup>(17)</sup> Bulletins <a id="art-124"></a>
 
@@ -1663,12 +1653,8 @@ Modifications :
 | 50. n.t. : 9 | 11.10.2012 01.01.2013 |
 | 51. n. : 57/3, 65A/3d | 13.12.2012 09.02.2013 |
 | 52. n. : 30A, 30B; n.t. : 30 | 25.01.2013 23.03.2013 |
-| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, paragraphe 3 de la section 2 du chap. III du titre II, 171; a. : 53/4, 98, 103/5, 103/6, 105, | 21.03.2013 01.06.2013 |
-
-paragraphe 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
-
+| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, paragraphe 3 de la section 2 du chap. III du titre II, 171; a. : 53/4, 98, 103/5, 103/6, 105, paragraphe 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173 | 21.03.2013 01.06.2013 |
 | 54. n.t. : 119/2 | 21.03.2013 18.05.2013 |
-|---|---|
 | 55. n.t. : 24/6 | 21.03.2013 01.06.2013 |
 | 56. n.t. : 66/3 | 28.06.2013 28.09.2013 |
 | 57. n. : 116A, 193 | 04.10.2013 30.11.2013 |
@@ -1706,3 +1692,4 @@ paragraphe 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 1
 | 89. n.t. : 120/2, 140/1, 140/2; a. : 121 | 03.11.2022 01.01.2024 |
 | 90. n.t. : 32, 86/1a, paragraphe 3 de la section 2 du chap. II du titre II, 103, 106/1, 106/2, 106/4, 172; a. : 104 | 03.03.2023 01.06.2025 |
 | 91. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 29.08.2023 29.08.2023 |
+| 92. a. : 116A, 123/4 (d. : 123/5-6 >> 123/4-5) | 23.01.2025 01.07.2025 |
