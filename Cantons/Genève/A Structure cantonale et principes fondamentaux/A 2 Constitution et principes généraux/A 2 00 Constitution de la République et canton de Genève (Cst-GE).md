@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2025-06-14"
+version_date: "2025-07-01"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -955,9 +955,7 @@ La Cour constitutionnelle :
 
 <sup>2</sup> Une minorité de ses membres est issue du pouvoir judiciaire.
 
-##### Art. 127 Préavis <a id="art-127"></a>
-
-Avant chaque élection du pouvoir judiciaire, le Conseil supérieur de la magistrature évalue les compétences des candidates et candidats. Il formule un préavis.
+##### Art. 127<sup>(24)</sup> <a id="art-127"></a>
 
 ### Chapitre IV Cour des comptes
 
@@ -1843,3 +1841,4 @@ n.t. : 168/3
 | 21. n. : 7A | 03.03.2024 | 23.03.2024 |
 | 22. n. : 210A | 09.06.2024 | 06.07.2024 |
 | 23. n.t. : 71/1, 77/1 | 18.05.2025 | 14.06.2025 |
+| 24. a. : 127 | 18.05.2025 | 01.07.2025 |
