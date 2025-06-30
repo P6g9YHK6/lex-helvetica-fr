@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2025-06-01"
+version_date: "2025-07-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -1154,15 +1154,7 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 <sup>2</sup> Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
-###### Art. 116A<sup>(57)</sup> Préavis <a id="art-116a"></a>
-
-<sup>1</sup> Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.
-
-<sup>2</sup> Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
-
-<sup>3</sup> Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un préavis valable doivent en requérir un. Il fixe ce délai après consultation du conseil supérieur de la magistrature.<sup>(73)</sup>
-
-<sup>4</sup> La présente disposition ne s’applique pas aux procureurs extraordinaires au sens de l’article 82A de la loi sur l’organisation judiciaire, du 26 septembre 2010.<sup>(86)</sup>
+###### Art. 116A<sup>(92)</sup> <a id="art-116a"></a>
 
 ###### Art. 117 Bulletin <a id="art-117"></a>
 
@@ -1224,11 +1216,9 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 <sup>3</sup> Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
 
-<sup>4</sup> Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. L’article 116A, alinéas 1 et 3, de la présente loi est applicable.<sup>(73)</sup>
+<sup>4</sup> Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.<sup>(92)</sup>
 
-<sup>5</sup> Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.<sup>(73)</sup>
-
-<sup>6</sup> Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections<sup>(34)</sup>, au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).<sup>(73)</sup>
+<sup>5</sup> Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections<sup>(34)</sup>, au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).<sup>(92)</sup>
 
 ###### Art. 124<sup>(17)</sup> Bulletins <a id="art-124"></a>
 
@@ -1608,7 +1598,18 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 - a. approuvée par le Conseil fédéral le 17.03.1993
 
-Modifications : 1. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03.1985 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
+Modifications :
+
+- 1. n.t. : 2/d 16.09.1983 01.01.1984
+- 2. a. : 169 17.01.1985 16.03.1985
+- 3. n.t. : 180/2 12.09.1985 01.01.1986
+- 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146
+- 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992
+- 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993
+- 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993
+- 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3)
+
+9\. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
 
 - a. : 2, 4, 7, 16, 35, 44, 46, 47, 49/2, 59/3, 60, 61/2, 61/3, 68, 69, 70, 71/3, 97, 157, 174, 183/a 4°, 183/a 7°, 183/b
 
@@ -1656,4 +1657,4 @@ Modifications : 1. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03
 
 - a. : 104
 
-91\. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3)
+91\. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3) 92. a. : 116A, 123/4 (d. : 123/5-6 >> 123/4-5) 23.01.2025 01.07.2025
