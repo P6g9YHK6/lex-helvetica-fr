@@ -3,7 +3,7 @@ canton: "JU"
 nr: "102"
 title: "Acte relatif à l’approbation du concordat entre le canton de Berne et la République et Canton du Jura concernant le transfert de la commune municipale de Moutier dans le canton du Jura et à l’abrogation de l’article 139 de la Constitution"
 link: "https://www.lexfind.ch/fe/de/tol/34936"
-version_date: "2025-01-01"
+version_date: "2025-07-01"
 type: "Concordat"
 in_force_since: "2025-01-01"
 source_format: "pdf"
@@ -55,7 +55,7 @@ La présidente :  Pauline Godat Le secrétaire général : Fabien Kohler
 
 des 14/15 novembre 2023
 
-Seuls les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en vigueur le 1<sup>er</sup> janvier 2025.
+Les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en vigueur le 1<sup>er</sup> janvier 2025 et l'article 28 est entré en vigueur le 1<sup>er</sup> juillet 2025.
 
 Les autres dispositions entreront en vigueur ultérieurement et sont publiées en caractères gris à titre informatif.
 
@@ -479,8 +479,8 @@ Suivent les signatures
 
 La procédure d’approbation fédérale de la modification territoriale est en cours.
 
-[^art_36-1]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles 
-[^art_36-2]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles 
+[^art_36-1]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
+[^art_36-2]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
 [^art_36-3]: RSJU 101 
 
 ### Annexe 1 (art. 2, al. 2)
@@ -531,4 +531,4 @@ La procédure d’approbation fédérale de la modification territoriale est en 
 [^liste_des_flux_financiers-1]: RS 832.10 
 [^liste_des_flux_financiers-2]: RS 814.681 
 
-![](../../../../assets/321eb24652f6785199c32d4e05d5e40966de984275ed25539edde8c6cc37351e.jpg)
+![](../../../../assets/8438fa634d58ea33c275adc8234af91a04f8fc4976a6d0e9c10692d941ba2509.jpg)
