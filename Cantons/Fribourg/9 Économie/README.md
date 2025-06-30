@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 106](https://img.shields.io/badge/Actes-106-A3261F)
+![Actes: 105](https://img.shields.io/badge/Actes-105-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [90](90%20D%C3%A9veloppement%20%C3%89conomique/) | Développement Économique | <details><summary>5 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20%C3%89conomique/900%20Dispositions%20g%C3%A9n%C3%A9rales/">900</a> Dispositions générales (4)<br>📂 <a href="90%20D%C3%A9veloppement%20%C3%89conomique/903%20Approvisionnement%20%C3%A9conomique/">903</a> Approvisionnement économique (1)</details> |
+| [90](90%20D%C3%A9veloppement%20%C3%89conomique/) | Développement Économique | <details><summary>4 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20%C3%89conomique/900%20Dispositions%20g%C3%A9n%C3%A9rales/">900</a> Dispositions générales (4)</details> |
 | [91](91%20Agriculture/) | Agriculture | <details><summary>32 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/910%20Dispositions%20g%C3%A9n%C3%A9rales/">910</a> Dispositions générales (4)<br>📂 <a href="91%20Agriculture/911%20Formation%20et%20recherche/">911</a> Formation et recherche (3)<br>📂 <a href="91%20Agriculture/912%20Production%20v%C3%A9g%C3%A9tale/">912</a> Production végétale (5)<br>📂 <a href="91%20Agriculture/913%20Production%20animale/">913</a> Production animale (3)<br>📂 <a href="91%20Agriculture/914%20Epizooties%2C%20assurance%20et%20commerce%20du%20b%C3%A9tail/">914</a> Epizooties, assurance et commerce du bétail (12)<br>📂 <a href="91%20Agriculture/915%20Subventions/">915</a> Subventions (2)<br>📂 <a href="91%20Agriculture/917%20Am%C3%A9liorations%20fonci%C3%A8res/">917</a> Améliorations foncières (3)</details> |
 | [92](92%20For%C3%AAts/) | Forêts - Chasse - Pêche | <details><summary>35 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts/921%20For%C3%AAts/">921</a> Forêts (8)<br>📂 <a href="92%20For%C3%AAts/922%20Chasse/">922</a> Chasse (15)<br>📂 <a href="92%20For%C3%AAts/923%20P%C3%AAche/">923</a> Pêche (12)</details> |
 | [93](93%20Industrie%20et%20Artisanat/) | Industrie et Artisanat | <details><summary>2 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20Artisanat/931%20Exploitation%20du%20sous-sol/">931</a> Exploitation du sous-sol (2)</details> |
