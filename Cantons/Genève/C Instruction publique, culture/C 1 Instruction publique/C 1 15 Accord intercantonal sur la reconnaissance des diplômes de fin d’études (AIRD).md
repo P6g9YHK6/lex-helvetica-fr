@@ -4,7 +4,7 @@ nr: "C 1 15"
 title: "Accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 short: "AIRD"
 link: "https://www.lexfind.ch/fe/de/tol/31558"
-version_date: "2017-01-01"
+version_date: "2025-07-01"
 type: "Concordat"
 in_force_since: "1997-04-01"
 source_format: "pdf"
@@ -188,13 +188,13 @@ Quiconque porte un titre protégé au sens de l'article 8, alinéa 4, du présen
 
 <sup>3</sup> Les modifications ont été décidées par la CDIP (24 octobre 2013) et par la CDS (21 novembre 2013). Le comité de la CDIP décide l'entrée en vigueur du nouvel accord lorsque tous les cantons signataires de l'accord de 1993 l'ont approuvé. Le nouvel accord est porté à la connaissance de la Confédération.<sup>(5)</sup>
 
-## Annexe<sup>(4)</sup>
+## Annexe<sup>(6)</sup>
 
-Annexe conformément à l’article 12ter, alinéa 1
+Annexe conformément à l’article 12ter, alinéa 1, de l’accord intercantonal sur la reconnaissance des diplômes de fin d’études
 
-– ostéopathe diplômé(e) CDS – logopédiste diplômé(e) CDIP – Bachelor of Science HES en nutrition et diététique – Bachelor/Master of Science HES en ergothérapie – Bachelor of Science HES en sage-femme – Bachelor/Master of Science HES en physiothérapie – Bachelor/Master of Science HES en soins infirmiers / Master of Science in Nursing* – Bachelor of Science HES en optométrie – opticienne et opticien diplômé(e) – naturopathe avec diplôme fédéral – spécialiste en activation ES – technicienne et technicien en analyses biomédicales ES – hygiéniste dentaire ES – droguiste ES – technicienne et technicien en radiologie médicale ES / Bachelor of Science HES-SO en technique en radiologie médicale** – technicienne et technicien en salle d’opération ES – orthoptiste ES – infirmière et infirmier ES – podologue ES – ambulancière et ambulancier ES – opticienne et opticien CFC avec autorisation cantonale d’exercer – podologue CFC avec autorisation cantonale d’exercer – masseuse et masseur médical (brevet fédéral)
+– logopédiste diplômé(e) CDIP – Master of Science HES en ergothérapie – Master of Science HES en nutrition et diététique – Master of Science HES de sage-femme – Master of Science HES en physiothérapie – Master of Science HES en soins infirmiers / Master of Science in Nursing – naturopathe avec diplôme fédéral – spécialiste en activation ES – technicienne et technicien en analyses biomédicales ES – Bachelor of Science en diagnostic de laboratoire biomédical – hygiéniste dentaire ES – droguiste ES – technicienne et technicien en radiologie médicale ES – Bachelor of Science en technique en radiologie médicale – technicienne et technicien en salle d’opération ES – orthoptiste ES – podologue ES – ambulancière et ambulancier ES – opticienne et opticien CFC avec autorisation cantonale d’exercer – podologue CFC avec autorisation cantonale d’exercer – masseuse et masseur médical (brevet fédéral)
 
-\* Institut des sciences infirmières de la Faculté de médecine de l'Université de Bâle. ** Filière d'études autorisée jusqu’au début du semestre d'hiver 2014/2015, actuellement offerte exclusivement par la Haute école spécialisée de Suisse occidentale (HES-SO).
+Le registre des professionnels de la santé tenu conformément à l'article 12ter de l’accord intercantonal sur la reconnaissance des diplômes de fin d’études contient également des indications sur les titulaires des diplômes visés aux articles 8 à 14 de l’ordonnance sur la reconnaissance des professions de la santé (RS 811.214) qui ne disposent pas d’une autorisation de pratiquer.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur C 1 15 Accord intercantonal sur la 18.02.1993 01.01.1995 reconnaissance des diplômes de fin d’études 
 
@@ -218,15 +218,16 @@ Conférence suisse des directrices et directeurs cantonaux de la santé, le 19 m
 
 21.11.2013
 
-- 1.  Neuchâtel 12.05.1993 01.01.1995
-- 2.  Bâle-Ville 24.08.1993 01.01.1995
-- 3.  Appenzell Rhodes-Intérieures 16.10.1993 01.01.1995
-- 4.  Bâle-Campagne 18.10.1993 01.01.1995
-- 5.  Thurgovie 20.10.1993 01.01.1995
-- 6.  Appenzell Rhodes-Extérieures 25.10.1993 01.01.1995
-- 7.  Nidwald 27.10.1993 01.01.1995
-- 8.  Argovie 16.11.1993 01.01.1995
-- 9.  Fribourg 18.11.1993 01.01.1995
-- 10.  Schaffhouse 13.12.1993 01.01.1995
-- 11.  Vaud 20.12.1993 01.01.1995
-- 12.  Jura 21.12.1993 01.01.1995 13.  Uri 02.02.1994 01.01.1995 14.  Berne 18.03.1994 01.01.1995 15.  Glaris 01.05.1994 01.01.1995 16.  Lucerne 21.06.1994 01.01.1995 17.  Genève 24.08.1994 01.01.1995 18.  Schwyz 07.09.1994 01.01.1995 19.  Obwald 20.10.1994 01.01.1995 20.  Saint-Gall 13.12.1994 01.01.1995 21.  Zoug 26.01.1995 01.01.1995 22.  Soleure 29.01.1995 15.02.1995 23.  Tessin 06.02.1995 17.03.1995 24.  Valais 11.05.1995 01.06.1996 25.  Grisons 25.06.1995 04.07.1995 26.  Zurich 22.09.1996 01.04.1997
+- 6. n.t. : annexe 26.06.2025 01.07.2025
+- 1. Neuchâtel 12.05.1993 01.01.1995
+- 2. Bâle-Ville 24.08.1993 01.01.1995
+- 3. Appenzell Rhodes-Intérieures 16.10.1993 01.01.1995
+- 4. Bâle-Campagne 18.10.1993 01.01.1995
+- 5. Thurgovie 20.10.1993 01.01.1995
+- 6. Appenzell Rhodes-Extérieures 25.10.1993 01.01.1995
+- 7. Nidwald 27.10.1993 01.01.1995
+- 8. Argovie 16.11.1993 01.01.1995
+- 9. Fribourg 18.11.1993 01.01.1995
+- 10. Schaffhouse 13.12.1993 01.01.1995
+- 11. Vaud 20.12.1993 01.01.1995
+- 12. Jura 21.12.1993 01.01.1995 13. Uri 02.02.1994 01.01.1995 14. Berne 18.03.1994 01.01.1995 15. Glaris 01.05.1994 01.01.1995 16. Lucerne 21.06.1994 01.01.1995 17. Genève 24.08.1994 01.01.1995 18. Schwyz 07.09.1994 01.01.1995 19. Obwald 20.10.1994 01.01.1995 20. Saint-Gall 13.12.1994 01.01.1995 21. Zoug 26.01.1995 01.01.1995 22. Soleure 29.01.1995 15.02.1995 23. Tessin 06.02.1995 17.03.1995 24. Valais 11.05.1995 01.06.1996 25. Grisons 25.06.1995 04.07.1995 26. Zurich 22.09.1996 01.04.1997

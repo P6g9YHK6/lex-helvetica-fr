@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2025-06-01"
+version_date: "2025-07-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -876,9 +876,7 @@ Les partis politiques sont reconnus d’utilité publique.
 
 <sup>2</sup> A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,ne sont pas versés ou doivent être remboursés.
 
-## Titre II Votations et élections
-
-## Chapitre I Votations
+## Titre II Votations et élections Chapitre I Votations 
 
 ## Section 1 Référendum et initiative en matière fédérale
 
@@ -1149,15 +1147,7 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 <sup>2</sup> Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
-### Art. 116A<sup>(57)</sup> Préavis <a id="art-116a"></a>
-
-<sup>1</sup> Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.
-
-<sup>2</sup> Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
-
-<sup>3</sup> Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un préavis valable doivent en requérir un. Il fixe ce délai après consultation du conseil supérieur de la magistrature.<sup>(73)</sup>
-
-<sup>4</sup> La présente disposition ne s’applique pas aux procureurs extraordinaires au sens de l’article 82A de la loi sur l’organisation judiciaire, du 26 septembre 2010.<sup>(86)</sup>
+### Art. 116A<sup>(92)</sup> <a id="art-116a"></a>
 
 ### Art. 117 Bulletin <a id="art-117"></a>
 
@@ -1219,11 +1209,9 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 <sup>3</sup> Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
 
-<sup>4</sup> Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. L’article 116A, alinéas 1 et 3, de la présente loi est applicable.<sup>(73)</sup>
+<sup>4</sup> Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.<sup>(92)</sup>
 
-<sup>5</sup> Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.<sup>(73)</sup>
-
-<sup>6</sup> Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections<sup>(34)</sup>, au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).<sup>(73)</sup>
+<sup>5</sup> Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections<sup>(34)</sup>, au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).<sup>(92)</sup>
 
 ### Art. 124<sup>(17)</sup> Bulletins <a id="art-124"></a>
 
@@ -1599,7 +1587,15 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
-- a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03.1985 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
+- a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
+- 1. n.t. : 2/d 16.09.1983 01.01.1984
+- 2. a. : 169 17.01.1985 16.03.1985
+- 3. n.t. : 180/2 12.09.1985 01.01.1986
+- 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146
+- 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992
+- 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993
+- 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993
+- 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
 - a. : 2, 4, 7, 16, 35, 44, 46, 47, 49/2, 59/3, 60, 61/2, 61/3, 68, 69, 70, 71/3, 97, 157, 174, 183/a 4°, 183/a 7°, 183/b 10. n. : (d. : 24/4 >> 24/5) 24/4, 54/3 30.03.1995 01.01.1997 11. n.t. : 19/1, 22, 30/1, 30/2 25.04.1997 01.01.1998 12. n.t. : 93/1 23.01.1998 21.03.1998 13. n.t. : 54/3 05.11.1998 31.12.1998 14. n. : titre V, 192; n.t. : 120/1 17.12.1998 27.02.1999 15. n. : (d. : 126/2 >> 126/3) 126/2; 25.02.1999 01.05.1999 n.t. : 126/1, 128, 132/2b, 147;
 - a. : 192 16. n.t. : 86/1c, 89/1 phr. 1, 91/1, 91/2 20.05.1999 10.07.1999 17. n. : sous-notes du paragraphe 6 de la 11.06.1999 16.10.1999 section 2 du chap. II du titre II; n.t. : 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140;
 - a. : 141, 142, 143, 144, 145, 146, 147, 148 18. n.t. : 180 11.06.1999 01.01.2000 19. n. : 29A 24.06.1999 21.08.1999 20. n.t. : 52, 53, 54 14.04.2000 10.06.2000 21. n.t. : 51/2, 55; a. : 51/3, 51/4, 51/5 14.04.2000 10.06.2000 22. n. : 66/5, 67/3, 67/4; n.t. : 57 01.12.2000 22.01.2001 23. n. : (d. : 24/5 >> 24/8) 24/5, 24/6, 24/7; 23.03.2001 19.05.2001 n.t. : 24/4, 54/4, 116 24. n. : titre V, 192; n.t. : 62/1 30.08.2001 01.01.2002 25. n.t. : 72 05.10.2001 01.03.2002 26. n. : (d. : 30/2-3 >> 30/5-6) 30/2, 30/3, 29.11.2001 01.02.2002 30/4; n.t. : 30/1 27. n.t. : 117/1 25.01.2002 23.03.2002 28. n.t. : 103/2 26.04.2002 22.06.2002 29. n.t. : 4°cons., 119/1; 20.09.2002 16.11.2002 a. : chap. IV du titre II, 178 30. n. : (d. : 119/3 >> 119/4) 119/3 14.11.2003 30.12.2003 31. n. : paragraphe 7, 141, 142, 143 10.06.2005 26.01.2006 32. n.t. : 3 27.01.2006 25.03.2006 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; 17.11.2006 27.01.2007 a. : 187 34. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1, 37/2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; 14.06.2007 28.08.2007 n.t. : 53/1 36. n.t. : 119/1 30.11.2007 29.01.2008 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du 27.08.2009 01.01.2010 titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
@@ -1611,4 +1607,4 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 - a. : 60/10 70. n. : (d. : 53/2-3 >> 53/3-4) 53/2 29.01.2016 30.03.2016 71. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3; 01.09.2016 05.11.2016 n.t. : 85A/1, 85A/2 72. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 04.11.2016 14.01.2017 193/6; n.t. : 3°cons., 4°cons., 4/2, 4/3, 13/2, 17/2, 24/4 phr. 1, 24/5 phr. 1, 52, 54, 60, 62/4, 89/4, 100A/2, 192;
 - a. : 188/2 (d. : 188/3 >> 188/2) 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 25.11.2016 28.01.2017 123/4, 127A, 193/7, 193/8; n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140;
 - a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138 74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, 31.01.2019 09.02.2019 (d. : 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2 85. n. : (d. : 53/4-5 >> 53/5-6) 53/4 28.01.2022 01.06.2023 86. n. : 116A/4 20.05.2022 20.08.2022 87. n. : 29B, 29C, 29D, 29E, 29F, 187A, 14.10.2022 10.12.2022 193/9, 193/10; n.t. : 28, 29A, 83C/1 88. n.t. : 24/2; a. : 149/2 14.10.2022 10.12.2022 89. n.t. : 120/2, 140/1, 140/2; a. : 121 03.11.2022 01.01.2024 90. n.t. : 32, 86/1a, paragraphe 3 de la 03.03.2023 01.06.2025 section 2 du chap. II du titre II, 103, 106/1, 106/2, 106/4, 172;
-- a. : 104 91. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3)
+- a. : 104 91. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (45/3) 92. a. : 116A, 123/4 (d. : 123/5-6 >> 123/4-5) 23.01.2025 01.07.2025

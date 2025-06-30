@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2025-06-14"
+version_date: "2025-07-01"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -953,9 +953,7 @@ La Cour constitutionnelle :
 
 <sup>2</sup> Une minorité de ses membres est issue du pouvoir judiciaire.
 
-### Art. 127 Préavis <a id="art-127"></a>
-
-Avant chaque élection du pouvoir judiciaire, le Conseil supérieur de la magistrature évalue les compétences des candidates et candidats. Il formule un préavis.
+### Art. 127<sup>(24)</sup> <a id="art-127"></a>
 
 ## Chapitre IV Cour des comptes
 
@@ -1109,7 +1107,9 @@ Les communes sont soumises à la surveillance du Conseil d’Etat, qui veille à
 
 <sup>3</sup> Il soutient les mesures d’hospitalité, de concertation, de sensibilisation et d’éducation permettant d’assurer une bonne entente au sein de la population.
 
-## Titre VI Tâches et finances publiques Chapitre I Dispositions générales 
+## Titre VI Tâches et finances publiques
+
+## Chapitre I Dispositions générales
 
 ### Art. 148 Principes <a id="art-148"></a>
 
@@ -1699,9 +1699,7 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
 
-## Titre VII Dispositions finales et transitoires
-
-## Chapitre I Dispositions générales
+## Titre VII Dispositions finales et transitoires Chapitre I Dispositions générales 
 
 ### Art. 224 Entrée en vigueur <a id="art-224"></a>
 
@@ -1839,3 +1837,4 @@ n.t. : 168/3
 | 21. n. : 7A | 03.03.2024 | 23.03.2024 |
 | 22. n. : 210A | 09.06.2024 | 06.07.2024 |
 | 23. n.t. : 71/1, 77/1 | 18.05.2025 | 14.06.2025 |
+| 24. a. : 127 | 18.05.2025 | 01.07.2025 |
