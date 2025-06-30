@@ -4,7 +4,7 @@ nr: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 short: "LTRPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31475"
-version_date: "2022-08-20"
+version_date: "2025-07-01"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -53,22 +53,19 @@ Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent
 - c)  les juges assesseurs;
 - d)  les procureurs extraordinaires.<sup>(1)</sup>
 
-## Titre II Indemnité en cas de non-réelection
+### Titre II<sup>(2)</sup> Indemnité en cas de non-élection ou de démission
 
-### Art. 5 Principe <a id="art-5"></a>
+#### Art. 5 Principe <a id="art-5"></a>
 
 <sup>1</sup> Le magistrat qui n'est pas réélu a droit à une indemnité de départ.
 
-<sup>2</sup> Il en va de même :
-
-- a)  si le magistrat renonce à se porter candidat alors que le conseil supérieur de la magistrature a préavisé défavorablement sa candidature;
-- b)  à titre exceptionnel, si le magistrat démissionne, que les circonstances le justifient et que le conseil supérieur de la magistrature émet un préavis en ce sens.
+<sup>2</sup> Il en va de même, à titre exceptionnel, si le magistrat démissionne, que les circonstances le justifient et que le conseil supérieur de la magistrature émet un préavis en ce sens.<sup>(2)</sup>
 
 <sup>3</sup> La commission de gestion du pouvoir judiciaire fixe l'indemnité selon les circonstances du cas d'espèce, plus particulièrement l'âge du magistrat, le nombre d'années de magistrature, ses chances sur le marché du travail, sa situation personnelle et financière et ses charges d'entretien familiales.
 
 <sup>4</sup> L'indemnité ne peut en aucun cas excéder 12 mois de traitement, respectivement 24 mois pour le procureur général.
 
-### Art 6 Modalités <a id="art-6"></a>
+#### Art 6 Modalités <a id="art-6"></a>
 
 <sup>1</sup> L'indemnité de départ est exprimée en « mois de traitement ».
 
@@ -294,3 +291,4 @@ La présente loi entre en vigueur le 1<sup>er</sup> juin 2014.
 Modifications :
 
 - 1. n. : 4/d; n.t. : 4 (note) 20.05.2022 20.08.2022
+- 2. n.t. : titre II, 5/2 23.01.2025 01.07.2025
