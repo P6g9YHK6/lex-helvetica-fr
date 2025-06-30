@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2024-08-27"
+version_date: "2025-07-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -83,7 +83,8 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 - d)  est titulaire du brevet d’avocat;
 - e)  possède 3 ans au moins de pratique professionnelle utile au poste, stage d’avocat non compris;
 - f)   jouit d’une bonne réputation et ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité ou à l’honneur;<sup>(11)</sup>
-- g)  ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite.<sup>(11)</sup>
+- g)  ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite;<sup>(11)</sup>
+- h)  n’a pas été relevée de sa charge par le conseil supérieur de la magistrature durant les 10 années précédant l’élection judiciaire visée et n’a pas été destituée par le conseil.<sup>(52)</sup>
 
 <sup>2</sup> Les exigences posées à l’alinéa 1, lettres b à g, ne s’appliquent pas aux procureurs extraordinaires.<sup>(40)</sup>
 
@@ -225,9 +226,9 @@ Les magistrats sont soumis à la surveillance du conseil supérieur de la magist
 
 <sup>1</sup> Le conseil veille au bon fonctionnement des juridictions.
 
-<sup>2</sup> Il s’assure notamment que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.
+<sup>2</sup> Il s’assure que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.<sup>(52)</sup>
 
-<sup>3</sup> Il évalue en outre les compétences des candidats à un poste de magistrat et formule des préavis.<sup>(17)</sup>
+<sup>3</sup> Il s’assure en outre que les magistrats sont aptes à exercer leur charge.<sup>(52)</sup>
 
 ###### Art. 17 Composition du conseil <a id="art-17"></a>
 
@@ -271,7 +272,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>3</sup> Il statue à la majorité simple. En cas d’égalité, la voix du président est prépondérante.
 
-<sup>4</sup> Le président de juridiction à laquelle appartient le magistrat mis en cause participe à la délibération avec voix consultative, même lorsqu’il est par ailleurs membre du conseil.
+<sup>4</sup> Le président de la juridiction à laquelle appartient le magistrat concerné participe à la délibération avec voix consultative, même lorsqu’il est par ailleurs membre du conseil.<sup>(52)</sup>
 
 <sup>5</sup> Le conseil délibère à huis clos.
 
@@ -281,10 +282,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>1</sup> Le conseil se réunit sur convocation de son président ou lorsque 3 de ses membres le demandent.
 
-<sup>2</sup> Le président convoque le conseil notamment lorsque :
-
-- a)  il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard du magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21;
-- b)  le conseil est saisi d’une demande de préavis selon l’article 22.
+<sup>2</sup> Le président convoque le conseil notamment lorsqu’il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard du magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21.<sup>(52)</sup>
 
 ###### Art. 19<sup>(27)</sup> Procédure devant le conseil <a id="art-19"></a>
 
@@ -294,9 +292,9 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>3</sup> Le conseil peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres.
 
-<sup>4</sup> Le conseil ne peut prononcer une sanction disciplinaire sans avoir auparavant entendu le magistrat mis en cause, ainsi que le plaignant, lesquels peuvent se faire assister d’un avocat.
+<sup>4</sup> Le conseil ne peut prononcer une sanction disciplinaire ou une mesure sans avoir auparavant entendu le magistrat concerné, qui peut se faire assister d’un avocat.<sup>(52)</sup>
 
-<sup>5</sup> Les décisions sont communiquées au dénonciateur, pour information.
+<sup>5</sup> Les dispositifs des décisions rendues en matière disciplinaire sont communiqués aux dénonciateurs, pour information.<sup>(52)</sup>
 
 ###### Art. 20 Sanctions disciplinaires <a id="art-20"></a>
 
@@ -313,23 +311,20 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>4</sup> Le conseil prononce les sanctions précitées et pourvoit à leur exécution.
 
-###### Art. 21 Mesures <a id="art-21"></a>
+###### Art. 21<sup>(52)</sup> Mesures <a id="art-21"></a>
 
-<sup>1</sup> Le conseil relève de sa charge tout magistrat qui :
+<sup>1</sup> Le conseil s’assure que les magistrats, en tout temps :
 
-- a)  ne remplit pas ou ne remplit plus les conditions d’éligibilité;
-- b)  est frappé par un motif d’incompatibilité;
-- c)  est incapable de l’exercer, notamment en raison de son état de santé.
+- a)  remplissent les conditions d’éligibilité;
+- b)  respectent les règles d’incompatibilité;
+- c)  sont capables d’exercer leur charge, notamment à raison de leur état de santé;
+- d)  disposent des compétences nécessaires.
 
-<sup>2</sup> Le conseil peut enjoindre un magistrat de compléter sa formation professionnelle.
+<sup>2</sup> Le conseil peut enjoindre à un magistrat de rétablir une situation conforme, notamment en complétant sa formation professionnelle, ou prendre toute mesure à cet effet.
 
-###### Art. 22<sup>(17)</sup> Préavis <a id="art-22"></a>
+<sup>3</sup> Lorsqu’aucune mesure n’est propre à rétablir une situation conforme ou que les mesures prises ont échoué, le conseil relève le magistrat de sa charge.
 
-<sup>1</sup> Celui qui sollicite le préavis du conseil supérieur de la magistrature indique s’il entend briguer un poste de magistrat titulaire, de juge suppléant, de juge assesseur, de juge prud’homme, de juge conciliateur ou de juge conciliateur-assesseur du Tribunal des prud’hommes.<sup>(28)</sup>
-
-<sup>2</sup> Le préavis porte sur les compétences du candidat et son aptitude à devenir magistrat ou à être élu ou réélu dans la catégorie de fonction concernée. Lorsque le préavis est négatif, il est sommairement motivé et mentionne la position du candidat. Ce dernier doit avoir été préalablement entendu par le conseil et peut se faire assister d’un avocat. Lorsque le préavis porte sur un magistrat en fonction, il mentionne les sanctions disciplinaires prononcées contre lui depuis la dernière élection des magistrats du pouvoir judiciaire et les procédures disciplinaires en cours.<sup>(27)</sup>
-
-<sup>3</sup> La participation d’un membre du conseil à une procédure de préavis ne constitue pas une cause ultérieure de récusation.<sup>(27)</sup>
+###### Art. 22<sup>(52)</sup> <a id="art-22"></a>
 
 ###### Art. 23 Rapport annuel <a id="art-23"></a>
 
@@ -384,9 +379,10 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 
 - a)  attribue les procédures et modifie s’il y a lieu les dispositions prises à cet égard;
 - b)  veille à ce que les magistrats du tribunal remplissent leur charge avec dignité, rigueur, assiduité, diligence et humanité;
-- c)  veille au bon fonctionnement de la juridiction et à l’avancement des procédures;
-- d)  convoque la séance plénière du tribunal;
-- e)  exerce les autres attributions que la loi lui confère.
+- c)  signale au conseil supérieur de la magistrature les situations susceptibles de relever de sa compétence;<sup>(52)</sup>
+- d)  veille au bon fonctionnement de la juridiction et à l’avancement des procédures;<sup>(52)</sup>
+- e)  convoque la séance plénière du tribunal;<sup>(52)</sup>
+- f)   exerce les autres attributions que la loi lui confère.<sup>(52)</sup>
 
 <sup>5</sup> Le vice-président exerce, dans les limites du règlement de la juridiction, les compétences qui lui sont déléguées par le président.<sup>(11)</sup>
 
@@ -848,12 +844,13 @@ Le Ministère public est doté :
 - a)  définit la politique présidant à la poursuite des infractions;
 - b)  attribue les procédures et modifie s’il y a lieu les dispositions prises à cet égard;
 - c)  veille à ce que les magistrats du Ministère public remplissent leur charge avec dignité, rigueur, assiduité, diligence et humanité;
-- d)  veille au bon fonctionnement du Ministère public et à l’avancement des procédures;
-- e)  édicte le règlement de la juridiction;
-- f)   arrête entre 3 et 5 le nombre des premiers procureurs et la composition des sections;
-- g)  désigne parmi les procureurs ou premiers procureurs ceux qui sont chargés d’exercer les fonctions de procureur des mineurs;
-- h)  convoque la séance plénière du Ministère public;
-- i)   exerce les autres attributions que la loi lui confère.
+- d)  signale au conseil supérieur de la magistrature les situations susceptibles de relever de sa compétence;<sup>(52)</sup>
+- e)  veille au bon fonctionnement du Ministère public et à l’avancement des procédures;<sup>(52)</sup>
+- f)   édicte le règlement de la juridiction;<sup>(52)</sup>
+- g)  arrête entre 3 et 5 le nombre des premiers procureurs et la composition des sections;<sup>(52)</sup>
+- h)  désigne parmi les procureurs ou premiers procureurs ceux qui sont chargés d’exercer les fonctions de procureur des mineurs;<sup>(52)</sup>
+- i)   convoque la séance plénière du Ministère public;<sup>(52)</sup>
+- j)   exerce les autres attributions que la loi lui confère.<sup>(52)</sup>
 
 <sup>3</sup> Il exerce les compétences prévues à l’alinéa 2, lettres e, f et g, après avoir consulté la séance plénière du Ministère public.
 
@@ -870,7 +867,7 @@ Le Ministère public est doté :
 
 #### Art. 81 Compétences des premiers procureurs <a id="art-81"></a>
 
-<sup>1</sup> Le règlement de la juridiction arrête l’étendue de la délégation des compétences du procureur général aux premiers procureurs. Les compétences visées de l’article 79, alinéa 2, lettres a, e, f et g, ne peuvent pas être déléguées.
+<sup>1</sup> Le règlement de la juridiction arrête l’étendue de la délégation des compétences du procureur général aux premiers procureurs. Les compétences visées de l’article 79, alinéa 2, lettres a, f, g et h, ne peuvent pas être déléguées.<sup>(52)</sup>
 
 <sup>2</sup> Les premiers procureurs traitent en outre les procédures qui leurs sont attribuées.
 
@@ -1052,9 +1049,7 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
-###### Titre IV<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant
-
-###### Chapitre I<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant
+###### Titre IV<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant Chapitre I<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant 
 
 ###### Art. 103<sup>(12)</sup> Dotation <a id="art-103"></a>
 
@@ -1490,7 +1485,7 @@ La Cour d’appel du pouvoir judiciaire connaît des recours dirigés contre les
 
 <sup>1</sup> La procédure devant la Cour d’appel du pouvoir judiciaire est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
-<sup>2</sup> Dans le cas visé à l’article 138, lettre a, la Cour d’appel du pouvoir judiciaire transmet une copie de son arrêt au dénonciateur.<sup>(27)</sup>
+<sup>2</sup> Dans le cas visé à l’article 138, lettre a, les dispositifs des arrêts rendus en matière disciplinaire sont communiqués aux dénonciateurs, pour information.<sup>(52)</sup>
 
 <sup>3</sup> La chancellerie d’Etat tient le greffe de la Cour d’appel du pouvoir judiciaire.
 
@@ -1691,3 +1686,4 @@ Modifications et commentaire :
 | 49. n.t. : 103/1 | 21.06.2024 21.06.2024 |
 | 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1 | 21.06.2024 21.06.2024 |
 | 51. n.t. : rectification selon 7C/1, B 2 05 (120/3) | 27.08.2024 27.08.2024 |
+| 52. n. : 5/1h, (d. : 29/4c-e >> 29/4d-f) 29/4c, (d. : 79/2d-i >> 79/2e-j) 79/2d; n.t. : 16/2, 16/3, 18/4, 18A/2, 19/4, 19/5, 21, 81/1, 139/2; a. : 22 | 23.01.2025 01.07.2025 |
