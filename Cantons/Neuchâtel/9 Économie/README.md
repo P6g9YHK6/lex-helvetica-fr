@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
+![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
 
 ## Domaines
 
@@ -12,6 +12,6 @@
 | [91](91%20Agriculture/) | Agriculture | <details><summary>23 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/910%20Dispositions%20g%C3%A9n%C3%A9rales/">910</a> Dispositions générales (3)<br>📂 <a href="91%20Agriculture/913%20Am%C3%A9liorations%20fonci%C3%A8res/">913</a> Améliorations foncières (2)<br>📂 <a href="91%20Agriculture/915%20Recherche%20agricole/">915</a> Recherche agricole (1)<br>📂 <a href="91%20Agriculture/916%20Production/">916</a> Production (17)</details> |
 | [92](92%20For%C3%AAts/) | Forêts – Chasse – Pêche | <details><summary>19 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts/921%20For%C3%AAts/">921</a> Forêts (6)<br>📂 <a href="92%20For%C3%AAts/922%20Chasse/">922</a> Chasse (8)<br>📂 <a href="92%20For%C3%AAts/923%20P%C3%AAche/">923</a> Pêche (5)</details> |
 | [93](93%20Industrie%20et%20artisanat/) | Industrie et artisanat | <details><summary>15 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20artisanat/931%20Mines%20et%20carri%C3%A8res/">931</a> Mines et carrières (2)<br>📂 <a href="93%20Industrie%20et%20artisanat/933%20Services/">933</a> Services (13)</details> |
-| [94](94%20Commerce/) | Commerce | <details><summary>16 actes, voir le contenu</summary>📂 <a href="94%20Commerce/941%20Police%20du%20commerce/">941</a> Police du commerce (14)<br>📂 <a href="94%20Commerce/944%20Commerce%20des%20armes%20et%20des%20munitions/">944</a> Commerce des armes et des munitions (2)</details> |
+| [94](94%20Commerce/) | Commerce | <details><summary>14 actes, voir le contenu</summary>📂 <a href="94%20Commerce/941%20Police%20du%20commerce/">941</a> Police du commerce (12)<br>📂 <a href="94%20Commerce/944%20Commerce%20des%20armes%20et%20des%20munitions/">944</a> Commerce des armes et des munitions (2)</details> |
 | [96](96%20Assurance/) | Assurance | <details><summary>3 actes, voir le contenu</summary>📂 <a href="96%20Assurance/961%20Caisse%20cantonale%20d%27assurance%20populaire/">961</a> Caisse cantonale d&#x27;assurance populaire (3)</details> |
 | [99](99%20Aide%20humanitaire%20et%20coop%C3%A9ration%20au%20d%C3%A9veloppement/) | Aide humanitaire et coopération au développement | <details><summary>1 actes, voir le contenu</summary>📄 <a href="99%20Aide%20humanitaire%20et%20coop%C3%A9ration%20au%20d%C3%A9veloppement/991%20Loi%20sur%20l%27aide%20humanitaire%20et%20la%20coop%C3%A9ration%20au%20d%C3%A9veloppement.md">991</a> Loi sur l&#x27;aide humanitaire et la coopération au développement</details> |
