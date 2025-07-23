@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.730.0](0.730.0%20Trait%C3%A9%20sur%20la%20Charte%20de%20l%27%C3%A9nergie%20%281994%29.md) | Traité du 17 décembre 1994 sur la Charte de l'énergie (avec annexes, décisions et acte final) |  | 1998-04-16 | 2024-12-03 ([RO 2026 145](https://fedlex.data.admin.ch/eli/oc/2026/145)) |
+| [0.730.0](0.730.0%20Trait%C3%A9%20sur%20la%20Charte%20de%20l%27%C3%A9nergie%20%281994%29.md) | Traité du 17 décembre 1994 sur la Charte de l'énergie (avec annexes, décisions et acte final) |  | 1998-04-16 | 2025-07-24 ([RO 2025 482](https://fedlex.data.admin.ch/eli/oc/2025/482)) |
 | [0.730.01](0.730.01%20Protocole%20de%20la%20Charte%20de%20l%27%C3%A9nergie%20sur%20l%27efficacit%C3%A9%20%C3%A9nerg%C3%A9tique%20et%20les%20aspects%20environnementaux%E2%80%A6%20%281994%29.md) | Protocole du 17 décembre 1994 de la Charte de l'énergie sur l'efficacité énergétique et les aspects environnementaux connexes |  | 1998-04-16 | 2024-04-11 ([RO 2024 159](https://fedlex.data.admin.ch/eli/oc/2024/159)) |
 | [0.730.1](0.730.1%20Accord%20relatif%20%C3%A0%20un%20programme%20international%20de%20l%27%C3%A9nergie%20%281974%29.md) | Accord du 18 novembre 1974 relatif à un programme international de l'énergie (avec annexe) |  | 1976-01-19 | 2024-06-18 ([RO 2024 292](https://fedlex.data.admin.ch/eli/oc/2024/292)) |
