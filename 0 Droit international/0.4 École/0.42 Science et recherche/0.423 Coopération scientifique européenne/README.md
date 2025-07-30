@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.423.137.1](0.423.137.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20ICOS%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.138](0.423.138%20Statuts%20du%20Consortium%20pour%20l%E2%80%99infrastructure%20europ%C3%A9enne%20de%20recherche%20%E2%80%93%20Enqu%C3%AAte%20sociale%E2%80%A6%20%28ERIC%20ESS%29.md) | Statuts du Consortium pour l’infrastructure européenne de recherche – Enquête sociale européenne du 11 juin 2025 (ERIC ESS) |  | 2025-05-05 | 2025-05-05 ([RO 2025 456](https://fedlex.data.admin.ch/eli/oc/2025/456)) |
 | [0.423.138.1](0.423.138.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20ERIC%20ESS%20%282025%29.md) | Déclaration de la Suisse du 16 avril 2025 sur son adhésion à ERIC ESS |  | 2025-05-05 | 2025-05-05 ([RO 2025 423](https://fedlex.data.admin.ch/eli/oc/2025/423)) |
+| [0.423.139.1](0.423.139.1%20Statuts%20de%20l%E2%80%99ERIC%20Cherenkov%20Telescope%20Array%20Observatory%20%28ERIC%20CTAO%29.md) | Statuts de l’ERIC Cherenkov Telescope Array Observatory du 26 juin 2025 (ERIC CTAO) |  | 2025-07-31 | 2025-07-31 ([RO 2025 623](https://fedlex.data.admin.ch/eli/oc/2025/623)) |
 | [0.423.139.2](0.423.139.2%20Statuts%20de%20l%E2%80%99ERIC%20ACTRIS%20%282025%29.md) | Statuts de l’ERIC ACTRIS du 12 juin 2025 |  | 2025-06-02 | 2025-06-02 ([RO 2025 629](https://fedlex.data.admin.ch/eli/oc/2025/629)) |
 | [0.423.139.21](0.423.139.21%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20l%27ERIC%20ACTRIS%20%282025%29.md) | Déclaration de la Suisse du 16 avril 2025 sur son adhésion à l'ERIC ACTRIS |  | 2025-06-02 | 2025-06-02 ([RO 2025 655](https://fedlex.data.admin.ch/eli/oc/2025/655)) |
 | [0.423.139.3](0.423.139.3%20Statuts%20de%20l%E2%80%99ERIC%20CLARIN%20%282025%29.md) | Statuts de l’ERIC CLARIN du 1<sup>er</sup> juin 2025 |  | 2025-05-01 | 2025-05-01 ([RO 2025 457](https://fedlex.data.admin.ch/eli/oc/2025/457)) |
