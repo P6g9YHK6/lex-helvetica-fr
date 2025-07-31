@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2025-01-01"
+version_date: "2025-08-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -807,11 +807,11 @@ La présentation des comptes repose sur le principe du produit brut, de la compt
 
 <sup>1</sup> Les capitaux de tiers et du patrimoine financier sont évalués à la valeur nominale.
 
-<sup>2</sup> Les immobilisations du patrimoine financier sont évaluées au coût d'acquisition lors du premier établissement du bilan. En l’absence de charges, l’établissement du bilan se fait à la valeur vénale au moment de l’entrée. Des évaluations ultérieures se font à la valeur vénale à la date de clôture du bilan, les placements financiers étant ajustés systématiquement chaque année et les autres immobilisations périodiquement, au minimum tous les cinq ans.
+<sup>2</sup> Les immobilisations du patrimoine financier sont évaluées au coût d'acquisition lors du premier établissement du bilan. En l’absence de charges, l’établissement du bilan se fait à la valeur vénale au moment de l’entrée. Des évaluations ultérieures se font à la valeur vénale à la date de clôture du bilan, les placements financiers étant ajustés systématiquement chaque année. Les autres immobilisations peuvent être réévaluées périodiquement.
 
-<sup>3</sup> Si une diminution durable de la valeur est prévisible sur une position du patrimoine financier, la valeur portée au bilan sera ajustée.
+<sup>3</sup> Si une diminution durable de la valeur est constatée sur une position du patrimoine financier, la valeur portée au bilan est ajustée.
 
-[^art_55-1]: Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+[^art_55-1]: Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et L du 24 juin 2025 (FO 2025 N° 27) avec effet au 1er août 2025 
 
 #### Evaluation et amortissement du patrimoine administratif
 
@@ -819,13 +819,13 @@ La présentation des comptes repose sur le principe du produit brut, de la compt
 
 <sup>1</sup> Les immobilisations dans le patrimoine administratif sont inscrites au bilan au coût d'acquisition ou de production. En l’absence de coûts ou si aucun prix n’a été payé, la valeur vénale est portée au bilan à titre de coût d'acquisition. Les participations détenues dans les institutions visées par l'article 2, alinéa 3, et inscrites au patrimoine administratif sont évaluées à la valeur nominale.
 
-<sup>2</sup> Les immobilisations du patrimoine administratif dont la valeur diminue en raison de l'utilisation sont amorties par catégorie de placements en fonction de leur durée d’utilité. Les amortissements sont linéaires et prennent effet dès la mise en exploitation de l’investissement. La tenue d’une comptabilité des immobilisations est obligatoire. Le Conseil d’Etat en règle les modalités.
+<sup>2</sup> Les immobilisations du patrimoine financier sont évaluées au coût d’acquisition lors du premier établissement du bilan. En l’absence de charges, l’établissement du bilan se fait à la valeur vénale au moment de l’entrée. Des évaluations ultérieures se font à la valeur vénale à la date de clôture du bilan, les placements financiers étant ajustés systématiquement chaque année. Les autres immobilisations peuvent être réévaluées périodiquement.
 
-<sup>3</sup> Les amortissements supplémentaires sont prohibés.
+<sup>3</sup> Si une diminution durable de la valeur est constatée sur une position du patrimoine financier, la valeur portée au bilan est ajustée.
 
-<sup>4</sup> Si une diminution durable de la valeur est prévisible sur un poste du patrimoine administratif, sa valeur au bilan sera ajustée.
+<sup>4</sup> Si une diminution durable de la valeur est constatée sur un poste du patrimoine administratif, sa valeur au bilan est ajustée.
 
-[^art_56-1]: Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019 et L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 
+[^art_56-1]: Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019, L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et L du 24 juin 2025 (FO 2025 N° 27) avec effet au 1er août 2025 
 
 ### Chapitre 3 Consolidation 
 
