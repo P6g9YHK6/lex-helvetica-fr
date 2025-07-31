@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [431.0.1](431.0.1%20Loi%20sur%20l%27Universit%C3%A9%20%28LUni%29.md) | Loi sur l'Université | LUni | 1998-04-01 | 2023-09-01 ([FR 2023_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9153/pdf_file)) |
+| [431.0.1](431.0.1%20Loi%20sur%20l%27Universit%C3%A9%20%28LUni%29.md) | Loi sur l'Université | LUni | 1998-04-01 | 2025-08-01 ([FR 2023_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9153/pdf_file)) |
 | [431.0.10](431.0.10%20Actes%20adopt%C3%A9s%20par%20les%20organes%20de%20l%27Universit%C3%A9%20de%20Fribourg.md) | Actes adoptés par les organes de l'Université de Fribourg |  | 2020-03-01 | 2020-03-01 |
 | [431.0.16](431.0.16%20Ordonnance%20concernant%20la%20taxe%20d%27inscription%20des%20%C3%A9tudiants%20et%20%C3%A9tudiantes%20et%20des%20auditeurs%E2%80%A6.md) | Ordonnance concernant la taxe d'inscription des étudiants et étudiantes et des auditeurs et auditrices de l'Université de Fribourg |  | 2010-01-01 | 2024-11-15 ([FR 2024_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10785/pdf_file)) |
 | [431.0.18](431.0.18%20Convention%20entre%20les%20Ev%C3%AAques%20suisses%2C%20d%E2%80%99une%20part%2C%20et%20le%20Conseil%20d%E2%80%99Etat%20du%20canton%20de%20Fribourg%E2%80%A6.md) | Convention entre les Evêques suisses, d’une part, et le Conseil d’Etat du canton de Fribourg, d’autre part, relative au développement de l’Université de Fribourg et à sa consolidation financière |  | 1949-09-02 | 1978-06-20 |
