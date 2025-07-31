@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [721.100](721.100%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20des%20cours%20d%27eau%20%28Loi%20sur%20l%E2%80%99am%C3%A9nagement%20des%20cours%20d%E2%80%99eau%2C%20LACE%29.md) | Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau (Loi sur l’aménagement des cours d’eau, LACE) |  | 1993-01-01 | 2022-01-01 ([RO 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
+| [721.100](721.100%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20des%20cours%20d%27eau%20%28Loi%20sur%20l%E2%80%99am%C3%A9nagement%20des%20cours%20d%E2%80%99eau%2C%20LACE%29.md) | Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau (Loi sur l’aménagement des cours d’eau, LACE) |  | 1993-01-01 | 2025-08-01 ([RO 2025 430](https://fedlex.data.admin.ch/eli/oc/2025/430)) |
 | [721.100.1](721.100.1%20Ordonnance%20sur%20l%27am%C3%A9nagement%20des%20cours%20d%27eau%20%28OACE%29%20%281994%29.md) | Ordonnance du 2 novembre 1994 sur l'aménagement des cours d'eau (OACE) | OACE | 1994-12-01 | 2016-01-01 ([RO 2015 427](https://fedlex.data.admin.ch/eli/oc/2015/63)) |
 | [721.101](721.101%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20ouvrages%20d%27accumulation%20%28LOA%29.md) | Loi fédérale du 1<sup>er</sup> octobre 2010 sur les ouvrages d'accumulation (LOA) | LOA | 2013-01-01 | 2023-07-01 ([RO 2023 259](https://fedlex.data.admin.ch/eli/oc/2023/259)) |
 | [721.101.1](721.101.1%20Ordonnance%20sur%20les%20ouvrages%20d%E2%80%99accumulation%20%28OSOA%29.md) | Ordonnance du 23 novembre 2022 sur les ouvrages d’accumulation (OSOA) | OSOA | 2023-01-01 | 2023-01-01 ([RO 2022 821](https://fedlex.data.admin.ch/eli/oc/2022/821)) |
