@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [451](451%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20nature%20et%20du%20paysage%20%28LPN%29.md) | Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN) | LPN | 1967-01-01 | 2022-01-01 ([RO 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
+| [451](451%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20nature%20et%20du%20paysage%20%28LPN%29.md) | Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN) | LPN | 1967-01-01 | 2025-08-01 ([RO 2025 429](https://fedlex.data.admin.ch/eli/oc/2025/429)) |
 | [451.1](451.1%20Ordonnance%20sur%20la%20protection%20de%20la%20nature%20et%20du%20paysage%20%28OPN%29.md) | Ordonnance du 16 janvier 1991 sur la protection de la nature et du paysage (OPN) | OPN | 1991-02-01 | 2017-06-01 ([RO 2017 2815](https://fedlex.data.admin.ch/eli/oc/2017/290)) |
 | [451.11](451.11%20Ordonnance%20concernant%20l%27inventaire%20f%C3%A9d%C3%A9ral%20des%20paysages%2C%20sites%20et%20monuments%20naturels%20%28OIFP%29.md) | Ordonnance du 29 mars 2017 concernant l'inventaire fédéral des paysages, sites et monuments naturels (OIFP) | OIFP | 2017-06-01 | 2017-06-01 ([RO 2017 2815](https://fedlex.data.admin.ch/eli/oc/2017/290)) |
 | [451.12](451.12%20Ordonnance%20concernant%20l%27Inventaire%20f%C3%A9d%C3%A9ral%20des%20sites%20construits%20%C3%A0%20prot%C3%A9ger%20en%20Suisse%20%28OISOS%29.md) | Ordonnance du 13 novembre 2019 concernant l'Inventaire fédéral des sites construits à protéger en Suisse (OISOS) | OISOS | 2020-01-01 | 2025-05-01 ([RO 2025 170](https://fedlex.data.admin.ch/eli/oc/2025/170)) |
