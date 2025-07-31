@@ -4,7 +4,7 @@ nr: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 short: "AEPr"
 link: "https://www.lexfind.ch/fe/de/tol/31791"
-version_date: "2024-08-01"
+version_date: "2025-08-01"
 type: "Concordat"
 in_force_since: "2007-08-01"
 source_format: "pdf"
@@ -149,13 +149,13 @@ Lorsqu'un canton dénonce le présent accord, les obligations qu'il avait contra
 
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-## Annexe pour l’année scolaire 2024/2025<sup>(11)</sup>
+## Annexe pour l’année scolaire 2025/2026<sup>(12)</sup>
 
 ### 1. Offres et tarifs
 
 ## Offres Volume Remarques Tarif<sup>1</sup> annuel
 
-| Formations | 1 à 2,5 jours | 8 100 francs |
+| Formations | 1 à 2,5 jours | 8 200 francs |
 |---|---|---|
 | transitoires | d'école par |
 
@@ -163,7 +163,7 @@ semaine
 
 ## Offres Volume Remarques Tarif<sup>1</sup> annuel
 
-3 à 5 jours 15 700 francs d'école par semaine
+3 à 5 jours 15 800 francs d'école par semaine
 
 | Ecole | Leçons | 1 à 7 leçon(s) | 1 000 francs |
 |---|---|---|---|
@@ -171,28 +171,28 @@ semaine
 
 par an, à l'unité<sup>3</sup>
 
-| Temps partiel4 | Apprentissage | 8 100 francs |
+| Temps partiel4 | Apprentissage | 8 200 francs |
 |---|---|---|
 
 dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 OFPr
 
-| Plein temps | Ecoles de | 15 700 francs |
+| Plein temps | Ecoles de | 15 800 francs |
 |---|---|---|
 
 métiers, ESC, année d'apprentissage de base
 
-| Maturité | Plein temps sur | 15 700 francs |
+| Maturité | Plein temps sur | 15 800 francs |
 |---|---|---|
 | professionnelle | 1 an5 |
 
 post CFC
 
-En emploi, sur 8 100 francs
+En emploi, sur 8 200 francs
 
 |  | 2 ans5 |  |
 |---|---|---|
-| Cours interentreprises | Forfait par jour et par | Règlement du 16 septembre |
-| (CIE) | participant au | 2010 sur le |
+| Cours interentreprises | Forfait par jour et par | Règlement du 20 février 2018 |
+| (CIE) | participant au | sur le |
 
 www.csfp.ch
 
@@ -205,7 +205,7 @@ www.csfp.ch
 | intercantonaux | comptes de l'année précédente | les prestataires et la CSFP |  |
 |---|---|---|---|
 | Procédures de qualification7 | Forfait pour dépenses administratives Forfaits partiels | Procédure de qualification ordinaire relevant de l'art. 30 OFPr Procédure de | 150 francs par procédure max. |
-| par phase8 | validation des | 8 100 francs |
+| par phase8 | validation des | 8 200 francs |
 | acquis relevant de l'art. 31 OFPr | par procédure |
 
 ### 2. Date de référence
@@ -216,7 +216,7 @@ La date de référence pour la détermination du nombre d’élèves est fixée 
 
 Si la voie menant à la procédure de qualification est suivie dans le cadre d'une « formation professionnelle non formelle » telle que définie à l'article 17, alinéa 5, LFPr, c'est-à-dire « dans un autre cadre que celui d'une filière de formation réglementée »<sup>10</sup> ainsi que le prévoit l'article 32 OFPr (à savoir sans contrat d'apprentissage), le canton débiteur pour les offres et les tarifs définis à la section 1 de la présente annexe est celui du domicile civil de la personne concernée. Le jour de référence est le jour de l'admission à la procédure de qualification.
 
-<sup>1</sup> <sup>Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour</sup> les années 2018 à 2020. Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
+<sup>1</sup> <sup>Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour</sup> les années 2019 à 2021. Ces contributions incluent pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
 
 <sup>2</sup> <sup>Les tarifs couvrent l’intégralité de l’offre scolaire de base de la formation</sup> professionnelle initiale. Les prestations suivantes sont inclues et doivent donc être fournies gracieusement aux personnes en formation : – maturité professionnelle intégrée; – encadrement individuel (pour les formations AFP); – CIE (pour les formations à plein temps).
 
@@ -224,7 +224,7 @@ Si la voie menant à la procédure de qualification est suivie dans le cadre d'u
 
 <sup>4</sup> <sup>Dans les cas où l'enseignement professionnel et l'enseignement de la culture</sup> générale ont lieu dans deux endroits différents, en dehors des frontières cantonales, est exigible tout au plus le tarif ordinaire. Les cantons concernés règlent la répartition des contributions.
 
-<sup>5</sup> <sup>Autres types de formation : contribution au prorata de la durée (contribution pour</sup> toute la durée : 15 700 francs).
+<sup>5</sup> <sup>Autres types de formation : contribution au prorata de la durée (contribution pour</sup> toute la durée : 15 800 francs).
 
 <sup>6</sup> <sup>Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.</sup>
 
@@ -240,8 +240,8 @@ Si la voie menant à la procédure de qualification est suivie dans le cadre d'u
 
 Modifications :
 
-| 1. n.t. : annexes | 13.03.2008 01.08.2009 | |
-|---|---|---|
+| 1. n.t. : annexes | 13.03.2008 01.08.2009 |
+|---|---|
 | 2. n.t. : annexe pour l’année scolaire 2015/2016 | 25.10.2013 01.08.2015 |
 | 3. n.t. : annexe pour l’année scolaire 2016/2017 | 30.10.2014 01.08.2016 |
 | 4. n.t. : annexe pour l’année scolaire 2017/2018 | 30.10.2015 01.08.2017 |
@@ -252,8 +252,13 @@ Modifications :
 | 9. n.t. : annexe pour l’année scolaire 2022/2023 | 30.10.2020 01.08.2022 |
 | 10. n.t. : annexe pour l’année scolaire 2023/2024 | 21.10.2021 01.08.2023 |
 | 11. n.t. : annexe pour l’année scolaire 2024/2025 | 28.10.2022 01.08.2024 |
-| 1. Zoug | 26.09.2006 |
-| 2. Neuchâtel | 08.11.2006 |
+| 12. n.t. : annexe pour l’année scolaire | 26.10.2023 01.08.2025 |
+
+2025/2026
+
+| 1. Zoug | 26.09.2006 | voir art. 10 |
+|---|---|---|
+| 2. Neuchâtel | 08.11.2006 | voir art. 10 |
 | 3. Appenzell Rhodes-Intérieures | 20.11.2006 | voir art. 10 |
 | 4. Bâle-Campagne | 23.01.2007 | voir art. 10 |
 | 5. Tessin | 30.01.2007 | voir art. 10 |
