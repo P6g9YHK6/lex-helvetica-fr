@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2025-01-01"
+version_date: "2025-08-01"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -95,7 +95,19 @@ La liberté individuelle est garantie.
 
 Le sont notamment :
 
-le droit à la vie et à l'intégrité physique et morale; le droit au respect de la vie privée et du domicile; le droit de contracter mariage et celui d'avoir une vie de famille; le droit d'élever et d'éduquer ses enfants; la liberté de pensée, de conscience et de religion; la liberté d'avoir, d'exprimer et de diffuser des opinions, en particulier la liberté de presse; la liberté d'association, de réunion et de manifestation publique; la liberté d'étude et d'enseignement; la liberté de l'art et de la recherche; la liberté de choisir et d'exercer une profession; la liberté de commerce et d'industrie; la liberté d'établissement; la liberté d'accéder aux charges publiques.
+- a) le droit à la vie et à l'intégrité physique et morale;
+- b) le droit au respect de la vie privée et du domicile;
+- c) le droit de contracter mariage et celui d'avoir une vie de famille;
+- d) le droit d'élever et d'éduquer ses enfants;
+- e) la liberté de pensée, de conscience et de religion;
+- f) la liberté d'avoir, d'exprimer et de diffuser des opinions, en particulier la liberté de presse;
+- g) la liberté d'association, de réunion et de manifestation publique;
+- h) la liberté d'étude et d'enseignement;
+- i) la liberté de l'art et de la recherche;
+- j) la liberté de choisir et d'exercer une profession;
+- k) la liberté de commerce et d'industrie;
+- l) la liberté d'établissement;
+- m) la liberté d'accéder aux charges publiques.
 
 ### Protection juridique en général
 
@@ -1043,7 +1055,7 @@ La loi règle les modalités d'élection des autorités judiciaires, leur organi
 
 ##### Art. 109 <a id="art-109"></a>
 
-<sup>1</sup> Le territoire du Canton est divisé en trois districts : Delémont, Les Franches-Montagnes, Porrentruy.
+<sup>1</sup> Le territoire du Canton est divisé en quatre districts : Delémont, Les Franches-Montagnes, Porrentruy, Moutier.[^n16]
 
 <sup>2</sup> Les districts sont délimités par la loi.
 
@@ -1456,3 +1468,5 @@ Garantie fédérale accordée le 3 juin / 16 septembre 1996.
 [^n14]: Introduction de l'article 66a (Destitution). Acceptée en votation populaire le 18 juin 2023. Garantie fédérale accordée le 10 septembre / 18 septembre 2024.
 
 [^n15]: Abrogation de l'article 139 Acceptée en votation populaire le 22 septembre 2024 Entrée en vigueur le 1 er janvier 2025. Procédure de garantie fédérale en cours.
+
+[^n16]: Modification de l'article 109, alinéa 1 (Création du district de Moutier) Acceptée en votation populaire le 24 novembre 2024 Entrée en vigueur le 1 er août 2025. Procédure de garantie fédérale en cours.
