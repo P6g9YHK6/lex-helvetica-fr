@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -15,4 +15,3 @@
 | [832.11.1](832.11.1%20Arr%C3%AAt%C3%A9%20%C3%A9dictant%20la%20liste%20vaudoise%20des%20%C3%A9tablissements%20hospitaliers%20admis%20%C3%A0%20pratiquer%E2%80%A6%20%28AListeLAMal%29.md) | Arrêté édictant la liste vaudoise des établissements hospitaliers admis à pratiquer à la charge de l'assurance obligatoire des soins (LAMal) dans les domaines de la psychiatrie et de la réadaptation hospitalières. | AListeLAMal | 2012-01-01 | 2024-01-01 |
 | [832.11.2](832.11.2%20Arr%C3%AAt%C3%A9%20fixant%20les%20montants%20destin%C3%A9s%20%C3%A0%20couvrir%20la%20part%20du%20co%C3%BBt%2C%20non%20prise%20en%20charge%20par%E2%80%A6%20%28AFinR%C3%A9s%29.md) | Arrêté fixant les montants destinés à couvrir la part du coût, non prise en charge par l'assurance-maladie (financement résiduel), des soins effectués par des infirmiers et infirmières exerçant de façon professionnellement indépendante et par des organisations de soins à domicile privées | AFinRés | 2017-08-01 | 2025-01-01 |
 | [832.11.3](832.11.3%20Arr%C3%AAt%C3%A9%20relatif%20au%20remboursement%20des%20frais%20de%20soins%20dentaires%20reconnus%20dans%20le%20cadre%20des%20r%C3%A9gimes%E2%80%A6.md) | Arrêté relatif au remboursement des frais de soins dentaires reconnus dans le cadre des régimes sociaux cantonaux |  | 2019-01-01 | 2019-01-01 |
-| [832.11.4](832.11.4%20Arr%C3%AAt%C3%A9%20sur%20la%20limitation%20de%20l%27admission%20des%20m%C3%A9decins%20%C3%A0%20pratiquer%20%C3%A0%20la%20charge%20de%20l%27assurance%E2%80%A6%20%28ALAM%29.md) | Arrêté sur la limitation de l'admission des médecins à pratiquer à la charge de l'assurance obligatoire des soins dans le secteur ambulatoire | ALAM | 2025-07-02 | 2025-07-02 |
