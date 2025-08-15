@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2025-07-01"
+version_date: "2025-08-16"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -47,16 +47,18 @@ Le Grand Conseil a notamment les compétences suivantes :
 - i)   approuver les états financiers individuels et consolidés de l’Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation, selon les modalités définies par l’article 58, lettres h et i, de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;<sup>(116)</sup>
 - j)   statuer sur les propositions du Conseil d’Etat en matière de traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;<sup>(151)</sup>
 - k)  créer ou dissoudre des fondations de droit public;
-- l)   élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;<sup>(109)</sup>
-- m) recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes;<sup>(58)</sup>
-- n)  approuver la création et la dissolution des organismes de coopération transfrontalière, ainsi que leurs statuts et la modification de ceux-ci; <sup>(97)</sup>
-- o)  se prononcer sur les pétitions;
-- p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
-- q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
-- s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion;<sup>(111)</sup>
-- t)   se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance; revêtant un caractère politique prépondérant et étant adoptées par le Grand Conseil, avant d’être soumises au référendum obligatoire, les résolutions de destitution pour perte de confiance ne sont pas sujettes à recours cantonal;<sup>(143)</sup>
-- u)  se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction; les résolutions de destitution pour incapacité durable d’exercer la fonction sont sujettes à recours cantonal.<sup>(143)</sup>
+- l)   élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales (élections complémentaires);<sup>(159)</sup>
+- m) élire les juges suppléants, les juges assesseurs, les procureurs extraordinaires et les juges de la Cour d’appel du pouvoir judiciaire lors des élections générales;<sup>(159)</sup>
+- n)  élire, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles, le préposé cantonal à la protection des données et à la transparence, le préposé adjoint ainsi que le médiateur administratif;<sup>(159)</sup>
+- o)  recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes;<sup>(159)</sup>
+- p)  approuver la création et la dissolution des organismes de coopération transfrontalière, ainsi que leurs statuts et la modification de ceux-ci;<sup>(159)</sup>
+- q)  se prononcer sur les pétitions;<sup>(159)</sup>
+- r)   se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(159)</sup>
+- s)  exercer le droit d’initiative cantonal;<sup>(159)</sup>
+- t)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(159)</sup>
+- u)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion;<sup>(159)</sup>
+- v)  se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance; revêtant un caractère politique prépondérant et étant adoptées par le Grand Conseil, avant d’être soumises au référendum obligatoire, les résolutions de destitution pour perte de confiance ne sont pas sujettes à recours cantonal;<sup>(159)</sup>
+- w)  se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction; les résolutions de destitution pour incapacité durable d’exercer la fonction sont sujettes à recours cantonal.<sup>(159)</sup>
 
 #### Art. 3<sup>(105)</sup> Modes d’initiatives <a id="art-3"></a>
 
@@ -289,7 +291,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 <sup>2</sup> Les députés suppléants sont les candidats ayant obtenu le plus de suffrages après le dernier élu de la liste.
 
-<sup>3</sup> L’exercice de la fonction de député suppléant est intrinsèquement liée à l’appartenance au groupe.
+<sup>3</sup> L’exercice de la fonction de député suppléant est intrinsèquement lié à l’appartenance au groupe.
 
 <sup>4</sup> En cas d’absence d’une séance plénière ou d’une commission, un député titulaire peut être remplacé par un député suppléant. Les modalités pratiques sont définies par le bureau du Grand Conseil.
 
@@ -459,7 +461,7 @@ Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d�
 
 ##### Art. 40<sup>(26)</sup> Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux <sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
+<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
 
 #### Budget
 
@@ -970,20 +972,20 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 
 <sup>1</sup> L’ordre des objets est, en principe, le suivant :
 
-- a)  Points initiaux 1.  Exhortation
-- 2.  Personnes excusées
-- 3.  Procès-verbal des précédentes séances
-- 4.  Discussion et approbation de l’ordre du jour
-- 5.  Démission et prestation de serment –   de députés; –   de conseillers d’Etat; –   de magistrats ou d’autres personnes.
-- 6.  Déclarations du Conseil d’Etat
-- 7.  Communications de la Présidence
-- 8.  Correspondance
-- 9.  Annonces et dépôts
-- a)  initiatives;
+- a)  Points initiaux 1.   Exhortation
+- 2.   Personnes excusées
+- 3.   Procès-verbal des précédentes séances
+- 4.   Discussion et approbation de l’ordre du jour
+- 5.   Démission et prestation de serment –    de députés; –    de conseillers d’Etat; –    de magistrats ou d’autres personnes.
+- 6.   Déclarations du Conseil d’Etat
+- 7.   Communications de la Présidence
+- 8.   Correspondance
+- 9.   Annonces et dépôts
+- a)   initiatives;
 - b)  projets de lois;
-- c)  propositions de motions;
+- c)   propositions de motions;
 - d)  propositions de résolutions;
-- e)  pétitions;
+- e)   pétitions;
 - f)   rapports divers;
 - g)  postulats.<sup>(105)</sup>
 - 10. Rapport de la commission de grâce
@@ -992,13 +994,13 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 - 13. Elections et nominations de commissions
 - 14. Questions écrites<sup>(105)</sup>
 - 15. Réponses du Conseil d’Etat aux questions écrites.<sup>(105)</sup>
-- b)  objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département :<sup>(19)</sup> 1.  Initiatives : –   initiatives, –   rapports de commissions sur les initiatives;
-- 2.  Projets de lois : –   projets de lois, –   rapports de commissions sur les projets de lois;
-- 3.  Motions : –   motions, –   rapports de commissions sur les motions, –   rapports du Conseil d’Etat sur les motions;
-- 4.  Résolutions : –   résolutions, –   rapports de commissions sur les résolutions;
-- 5.  Pétitions : –   rapports de la commission des pétitions, –   rapports du Conseil d’Etat sur les pétitions;
-- 6.  Rapports divers : –   rapports divers, –   rapports du Conseil d’Etat sur les divers objets;
-- 7.  Postulats : –   postulats, –   rapports du Conseil d’Etat sur les postulats.<sup>(105)</sup>
+- b)  objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département :<sup>(19)</sup> 1.   Initiatives : –    initiatives, –    rapports de commissions sur les initiatives;
+- 2.   Projets de lois : –    projets de lois, –    rapports de commissions sur les projets de lois;
+- 3.   Motions : –    motions, –    rapports de commissions sur les motions, –    rapports du Conseil d’Etat sur les motions;
+- 4.   Résolutions : –    résolutions, –    rapports de commissions sur les résolutions;
+- 5.   Pétitions : –    rapports de la commission des pétitions, –    rapports du Conseil d’Etat sur les pétitions;
+- 6.   Rapports divers : –    rapports divers, –    rapports du Conseil d’Etat sur les divers objets;
+- 7.   Postulats : –    postulats, –    rapports du Conseil d’Etat sur les postulats.<sup>(105)</sup>
 
 <sup>2</sup> Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session.<sup>(47)</sup>
 
@@ -1106,26 +1108,29 @@ Les élections ont lieu au scrutin secret.
 
 <sup>4</sup> Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire.
 
-<sup>5</sup> En cas d’élection au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :
+<sup>5</sup> En cas d’élection complémentaire au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :<sup>(159)</sup> a)  la première est réservée aux candidats magistrats titulaires du pouvoir judiciaire, dont les noms sont immédiatement rendus publics sur le site Internet du Grand Conseil et communiqués à un représentant par parti siégeant au Grand Conseil après clôture de l’inscription;
 
-- a)  la première est réservée aux candidats magistrats titulaires du pouvoir judiciaire, dont les noms sont immédiatement rendus publics sur le site Internet du Grand Conseil et communiqués à un représentant par parti siégeant au Grand Conseil après clôture de l’inscription;
 - b)  la seconde est réservée aux candidats qui ne sont pas magistrats titulaires de ce pouvoir.<sup>(114)</sup>
 
 #### Art. 107<sup>(19)</sup> Documents requis <a id="art-107"></a>
 
 <sup>1</sup> Les candidatures aux diverses élections doivent être accompagnées d’un curriculum vitae.
 
-<sup>3</sup> Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :<sup>(91)</sup> a)  un certificat de bonne vie et mœurs;
+<sup>2</sup> <sup>(158)</sup>
+
+<sup>3</sup> Les candidats à une élection complémentaire au pouvoir judiciaire qui ne sont pas membres de ce pouvoir doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens des articles 5 et 5B de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :<sup>(159)</sup> a)  un certificat de bonne vie et mœurs;
 
 - b)  une attestation de l’office cantonal des poursuites<sup>(130)</sup>;
 - c)  une attestation de l’office cantonal des faillites<sup>(130)</sup>;
 - d)  une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite.<sup>(114)</sup>
 
-<sup>4</sup> L’article 16, alinéa 3, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, demeure en outre réservé.<sup>(127)</sup>
+<sup>4</sup> Le titre II, chapitre II, section 2, paragraphe 7, de la loi sur l’exercice des droits politiques, du 15 octobre 1982, est applicable à l’élection générale des juges suppléants, des juges assesseurs, des procureurs extraordinaires et des juges de la Cour d’appel du pouvoir judiciaire.<sup>(159)</sup>
 
-<sup>5</sup> Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.<sup>(127)</sup>
+<sup>5</sup> L’article 16, alinéa 3, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, demeure en outre réservé.<sup>(159)</sup>
 
-<sup>6</sup> Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable.<sup>(127)</sup>
+<sup>6</sup> Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.<sup>(159)</sup>
+
+<sup>7</sup> Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable.<sup>(159)</sup>
 
 #### Art. 107A<sup>(19)</sup> Cas particuliers <a id="art-107a"></a>
 
@@ -1133,11 +1138,13 @@ Les élections ont lieu au scrutin secret.
 
 <sup>2</sup> Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas applicables.<sup>(122)</sup>
 
-<sup>3</sup> Pour l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur), les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.<sup>(152)</sup>
+<sup>3</sup> Pour l’élection générale des juges suppléants, des juges assesseurs, des procureurs extraordinaires et des juges de la Cour d’appel du pouvoir judiciaire, le titre III, chapitre V, n’est pas applicable.<sup>(159)</sup>
 
-<sup>4</sup> Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.<sup>(122)</sup>
+<sup>4</sup> Pour l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur), les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.<sup>(159)</sup>
 
-<sup>5</sup> L’élection du médiateur est préparée de la manière suivante :
+<sup>5</sup> Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.<sup>(159)</sup>
+
+<sup>6</sup> L’élection du médiateur est préparée de la manière suivante :
 
 - a)  l’inscription est ouverte au moins 120 jours avant la session du Grand Conseil prévue pour l’élection et fait l’objet de deux publications dans la Feuille d’avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
 - b)  le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
@@ -1146,7 +1153,7 @@ Les élections ont lieu au scrutin secret.
 - e)  la commission législative transmet au Conseil d’Etat le rapport d’évaluation pour préavis;
 - f)   après réception du préavis, la commission législative établit un classement des candidatures en indiquant les critères pertinents retenus;
 - g)  seule la candidature du premier au classement, accompagnée du préavis du Conseil d’Etat, est proposée par la commission législative à l’élection du Grand Conseil par l’intermédiaire du bureau;
-- h)  le dossier de candidature est remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l’élection en question.<sup>(152)</sup>
+- h)  le dossier de candidature est remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l’élection en question.<sup>(159)</sup>
 
 #### Art. 107B<sup>(146)</sup> Elections des représentants du Grand Conseil dans les institutions de droit public <a id="art-107b"></a>
 
@@ -1459,9 +1466,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -1867,9 +1874,7 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 - d)  des jurys;
 - e)  des droits politiques et du règlement;<sup>(19)</sup>
 - f)   des visiteurs officiels;
-- g)  législative,<sup>(17)</sup>
-
-le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
+- g)  législative,<sup>(17)</sup> le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
 
 <sup>2</sup> Le nombre des membres d’une commission précédemment nommée peut être augmenté par décision du Grand Conseil.
 
@@ -2464,7 +2469,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>2</sup> La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 
-<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de la réinsertion et du suivi pénal<sup>(159)</sup> qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
+<sup>3</sup> Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de la réinsertion et du suivi pénal<sup>(160)</sup> qui envoie immédiatement l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
 
 ##### Art. 228A<sup>(34)</sup> Visites inopinées <a id="art-228a"></a>
 
@@ -2477,7 +2482,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 <sup>3</sup> La délégation peut se rendre en tout temps dans les établissements suivants, après avoir avisé :
 
 - a)  pour la prison, le directeur ou le membre du conseil de direction consigné;
-- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de la réinsertion et du suivi pénal<sup>(159)</sup>;
+- b)  pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de la réinsertion et du suivi pénal<sup>(160)</sup>;
 - c)  pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs.<sup>(91)</sup>
 
 <sup>4</sup> Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent.
@@ -2494,7 +2499,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 <sup>7</sup> La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant<sup>(125)</sup> de la police ou, à défaut, le commissaire<sup>(125)</sup> de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.<sup>(80)</sup>
 
-<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de la réinsertion et du suivi pénal<sup>(159)</sup>.
+<sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de la réinsertion et du suivi pénal<sup>(160)</sup>.
 
 <sup>9</sup> Le procès-verbal est tenu par un membre de la délégation.
 
@@ -2696,14 +2701,9 @@ Modifications :
 - 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
 - 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
 - 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991
-- 12. n.t. : 200B/2 16.02.1992 10.03.1992
-- 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
-- 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1
-- 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224
-- 16. n.t. : 207/1 12.11.1992 16.01.1993
-- 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2
+- 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
 
-18\. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+14\. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215
 
@@ -2752,4 +2752,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n.t. : 200B/2b 23.06.2023 01.01.2025 149.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 150.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 151.  n.t. : 2/j 25.01.2024 23.03.2024 152.  n. : 115B; n.t. : 107A/3, 107A/5 29.02.2024 11.05.2024 153.  n.t. : 140, 141 21.03.2024 01.06.2024 154.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024 155.  n.t. : 18 30.05.2024 24.08.2024 156.  n.t. : 192/3, 201A/7 21.06.2024 14.09.2024 157.  n.t. : 103/5 21.11.2024 25.01.2025 158.  n.t. : 109/1; a. : 107/2 23.01.2025 01.07.2025 159.  n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (228/3, 228A/3b, 228A/8)
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n.t. : 200B/2b 23.06.2023 01.01.2025 149.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 150.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 151.  n.t. : 2/j 25.01.2024 23.03.2024 152.  n. : 115B; n.t. : 107A/3, 107A/5 29.02.2024 11.05.2024 153.  n.t. : 140, 141 21.03.2024 01.06.2024 154.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024 155.  n.t. : 18 30.05.2024 24.08.2024 156.  n.t. : 192/3, 201A/7 21.06.2024 14.09.2024 157.  n.t. : 103/5 21.11.2024 25.01.2025 158.  n.t. : 109/1; a. : 107/2 23.01.2025 01.07.2025 159.  n. : (d. : 2/m-u >> 2/o-w) 2/m, 2/n, 23.01.2025 16.08.2025 (d. : 107/4-6 >> 107/5-7) 107/4, (d. : 107A/3-5 >> 107A/4-6) 107A/3; n.t. : 2/l, 106/5 phr. 1, 107/3 phr. 1 160.  n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (228/3, 228A/3b, 228A/8)
