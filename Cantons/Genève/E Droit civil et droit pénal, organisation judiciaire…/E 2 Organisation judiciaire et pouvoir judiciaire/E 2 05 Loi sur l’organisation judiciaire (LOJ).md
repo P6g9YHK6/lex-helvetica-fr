@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2025-07-01"
+version_date: "2025-08-16"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -905,7 +905,9 @@ Le Ministère public est doté :
 
 ##### Art. 84 Allocation des postes <a id="art-84"></a>
 
-Siégeant en séance plénière, le Tribunal civil alloue aux différents tribunaux qui le composent les postes de juge titulaire nécessaires à leur fonctionnement.
+<sup>1</sup> Siégeant en séance plénière, le Tribunal civil alloue aux différents tribunaux qui le composent les postes de juge titulaire nécessaires à leur fonctionnement.
+
+<sup>2</sup> Les juges alloués au Tribunal des baux et loyers et à la commission de conciliation en matière de baux et loyers se consacrent à cette tâche à tout le moins à hauteur d’une demi-charge.<sup>(53)</sup>
 
 #### Chapitre II Sections
 
@@ -1049,7 +1051,9 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
-###### Titre IV<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant Chapitre I<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant 
+###### Titre IV<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant
+
+###### Chapitre I<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant
 
 ###### Art. 103<sup>(12)</sup> Dotation <a id="art-103"></a>
 
@@ -1645,8 +1649,12 @@ Modifications et commentaire :
 | 9. a. : 134/3d | 11.02.2011 01.02.2012 |
 | 10. n.t. : 134/3a | 11.02.2011 01.11.2012 |
 | 11. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3; a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5 | 27.05.2011 27.09.2011 |
-| 12. n. : 7/1g, 41/1k, 143/10, 144/9; n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3 | 29.06.2012 01.01.2013 |
+| 12. n. : 7/1g, 41/1k, 143/10, 144/9; n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du | 29.06.2012 01.01.2013 |
+
+titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
+
 | 13. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) | 03.09.2012 03.09.2012 |
+|---|---|
 | 14. n.t. : 4/a, 41/1k | 11.10.2012 01.01.2013 |
 | 15. n.t. : 76/b | 21.03.2013 18.05.2013 |
 | 16. n.t. : 83/3 | 22.09.2013 02.11.2013 |
@@ -1687,3 +1695,4 @@ Modifications et commentaire :
 | 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1 | 21.06.2024 21.06.2024 |
 | 51. n.t. : rectification selon 7C/1, B 2 05 (120/3) | 27.08.2024 27.08.2024 |
 | 52. n. : 5/1h, (d. : 29/4c-e >> 29/4d-f) 29/4c, (d. : 79/2d-i >> 79/2e-j) 79/2d; n.t. : 16/2, 16/3, 18/4, 18A/2, 19/4, 19/5, 21, 81/1, 139/2; a. : 22 | 23.01.2025 01.07.2025 |
+| 53. n. : 84/2 | 22.05.2025 16.08.2025 |
