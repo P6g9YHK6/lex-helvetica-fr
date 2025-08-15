@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2025-07-01"
+version_date: "2025-08-16"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -925,11 +925,13 @@ Le pouvoir judiciaire établit chaque année son budget de fonctionnement, inscr
 
 <sup>2</sup> En dehors des élections générales et de la création de nouvelles juridictions, la loi peut prévoir leur élection par le Grand Conseil.
 
-##### Art. 123 Juges prud’hommes <a id="art-123"></a>
+##### Art. 123 Exceptions[^m25] <a id="art-123"></a>
 
 <sup>1</sup> Les juges prud’hommes sont élus par le Grand Conseil. L’élection est paritaire et par groupes professionnels.
 
-<sup>2</sup> Les personnes étrangères ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton, sont éligibles.
+<sup>2</sup> Les personnes étrangères ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton, sont éligibles comme juges prud’hommes.[^m25]
+
+<sup>3</sup> Les juges suppléantes et juges suppléants, les juges assesseures et juges assesseurs, les procureures et procureurs extraordinaires et les juges de la Cour d’appel du pouvoir judiciaire sont élus dans tous les cas par le Grand Conseil.[^m25]
 
 #### Section 3 Cour constitutionnelle
 
@@ -1842,6 +1844,7 @@ n.t. : 168/3
 | 22. n. : 210A | 09.06.2024 | 06.07.2024 |
 | 23. n.t. : 71/1, 77/1 | 18.05.2025 | 14.06.2025 |
 | 24. a. : 127 | 18.05.2025 | 01.07.2025 |
+| 25. n. : 123/3; n.t. : 123 (note), 123/2 | 18.05.2025 | 16.08.2025 |
 
 [^m1]: 1. n.t. : 222/2 (28.02.2016, 30.03.2016)
 [^m2]: 2. n. : 192A (05.06.2016, 02.07.2016)
@@ -1866,3 +1869,4 @@ n.t. : 168/3
 [^m22]: 22. n. : 210A (09.06.2024, 06.07.2024)
 [^m23]: 23. n.t. : 71/1, 77/1 (18.05.2025, 14.06.2025)
 [^m24]: 24. a. : 127 (18.05.2025, 01.07.2025)
+[^m25]: 25. n. : 123/3; n.t. : 123 (note), 123/2 (18.05.2025, 16.08.2025)
