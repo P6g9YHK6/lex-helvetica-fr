@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2025-07-01"
+version_date: "2025-08-16"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -1140,53 +1140,101 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 ##### [Art. 107, 108, 109, 110, 111, 112, 113, 114]<sup>(53)</sup> <a id="art-107"></a> <a id="art-108"></a> <a id="art-109"></a> <a id="art-110"></a> <a id="art-111"></a> <a id="art-112"></a> <a id="art-113"></a> <a id="art-114"></a>
 
-###### § 5 Pouvoir judiciaire <a id="art-5-2"></a>
+###### § 5<sup>(93)</sup> Pouvoir judiciaire – Dispositions communes <a id="art-5-2"></a>
 
-###### Art. 115<sup>(73)</sup> Mode et date <a id="art-115"></a>
+###### Art. 115<sup>(93)</sup> Dispositions générales <a id="art-115"></a>
 
-<sup>1</sup> L’élection des magistrats du pouvoir judiciaire, à l’exception de celle des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, a lieu conformément aux articles 52, 55 et 122 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1<sup>er</sup> avril au 31 mai.
+Le titre I de la présente loi s’applique à l’élection générale des magistrates et magistrats du pouvoir judiciaire, sous réserve des dispositions spéciales prévues au titre II, chapitre II, section 2, paragraphes 5, 6 et 7.
 
-<sup>2</sup> Les magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, entrent en fonction le 1<sup>er</sup> juin.
+###### Art. 115A<sup>(93)</sup> Date <a id="art-115a"></a>
 
-###### Art. 116<sup>(23)</sup> Conditions <a id="art-116"></a>
+<sup>1</sup> L’élection générale des magistrates et magistrats du pouvoir judiciaire, à l’exception de celle des juges prud’hommes, des juges conciliatrices et juges conciliateurs et des juges conciliatrices-assesseures et juges conciliateurs-assesseurs du Tribunal des prud’hommes, a lieu au cours de la période allant du 1<sup>er</sup> mars au 31 mai.
 
-<sup>1</sup> Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010<sup>(44)</sup>. L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes.
+<sup>2</sup> Les magistrates et magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, des juges conciliatrices et juges conciliateurs et des juges conciliatrices-assesseures et juges conciliateurs-assesseurs du Tribunal des prud’hommes, entrent en fonction le 1<sup>er</sup> juin.
+
+###### Art. 116<sup>(23)</sup> Conditions d’éligibilité<sup>(93</sup><sup>)</sup> <a id="art-116"></a>
+
+<sup>1</sup> Les personnes candidates qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’elles remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010.<sup>(93)</sup>
 
 <sup>2</sup> Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
 ###### Art. 116A<sup>(92)</sup> <a id="art-116a"></a>
 
-###### Art. 117 Bulletin <a id="art-117"></a>
+###### Art. 116B<sup>(93)</sup> Bulletins officiels <a id="art-116b"></a>
 
-<sup>1</sup> Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010<sup>(44)</sup>. Les candidats sont regroupés par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.<sup>(27)</sup>
+<sup>1</sup> Le vote est exercé par l’utilisation d’un bulletin officiel.
 
-<sup>2</sup> Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas.
+<sup>2</sup> Un bulletin officiel est établi pour chaque juridiction et chaque fonction, respectivement, s’agissant des juges assesseures et juges assesseurs, pour chaque catégorie spécifique définie par la loi sur l’organisation judiciaire, du 26 septembre 2010, et par ses règlements d’application. Les personnes candidates sont regroupées par taux d’activité.
 
-<sup>3</sup> Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls.
+<sup>3</sup> Une personne peut être candidate sur des bulletins officiels différents et, si elle est élue à plusieurs fonctions à la fois, elle doit opter.
 
-<sup>4</sup> Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
+<sup>4</sup> L’article 65, alinéa 1, lettre a, de la présente loi n’est pas applicable si le nombre de candidatures nécessite l’utilisation de bulletins officiels recto verso.
 
-<sup>5</sup> L’article 65, alinéa 1, lettre a, de la présente loi n’est pas applicable si le nombre de candidatures nécessite l’utilisation de bulletins recto verso.<sup>(59)</sup>
+###### Art. 116C<sup>(93)</sup> Impression <a id="art-116c"></a>
+
+Les bulletins officiels sont imprimés par le service des votations et élections.
+
+###### Art. 116D<sup>(93)</sup> Remplacement <a id="art-116d"></a>
+
+<sup>1</sup> En cas de non-acceptation, de démission, de vacance, de décès ou d’augmentation légale de l’effectif d’une juridiction postérieurs à l’élection générale, le Grand Conseil pourvoit les sièges vacants lors d’une élection complémentaire, en application de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985.
+
+<sup>2</sup> Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection générale, conformément au titre II, chapitre II, section 2, paragraphe 6, de la présente loi pour les magistrates et magistrats titulaires, et au titre II, chapitre II, section 2, paragraphe 7, de la présente loi pour les juges suppléantes et juges suppléants, les juges assesseures et juges assesseurs, les procureures et procureurs extraordinaires et les juges de la Cour d’appel du pouvoir judiciaire.
+
+<sup>3</sup> Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale.
+
+###### § 6<sup>(93)</sup> Pouvoir judiciaire – Election générale des magistrates et magistrats titulaires <a id="art-6-2"></a>
+
+###### Art. 116E<sup>(93)</sup> Mode <a id="art-116e"></a>
+
+L’élection générale des magistrates et magistrats titulaires du pouvoir judiciaire a lieu conformément aux articles 52, 55 et 122 de la constitution de la République et canton de Genève, du 14 octobre 2012.
+
+###### Art. 116F<sup>(93)</sup> Liens d’intérêts <a id="art-116f"></a>
+
+L’article 24, alinéas 5, 6 et 7, est applicable aux personnes candidates se présentant à une fonction de magistrate ou magistrat titulaire au pouvoir judiciaire.
+
+###### Art. 117<sup>(93)</sup> Affichage <a id="art-117"></a>
+
+L’article 30A, alinéa 1, lettre a, s’applique aux emplacements d’affichage pour l’élection générale des magistrates et magistrats titulaires du pouvoir judiciaire.
 
 ###### Art. 118<sup>(53)</sup> <a id="art-118"></a>
 
-###### Art. 119 Remplacement <a id="art-119"></a>
-
-<sup>1</sup> En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de titulaires les sièges vacants.<sup>(36)</sup>
-
-<sup>2</sup> Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection par l’ensemble des électeurs cantonaux réunis en Conseil général, comme pour l’élection générale.<sup>(54)</sup>
-
-<sup>3</sup> L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants.<sup>(30)</sup>
-
-<sup>4</sup> Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale.<sup>(30)</sup>
+###### Art. 119<sup>(93)</sup> <a id="art-119"></a>
 
 ###### Art. 119A<sup>(43)</sup> Candidatures pour une demi-charge <a id="art-119a"></a>
 
 <sup>1</sup> Les candidats qui se présentent en vue d’exercer une fonction à demi-charge sont traités de la même manière que ceux qui se présentent en vue d’exercer cette fonction à pleine charge, dans les limites de l’article 28, alinéa 2, de la loi sur l’organisation judiciaire, du 26 septembre 2010.
 
-<sup>2</sup> Lorsque les postes vacants ne sont pas entièrement pourvus, une nouvelle élection est organisée.
+<sup>2</sup> Lorsque les postes vacants ne sont pas entièrement pourvus, une élection complémentaire par le Grand Conseil est organisée, en application de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985.<sup>(93)</sup>
 
-###### § 6<sup>(73)</sup> Juges prud’hommes, juges conciliateurs et juges conciliateurs-assesseurs du Tribunal des prud’hommes  <a id="art-6-2"></a>
+###### § 7<sup>(93)</sup> Pouvoir judiciaire – Election générale des juges suppléantes et juges suppléants, des juges assesseures et juges assesseurs, des procureures et procureurs extraordinaires et des juges de la Cour d’appel du pouvoir judiciaire  <a id="art-7-2"></a>
+
+###### Art. 119B<sup>(93)</sup> Mode <a id="art-119b"></a>
+
+<sup>1</sup> L’élection générale des juges suppléantes et juges suppléants, des juges assesseures et juges assesseurs, des procureures et procureurs extraordinaires et des juges de la Cour d’appel du pouvoir judiciaire a lieu conformément à l’article 123, alinéa 3, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+
+<sup>2</sup> Au premier tour de scrutin, sont élues les personnes candidates qui ont obtenu la majorité absolue des bulletins officiels valables, y compris les bulletins officiels blancs.
+
+<sup>3</sup> Les postes non pourvus au premier tour de scrutin font l’objet d’un second tour de scrutin, à la majorité relative, au plus tard 6 semaines après le premier tour de scrutin.
+
+<sup>4</sup> En cas de second tour de scrutin, les candidatures doivent être déposées au service des votations et élections au plus tard 28 jours avant la date du scrutin.
+
+###### Art. 119C<sup>(93)</sup> Elections tacites <a id="art-119c"></a>
+
+<sup>1</sup> Si le nombre de candidatures pour un poste de juge suppléante ou juge suppléant, de procureure ou procureur extraordinaire ou de juge de la Cour d’appel du pouvoir judiciaire est inférieur ou égal au nombre de sièges à pourvoir pour chacune de ces fonctions dans une juridiction, les personnes candidates sont élues tacitement.
+
+<sup>2</sup> Il en va de même si le nombre de candidatures pour un poste de juge assesseure ou juge assesseur est inférieur ou égal au nombre de sièges de juges assesseures ou juges assesseurs à pourvoir dans une juridiction par catégorie spécifique définie par la loi sur l’organisation judiciaire, du 26 septembre 2010, et par ses règlements d’application.
+
+###### Art. 119D<sup>(93)</sup> Affichage <a id="art-119d"></a>
+
+L’élection générale des juges suppléantes et juges suppléants, des juges assesseures et juges assesseurs, des procureures et procureurs extraordinaires et des juges de la Cour d’appel du pouvoir judiciaire par le Grand Conseil ne fait pas l’objet d’un affichage en élection.
+
+###### Art. 119E<sup>(93)</sup> Dépouillement <a id="art-119e"></a>
+
+<sup>1</sup> Le dépouillement s’opère par les scrutatrices et scrutateurs désignés conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, assistés du service des votations et élections.
+
+<sup>2</sup> Si les circonstances le justifient, le bureau du Grand Conseil peut décider de confier le dépouillement au service des votations et élections, sous le contrôle des scrutatrices et scrutateurs au sens de l’alinéa 1.
+
+###### § 8<sup>(93)</sup> Juges prud’hommes, juges conciliateurs et juges conciliateurs-assesseurs du Tribunal des prud’hommes  <a id="art-8-2"></a>
 
 ###### Art. 120<sup>(73)</sup> Généralité <a id="art-120"></a>
 
@@ -1277,7 +1325,7 @@ Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de
 
 <sup>3</sup> La commission de gestion du pouvoir judiciaire informe l’intéressé que sa fonction prend fin immédiatement.
 
-###### § 7<sup>(31)</sup> Cour des comptes <a id="art-7-2"></a>
+###### § 9<sup>(93)</sup> Cour des comptes <a id="art-9-2"></a>
 
 ###### Art. 141<sup>(53)</sup> Mode et date <a id="art-141"></a>
 
@@ -1693,3 +1741,4 @@ Modifications :
 | 90. n.t. : 32, 86/1a, paragraphe 3 de la section 2 du chap. II du titre II, 103, 106/1, 106/2, 106/4, 172; a. : 104 | 03.03.2023 01.06.2025 |
 | 91. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 29.08.2023 29.08.2023 |
 | 92. a. : 116A, 123/4 (d. : 123/5-6 >> 123/4-5) | 23.01.2025 01.07.2025 |
+| 93. n. : 115A, 116B, 116C, 116D, (d. : paragraphe 6 de la section 2 du chap. II du titre II >> paragraphe 8 de la section 2 du chap. II du titre II) paragraphe 6 de la section 2 du chap. II du titre II, 116E, 116F, (d. : paragraphe 7 de la section 2 du chap. II du titre II >> paragraphe 9 de la section 2 du chap. II du titre II) paragraphe 7 de la section 2 du chap. II du titre II, 119B, 119C, 119D, 119E; n.t. : paragraphe 5 de la section 2 du chap. II du titre II, 115, 116 (note), 116/1, 117, 119A/2; a. : 119 | 23.01.2025 16.08.2025 |
