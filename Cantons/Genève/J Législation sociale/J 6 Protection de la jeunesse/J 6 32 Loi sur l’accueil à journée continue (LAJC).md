@@ -4,15 +4,13 @@ nr: "J 6 32"
 title: "Loi sur l’accueil à journée continue"
 short: "LAJC"
 link: "https://www.lexfind.ch/fe/de/tol/32066"
-version_date: "2019-07-01"
+version_date: "2025-08-16"
 type: "Loi"
 in_force_since: "2019-07-01"
 source_format: "pdf"
 ---
 
-# Nouvelle loi
-
-## Loi sur l’accueil à journée continue (LAJC) 
+# Loi sur l’accueil à journée continue (LAJC) 
 
 du 22 mars 2019
 
@@ -173,7 +171,7 @@ L’accueil à journée continue comprend, au degré primaire :
 
 L’accueil à journée continue au degré secondaire I comprend durant la pause de midi :
 
-- a)  en fonction des besoins collectifs, la possibilité pour les enfants de se restaurer et de disposer d’un accueil surveillé au sein de l’établissement scolaire ou à proximité de celui-ci;
+- a)  la possibilité pour chaque enfant de bénéficier d’un repas équilibré à prix réduit et de disposer d’un accueil surveillé au sein de l’établissement scolaire ou à proximité directe de celui-ci;<sup>(1)</sup>
 - b)  la possibilité pour les enfants de réaliser leurs devoirs de manière autonome.
 
 ### Art. 14 Organisation de l’accueil à journée continue <a id="art-14"></a>
@@ -226,3 +224,13 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 <sup>1</sup> Le groupement, tel que défini à l’article 7, est constitué des communes membres de celui-ci lors de l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Les statuts du groupement, approuvés par le Conseil d’Etat selon son arrêté du 24 août 1994, restent applicables lors de l’entrée en vigueur de la présente loi, à l’exception de leurs dispositions qui seraient en contradiction avec la présente loi.
+
+## Modification du 23 mai 2025
+
+<sup>3</sup> Le département dispose d’un délai de 10 ans à compter de l’entrée en vigueur de la présente modification pour mettre en place les dispositifs inhérents à l’application de l’article 13, lettre a.<sup>(1)</sup>
+
+## Date Entrée en RSG Intitulé d'adoption vigueur J 6 32 L sur l'accueil à journée 22.03.2019 01.07.2019 continue 
+
+Modifications :
+
+- 1. n. : 21/3; n.t. : 13/a 23.05.2025 16.08.2025
