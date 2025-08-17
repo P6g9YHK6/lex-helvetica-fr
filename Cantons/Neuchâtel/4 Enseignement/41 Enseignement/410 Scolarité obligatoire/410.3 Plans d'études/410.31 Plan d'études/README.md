@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.313.1](410.313.1%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20les%20grilles%20horaires%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté définissant les grilles horaires de la scolarité obligatoire |  | 2005-08-15 | 2024-08-19 |
+| [410.313.1](410.313.1%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20les%20grilles%20horaires%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté définissant les grilles horaires de la scolarité obligatoire |  | 2005-08-15 | 2025-08-18 |
