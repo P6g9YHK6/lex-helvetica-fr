@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.10](410.10%20Loi%20sur%20l%27organisation%20scolaire%20%28LOS%29.md) | Loi sur l'organisation scolaire | LOS | 2005-05-31 | 2025-05-27 |
-| [410.101](410.101%20R%C3%A8glement%20du%20cycle%203%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Règlement du cycle 3 de la scolarité obligatoire |  | 2015-08-17 | 2025-05-27 |
+| [410.101](410.101%20R%C3%A8glement%20du%20cycle%203%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Règlement du cycle 3 de la scolarité obligatoire |  | 2015-08-17 | 2025-08-18 |
 | [410.102](410.102%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2007-10-25 | 2007-10-25 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20concernant%20le%20subventionnement%20des%20classes%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant le subventionnement des classes dans la scolarité obligatoire |  | 2005-12-21 | 2025-05-27 |
 | [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20ou%20la%20participation%20de%20l%E2%80%99Etat%E2%80%A6%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement ou la participation de l’Etat à des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2025-05-27 |
