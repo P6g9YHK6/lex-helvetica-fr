@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2025-06-01"
+version_date: "2025-08-19"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -1071,7 +1071,7 @@ Le présent chapitre doit permettre aux entités relevant de son champ d'applica
 
 ### Art. 105<sup>(49)</sup> Référentiel comptable <a id="art-105"></a>
 
-<sup>1</sup> Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et les communes MCH2 publié par la Conférence des directeurs cantonaux des finances.
+<sup>1</sup> Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et les communes MCH2 publié par la Conférence des directrices et directeurs cantonaux des finances<sup>(69)</sup>.
 
 <sup>2</sup> Demeurent réservées une interprétation spécifique ou une exception résultant de la présente loi et de son règlement d'application.
 
@@ -1359,4 +1359,4 @@ erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008) 31. a. : 49/2 
 - a. : 30/1y, 36A, 36B 41. n. : (d. : 30/1k 4° >> 30/1k 5°) 30/1k 4°; 14.02.2014 26.04.2014 n.t. : 30/1k 5°, 83/1 42. n.t. : 6, 39/2 11.04.2014 14.06.2014 43. n.t. : rectification selon 7C/1, B 2 05 (49) 15.05.2014 15.05.2014 44. n.t. : 36C/1 14.11.2014 17.01.2015 45. n.t. : 20/2 23.01.2015 21.03.2015 46. n. : (d. : 30/1z >> 30/1y) 30/1z, 24.09.2015 21.11.2015 (d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, (d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h; n.t. : 30/1u, 91/1g;
 - a. : 7 47. n.t. : rectification selon 7C/1, B 2 05 27.11.2015 27.11.2015 (88/2, 99/1, 104/1d, 106/2, 110/2) 48. n. : 2/3; n.t. : 2/2 22.04.2016 18.06.2016 49. n.t. : 79/1b; 03.06.2016 01.10.2016 n. : (d. : titre VII >> titre VIII) titre VII, 01.01.2018 chap. I du titre VII, 102, 103, 104, 105, 106, chap. II du titre VII, 107, (d. : 108- 110 >> 128-130) 108, 109, 110, 111, chap. III du titre VII, 112, 113, 114, 115, 116, 117, 118, 119, chap. IV du titre VII, 120, chap. V du titre VII, 121, 122, chap. VI du titre VII, 123, 124, chap. VII du titre VII, 125, 126, 127, 130/4, 130/5, 130/6; n.t. : 30/1f, 48/d, 81/4, 90/1a, 91/1a, 98/1d;
 - a. : chap. III du titre V (d. : chap. IV-V du titre V >> chap. III-IV du titre V), 94, 95, 96, 97, 98, 99 (d. : 100-107 >> 94-101) 50. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016 51. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016 52. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017 53. n. : 47A; n.t. : 30/1v 25.01.2018 01.01.2019 54. n.t. : rectification selon 7C/1, B 2 05 (49, 04.09.2018 04.09.2018 109, 110 (note), 110/1, 117/1, 117/2) 55. n.t. : 30A/3a 12.10.2018 08.12.2018 56. n.t. : 52/2, 57/2 25.01.2019 23.03.2019 57. n. : 131 31.01.2019 15.06.2019 58. n.t. : rectification selon 7C/1, B 2 05 (49, 14.05.2019 14.05.2019 81/4) 59. n.t. : 113 18.10.2019 01.01.2020 60. n.t. : 9 26.06.2020 01.06.2020 61. n. : 60A 30.10.2020 01.01.2021 62. n.t. : 131/1 29.01.2021 27.03.2021 63. n.t. : rectification selon 7C/1, B 2 05 (49) 31.08.2021 31.08.2021 64. n. : 7; n.t. : 8/1 03.09.2021 06.11.2021 65. n. : 30A/1g; 03.03.2023 01.06.2025 n.t. : 3/b, 6, 7, 8/1, 9, 13/2, 14/1b, 14/1c, 14/2, 15/1, 16/3, 18/2, 21, 22/1, 23, 24, 25/3, 25/4, 26, 28/1, 28/2, 29/2, 30/1k, 30/1t, 30/1u, 30/1v, 30/3, 34 (note), 34/1, 36C/1, 36D/1, 36F/1, 36G, 37/2, titre III, 39/2, 40, 41, 42/1, 42/2, 46, 47/2, 47/3, 47A, 48 (note), 48 phr. 1, 48/y, 49, 50, 60A/9, 66/2, 66/3, 66/4, 68/2, 68/3, 71/1, 75/1, 90/4, 91/5, 91/6, 95/5, 96, 97/1, 99, 112/1, 116/2, 117/1, 118/2, 121/1;
-- a. : 30/1x, 30A/3, 44, 45, 92, 112/2 66. a. : 30/1c 11.05.2023 01.01.2024 67. n.t. : rectification selon 7C/1, B 2 05 (49, 29.08.2023 29.08.2023 109, 110 (note), 110/1, 117/1, 117/2) 68. n. : 47A/2c; n.t. : 30/1v 17.11.2023 20.01.2024
+- a. : 30/1x, 30A/3, 44, 45, 92, 112/2 66. a. : 30/1c 11.05.2023 01.01.2024 67. n.t. : rectification selon 7C/1, B 2 05 (49, 29.08.2023 29.08.2023 109, 110 (note), 110/1, 117/1, 117/2) 68. n. : 47A/2c; n.t. : 30/1v 17.11.2023 20.01.2024 69. n.t. : rectification selon 7C/1, B 2 05 19.08.2025 19.08.2025 (105/1)
