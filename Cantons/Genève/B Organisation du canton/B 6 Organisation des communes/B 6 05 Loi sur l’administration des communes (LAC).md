@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2025-06-01"
+version_date: "2025-08-19"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -1072,7 +1072,7 @@ Le présent chapitre doit permettre aux entités relevant de son champ d'applica
 
 #### Art. 105<sup>(49)</sup> Référentiel comptable <a id="art-105"></a>
 
-<sup>1</sup> Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et les communes MCH2 publié par la Conférence des directeurs cantonaux des finances.
+<sup>1</sup> Les principes et méthodes comptables applicables en matière de présentation du budget et des comptes annuels sont définis par le modèle comptable harmonisé pour les cantons et les communes MCH2 publié par la Conférence des directrices et directeurs cantonaux des finances<sup>(69)</sup>.
 
 <sup>2</sup> Demeurent réservées une interprétation spécifique ou une exception résultant de la présente loi et de son règlement d'application.
 
@@ -1409,3 +1409,4 @@ du titre VII, 125, 126, 127, 130/4, 130/5, 130/6; n.t. : 30/1f, 48/d, 81/4, 90/1
 | 66. a. : 30/1c | 11.05.2023 01.01.2024 |
 | 67. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) | 29.08.2023 29.08.2023 |
 | 68. n. : 47A/2c; n.t. : 30/1v | 17.11.2023 20.01.2024 |
+| 69. n.t. : rectification selon 7C/1, B 2 05 (105/1) | 19.08.2025 19.08.2025 |
