@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2023-07-01"
+version_date: "2025-08-28"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -334,6 +334,10 @@ Les prix nets des mets et boissons servis par les entreprises doivent être clai
 
 <sup>2</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
 
+### Art. 29A<sup>(12)</sup> Vins locaux <a id="art-29a"></a>
+
+L’exploitant doit proposer un ou des vins produits dans le canton de Genève sur sa carte.
+
 ### Art. 30 Boissons sans alcool <a id="art-30"></a>
 
 <sup>1</sup> Les entreprises dans lesquelles des boissons alcooliques sont servies doivent offrir, en bouteille ou en verre contenant une quantité minimale de 2,5 dl, un choix d’au moins 3 boissons sans alcool à un prix inférieur, à quantité égale, à celui de la boisson alcoolique la moins chère.
@@ -445,9 +449,7 @@ Dans son autorisation, le département peut fixer des conditions relatives à l�
 
 L’usage des appareils de jeux est réservé aux personnes de plus de 16 ans.
 
-## Titre III Entreprises vouées au divertissement public et buvettes d'événements
-
-## Chapitre I Dispositions générales
+## Titre III Entreprises vouées au divertissement public et buvettes d'événements Chapitre I Dispositions générales 
 
 ### Art. 41 Champ d'application <a id="art-41"></a>
 
@@ -566,7 +568,7 @@ Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les sa
 - a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
 - b) autorisation d’animation (article 36) 50 à 150 fr.
 - c) diplôme (article 16) 200 à 600 fr.
-- d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme 200 à 400 fr.
+- d) réclamation, opposition ou demande en reconsidération en rapport avec les 200 à 400 fr. examens du diplôme
 
 <sup>2</sup> Les montants prévus à l’alinéa 1 sont adaptés tous les 4 ans à l’évolution du coût de la vie selon l’indice genevois des prix à la consommation, calculée à partir de la date d’entrée en vigueur de la présente loi, puis à partir de la dernière adaptation. Lors des adaptations, les montants sont arrondis à la dizaine.
 
@@ -743,8 +745,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>3</sup> La taxe annuelle 2021 et 2022 prélevée auprès des entreprises visées à l’article 59D est supprimée. Les montants versés à ce titre sont restitués aux ayants droit concernés.<sup>(10)</sup>
 
-## Date Entrée en RSG Intitulé d'adoption vigueur 
+## Date Entrée en RSG Intitulé d'adoption vigueur I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
 
-## I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
+Modifications :
 
-Modifications : 1. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14 2. n.t. : 2/1b 01.03.2018 19.05.2018 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1) 4. n.t. : 2/1b 12.09.2019 01.01.2020 5. n.t. : 2°cons. 13.09.2019 13.02.2020 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021 10. n.t. : 71/3 28.01.2022 26.03.2022 11. n. : 4A 23.03.2023 01.07.2023
+1\. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14 2. n.t. : 2/1b 01.03.2018 19.05.2018 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1) 4. n.t. : 2/1b 12.09.2019 01.01.2020 5. n.t. : 2°cons. 13.09.2019 13.02.2020 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021 10. n.t. : 71/3 28.01.2022 26.03.2022 11. n. : 4A 23.03.2023 01.07.2023 12. n. : 29A 28.08.2025 28.08.2025
