@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2023-07-01"
+version_date: "2025-08-28"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -334,6 +334,10 @@ Les prix nets des mets et boissons servis par les entreprises doivent être clai
 
 <sup>2</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
 
+###### Art. 29A<sup>(12)</sup> Vins locaux <a id="art-29a"></a>
+
+L’exploitant doit proposer un ou des vins produits dans le canton de Genève sur sa carte.
+
 ###### Art. 30 Boissons sans alcool <a id="art-30"></a>
 
 <sup>1</sup> Les entreprises dans lesquelles des boissons alcooliques sont servies doivent offrir, en bouteille ou en verre contenant une quantité minimale de 2,5 dl, un choix d’au moins 3 boissons sans alcool à un prix inférieur, à quantité égale, à celui de la boisson alcoolique la moins chère.
@@ -563,13 +567,12 @@ Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les sa
 
 <sup>1</sup> Le montant des émoluments est fixé par le règlement d’exécution de la présente loi dans les limites suivantes :
 
-- a) autorisation d’exploiter et traitement des demandes de changements y relatifs
+- a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
+- b) autorisation d’animation (article 36) 50 à 150 fr.
+- c) diplôme (article 16) 200 à 600 fr.
+- d) réclamation, opposition ou demande en reconsidération en rapport avec les 200 à 400 fr.
 
-| (articles 8, 47 et 57) | 50 à 1 000 fr. |
-|---|---|
-| b) autorisation d’animation (article 36) | 50 à 150 fr. |
-| c) diplôme (article 16) | 200 à 600 fr. |
-| d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme | 200 à 400 fr. |
+examens du diplôme
 
 <sup>2</sup> Les montants prévus à l’alinéa 1 sont adaptés tous les 4 ans à l’évolution du coût de la vie selon l’indice genevois des prix à la consommation, calculée à partir de la date d’entrée en vigueur de la présente loi, puis à partir de la dernière adaptation. Lors des adaptations, les montants sont arrondis à la dizaine.
 
@@ -746,9 +749,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>3</sup> La taxe annuelle 2021 et 2022 prélevée auprès des entreprises visées à l’article 59D est supprimée. Les montants versés à ce titre sont restitués aux ayants droit concernés.<sup>(10)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
-
-### I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
+### Date Entrée en RSG Intitulé d'adoption vigueur I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
 
 Modifications :
 
@@ -764,3 +765,4 @@ Modifications :
 | 9. n.t. : 2/2 | 26.03.2021 22.05.2021 |
 | 10. n.t. : 71/3 | 28.01.2022 26.03.2022 |
 | 11. n. : 4A | 23.03.2023 01.07.2023 |
+| 12. n. : 29A | 28.08.2025 28.08.2025 |
