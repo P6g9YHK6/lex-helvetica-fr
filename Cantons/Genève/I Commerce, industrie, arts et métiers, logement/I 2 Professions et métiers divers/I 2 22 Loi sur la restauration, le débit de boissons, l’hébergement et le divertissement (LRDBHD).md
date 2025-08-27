@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2023-07-01"
+version_date: "2025-08-28"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -333,6 +333,10 @@ Les prix nets des mets et boissons servis par les entreprises doivent être clai
 <sup>1</sup> L’exploitant et le personnel des entreprises ont en principe l’obligation de servir toute personne disposée à payer les mets ou boissons qu’elle commande et ayant un comportement approprié à la catégorie et au style de l’établissement.
 
 <sup>2</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
+
+###### Art. 29A<sup>(12)</sup> Vins locaux <a id="art-29a"></a>
+
+L’exploitant doit proposer un ou des vins produits dans le canton de Genève sur sa carte.
 
 ###### Art. 30 Boissons sans alcool <a id="art-30"></a>
 
@@ -762,3 +766,4 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 9. n.t. : 2/2 | 26.03.2021 22.05.2021 |
 | 10. n.t. : 71/3 | 28.01.2022 26.03.2022 |
 | 11. n. : 4A | 23.03.2023 01.07.2023 |
+| 12. n. : 29A | 28.08.2025 28.08.2025 |
