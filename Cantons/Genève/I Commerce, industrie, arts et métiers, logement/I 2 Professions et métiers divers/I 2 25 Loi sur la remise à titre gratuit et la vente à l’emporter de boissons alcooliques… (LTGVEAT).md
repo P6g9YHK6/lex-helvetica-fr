@@ -4,7 +4,7 @@ nr: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 short: "LTGVEAT"
 link: "https://www.lexfind.ch/fe/de/tol/32713"
-version_date: "2021-05-22"
+version_date: "2025-08-29"
 type: "Loi"
 in_force_since: "2020-07-04"
 source_format: "pdf"
@@ -58,7 +58,7 @@ Sont expressément réservées :
 <sup>3</sup> Sont considérés comme des produits assimilés au tabac :
 
 - a)  les produits à base de végétaux qui peuvent être consommés selon un mode similaire aux produits du tabac (fumés, chauffés, prisés ou à usage oral), notamment le cannabis légal, à savoir du cannabis présentant un faible taux de tétrahydrocannabinol (THC);
-- b)  les cigarettes électroniques, présentant un dispositif utilisé sans tabac et permettant d’inhaler de la vapeur obtenue par chauffage d’un liquide avec ou sans nicotine, ainsi que les flacons de recharge et les cartouches pour ce dispositif.
+- b)  les cigarettes électroniques, présentant un dispositif utilisé sans tabac et permettant d’inhaler de la vapeur obtenue par chauffage d’un liquide avec ou sans nicotine, ainsi que les flacons de recharge et les cartouches pour ce dispositif. Un sous-type à usage unique de ces cigarettes électroniques est dénommé « puffs ».<sup>(2)</sup>
 
 ### Art. 5 Autorités compétentes et traitement des données <a id="art-5"></a>
 
@@ -79,6 +79,8 @@ Sont expressément réservées :
 ### Produits du tabac et produits assimilés au tabac
 
 <sup>4</sup> La remise à titre gratuit et la vente de produits du tabac et de produits assimilés au tabac aux mineurs est interdite.
+
+<sup>5</sup> Les cigarettes électroniques à usage unique, communément appelées « puffs », sont interdites à la vente et ne peuvent obtenir d’autorisation de la part du service.<sup>(2)</sup>
 
 #### Art. 7 Autorisation Principes  <a id="art-7"></a>
 
@@ -274,6 +276,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 2 25 L sur la remise à titre gratuit et 17.01.2020 04.07.2020 la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac 
 
-Modification :
+Modifications :
 
 - 1. n.t. : 7/7 26.03.2021 22.05.2021
+- 2. n. : 6/5; n.t. : 4/3b 29.08.2025 29.08.2025
