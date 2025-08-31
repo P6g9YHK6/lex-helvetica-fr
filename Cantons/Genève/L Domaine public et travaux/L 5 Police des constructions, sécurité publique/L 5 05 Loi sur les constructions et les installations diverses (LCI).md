@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2025-06-26"
+version_date: "2025-09-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -37,37 +37,45 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(31)</sup>
 
-<sup>3</sup> Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et toutes celles qui sont situées en zone industrielle ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.<sup>(61)</sup>
+<sup>3</sup> En application de l’article 18a de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, pour autant que les coûts des travaux et de l’installation ne soient pas répercutés sur les loyers des logements existants, les installations solaires ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département du territoire (ci-après : département).<sup>(84)</sup>
 
-<sup>4</sup> En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 5<sup>(63)</sup> n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(61)</sup>
+<sup>4</sup> En application de l’article 18a, alinéa 3, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, les installations solaires sur des biens culturels ou dans des sites d’importance nationale ou cantonale restent soumises à autorisation de construire et ne doivent pas porter d’atteinte majeure à ces biens ou sites.<sup>(84)</sup>
 
-<sup>5</sup> Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
+<sup>5</sup> Sont des biens culturels ou des sites d’importance nationale ou cantonale les biens et sites définis à l’article 32b de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000, qui comprend en particulier les bâtiments classés, ainsi que les bâtiments inscrits à l’inventaire.<sup>(84)</sup>
+
+<sup>6</sup> L’installation de panneaux solaires sur des bâtiments situés dans un site construit d’importance nationale à protéger en Suisse et assorti d’un objectif de sauvegarde A (périmètre ISOS A), mais qui ne sont pas au bénéfice d’une protection individuelle, sont autorisés moyennant le respect des conditions de l’article 32a de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000.<sup>(84)</sup>
+
+<sup>7</sup> Pour les autres objets visés à l’alinéa 5, les dispositions patrimoniales sont réservées.<sup>(84)</sup>
+
+<sup>8</sup> En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 9 n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(84)</sup>
+
+<sup>9</sup> Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
 
 - a)  les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m<sup>2</sup> au sol et 2 m de hauteur;
 - b)  les pergolas non couvertes;
 - c)  les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour les installations collectives;
-- d)  en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m<sup>2</sup>.<sup>(61)</sup>
+- d)  en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m<sup>2</sup>.<sup>(84)</sup>
 
-<sup>6</sup> Dès que les conditions légales sont réunies, le département du territoire<sup>(71)</sup> (ci-après : département) est tenu de délivrer l'autorisation de construire.<sup>(61)</sup>
+<sup>10</sup> Dès que les conditions légales sont réunies, le département est tenu de délivrer l'autorisation de construire.<sup>(84)</sup>
 
-<sup>7</sup> Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.<sup>(61)</sup>
+<sup>11</sup> Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.<sup>(84)</sup>
 
 #### Pompes à chaleur
 
-<sup>8</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(83)</sup>
+<sup>12</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(84)</sup>
 
-<sup>9</sup> La mise en place d’une pompe à chaleur, à l’extérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
+<sup>13</sup> La mise en place d’une pompe à chaleur, à l’extérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
 
 - a)  elle s’intègre au bâti existant;
 - b)  sa puissance ne dépasse pas les 20 kW dans des conditions standard;
 - c)  elle ne porte pas atteinte à des intérêts publics prépondérants, notamment en matière de protection du patrimoine;
 - d)  elle est installée par des professionnels certifiés;
 - e)  elle respecte les prescriptions fédérales et cantonales en matière de protection contre le bruit, notamment la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986;
-- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(83)</sup>
+- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(84)</sup>
 
-<sup>10</sup> Le département précise les conditions énumérées à l’alinéa 9.<sup>(83)</sup>
+<sup>14</sup> Le département précise les conditions énumérées à l’alinéa 13.<sup>(84)</sup>
 
-<sup>11</sup> Les installations visées aux alinéas 8 et 9 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(83)</sup>
+<sup>15</sup> Les installations visées aux alinéas 12 et 13 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(84)</sup>
 
 ##### Art. 2 Demande d’autorisation <a id="art-2"></a>
 
@@ -441,7 +449,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 26 Gabarits <a id="art-26"></a>
 
-<sup>1</sup> Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie à l’article 27.
+de façade dont la hauteur est définie à l’article 27.
 
 <sup>2</sup> Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 
@@ -476,9 +484,11 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 (D ≥ H - 3). 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H - 6).<sup>(41)</sup> (D ≥ 5
+H - 3). (D ≥
+
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 (D ≥ H - 6).<sup>(41)</sup> 5
 
 <sup>3</sup> Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).<sup>(41)</sup>
 
@@ -741,7 +751,7 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 
 ##### Art. 60 Gabarit <a id="art-60"></a>
 
-<sup>1</sup> Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie à l’article 61.<sup>(60)</sup>
+de façade dont la hauteur est définie à l’article 61.<sup>(60)</sup>
 
 <sup>2</sup> Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 
@@ -1519,7 +1529,9 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 <sup>5</sup> L’article 59, alinéas 3bis, 4 et 5, dans leur teneur du 1<sup>er</sup> octobre 2020 s’applique aux demandes d’autorisation déposées après leur entrée en vigueur.<sup>(74)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur L 5 05 L sur les constructions et les 14.04.1988 11.06.1988 installations diverses 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+### L 5 05 L sur les constructions et les 14.04.1988 11.06.1988 installations diverses 
 
 Modifications :
 
@@ -1564,12 +1576,8 @@ Modifications :
 | 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 27.01.2007 |
 | 39. n.t. : 147 | 20.09.2007 20.11.2007 |
 | 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; n.t. : 113 (note) | 16.12.2007 29.01.2008 |
-| 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, | 22.02.2008 22.04.2008 |
-
-(d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3
-
+| 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, (d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3 | 22.02.2008 22.04.2008 |
 | 42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143; a. : 150 | 18.09.2008 01.01.2009 |
-|---|---|
 | 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; n.t. : 7, 137/1, 137/5 | 17.09.2009 01.09.2010 |
 | 44. n. : 114A; n.t. : 59/1, 59/4 | 07.03.2010 05.08.2010 |
 | 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 18.05.2010 |
@@ -1611,4 +1619,5 @@ Modifications :
 | 81. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
 | 82. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
 | 83. n. : 1/8, 1/9, 1/10, 1/11 | 24.01.2025 22.03.2025 |
-| 84. a. : section 8 du chap. V du titre II, 57A, 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025) | 26.06.2025 26.06.2025 |
+| 84. n. : (d. : 1/4-11 >> 1/8-15) 1/4, 1/5, 1/6, 1/7; n.t. : 1/3 | 18.05.2025 01.09.2025 |
+| 85. a. : section 8 du chap. V du titre II, 57A, 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025) | 26.06.2025 26.06.2025 |
