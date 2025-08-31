@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2025-06-26"
+version_date: "2025-09-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -37,37 +37,45 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(31)</sup>
 
-<sup>3</sup> Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et toutes celles qui sont situées en zone industrielle ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.<sup>(61)</sup>
+<sup>3</sup> En application de l’article 18a de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, pour autant que les coûts des travaux et de l’installation ne soient pas répercutés sur les loyers des logements existants, les installations solaires ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département du territoire (ci-après : département).<sup>(84)</sup>
 
-<sup>4</sup> En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 5<sup>(63)</sup> n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(61)</sup>
+<sup>4</sup> En application de l’article 18a, alinéa 3, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, les installations solaires sur des biens culturels ou dans des sites d’importance nationale ou cantonale restent soumises à autorisation de construire et ne doivent pas porter d’atteinte majeure à ces biens ou sites.<sup>(84)</sup>
 
-<sup>5</sup> Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
+<sup>5</sup> Sont des biens culturels ou des sites d’importance nationale ou cantonale les biens et sites définis à l’article 32b de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000, qui comprend en particulier les bâtiments classés, ainsi que les bâtiments inscrits à l’inventaire.<sup>(84)</sup>
+
+<sup>6</sup> L’installation de panneaux solaires sur des bâtiments situés dans un site construit d’importance nationale à protéger en Suisse et assorti d’un objectif de sauvegarde A (périmètre ISOS A), mais qui ne sont pas au bénéfice d’une protection individuelle, sont autorisés moyennant le respect des conditions de l’article 32a de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000.<sup>(84)</sup>
+
+<sup>7</sup> Pour les autres objets visés à l’alinéa 5, les dispositions patrimoniales sont réservées.<sup>(84)</sup>
+
+<sup>8</sup> En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 9 n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(84)</sup>
+
+<sup>9</sup> Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
 
 - a)  les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m<sup>2</sup> au sol et 2 m de hauteur;
 - b)  les pergolas non couvertes;
 - c)  les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour les installations collectives;
-- d)  en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m<sup>2</sup>.<sup>(61)</sup>
+- d)  en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m<sup>2</sup>.<sup>(84)</sup>
 
-<sup>6</sup> Dès que les conditions légales sont réunies, le département du territoire<sup>(71)</sup> (ci-après : département) est tenu de délivrer l'autorisation de construire.<sup>(61)</sup>
+<sup>10</sup> Dès que les conditions légales sont réunies, le département est tenu de délivrer l'autorisation de construire.<sup>(84)</sup>
 
-<sup>7</sup> Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.<sup>(61)</sup>
+<sup>11</sup> Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.<sup>(84)</sup>
 
 ## Pompes à chaleur
 
-<sup>8</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(83)</sup>
+<sup>12</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(84)</sup>
 
-<sup>9</sup> La mise en place d’une pompe à chaleur, à l’extérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
+<sup>13</sup> La mise en place d’une pompe à chaleur, à l’extérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
 
 - a)  elle s’intègre au bâti existant;
 - b)  sa puissance ne dépasse pas les 20 kW dans des conditions standard;
 - c)  elle ne porte pas atteinte à des intérêts publics prépondérants, notamment en matière de protection du patrimoine;
 - d)  elle est installée par des professionnels certifiés;
 - e)  elle respecte les prescriptions fédérales et cantonales en matière de protection contre le bruit, notamment la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986;
-- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(83)</sup>
+- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(84)</sup>
 
-<sup>10</sup> Le département précise les conditions énumérées à l’alinéa 9.<sup>(83)</sup>
+<sup>14</sup> Le département précise les conditions énumérées à l’alinéa 13.<sup>(84)</sup>
 
-<sup>11</sup> Les installations visées aux alinéas 8 et 9 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(83)</sup>
+<sup>15</sup> Les installations visées aux alinéas 12 et 13 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(84)</sup>
 
 ### Art. 2 Demande d’autorisation <a id="art-2"></a>
 
@@ -433,7 +441,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ### Art. 26 Gabarits <a id="art-26"></a>
 
-<sup>1</sup> Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie à l’article 27.
+de façade dont la hauteur est définie à l’article 27.
 
 <sup>2</sup> Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 
@@ -468,9 +476,11 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 (D ≥ H  3). 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H  6).<sup>(41)</sup> (D ≥ 5
+H  3). (D ≥
+
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 (D ≥ H  6).<sup>(41)</sup> 5
 
 <sup>3</sup> Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).<sup>(41)</sup>
 
@@ -733,7 +743,7 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 
 ### Art. 60 Gabarit <a id="art-60"></a>
 
-<sup>1</sup> Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie à l’article 61.<sup>(60)</sup>
+de façade dont la hauteur est définie à l’article 61.<sup>(60)</sup>
 
 <sup>2</sup> Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 
@@ -1323,9 +1333,7 @@ L’exécution des ordonnances ou des travaux ne dégage en rien la responsabili
 
 Lorsqu’il a ordonné une des mesures prévues au présent titre V, le département peut en requérir la mention au registre foncier.
 
-## Titre VI Sanctions et voies de recours
-
-## Chapitre I Sanctions administratives
+## Titre VI Sanctions et voies de recours Chapitre I Sanctions administratives 
 
 ### Art. 137 Amendes <a id="art-137"></a>
 
@@ -1505,15 +1513,11 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 <sup>5</sup> L’article 59, alinéas 3bis, 4 et 5, dans leur teneur du 1<sup>er</sup> octobre 2020 s’applique aux demandes d’autorisation déposées après leur entrée en vigueur.<sup>(74)</sup>
 
-## Date Entrée en RSG Intitulé d'adoption vigueur L 5 05 L sur les constructions et les 14.04.1988 11.06.1988 installations diverses 
+## Date Entrée en RSG Intitulé d'adoption vigueur 
 
-Modifications :
+## L 5 05 L sur les constructions et les 14.04.1988 11.06.1988 installations diverses 
 
-- 1. n. : 108A 23.06.1989 19.08.1989
-- 2. n.t. : 117 15.09.1989 11.11.1989
-- 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, 05.10.1989 02.12.1989 (d. : 59/8 >> 59/11) 59/8, 59/9, 59/10; n.t. : 15/2, 36, 42, 59/2, 77/2
-- 4. n.t. : 145/4 25.01.1990 24.03.1990
-- 5. n.t. : dénomination du département (105) 25.01.1990 24.03.1990
-- 6. n.t. : 150 09.04.1992 13.06.1992 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; 18.09.1992 14.11.1992 n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c, 42 (note), 59/7 8. n. : chap. I du titre III, chap. II du titre III, 09.04.1992 01.01.1993 section 1 du chap. II du titre III, 119A, 119B, 119C, section 2 du chap. II du titre III, 119D, 119E, 119F, 119G, 119H, section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119 9. n.t. : 109 16.10.1992 12.12.1992 10. n.t. : 10/4 29.04.1993 26.06.1993 11. n.t. : 118/1, 119B/4, 119B/7 27.01.1994 26.03.1994 12. n.t. : dénomination du département (2/1, 28.04.1994 25.06.1994 4/6, 11/4 phr. 1, 105, 123) 13. n.t. : chap. VII du titre II, 80 21.10.1994 17.12.1994 14. n. : section 2B du chap. IX du titre II, 21.10.1994 01.04.1995 93A, 93B 15. n.t. : 59/4b, 75/1, 75/3 17.11.1994 14.01.1995 16. n. : 3/7 18.11.1994 14.01.1995 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 24.03.1995 20.05.1995 18. n. : 12A, 12B, 12C 14.12.1995 10.02.1996 19. n.t. : 145/4 25.01.1996 23.03.1996 20. n. : titre IIIA, 118A 25.04.1997 21.06.1997 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 12.06.1997 09.08.1997 22. n. : 125A 26.06.1997 30.08.1997 23. n.t. : 5/4 05.11.1998 31.12.1998 24. n.t. : 4/5 phr. 1, 4/8 30.04.1999 26.06.1999 25. n.t. : 128/1 20.05.1999 05.08.1999 26. n.t. : section 1 du chap. III du titre VI, 11.06.1999 01.01.2000 143/1, 145/3, 149/1 27. a. : titre IIIA, 118A 23.03.2001 19.05.2001 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001 29. n. : 3A 17.05.2001 10.11.2001 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. 05.10.2001 01.12.2001 III du titre VI;
+Modifications : 1. n. : 108A 23.06.1989 19.08.1989 2. n.t. : 117 15.09.1989 11.11.1989 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, 05.10.1989 02.12.1989 (d. : 59/8 >> 59/11) 59/8, 59/9, 59/10; n.t. : 15/2, 36, 42, 59/2, 77/2 4. n.t. : 145/4 25.01.1990 24.03.1990 5. n.t. : dénomination du département (105) 25.01.1990 24.03.1990 6. n.t. : 150 09.04.1992 13.06.1992 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; 18.09.1992 14.11.1992 n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c, 42 (note), 59/7 8. n. : chap. I du titre III, chap. II du titre III, 09.04.1992 01.01.1993 section 1 du chap. II du titre III, 119A, 119B, 119C, section 2 du chap. II du titre III, 119D, 119E, 119F, 119G, 119H, section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119 9. n.t. : 109 16.10.1992 12.12.1992 10. n.t. : 10/4 29.04.1993 26.06.1993 11. n.t. : 118/1, 119B/4, 119B/7 27.01.1994 26.03.1994 12. n.t. : dénomination du département (2/1, 28.04.1994 25.06.1994 4/6, 11/4 phr. 1, 105, 123) 13. n.t. : chap. VII du titre II, 80 21.10.1994 17.12.1994 14. n. : section 2B du chap. IX du titre II, 21.10.1994 01.04.1995 93A, 93B 15. n.t. : 59/4b, 75/1, 75/3 17.11.1994 14.01.1995 16. n. : 3/7 18.11.1994 14.01.1995 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 24.03.1995 20.05.1995 18. n. : 12A, 12B, 12C 14.12.1995 10.02.1996 19. n.t. : 145/4 25.01.1996 23.03.1996 20. n. : titre IIIA, 118A 25.04.1997 21.06.1997 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 12.06.1997 09.08.1997 22. n. : 125A 26.06.1997 30.08.1997 23. n.t. : 5/4 05.11.1998 31.12.1998 24. n.t. : 4/5 phr. 1, 4/8 30.04.1999 26.06.1999 25. n.t. : 128/1 20.05.1999 05.08.1999 26. n.t. : section 1 du chap. III du titre VI, 11.06.1999 01.01.2000 143/1, 145/3, 149/1 27. a. : titre IIIA, 118A 23.03.2001 19.05.2001 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001 29. n. : 3A 17.05.2001 10.11.2001 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. 05.10.2001 01.12.2001 III du titre VI;
+
 - a. : chap. I du titre III, 117, 118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A, 119B, 119C, section 2 du chap. II du titre III, 119D, 119E, 119F, 119G, 119H, section 3 du chap. II du titre III, 119I 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3, 1/4 30.05.2002 27.07.2002 32. n. : 82/2 28.03.2003 24.05.2003 33. n. : (d. : 1/5 >> 1/6) 1/5 02.05.2003 28.06.2003 34. n.t. : 5/4 01.04.2004 29.05.2004 35. n.t. : 59/1, 59/4 27.08.2004 26.10.2004 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 17.02.2006 29.04.2006 37. n.t. : rectification selon 7C/1, B 2 05 (2, 30.05.2006 30.05.2006 4, 11, 105, 123) 38. n.t. : 137/6; a. : 137/3-4 17.11.2006 27.01.2007 39. n.t. : 147 20.09.2007 20.11.2007 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; 16.12.2007 29.01.2008 n.t. : 113 (note) 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 22.02.2008 22.04.2008 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, (d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3 42. n.t. : 4/8, 4/9, section 1 du chap. III du 18.09.2008 01.01.2009 titre VI, 143;
-- a. : 150 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021) 76. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (123) 77. n. : 106/5; n.t. : 106/4 25.11.2022 28.01.2023 78. n.t. : 8/3 03.03.2023 01.06.2025 79. n. : 2/5 12.05.2023 08.07.2023 80. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (123) 81. n.t. : 3/10, 4/3 25.01.2024 23.03.2024 82. n. : section 8 du chap. V du titre II, 57A, 30.08.2024 02.11.2024 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] 83. n. : 1/8, 1/9, 1/10, 1/11 24.01.2025 22.03.2025 84. a. : section 8 du chap. V du titre II, 57A, 26.06.2025 26.06.2025 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025)
+- a. : 150 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021) 76. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (123) 77. n. : 106/5; n.t. : 106/4 25.11.2022 28.01.2023 78. n.t. : 8/3 03.03.2023 01.06.2025 79. n. : 2/5 12.05.2023 08.07.2023 80. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (123) 81. n.t. : 3/10, 4/3 25.01.2024 23.03.2024 82. n. : section 8 du chap. V du titre II, 57A, 30.08.2024 02.11.2024 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] 83. n. : 1/8, 1/9, 1/10, 1/11 24.01.2025 22.03.2025 84. n. : (d. : 1/4-11 >> 1/8-15) 1/4, 1/5, 1/6, 18.05.2025 01.09.2025 1/7; n.t. : 1/3 85. a. : section 8 du chap. V du titre II, 57A, 26.06.2025 26.06.2025 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025)
