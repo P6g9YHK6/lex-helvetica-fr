@@ -4,7 +4,7 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2025-01-01"
+version_date: "2025-09-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -104,7 +104,9 @@ En collaboration avec les établissements et fondations de droit public, notamme
 - c)  développer des infrastructures et des équipements efficaces pour la production et la distribution de l'énergie;
 - d)  utiliser le potentiel énergétique local renouvelable et les rejets thermiques.
 
-<sup>13</sup> <sup>(19)</sup>
+### Installations solaires
+
+<sup>13</sup> On entend par installation solaire une installation photovoltaïque qui produit de l’électricité ou une installation thermique qui produit de la chaleur.<sup>(20)</sup>
 
 <sup>14</sup> <sup>(19)</sup>
 
@@ -255,21 +257,47 @@ Sur la base d'études, et à titre de recommandation, l'autorité compétente d�
 
 <sup>9</sup> Les autorités compétentes subordonnent la délivrance de l'autorisation de construire ou de l'autorisation de raccordement à des réseaux publics de distribution d'énergie au respect des normes légales et réglementaires visées à l'alinéa 1.
 
-### Art. 15<sup>(10)</sup> Prescriptions en matière de construction et de rénovation Bâtiments neufs  <a id="art-15"></a>
+### Art. 14A<sup>(20)</sup> Production d’énergie solaire Installations solaires  <a id="art-14a"></a>
+
+<sup>1</sup> Les surfaces appropriées de toute nouvelle construction, rénovation importante ou rénovation de toiture sont équipées d’une installation solaire.
+
+<sup>2</sup> L’installation solaire à privilégier dépend des besoins en eau chaude sanitaire et de l’alimentation principale en chaleur de la construction.
+
+<sup>3</sup> Les consommateurs qui, sur un site donné, ont une consommation annuelle d’électricité supérieure à 0,2 GWh sont tenus d’équiper, d’ici à 2030, les surfaces appropriées du bâtiment qu’ils occupent d’une installation solaire photovoltaïque.
+
+<sup>4</sup> L’énergie solaire produite est en priorité autoconsommée sur site.
+
+<sup>5</sup> Le règlement énumère les critères permettant de définir les surfaces appropriées et prévoit les seuils de couverture permettant la valorisation maximale du potentiel solaire. Il prévoit également des exceptions, notamment en cas d’atteinte à d’autres intérêts publics prépondérants.
+
+### Autorisation de construire
+
+<sup>6</sup> Les modalités d’autorisation des installations solaires sont définies dans la loi sur les constructions et les installations diverses, du 14 avril 1988.
+
+#### Art. 14B<sup>(20)</sup> Raccordement des installations de production d’énergie <a id="art-14b"></a>
+
+<sup>1</sup> Les Services industriels raccordent les installations de production d’énergie dont ils sont tenus de reprendre l’électricité à leur réseau de distribution aux conditions fixées par le droit fédéral.
+
+<sup>2</sup> Le producteur s’acquitte des coûts de mise en place des lignes de branchement de son installation jusqu’au point de fourniture électrique.
+
+<sup>3</sup> Les Services industriels prennent à leur charge l’ensemble des coûts de mise en place des lignes de branchement du point de fourniture électrique jusqu’au point de raccordement ainsi que les coûts de transformation requis, dans la mesure permise par le droit fédéral. Les travaux de génie civil sur le domaine privé restent à la charge du producteur.
+
+<sup>4</sup> Les installations de taille égale ou supérieure à 50kW sont prioritaires.
+
+#### Art. 15<sup>(10)</sup> Prescriptions en matière de construction et de rénovation Bâtiments neufs  <a id="art-15"></a>
 
 <sup>1</sup> Les prescriptions minimales fixées par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi sont respectées lors de la construction, de l'équipement et de l'exploitation d'un nouveau bâtiment ou de l'extension d'un bâtiment existant. Ils respectent des standards de haute performance énergétique.
 
-<sup>2</sup> Tout nouveau bâtiment ou toute extension d'un bâtiment existant sont en principe équipés de capteurs solaires thermiques, lesquels couvrent au minimum 30% des besoins de chaleur admissibles pour l'eau chaude sanitaire. Le règlement prévoit des exceptions, notamment lorsque ces besoins sont couverts par d'autres énergies renouvelables, ou en cas de toiture mal orientée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison notamment de l'affectation de l'immeuble.
+<sup>2</sup> <sup>(20)</sup>
 
-<sup>3</sup> Le règlement peut prévoir des exceptions aux alinéas 1 et 2.
+<sup>3</sup> Le règlement peut prévoir des exceptions à l’alinéa 1.<sup>(20)</sup>
 
 ### Rénovation de bâtiments
 
 <sup>4</sup> Les prescriptions minimales fixées par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi sont applicables à toute rénovation de bâtiments et d'installations.
 
-<sup>5</sup> Lors de rénovation de toitures de bâtiments, des capteurs solaires thermiques sont posés, lesquels couvrent au minimum 30% des besoins de chaleur admissibles pour l'eau chaude sanitaire.
+<sup>5</sup> <sup>(20)</sup>
 
-<sup>6</sup> Le règlement prévoit des exceptions aux alinéas 4 et 5, notamment lorsque la pose de capteurs solaires est financièrement disproportionnée, notamment en raison des caractéristiques de l'immeuble, ou en cas de toiture mal orientée, de locaux inoccupés pendant l'été ou de faible besoin en eau chaude sanitaire en raison notamment de l'affectation de l'immeuble. Dans de tels cas, des solutions de remplacement sont cherchées chaque fois que c'est possible.
+<sup>6</sup> Le règlement peut prévoir des exceptions à l’alinéa 4.<sup>(20)</sup>
 
 ### Construction ou rénovation de bâtiments d'importance
 
@@ -461,11 +489,15 @@ En collaboration avec les établissements de droit public, notamment avec les Se
 
 Le canton et les communes encouragent une consommation d’énergie économe, rationnelle et respectueuse de l’environnement. Ils favorisent la diversification énergétique, la recherche, l’essai et l’application d’énergies renouvelables et indigènes.
 
-#### Art. 20 Participation financière de l’Etat <a id="art-20"></a>
+#### Art. 20<sup>(20)</sup> Participation financière de l’Etat <a id="art-20"></a>
 
-<sup>1</sup> En collaboration avec les communes, le canton peut favoriser, par des subventions, des dégrèvements fiscaux ou des prêts, l'utilisation rationnelle de l'énergie et l'utilisation d'énergie renouvelable.<sup>(10)</sup>
+<sup>1</sup> En collaboration avec les communes, le canton peut favoriser, par des subventions, des dégrèvements fiscaux, des prêts, des cautionnements, l’utilisation rationnelle de l’énergie, la production et l’utilisation d’énergie renouvelable.
 
-<sup>2</sup> La participation financière de l’Etat n’est accordée que si ces mesures ont été approuvées par les organes compétents selon des critères de qualité portant notamment sur les économies réalisables.
+<sup>2</sup> Le canton octroie une caution solidaire concernant l’intégralité du financement d’installations solaires sur des biens appartenant à la fortune privée des propriétaires. La caution solidaire est réservée aux installations sur des surfaces appropriées valorisant le potentiel maximal des installations solaires telles que définies dans le règlement au sens de l’article 14A, alinéa 5. En cas d’utilisation de la caution solidaire, le prêt doit être amorti sur la durée d’utilisation de l’installation.
+
+<sup>3</sup> La participation financière de l’Etat n’est accordée que si ces mesures ont été approuvées par l’autorité compétente selon des critères de qualité portant notamment sur les économies réalisables.
+
+<sup>4</sup> L’octroi des subventions visées à l’alinéa 1 exclut l’application de l’article 15, alinéas 12 et 13, de la présente loi ainsi que le supplément de hausse de loyer prévu à l’article 6, alinéa 3, paragraphes 6 et 7, et à l’article 9, alinéa 6, paragraphes 2 et 3, de la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996, qui traitent de la répercussion du coût des travaux sur les loyers.
 
 #### Art. 21<sup>(10)</sup> Installation productrice de chaleur <a id="art-21"></a>
 
@@ -711,11 +743,17 @@ Le recours contre les décisions prises en vertu de la présente loi ou de ses d
 
 <sup>4</sup> L’article 22 dans sa teneur issue de la loi 12896 du 3 septembre 2021 s’applique aux demandes d’autorisation de construire et aux demandes d’autorisation énergétique déposées à compter de 6 mois après son entrée en vigueur.<sup>(15)</sup>
 
+### Modifications du 18 mai 2025
+
+<sup>5</sup> L'article 14A, alinéa 1, de la modification du 18 mai 2025 s'applique aux requêtes en autorisation de construire, respectivement aux annonces d'ouverture de chantier en cas de rénovation de toiture non soumise à autorisation de construire, déposées après son entrée en vigueur.<sup>(20)</sup>
+
+<sup>6</sup> L'article 14B, de la modification du 18 mai 2025, s'applique aux installations de production d'énergie qui ne sont pas encore raccordées au réseau de distribution au jour de son entrée en vigueur.<sup>(20)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
 L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 
-1\. n.t. : 27 (concrétisation partielle de l’IN 5) 19.12.1986 07.11.1987
+- 1. n.t. : 27 (concrétisation partielle de l’IN 5) 19.12.1986 07.11.1987
 
 | 2. n.t. : 4/2 | 14.04.1988 11.06.1988 |
 |---|---|
@@ -726,8 +764,14 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 | 7. n. : 6A, 15C, 22A, 22B, 22C, chap. IIIA, section 1 du chap. IIIA, 22D, 22E, 22F, 22G, section 2 du chap. IIIA, 22H, 22I, 22J, 22K, 22L, section 3 du chap. IIIA, 22M; n.t. : 4/2, 6/3, 15B/2, 15B/3, 21A, 24 | 05.10.2001 01.12.2001 |
 | 8. n.t. : 9 | 05.10.2001 01.03.2002 |
 | 9. a. : 21A | 10.10.2008 01.01.2009 |
-| 10. n. : 3/2, 15D, 22/3, 22/4, 26; n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. V; a. : 6A/3, 6A/4, 22I/2 | 07.03.2010 05.08.2010 |
+| 10. n. : 3/2, 15D, 22/3, 22/4, 26; n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. | 07.03.2010 05.08.2010 |
+
+V;
+
+- a. : 6A/3, 6A/4, 22I/2
+
 | 11. n.t. : rectification selon 7C/1, B 2 05 (9) | 31.08.2010 31.08.2010 |
+|---|---|
 | 12. n.t. : 6A/2 | 24.01.2014 04.02.2015 |
 | 13. n.t. : 1/2, 5, 14/2, 16/4, 19 | 23.01.2015 21.03.2015 |
 | 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2; n.t. : 16 (note), 16/1, 16/6 phr. 1 | 28.02.2020 04.07.2020 |
@@ -736,3 +780,4 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 | 17. n. : 17A | 25.11.2022 28.01.2023 |
 | 18. n. : (d. : 6A >> 6B) 6A, (d. : 15C/7-10 >> 15C/11-14) 15C/7, 15C/8, 15C/9, 15C/10; n.t. : 4/1, 15C/5, 15C/6 | 21.03.2024 01.06.2024 |
 | 19. n. : 6/19, 6/20, 6/21, 6/22, 6/23, 6/24, 6/25; n.t. : 22B, 22C; a. : 6/13, 6/14 | 03.05.2024 29.06.2024 |
+| 20. n. : 6/13, 14A, 14B, 26/5, 26/6; n.t. : 15/3, 15/6, 20; a. : 15/2, 15/5 | 18.05.2025 01.09.2025 |
