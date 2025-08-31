@@ -4,7 +4,7 @@ nr: "D 2 05"
 title: "Loi sur la Banque cantonale de Genève"
 short: "LBCGe"
 link: "https://www.lexfind.ch/fe/de/tol/31695"
-version_date: "2023-08-29"
+version_date: "2025-09-01"
 type: "Loi"
 in_force_since: "2005-11-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 189 de l
 
 <sup>1</sup> La banque a pour but principal de contribuer au développement économique du canton et de la région.
 
-<sup>2</sup> En sa qualité de banque universelle, elle traite toutes les opérations autorisées par la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934 (ci-après : la loi fédérale sur les banques), et la loi fédérale sur les bourses et le commerce des valeurs mobilières, du 24 mars 1995 (ci-après : la loi fédérale sur les bourses).<sup>(6)</sup>
+<sup>2</sup> En sa qualité de banque universelle, elle traite toutes les opérations autorisées par la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934 (ci-après : la loi fédérale sur les banques).<sup>(9)</sup>
 
 <sup>3</sup> Elle est gérée selon les principes éprouvés de l’économie et de l’éthique bancaires.
 
@@ -44,7 +44,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 189 de l
 
 ### Art. 5<sup>(1)</sup> Surveillance <a id="art-5"></a>
 
-<sup>1</sup> La banque est soumise à la surveillance de l’Autorité fédérale de surveillance des marchés financiers (FINMA) conformément aux dispositions de la loi fédérale sur les banques, de la loi fédérale sur les bourses et de la loi fédérale sur l’Autorité fédérale de surveillance des marchés financiers, du 22 juin 2007.<sup>(6)</sup>
+<sup>1</sup> La banque est soumise à la surveillance de l’Autorité fédérale de surveillance des marchés financiers (FINMA), conformément aux dispositions de la loi fédérale sur les banques et de la loi fédérale sur l’Autorité fédérale de surveillance des marchés financiers, du 22 juin 2007.<sup>(9)</sup>
 
 <sup>2</sup> L’Autorité fédérale de surveillance des marchés financiers (FINMA) peut exiger de la banque et de l’organe de révision tous les renseignements et documents dont elle a besoin dans l’exécution de sa tâche conformément à la loi fédérale sur l’Autorité fédérale de surveillance des marchés financiers, du 22 juin 2007.<sup>(6)</sup>
 
@@ -54,7 +54,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 189 de l
 
 ### Art. 6<sup>(6)</sup> Autres dispositions applicables <a id="art-6"></a>
 
-Outre la présente loi et ses dispositions d'exécution, la banque est régie par les dispositions applicables de la loi fédérale sur les banques et de la loi fédérale sur les bourses. Elle est en outre régie par ses statuts et, à titre supplétif, par le code des obligations.
+Outre la présente loi et ses dispositions d’exécution, la banque est régie par les dispositions applicables de la loi fédérale sur les banques.<sup>(9)</sup> Elle est en outre régie par ses statuts et, à titre supplétif, par le code des obligations.
 
 ## Chapitre II Fonds propres
 
@@ -87,8 +87,7 @@ Les organes de la banque sont :
 - a)  l'assemblée générale des actionnaires;
 - b)  le conseil d'administration;
 - c)  la direction générale;
-- d)  l'organe de révision;
-- e)  le comité de contrôle.
+- d)  l'organe de révision.
 
 ### Art. 11 Assemblée générale des actionnaires <a id="art-11"></a>
 
@@ -101,8 +100,10 @@ Les organes de la banque sont :
 - c)  elle détermine l’emploi du bénéfice résultant du bilan et fixe, en particulier, le dividende;
 - d)  elle donne décharge au conseil d’administration;
 - e)  elle nomme l’organe de révision;
-- f)   elle approuve la charte éthique de la banque, qui est soumise à la ratification du Grand Conseil;<sup>(2)</sup>
-- g)  elle délivre un préavis sur la fusion, la scission, la transformation et la dissolution de la banque.<sup>(6)</sup>
+- f)   elle délivre un préavis sur la fusion, la scission, la transformation et la dissolution de la banque;<sup>(9)</sup>
+- g)  elle élit les membres du conseil d’administration et du comité de nomination et de rémunération représentant les actionnaires autres que les collectivités publiques;<sup>(9)</sup>
+- h)  elle approuve, à titre consultatif, le rapport de rémunération établi par le conseil d’administration;<sup>(9)</sup>
+- i)   elle procède à la décotation des titres de participation de la banque.<sup>(9)</sup>
 
 ### Art. 12<sup>(3)</sup> Compétences du conseil d’administration <a id="art-12"></a>
 
@@ -114,32 +115,32 @@ Les organes de la banque sont :
 
 <sup>4</sup> Il adopte les règlements internes et les directives relatives à l'activité de la banque.
 
-<sup>5</sup> Il adopte les normes qui prévalent en matière d'octroi de crédit, veille à leur application et doit approuver les décisions dévolues selon les statuts aux autres organes en matière de gros risques, au sens des articles 95 et suivants de l'ordonnance fédérale sur les fonds propres et la répartition des risques des banques et des négociants en valeurs mobilières, du 1<sup>er</sup> juin 2012. De plus, il doit approuver les décisions pour les affaires qui dérogent aux normes qu'il a fixées.<sup>(6)</sup>
+<sup>5</sup> Il adopte les normes qui prévalent en matière d’octroi de crédit, veille à leur application et doit approuver les décisions dévolues selon les statuts aux autres organes en matière de gros risques, au sens des articles 95 et suivants de l’ordonnance fédérale sur les fonds propres et la répartition des risques des banques et des maisons de titres, du 1<sup>er</sup> juin 2012. De plus, il doit approuver les décisions pour les affaires qui dérogent aux normes qu’il a fixées.<sup>(9)</sup>
 
-<sup>6</sup> Il fixe les principes du contrôle interne et de la gestion des risques. Le président du conseil, la direction générale, le comité de contrôle, l'audit interne, et l'organe de révision externe doivent lui fournir toute information lui permettant d'exercer sa haute surveillance, notamment sur la marche des affaires et activités des différents secteurs, y compris les filiales.
+<sup>6</sup> Il fixe les principes du contrôle interne et de la gestion des risques. Ses membres, les comités institués, la direction générale, l’audit interne et l’organe de révision doivent lui fournir toute information lui permettant d’exercer sa haute surveillance, notamment sur la marche des affaires et activités des différents secteurs, y compris les filiales.<sup>(9)</sup>
 
-<sup>7</sup> Il peut désigner en son sein des comités permanents ou ad hoc, chargés d'examiner les diverses activités de la banque et de lui faire rapport. Leur cahier des charges fait l'objet d'une annexe au règlement de gestion et d'organisation de la banque.
+<sup>7</sup> Il dispose d’un comité d’audit ainsi que d’un comité de nomination et de rémunération. Il peut désigner en son sein d’autres comités permanents ou ad hoc, chargés d’examiner les diverses activités de la banque et de lui faire rapport. Leur cahier des charges fait l’objet d’une annexe au règlement de gestion et d’organisation de la banque.<sup>(9)</sup>
 
-<sup>8</sup> Il évalue périodiquement les moyens d'information, leur contenu et l'adéquation de ceux-ci à ses besoins. Il met en place un système d'information entre les organes de la banque dont le président du conseil est le garant.
+<sup>8</sup> Il évalue périodiquement les moyens d’information, leur contenu et l’adéquation de ceux-ci à ses besoins. Il met en place un système d’information entre les organes de la banque.<sup>(9)</sup>
 
 ### Art. 12A<sup>(3)</sup> Qualifications et composition du conseil d'administration <a id="art-12a"></a>
 
 <sup>1</sup> Le conseil d'administration comprend des membres aux compétences spécifiques tant dans les domaines bancaires, économique que juridique. Sa composition doit refléter, dans la mesure du possible, les différentes tendances de la vie économique et sociale du canton. Les membres doivent exercer leur mandat de manière indépendante et ne pas avoir de conflits d'intérêts dans cette activité.
 
-<sup>2</sup> Le conseil d'administration se réunit 15 fois par an au moins. Ses membres doivent pouvoir consulter les dossiers relatifs aux points portés à l'ordre du jour dans un délai fixé par le règlement de ce conseil, mais au plus tard 24 heures avant l'ouverture de la séance.
+<sup>2</sup> Le conseil d’administration se réunit aussi souvent que l’exige la bonne marche des affaires, mais au moins 10 fois dans l’année. Ses membres doivent pouvoir consulter les dossiers relatifs aux points portés à l’ordre du jour dans un délai fixé par le règlement de ce conseil, mais au plus tard 24 heures avant l’ouverture de la séance.<sup>(9)</sup>
 
 <sup>3</sup> Le conseil d’administration se compose de 11 membres et comprend :
 
 - a)  8 membres délégués par les collectivités publiques, dont 5 par le canton et 3 par les communes; parmi les membres délégués par  les communes, 2 le sont par la Ville de Genève et 1 par les autres communes;
 - b)  3 membres représentant les actionnaires autres que les collectivités publiques.<sup>(6)</sup>
 
-<sup>4</sup> Le Conseil d'Etat désigne le président parmi les administrateurs. Le cahier des charges du président est établi par le règlement d'organisation et de gestion de la banque.
+<sup>4</sup> Le Conseil d’Etat désigne la présidente ou le président parmi les membres du conseil d’administration. Le cahier des charges de la présidente ou du président est établi par le règlement d’organisation et de gestion de la banque.<sup>(9)</sup>
 
-<sup>5</sup> La durée d'un mandat d'administrateur est de 4 ans et ne peut être renouvelée qu'à deux reprises. En cas d'entrée en fonction en cours de période administrative, la durée du mandat est limitée à l'échéance de celle-ci.
+<sup>5</sup> Le mandat d’un membre du conseil d’administration est de 4 ans. Un membre peut être nommé pour une durée de 12 ans au maximum. En cas d’entrée en fonction en cours de période administrative, la durée des mandats partiels qui en découle est cumulée à concurrence de ce maximum.<sup>(9)</sup>
 
-<sup>6</sup> Le mandat d'administrateur prend fin au plus tard le jour de l'assemblée générale qui suit la date à laquelle il atteint l'âge de 70 ans révolus.
+<sup>6</sup> Le mandat de membre du conseil d’administration prend fin au plus tard le jour de l’assemblée générale qui suit la date à laquelle la personne atteint l’âge de 73 ans révolus.<sup>(9)</sup>
 
-<sup>7</sup> Le président et les administrateurs ne peuvent exercer une charge à plein temps au sein d'un exécutif cantonal ou communal; ils ne peuvent appartenir à l'administration, à la direction, à la gestion opérationnelle ou à l'organe de révision d’une autre banque.
+<sup>7</sup> Les membres du conseil d’administration ne peuvent exercer une charge à plein temps au sein d’un exécutif cantonal ou communal; ils ne peuvent appartenir à la direction, à la gestion opérationnelle ou à l’organe de révision d’une autre banque. Ils peuvent toutefois être membres du conseil d’administration d’une autre banque, pour autant que les champs d’activité géographique et sectoriel n’entrent pas en concurrence directe avec la banque et qu’ils disposent de la disponibilité suffisante pour exercer leur mandat. Les statuts règlent pour le surplus le nombre maximal d’activités que peuvent exercer les membres du conseil d’administration dans des fonctions similaires au sein d’autres entreprises poursuivant un but économique, conformément à l’article 626, alinéa 2, chiffre 1, du code des obligations.<sup>(9)</sup>
 
 <sup>8</sup> Pour pouvoir être nommé, respectivement élu au conseil d'administration, le candidat doit remplir les conditions suivantes :
 
@@ -150,63 +151,69 @@ Les organes de la banque sont :
 
 <sup>9</sup> Les candidats fournissent tout document utile au Conseil d'Etat, respectivement au conseil d'administration, afin de permettre la vérification des conditions de nomination ou d'élection.<sup>(6)</sup>
 
-### Art. 13<sup>(6)</sup> Nomination des administrateurs désignés par les collectivités publiques <a id="art-13"></a>
+### Art. 13<sup>(6)</sup> Nomination des membres du conseil d’administration désignés par les collectivités publiques<sup>(9)</sup>  <a id="art-13"></a>
 
-<sup>1</sup> La nomination des membres du conseil d’administration délégués par les collectivités publiques fait l'objet d'un arrêté du Conseil d'Etat. Cette nomination doit intervenir avant le 31 mars précédant l'assemblée générale, qui marque leur entrée en fonction.
+<sup>1</sup> La nomination des membres du conseil d’administration désignés par les collectivités publiques fait l’objet d’un arrêté du Conseil d’Etat. Cette nomination doit intervenir avant l’assemblée générale ordinaire, qui marque leur entrée en fonction.<sup>(9)</sup>
 
-<sup>2</sup> Les administrateurs délégués par la Ville de Genève sont désignés par son Conseil administratif.
+<sup>2</sup> Les membres du conseil d’administration délégués par la Ville de Genève sont désignés par son Conseil administratif.<sup>(9)</sup>
 
-<sup>3</sup> L'administrateur délégué par les autres communes est désigné par l'Association des communes genevoises selon des modalités définies par celle-ci.
+<sup>3</sup> Le membre du conseil d’administration délégué par les autres communes est désigné par l’Association des communes genevoises, selon des modalités définies par celle-ci.<sup>(9)</sup>
 
 <sup>4</sup> Le Conseil d'Etat est lié par les désignations effectuées par la Ville de Genève, respectivement l'Association des communes genevoises, sous réserve du non-respect des conditions stipulées à l'article 12A.
 
-### Art. 13A<sup>(6)</sup> Election des administrateurs représentant les actionnaires autres que les collectivités publiques  <a id="art-13a"></a>
+### Art. 13A<sup>(9)</sup> Election des membres du conseil d’administration représentant les actionnaires autres que les collectivités publiques  <a id="art-13a"></a>
 
-<sup>1</sup> L’assemblée générale élit les 3 administrateurs représentant les actionnaires autres que les collectivités publiques.
+Lors de l’élection des membres du conseil d’administration représentant les actionnaires autres que les collectivités publiques, ces dernières n’ont pas le droit d’exercer le droit de vote afférent aux actions qu’elles sont tenues de détenir conformément à la présente loi et aux statuts.
 
-<sup>2</sup> Lors de cette élection, les collectivités publiques n’ont pas le droit d'exercer le droit de vote afférent aux actions qu'elles sont tenues de détenir conformément à la présente loi et aux statuts.
+### Art. 14<sup>(9)</sup> Perte de la qualité de membre <a id="art-14"></a>
 
-### Art. 14<sup>(6)</sup> Perte de la qualité de membre <a id="art-14"></a>
+Les conditions prévues à l’article 12A doivent être remplies durant toute la durée du mandat. Si un membre du conseil d’administration ne remplit plus ces conditions, il doit en informer immédiatement la présidente ou le président du conseil d’administration et est tenu de démissionner. A défaut, la personne concernée perd de plein droit la qualité de membre du conseil d’administration, avec effet au jour où le conseil d’administration a eu connaissance de la disparition de l’une des conditions précitées; le conseil d’administration peut alors siéger en composition réduite jusqu’à la prochaine assemblée générale.
 
-Les conditions stipulées à l'article 12A doivent être remplies durant toute la durée du mandat. Si un administrateur ne remplit plus ces conditions, il doit en informer immédiatement le président du conseil d'administration et est tenu de démissionner. A défaut, la personne concernée perd de plein droit la qualité de membre du conseil d'administration, avec effet au jour où le conseil d'administration a eu connaissance de la disparition de l'une des conditions précitées; le conseil d'administration peut alors siéger en composition réduite jusqu'à la prochaine assemblée générale.
+### Art. 14A<sup>(9)</sup> Comité d’audit <a id="art-14a"></a>
 
-### Art. 14A<sup>(3)</sup> Comité de contrôle <a id="art-14a"></a>
+<sup>1</sup> Le comité d’audit prévu par l’article 12, alinéa 7, se compose d’au moins 3 membres du conseil d’administration.
 
-<sup>1</sup> Le comité de contrôle de la banque se compose de deux administrateurs désignés par le conseil d’administration et d’un troisième membre désigné par le Conseil d’Etat. Le membre du comité de contrôle désigné par le Conseil d’Etat ne peut pas faire partie de la fonction publique. Il est soumis au secret bancaire.
+<sup>2</sup> Le comité d’audit se réunit aussi souvent que la bonne marche des affaires l’exige, mais au moins aussi souvent que le conseil d’administration. Il supervise le respect des dispositions légales, statutaires et réglementaires applicables à la banque et à ses filiales, ainsi que des usages bancaires. Il assure la liaison et la coordination entre le conseil d’administration, l’audit interne et l’organe de révision. Il donne au conseil d’administration son préavis sur la nomination de la personne responsable de l’audit interne ainsi que de ses collaboratrices et collaborateurs, sur son cahier des charges et sur son programme de travail, en coordination avec celui de l’organe de révision.
 
-<sup>2</sup> Le comité de contrôle se réunit en principe tous les 15 jours au moins. Il supervise le respect des dispositions légales, statutaires et réglementaires applicables à la banque et à ses filiales, ainsi que des usages bancaires. Il assure la liaison et la coordination entre le conseil d’administration, l'audit interne et l'organe de contrôle externe. Il donne au conseil d'administration son préavis sur la nomination du chef de l'audit interne et de ses collaborateurs, sur le cahier des charges et sur le programme de travail de celui-ci, en coordination avec celui de l'organe de révision externe.
+<sup>3</sup> Le comité d’audit peut charger l’audit interne de toute opération de contrôle ou procéder lui-même à des contrôles sur toute l’activité de la banque, y compris celle de ses filiales.
 
-<sup>3</sup> Le comité de contrôle peut charger l’audit interne de toute opération de contrôle ou procéder lui-même à des contrôles sur toute l’activité de la banque, y compris celle de ses filiales. Il prend connaissance des rapports de révision de l’audit interne et de l’organe de révision externe. Il a accès en tout temps à tous les dossiers de la révision externe dont ceux portés à l’ordre du jour du conseil d’administration. Les convocations du conseil d'administration, la liste des objets qui lui sont soumis, ses procès-verbaux, ainsi que ceux de la direction générale et des organes de révision lui sont communiqués.
+<sup>4</sup> Le comité d’audit donne son préavis sur toutes les décisions relevant de la compétence du conseil d’administration en matière de contrôle et de révision. Il peut également faire des propositions à cet organe.
 
-<sup>4</sup> Le comité de contrôle donne son préavis sur toutes les décisions de la compétence du conseil d’administration en matière de contrôle et de révision. Il peut également faire des propositions à cet organe.
+### Art. 14B<sup>(9)</sup> Comité de nomination et de rémunération <a id="art-14b"></a>
+
+<sup>1</sup> Le comité de nomination et de rémunération prévu par l’article 12, alinéa 7, se compose d’au moins 3 membres du conseil d’administration. Ses attributions sont fixées par les statuts.
+
+<sup>2</sup> Le canton et l’ensemble des communes genevoises – soit pour ces dernières la Ville de Genève, après consultation de l’Association des communes genevoises – y nomment chacun un membre parmi les membres du conseil d’administration qu’ils ont respectivement désignés. L’assemblée générale élit un membre parmi les membres du conseil d’administration représentant les actionnaires autres que les collectivités publiques. Tout éventuel membre supplémentaire est nommé par le canton parmi les membres du conseil qu’il a nommés. Les articles 13 et 13A sont pour le surplus applicables par analogie.
+
+<sup>3</sup> La durée du mandat d’un membre du comité de nomination et de rémunération correspond à celle de son mandat au conseil d’administration.
 
 ### Art. 15<sup>(3)</sup> Direction générale <a id="art-15"></a>
 
 Les membres de la direction générale sont désignés par le conseil d'administration.
 
-### Art. 16<sup>(6)</sup> Organe de révision <a id="art-16"></a>
+### Art. 16<sup>(9)</sup> Organe de révision <a id="art-16"></a>
 
-L’assemblée générale des actionnaires nomme chaque année une société spécialisée dans la révision bancaire comme organe de révision au sens du code des obligations. Le conseil d’administration désigne au début de chaque année la même société comme société d’audit bancaire selon la loi fédérale sur les banques. Les rapports de l’organe de révision externe sont communiqués au comité de contrôle et au conseil d’administration. Ils sont également transmis au Conseil d’Etat, à l’exclusion de tout élément soumis au secret bancaire.
+L’assemblée générale des actionnaires nomme chaque année une société spécialisée dans la révision bancaire comme organe de révision au sens du code des obligations. Le conseil d’administration désigne au début de chaque année la même société comme société d’audit bancaire selon la loi fédérale sur les banques. Les rapports de l’organe de révision sont communiqués au conseil d’administration.
 
 ### Art. 16A<sup>(3)</sup> Audit interne <a id="art-16a"></a>
 
 <sup>1</sup> L’audit interne est chargé du contrôle financier et du contrôle de gestion de la banque. A ce titre, il est chargé d’effectuer des contrôles réguliers sur toute l’activité de la banque et a accès en tout temps à tous ses dossiers.
 
-<sup>2</sup> L’audit interne est subordonné au conseil d’administration, qui adopte son cahier des charges sur préavis du comité de contrôle.
+<sup>2</sup> L’audit interne est subordonné au conseil d’administration, qui adopte son cahier des charges sur préavis du comité d’audit.<sup>(9)</sup>
 
-<sup>3</sup> Le conseil d’administration nomme le chef de l’audit interne et ses collaborateurs sur préavis du comité de contrôle.
+<sup>3</sup> Le conseil d’administration nomme la personne responsable de l’audit interne ainsi que ses collaboratrices et collaborateurs, sur préavis du comité d’audit.<sup>(9)</sup>
 
-<sup>4</sup> L’audit interne transmet ses rapports au comité de contrôle, à l'organe de révision bancaire, au conseil d’administration et à la direction générale.
+<sup>4</sup> L’audit interne transmet ses rapports à l’organe de révision bancaire, au conseil d’administration et à la direction générale.<sup>(9)</sup>
 
-<sup>5</sup> L’audit interne informe le conseil d’administration de toute irrégularité et des mesures qu’il propose pour y remédier avec le préavis du comité de contrôle.
+<sup>5</sup> L’audit interne informe le conseil d’administration de toute irrégularité et des mesures qu’il propose pour y remédier, avec le préavis du comité d’audit.<sup>(9)</sup>
 
-<sup>6</sup> Le conseil d'administration et le comité de contrôle approuvent un plan triennal des tâches à accomplir par l'audit interne pour couvrir l'intégralité des contrôles jugés nécessaires. Sur cette base, il est établi annuellement un plan des tâches à accomplir pendant l'exercice à venir. Le conseil d'administration, le comité de contrôle et le cas échéant avec l'accord du conseil d'administration, la direction générale, peuvent à tout moment charger l'audit interne de toute opération de contrôle qu'ils estiment utile.
+<sup>6</sup> Le conseil d’administration approuve, sur préavis du comité d’audit, un plan triennal des tâches à accomplir par l’audit interne pour couvrir l’intégralité des contrôles jugés nécessaires. Sur cette base, l’audit interne établit annuellement un plan des tâches à accomplir pendant l’exercice à venir. Le conseil d’administration et le comité d’audit peuvent à tout moment charger l’audit interne de toute opération de contrôle qu’ils estiment utile. Il en va de même de la direction générale, moyennant l’accord du conseil d’administration.<sup>(9)</sup>
 
-### Art. 16B<sup>(3)</sup> Incompatibilités <a id="art-16b"></a>
+### Art. 16B<sup>(3)</sup> Incompatibilités et liens d’intérêts<sup>(9)</sup> <a id="art-16b"></a>
 
-<sup>1</sup> Les administrateurs, les membres de la direction générale et les membres de leur famille ayant un lien de parenté direct, tel que défini dans les statuts de la banque, ne peuvent pas, après leur entrée en fonction, bénéficier de nouveaux crédits de la banque si ce n’est pour des crédits lombards ou hypothécaires affectés à leur logement personnel, ratifiés par le conseil d'administration.
+<sup>1</sup> Les membres du conseil d’administration, les membres de la direction générale et les membres de leur famille ayant un lien de parenté direct, tel que défini dans les statuts de la banque, ne peuvent pas, après leur entrée en fonction, bénéficier de nouveaux crédits de la banque, si ce n’est pour des crédits lombards ou hypothécaires affectés à leur logement personnel et ratifiés par le conseil d’administration.<sup>(9)</sup>
 
-<sup>2</sup> Le conseil d'administration établit et tient à jour un registre des liens d’intérêts des membres du conseil d’administration, de la direction générale et du comité de contrôle de la banque.
+<sup>2</sup> Le conseil d’administration établit et tient à jour un registre des liens d’intérêts des membres du conseil d’administration et de la direction générale.<sup>(9)</sup>
 
 <sup>3</sup> Les statuts de la banque déterminent également les règles applicables à l’octroi de crédits aux membres des organes de la banque cités à l’alinéa 2 et aux personnes ainsi qu’aux organismes entretenant des liens d’intérêts avec ceux-ci. Les conditions d’octroi de ces crédits ne peuvent en aucun cas différer des conditions usuelles appliquées par la banque. Leur octroi est soumis à la ratification du conseil d'administration.
 
@@ -217,6 +224,10 @@ L’assemblée générale des actionnaires nomme chaque année une société sp�
 ### Art. 17 Statut du personnel <a id="art-17"></a>
 
 Les relations entre la banque et son personnel sont régies par le droit privé.
+
+### Art. 17A<sup>(9)</sup> Rémunérations <a id="art-17a"></a>
+
+Le chapitre IV du titre vingt-sixième du code des obligations est applicable à la banque, à l’exception des articles 733, 735 et 735a.
 
 ## Chapitre V Statut fiscal
 
@@ -299,18 +310,26 @@ Année N + 5 0%
 
 <sup>4</sup> L'article 18, alinéa 2, est abrogé au 1<sup>er</sup> janvier de l'année suivant l'atteinte du pourcentage de 0%.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur D 2 05 L sur la Banque cantonale de 24.06.1993 01.01.1994 Genève 
+#### Art. 28<sup>(9)</sup> Disposition transitoire sur la durée du mandat des membres du conseil d’administration Modification du 24 janvier 2025  <a id="art-28"></a>
 
-Modifications :
+L’article 12, alinéa 5, est applicable aux membres du conseil d’administration nommés avant l’entrée en vigueur de la modification du 24 janvier 2025.
 
-- 1. n. : 11/2g, 12/8; n.t. : 5 18.11.1994 14.01.1995
-- 2. n. : 5/4, 10/f, (d. : 12/2-8 >> 12/3-9) 12/2, 09.06.2000 01.08.2000 14/5, 14/6, 14A, 16A, 16B, (d. : chap. VI >> chap. VII) chap. VI; n.t. : 11/2a, 11/2f, 12/1, 12/3b, 12/4, 12/9, 14/2, 16, 19, 23;
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+### D 2 05 L sur la Banque cantonale de 24.06.1993 01.01.1994 Genève 
+
+Modifications : 1. n. : 11/2g, 12/8; n.t. : 5 18.11.1994 14.01.1995 2. n. : 5/4, 10/f, (d. : 12/2-8 >> 12/3-9) 12/2, 09.06.2000 01.08.2000 14/5, 14/6, 14A, 16A, 16B, (d. : chap. VI >> chap. VII) chap. VI; n.t. : 11/2a, 11/2f, 12/1, 12/3b, 12/4, 12/9, 14/2, 16, 19, 23;
+
 - a. : 20, 24, 25
-- 3. n. : 12A; 23.06.2005 01.11.2005 n.t. : 5/4, 10, 12, 14A, 15, 16, 16A, 16B;
+
+3\. n. : 12A; 23.06.2005 01.11.2005 n.t. : 5/4, 10, 12, 14A, 15, 16, 16A, 16B;
+
 - a. : 14
-- 4. n. : (d. : 25 >> 26) 25; n.t. : 6; a. : 4 10.06.2011 01.01.2013
-- 5. n.t. : cons. 23.01.2015 21.03.2015
-- 6. n. : 12A/9, 13A, 14, 27; 29.01.2016 01.04.2016 n.t. : 2/2, 5/1, 5/2, 6, 7, 11/2g, 12/5, 12A/3, 12A/8, 13, 16, 18/2, 18/3;
+
+4\. n. : (d. : 25 >> 26) 25; n.t. : 6; a. : 4 10.06.2011 01.01.2013 5. n.t. : cons. 23.01.2015 21.03.2015 6. n. : 12A/9, 13A, 14, 27; 29.01.2016 01.04.2016 n.t. : 2/2, 5/1, 5/2, 6, 7, 11/2g, 12/5, 12A/3, 12A/8, 13, 16, 18/2, 18/3;
+
 - a. : chap. VI, 19
-- 7. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (25/2)
-- 8. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (25/2)
+
+7\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (25/2) 8. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (25/2) 9. n. : 11/2g, 11/2h, 11/2i, 14B, 17A, 28; 24.01.2025 01.09.2025 n.t. : 2/2, 5/1, 6 phr. 1, 12/5, 12/6, 12/7, 12/8, 12A/2, 12A/4, 12A/5, 12A/6, 12A/7, 13 (note), 13/1, 13/2, 13/3, 13A, 14, 14A, 16, 16A/2, 16A/3, 16A/4, 16A/5, 16A/6, 16B (note), 16B/1, 16B/2;
+
+- a. : 10/e, 11/2f (d. : 11/2g >> 11/2f)
