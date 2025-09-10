@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [935.505](935.505%20Ordonnance%20concernant%20l%27attribution%20des%20b%C3%A9n%C3%A9fices%20r%C3%A9sultant%20des%20loteries%20%28OBL%29.md) | Ordonnance concernant l'attribution des bénéfices résultant des loteries | OBL | 2001-07-01 | 2021-03-19 ([VS 2021-028](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1102/pdf_file)) |
 | [935.506](935.506%20R%C3%A8glement%20concernant%20l%E2%80%99attribution%20annuelle%20des%20b%C3%A9n%C3%A9fices%20r%C3%A9sultant%20de%20la%20Loterie%20romande%20au%20fonds%E2%80%A6.md) | Règlement concernant l’attribution annuelle des bénéfices résultant de la Loterie romande au fonds de secours du Conseil d’Etat |  | 2010-07-01 | 2021-03-19 ([VS 2021-029](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1104/pdf_file)) |
 | [935.508](935.508%20D%C3%A9cret%20sur%20la%20contribution%20de%20solidarit%C3%A9%20en%20faveur%E2%80%A6%20%28D%C3%A9cret%20sur%20l%27aide%20d%27urgence%20pour%20Blatten%29.md) | Décret sur la contribution de solidarité en faveur de la population, des entreprises et des sociétés locales de Blatten, à la suite de l'éboulement du 28 mai 2025 | Décret sur l'aide d'urgence pour Blatten | 2025-09-11 | 2025-09-11 ([VS RO/AGS 2025-097](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2882/pdf_file)) |
+| [935.509](935.509%20R%C3%A8glement%20concernant%20la%20contribution%20de%20solidarit%C3%A9%20en%20faveur%20de%20la%20population%2C%20des%20entreprises%E2%80%A6.md) | Règlement concernant la contribution de solidarité en faveur de la population, des entreprises et des sociétés locales de Blatten, à la suite de l’éboulement du 28 mai 2025 ainsi que l’octroi d’un crédit supplémentaire au budget 2025 pour le versement de 10 millions de francs d’aides dans le cadre de l’aide d’urgence pour Blatten | Règlement sur l’aide d’urgence pour Blatten | 2025-09-11 | 2025-09-11 ([VS RO/AGS 2025-098](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2884/pdf_file)) |
 | [935.510](935.510%20D%C3%A9cret%20d%27adh%C3%A9sion%20%C3%A0%20l%27accord%20compl%C3%A9mentaire%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20surveillance%E2%80%A6.md) | Décret d'adhésion à l'accord complémentaire à la convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse |  | 2018-12-11 | 2018-12-11 ([VS 2019-045](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/628/pdf_file)) |
 | [935.520](935.520%20Ordonnance%20concernant%20la%20r%C3%A9partition%20de%20la%20part%20du%20produit%20des%20jeux%20r%C3%A9sultant%20de%20l%27exploitation%E2%80%A6.md) | Ordonnance concernant la répartition de la part du produit des jeux résultant de l'exploitation des maisons de jeu |  | 2003-05-01 | 2021-03-19 ([VS 2021-030](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1106/pdf_file)) |
 | [935.53](935.53%20Concordat%20sur%20les%20jeux%20d%27argent%20au%20niveau%20suisse%20%28CJA%29.md) | Concordat sur les jeux d'argent au niveau suisse | CJA | 2021-01-01 | 2021-01-01 ([VS 2020-109](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/994/pdf_file)) |
