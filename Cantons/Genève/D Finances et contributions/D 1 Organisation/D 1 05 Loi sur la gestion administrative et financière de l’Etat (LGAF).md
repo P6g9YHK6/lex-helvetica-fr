@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2024-11-02"
+version_date: "2025-09-13"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -532,6 +532,12 @@ Les subventions d'investissement sont des montants alloués par l'Etat, liés à
 
 <sup>4</sup> Les participations détenues par l'Etat au titre du patrimoine financier sont réservées.
 
+## Chapitre VIIA<sup>(10)</sup> Gestion des créanciers et des débiteurs
+
+### Art. 49A<sup>(10)</sup> Créances de l’Etat à ses fournisseurs et à des tiers <a id="art-49a"></a>
+
+L’administration cantonale procède au paiement des créances dans les 30 jours après réception des factures. Sont notamment réservés les litiges portant sur la prestation, les prix ou les volumes facturés, et les normes professionnelles qui dérogent à ce délai.
+
 ## Chapitre VIII Systèmes de contrôle interne et de gestion des risques
 
 ### Art. 50 Système de contrôle interne <a id="art-50"></a>
@@ -702,11 +708,4 @@ La modification de l'article 12, alinéa 2, lettre a, du 4 juin 2020, s'applique
 Modifications :
 
 - 1. n.t. : 58/h, 58/i 22.04.2016 18.06.2016
-- 2. n. : 42/4 24.11.2017 27.01.2018
-- 3. n. : 6A; n.t. : 3/2 14.12.2018 01.01.2020
-- 4. n. : 68 31.01.2019 15.06.2019
-- 5. n.t. : rectification selon 7C/1, B 2 05 (2, 19.06.2019 19.06.2019 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e)
-- 6. n. : 68/a<sup>bis</sup>; n.t. : 68/a, 68/c 29.08.2019 02.11.2019
-- 7. n. : 69; n.t. : 12/2a 04.06.2020 27.08.2020
-- 8. n. : 42/5; n.t. : 42/1 01.09.2023 04.11.2023
-- 9. n.t. : 48/1 30.08.2024 02.11.2024
+- 2. n. : 42/4 24.11.2017 27.01.2018 3. n. : 6A; n.t. : 3/2 14.12.2018 01.01.2020 4. n. : 68 31.01.2019 15.06.2019 5. n.t. : rectification selon 7C/1, B 2 05 (2, 19.06.2019 19.06.2019 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e) 6. n. : 68/a<sup>bis</sup>; n.t. : 68/a, 68/c 29.08.2019 02.11.2019 7. n. : 69; n.t. : 12/2a 04.06.2020 27.08.2020 8. n. : 42/5; n.t. : 42/1 01.09.2023 04.11.2023 9. n.t. : 48/1 30.08.2024 02.11.2024 10. n. : chap. VIIA, 49A 20.06.2025 13.09.2025
