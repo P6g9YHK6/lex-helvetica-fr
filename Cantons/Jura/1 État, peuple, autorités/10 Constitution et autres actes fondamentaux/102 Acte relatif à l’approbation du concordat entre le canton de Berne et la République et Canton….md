@@ -3,7 +3,7 @@ canton: "JU"
 nr: "102"
 title: "Acte relatif à l’approbation du concordat entre le canton de Berne et la République et Canton du Jura concernant le transfert de la commune municipale de Moutier dans le canton du Jura et à l’abrogation de l’article 139 de la Constitution"
 link: "https://www.lexfind.ch/fe/de/tol/34936"
-version_date: "2025-07-01"
+version_date: "2025-10-01"
 type: "Concordat"
 in_force_since: "2025-01-01"
 source_format: "pdf"
@@ -55,7 +55,11 @@ La présidente :  Pauline Godat Le secrétaire général : Fabien Kohler
 
 des 14/15 novembre 2023
 
-Les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en vigueur le 1<sup>er</sup> janvier 2025 et l'article 28 est entré en vigueur le 1<sup>er</sup> juillet 2025.
+Les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en vigueur le 1<sup>er</sup> janvier 2025.
+
+L'article 28 est entré en vigueur le 1<sup>er</sup> juillet 2025.
+
+Les articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a, et 19 sont entrés en vigueur le 1<sup>er</sup> octobre 2025.
 
 Les autres dispositions entreront en vigueur ultérieurement et sont publiées en caractères gris à titre informatif.
 
@@ -67,7 +71,7 @@ vu l'article 10 de la loi du 26 janvier 2016 sur l’organisation de votations r
 
 conviennent :
 
-[^concordat_entre_le_canton_de_berne_et_la-1]: RS 101 
+[^concordat_entre_le_canton_de_berne_et_la-1]: er octobre 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
 [^concordat_entre_le_canton_de_berne_et_la-2]: RSB 105.233 
 
 ## CHAPITRE PREMIER : Dispositions générales
@@ -78,7 +82,7 @@ conviennent :
 
 Le présent concordat règle le transfert de la commune municipale de Moutier (ci-après : « la commune de Moutier ») au sein de la République et Canton du Jura (ci-après : « le canton du Jura »), la modification territoriale en découlant ainsi que les principes généraux de ce transfert.
 
-### Transfert de la commune de Moutier
+### Transfert de la commune de
 
 #### Art. 2 <a id="art-2"></a>
 
@@ -449,7 +453,7 @@ autorités compétentes en matière de contrôle des habitantes et des habitants
 
 <sup>3</sup> Après l’approbation du présent concordat par les deux cantons, les gouvernements soumettent conjointement la modification territoriale à l’approbation de l’Assemblée fédérale, conformément à l’article 53, alinéa 3, de la Constitution fédérale[^art_34-1].
 
-[^art_34-1]: RS 101 
+[^art_34-1]: er octobre 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
 
 ### Fin des processus
 
@@ -475,8 +479,8 @@ Suivent les signatures
 
 La procédure d’approbation fédérale de la modification territoriale est en cours.
 
-[^art_36-1]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
-[^art_36-2]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
+[^art_36-1]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a, et 19 : 
+[^art_36-2]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a, et 19 : 
 [^art_36-3]: RSJU 101 
 
 ## Annexe 1 (art. 2, al. 2)
