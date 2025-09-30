@@ -3,21 +3,22 @@ sr: "128"
 title: "Loi fédérale du 18 décembre 2020 sur la sécurité de l’information (Loi sur la sécurité de l’information, LSI)"
 short: "LSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/232"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/232/20250401/fr"
-version_date: "2025-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/232/20251001/fr"
+version_date: "2025-10-01"
 type: "Loi fédérale"
 adopted: "2020-12-18"
 in_force_since: "2022-05-01"
 source_format: "xml"
 ---
 
-# Loi fédérale sur la sécurité de l’information*
+# Loi fédérale sur la sécurité de l’information[^preface-1]*
 
-(Loi sur la sécurité de l’information, LSI)[^preface-1]
+(Loi sur la sécurité de l’information, LSI)[^preface-2]
 
-du 18 décembre 2020 (État le 1<sup>er</sup> avril 2025)
+du 18 décembre 2020 (État le 1<sup>er</sup> octobre 2025)
 
-[^preface-1]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^preface-1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^preface-2]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -25,7 +26,7 @@ vu les art. 54, al. 1, 60, al. 1, 101, 102, al. 1, et 173, al. 1, let. a et b, e
 
 arrête:
 
-[^preamble-1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS **101**
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [FF **2017** 2765](https://fedlex.data.admin.ch/eli/fga/2017/647)
 
 ## Chapitre 1 Dispositions générales
@@ -74,7 +75,7 @@ arrête:
 
 <sup>5</sup> Les organisations de droit public ou de droit privé qui exploitent des infrastructures critiques sans être visées par les al. 1 à 3 sont soumises aux art. 73*a* à 79.[^art_2-2] La législation spéciale peut prévoir que d’autres dispositions de la présente loi leur sont applicables.
 
-[^art_2-1]: [RS **172.010**](https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022)
+[^art_2-1]: [RS **172.010**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5015)
 [^art_2-2]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 ### Art. 3 Application de la loi aux cantons <a id="art-3"></a>
@@ -94,7 +95,7 @@ arrête:
 
 <sup>2</sup> Lorsque la protection d’informations est également réglée dans d’autres lois fédérales, les dispositions de la présente loi s’appliquent à titre complémentaire.
 
-[^art_4-1]: [RS **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
+[^art_4-1]: [RS **152.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4937)
 [^art_4-2]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 [^art_4-3]: Introduit par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 168](https://fedlex.data.admin.ch/eli/oc/2025/168), [173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
@@ -195,7 +196,7 @@ On entend par:
 <sup>8</sup> Le traitement de données personnelles par l’OFCS[^art_10a-3] dans le cadre de l’accomplissement de ses tâches est régi par les art. 75 à 79.
 
 [^art_10a-1]: Introduit par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
-[^art_10a-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_10a-2]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_10a-3]: Nouvelle expression selon le ch. I de l’O du 7 mars 2025, en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2025** 168](https://fedlex.data.admin.ch/eli/oc/2025/168)). Il a été tenu compte de cette mod. dans tout le texte.
 
 ### Section 2 Classification des informations
@@ -282,7 +283,7 @@ On entend par:
 
 <sup>2</sup> Les art. 57*i* à 57*q* LOGA[^art_19-1] s’appliquent par analogie au traitement des données personnelles dans le cadre de la surveillance des réseaux.
 
-[^art_19-1]: [RS **172.010**](https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022)
+[^art_19-1]: [RS **172.010**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5015)
 
 ### Section 4 Mesures relatives aux personnes
 
@@ -299,7 +300,7 @@ On entend par:
 
 <sup>3</sup> Elles peuvent en outre utiliser systématiquement le numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_20-1] comme identificateur de personnes.
 
-[^art_20-1]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
+[^art_20-1]: [RS **831.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10002)
 
 #### Art. 21 Délivrance restrictive des autorisations <a id="art-21"></a>
 
@@ -331,7 +332,7 @@ Les autorités et organisations soumises à la présente loi veillent à assurer
 
 <sup>4</sup> Les dispositions particulières relatives aux zones de sécurité établies en vertu des traités internationaux au sens de l’art. 87 et les dispositions applicables aux zones de protection des ouvrages au sens de la législation sur la protection des ouvrages militaires sont réservées.
 
-[^art_23-1]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
+[^art_23-1]: [RS **784.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9171)
 [^art_23-2]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 ### Section 6 Systèmes de gestion des données d’identification
@@ -522,7 +523,7 @@ Les autorités soumises à la présente loi attribuent les degrés de contrôle 
 
 <sup>4</sup> Si les services spécialisés CSP disposent, avant la clôture de l’évaluation, d’indices concrets d’un risque pour la sécurité, ils peuvent communiquer leurs constatations intermédiaires par écrit aux autorités et instances visées aux al. 1 à 3 et à la personne contrôlée.
 
-[^art_40-1]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
+[^art_40-1]: [RS **510.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7242)
 
 ### Section 4 Conséquences de la déclaration
 
@@ -570,10 +571,10 @@ Il n’est pas nécessaire de réaliser un nouveau contrôle de sécurité lorsq
 
 <sup>5</sup> La procédure de recours est régie au surplus par les dispositions générales de la procédure fédérale.
 
-[^art_44-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_44-1]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_44-2]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
-[^art_44-3]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
-[^art_44-4]: [RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_44-3]: [RS **172.021**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5059)
+[^art_44-4]: [RS **172.220.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5345)
 
 ### Section 5 Traitement des données personnelles
 
@@ -615,15 +616,15 @@ Il n’est pas nécessaire de réaliser un nouveau contrôle de sécurité lorsq
 - d.[^art_45-9] banques de données de l’Office central des armes visées à l’art. 32*a*, al. 1, de la loi du 20 juin 1997 sur les armes[^art_45-10].
 
 [^art_45-1]: Nouvelle teneur selon le ch. II 2 de la LF du 17 juin 2022, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2023** 117](https://fedlex.data.admin.ch/eli/oc/2023/117), [650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2021** 3046](https://fedlex.data.admin.ch/eli/fga/2021/3046)).
-[^art_45-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_45-2]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_45-3]: Nouvelle teneur selon l’annexe 2 ch. 5, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); FF **2017** 2465).
 [^art_45-4]: Introduit par le ch. II 2 de la LF du 17 juin 2022, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2023** 117](https://fedlex.data.admin.ch/eli/oc/2023/117), [650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2021** 3046](https://fedlex.data.admin.ch/eli/fga/2021/3046)).
 [^art_45-5]: Nouvelle teneur selon l’annexe 2 ch. 4, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); FF **2017** 2465).
-[^art_45-6]: [RS **330**](https://fedlex.data.admin.ch/eli/cc/2022/600)
-[^art_45-7]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
-[^art_45-8]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_45-6]: [RS **330**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6257)
+[^art_45-7]: [RS **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
+[^art_45-8]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 [^art_45-9]: Introduite par le ch. II 2 de la LF du 17 juin 2022, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2023** 117](https://fedlex.data.admin.ch/eli/oc/2023/117), [650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2021** 3046](https://fedlex.data.admin.ch/eli/fga/2021/3046)).
-[^art_45-10]: [RS **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
+[^art_45-10]: [RS **514.54**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7530)
 
 #### Art. 46 Consultation et communication des données <a id="art-46"></a>
 
@@ -649,7 +650,7 @@ Il n’est pas nécessaire de réaliser un nouveau contrôle de sécurité lorsq
 
 <sup>4</sup> Ils peuvent communiquer aux autorités et organisations soumises à la présente loi les listes et statistiques visées à l’art. 45, al. 1, let. g, dans la mesure où elles en ont besoin pour exécuter les tâches de contrôle prévues par la présente loi.
 
-[^art_46-1]: [RS **510.91**](https://fedlex.data.admin.ch/eli/cc/2009/823)
+[^art_46-1]: [RS **510.91**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7377)
 
 #### Art. 47 Conservation, archivage et destruction des données <a id="art-47"></a>
 
@@ -850,7 +851,7 @@ La procédure de sécurité est répétée dans les cas suivants:
 
 <sup>2</sup> Les restrictions à la communication de renseignements sont régies par l’art. 26 LPD[^art_69-1].[^art_69-2]
 
-[^art_69-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_69-1]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_69-2]: Nouvelle teneur selon l’annexe 2 ch. 5, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); FF **2017** 2465).
 
 ### Section 7 Traitement des données personnelles
@@ -873,7 +874,7 @@ La procédure de sécurité est répétée dans les cas suivants:
 
 <sup>4</sup> Le service spécialisé PSE est responsable de la sécurité du système d’information et de la licéité du traitement des données personnelles.
 
-[^art_70-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_70-1]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_70-2]: Nouvelle teneur selon l’annexe 2 ch. 5, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); FF **2017** 2465).
 
 #### Art. 71 Consultation et communication des données <a id="art-71"></a>
@@ -936,7 +937,7 @@ Le Conseil fédéral règle:
 <sup>3</sup> Si l’OFCS prend connaissance d’une vulnérabilité, il en informe immédiatement le fabricant du matériel informatique ou du logiciel concerné et lui fixe un délai approprié pour l’éliminer. Il lui indique que tout manquement pourra être sanctionné en vertu du droit des marchés publics (art. 44, al. 1, let. f<sup>bis</sup>, de la loi fédérale du 21 juin 2019 sur les marchés publics[^art_73b-2]) et qu’à l’expiration du délai, il pourra rendre publique la vulnérabilité en vertu de l’art. 73*c*, al. 2.
 
 [^art_73b-1]: Introduit par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
-[^art_73b-2]: [RS **172.056.1**](https://fedlex.data.admin.ch/eli/cc/2020/126)
+[^art_73b-2]: [RS **172.056.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5197)
 
 #### Art. 73*c*[^art_73c-1] Publication d’informations provenant de signalements <a id="art-73c"></a>
 
@@ -957,9 +958,9 @@ Le Conseil fédéral règle:
 <sup>4</sup> La transmission par l’OFCS de secrets protégés par le droit pénal doit obéir aux exigences prévues à l’art. 320 du code pénal[^art_73d-4].
 
 [^art_73d-1]: Introduit par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
-[^art_73d-2]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
-[^art_73d-3]: [RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
-[^art_73d-4]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_73d-2]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
+[^art_73d-3]: [RS **172.220.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5345)
+[^art_73d-4]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 #### Art. 74[^art_74-1] Soutien aux exploitants d’infrastructures critiques <a id="art-74"></a>
 
@@ -979,7 +980,7 @@ Le Conseil fédéral règle:
 
 ### Section 2[^section_2_obligation_de_signaler_les_cyb-1] Obligation de signaler les cyberattaques
 
-[^section_2_obligation_de_signaler_les_cyb-1]: Introduite par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
+[^section_2_obligation_de_signaler_les_cyb-1]: Introduite par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025, les art. 74*g* et 74*h* depuis le 1<sup>er</sup> oct. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
 
 #### Art. 74*a* Principes <a id="art-74a"></a>
 
@@ -1024,21 +1025,21 @@ Le Conseil fédéral règle:
 
 <sup>3</sup> L’obligation de signaler visée à l’al. 1 s’applique aux cyberattaques qui ont un effet en Suisse, même si les moyens informatiques concernés se trouvent à l’étranger.
 
-[^art_74b-1]: [RS **414.20**](https://fedlex.data.admin.ch/eli/cc/2014/691)
-[^art_74b-2]: [RS **510.10**](https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093)
-[^art_74b-3]: [RS **730.0**](https://fedlex.data.admin.ch/eli/cc/2017/762)
-[^art_74b-4]: [RS **732.1**](https://fedlex.data.admin.ch/eli/cc/2004/723)
-[^art_74b-5]: [RS **952.0**](https://fedlex.data.admin.ch/eli/cc/51/117_121_129)
-[^art_74b-6]: [RS**961.01**](https://www.fedlex.admin.ch/eli/cc/2005/734/fr)
-[^art_74b-7]: [RS **958.1**](https://fedlex.data.admin.ch/eli/cc/2015/853)
-[^art_74b-8]: [RS **832.10**](https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328)
-[^art_74b-9]: [RS **818.101**](https://fedlex.data.admin.ch/eli/cc/2015/297)
-[^art_74b-10]: [RS **812.21**](https://fedlex.data.admin.ch/eli/cc/2001/422)
-[^art_74b-11]: [RS **783.0**](https://fedlex.data.admin.ch/eli/cc/2012/585)
-[^art_74b-12]: [RS **742.101**](https://fedlex.data.admin.ch/eli/cc/1958/335_341_347)
-[^art_74b-13]: [RS **745.1**](https://fedlex.data.admin.ch/eli/cc/2009/680)
-[^art_74b-14]: [RS **747.30**](https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407)
-[^art_74b-15]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
+[^art_74b-1]: [RS **414.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6771)
+[^art_74b-2]: [RS **510.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7242)
+[^art_74b-3]: [RS **730.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8495)
+[^art_74b-4]: [RS **732.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8531)
+[^art_74b-5]: [RS **952.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11561)
+[^art_74b-6]: [RS **961.01**](https://www.fedlex.admin.ch/eli/cc/2005/734/fr)
+[^art_74b-7]: [RS **958.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11626)
+[^art_74b-8]: [RS **832.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/10133)
+[^art_74b-9]: [RS **818.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9783)
+[^art_74b-10]: [RS **812.21**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9354)
+[^art_74b-11]: [RS **783.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9151)
+[^art_74b-12]: [RS **742.101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8719)
+[^art_74b-13]: [RS **745.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/8886)
+[^art_74b-14]: [RS **747.30**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9017)
+[^art_74b-15]: [RS **784.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9171)
 
 #### Art. 74*c* Exceptions à l’obligation de signaler <a id="art-74c"></a>
 
@@ -1073,6 +1074,24 @@ Une cyberattaque doit être signalée lorsqu’elle:
 
 <sup>3</sup> Si des informations dépassant le cadre prévu à l’art. 74*e* sont nécessaires à l’exécution d’une obligation de signaler vis-à-vis d’autres autorités, le système doit permettre aux autorités ou aux organisations assujetties de les communiquer directement aux autorités concernées, sans que l’OFCS y ait accès.
 
+#### Art. 74*g* Violation de l’obligation de signaler <a id="art-74g"></a>
+
+<sup>1</sup> Si des indices laissent présumer une violation de l’obligation de signaler, l’OFCS en informe l’autorité ou l’organisation assujettie et lui fixe un délai approprié pour s’acquitter de son obligation.
+
+<sup>2</sup> Si l’autorité ou l’organisation concernée ne s’acquitte pas de son obligation dans ce délai, l’OFCS rend une décision dans laquelle il lui fixe un nouveau délai et l’informe qu’elle est menacée d’une amende conformément à l’art. 74*h*.
+
+#### Art. 74*h* Insoumission à une décision de l’OFCS <a id="art-74h"></a>
+
+<sup>1</sup> Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement, ne se conforme pas à une décision entrée en force que l’OFCS lui a notifiée sous la menace de l’amende prévue par le présent article ou à une décision des instances de recours.
+
+<sup>2</sup> L’insoumission aux décisions visées à l’al. 1 au sein d’une entreprise est soumise à l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^art_74h-1].
+
+<sup>3</sup> Si le montant prévisible de l’amende ne dépasse pas 20 000 francs et que l’enquête portant sur des personnes punissables en vertu de l’art. 6 DPA implique des mesures d’instruction hors de proportion par rapport à la peine encourue, l’autorité peut renoncer à poursuivre ces personnes et condamner l’entreprise au paiement de l’amende.
+
+<sup>4</sup> En cas d’insoumission à une décision de l’OFCS, la poursuite et le jugement sont du ressort des cantons.
+
+[^art_74h-1]: [RS **313.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6234)
+
 ### Section 3 Protection des données et échange d’informations[^section_3_protection_des_données_et_écha-1]
 
 [^section_3_protection_des_données_et_écha-1]: Introduit par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
@@ -1087,7 +1106,7 @@ Une cyberattaque doit être signalée lorsqu’elle:
 <sup>2</sup> Lors du traitement de données personnelles ou en cas de soupçon fondé d’usurpation d’identité ou d’utilisation abusive de ressources d’adressage, l’OFCS en informe les personnes concernées si cela n’entraîne pas des efforts disproportionnés et qu’aucun intérêt public prépondérant ne s’y oppose.
 
 [^art_75-1]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
-[^art_75-2]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
+[^art_75-2]: [RS **784.10**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9171)
 
 #### Art. 76[^art_76-1] Collaboration sur le plan national <a id="art-76"></a>
 
@@ -1108,7 +1127,7 @@ Une cyberattaque doit être signalée lorsqu’elle:
 <sup>4</sup> Il octroie aux services cantonaux chargés de la cybersécurité l’accès aux informations nécessaires à la protection contre les cybermenaces.
 
 [^art_76a-1]: Introduit par le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
-[^art_76a-2]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_76a-2]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 
 #### Art. 77[^art_77-1] Coopération internationale <a id="art-77"></a>
 
@@ -1117,7 +1136,7 @@ Une cyberattaque doit être signalée lorsqu’elle:
 <sup>2</sup> L’échange d’informations au sens de l’al. 1 n’est autorisé que si les services étrangers ou internationaux garantissent que les données seront utilisées conformément aux fins prévues.
 
 [^art_77-1]: Nouvelle teneur selon le ch. I de la LF du 29 sept. 2023 (Mise en place d’une obligation de signaler les cyberattaques contre les infrastructures critiques), en vigueur depuis le 1<sup>er</sup> avr. 2025 ([RO **2024** 257](https://fedlex.data.admin.ch/eli/oc/2024/257); [**2025** 173](https://fedlex.data.admin.ch/eli/oc/2025/173); [FF **2023** 84](https://fedlex.data.admin.ch/eli/fga/2023/84)).
-[^art_77-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_77-2]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 
 #### Art. 78[^art_78-1] <a id="art-78"></a>
 
