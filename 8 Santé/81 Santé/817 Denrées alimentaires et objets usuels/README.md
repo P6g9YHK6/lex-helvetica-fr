@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -36,7 +36,6 @@
 | [817.023.61](817.023.61%20Ordonnance%20du%20DFI%20sur%20les%20g%C3%A9n%C3%A9rateurs%20d%27a%C3%A9rosols.md) | Ordonnance du DFI du 23 novembre 2005 sur les générateurs d'aérosols |  | 2006-01-01 | 2019-12-01 ([RO 2019 3411](https://fedlex.data.admin.ch/eli/oc/2019/617)) |
 | [817.024.1](817.024.1%20Ordonnance%20du%20DFI%20sur%20l%27hygi%C3%A8ne%20dans%20les%20activit%C3%A9s%20li%C3%A9es%E2%80%A6%20%28Ordonnance%20du%20DFI%20sur%20l%27hygi%C3%A8ne%2C%20OHyg%29.md) | Ordonnance du DFI du 16 décembre 2016 sur l'hygiène dans les activités liées aux denrées alimentaires (Ordonnance du DFI sur l'hygiène, OHyg) | OHyg | 2017-05-01 | 2025-07-01 ([RO 2025 396](https://fedlex.data.admin.ch/eli/oc/2025/396)) |
 | [817.026.1](817.026.1%20Ordonnance%20de%20l%27OFSP%20sur%20la%20gomme%20de%20guar%20originaire%20ou%20en%20provenance%20d%27Inde%20%282010%29.md) | Ordonnance de l'OFSP du 12 mai 2010 sur la gomme de guar originaire ou en provenance d'Inde |  | 2010-05-15 | 2012-05-15 ([RO 2012 2819](https://fedlex.data.admin.ch/eli/oc/2012/330)) |
-| [817.026.1](817.026.1%20Ordonnance%20de%20l%27OSAV%20r%C3%A9gissant%20l%27importation%20de%20gomme%20de%20guar%20originaire%20ou%20en%20provenance%20d%27Inde.md) | Ordonnance de l'OSAV du 14 septembre 2015 régissant l'importation de gomme de guar originaire ou en provenance d'Inde |  | 2015-10-01 | 2021-02-01 ([RO 2021 42](https://fedlex.data.admin.ch/eli/oc/2021/42)) |
 | [817.032](817.032%20Ordonnance%20sur%20le%20plan%20de%20contr%C3%B4le%20national%20pluriannuel%20de%20la%20cha%C3%AEne%20agroalimentaire%E2%80%A6%20%28OPCNP%29.md) | Ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP) | OPCNP | 2020-07-01 | 2025-02-01 ([RO 2024 790](https://fedlex.data.admin.ch/eli/oc/2024/790)) |
 | [817.041](817.041%20Ordonnance%20de%20l%27OSAV%20concernant%20des%20restrictions%20%C3%A0%20l%27importation%20de%20certaines%20denr%C3%A9es%20alimentaires%E2%80%A6.md) | Ordonnance de l'OSAV du 25 août 2020 concernant des restrictions à l'importation de certaines denrées alimentaires non sûres |  | 2020-10-01 | 2021-08-01 ([RO 2021 426](https://fedlex.data.admin.ch/eli/oc/2021/426)) |
 | [817.041.1](817.041.1%20Ordonnance%20du%20DFI%20sur%20l%27interdiction%20d%27importer%20et%20de%20mettre%20sur%20le%20march%C3%A9%20certaines%20pousses%E2%80%A6.md) | Ordonnance du DFI du 13 juillet 2011 sur l'interdiction d'importer et de mettre sur le marché certaines pousses, graines et fèves en provenance d'Egypte |  | 2011-07-14 | 2012-01-30 ([RO 2012 457](https://fedlex.data.admin.ch/eli/oc/2012/60)) |
