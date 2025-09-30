@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [531.215.25](531.215.25%20Ordonnance%20sur%20le%20stockage%20obligatoire%20d%27engrais.md) | Ordonnance du 10 mai 2017 sur le stockage obligatoire d'engrais |  | 2017-06-01 | 2024-01-01 ([RO 2023 86](https://fedlex.data.admin.ch/eli/oc/2023/86)) |
-| [531.215.251](531.215.251%20Ordonnance%20du%20DEFR%20sur%20le%20stockage%20obligatoire%20d%27engrais.md) | Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire d'engrais |  | 2019-07-01 | 2019-07-01 ([RO 2019 1907](https://fedlex.data.admin.ch/eli/oc/2019/350)) |
+| [531.215.251](531.215.251%20Ordonnance%20du%20DEFR%20sur%20le%20stockage%20obligatoire%20d%27engrais.md) | Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire d'engrais |  | 2019-07-01 | 2025-10-01 ([RO 2025 562](https://fedlex.data.admin.ch/eli/oc/2025/562)) |
