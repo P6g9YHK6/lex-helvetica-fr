@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur les subventions"
 short: "LSubv"
 link: "https://www.lexfind.ch/fe/de/tol/9613"
-version_date: "2023-01-01"
+version_date: "2025-10-01"
 type: "Loi"
 in_force_since: "2009-02-01"
 source_format: "pdf"
@@ -20,7 +20,7 @@ vu les articles 17 à 54, 100 et 123 de la Constitution cantonale[^loi-1],
 
 arrête :
 
-[^loi-1]: er février 2009
+[^loi-1]: 
 
 ## Chapitre premier : Dispositions générales
 
@@ -79,9 +79,9 @@ Le présent chapitre s'applique au législateur et aux autorités octroyant des 
 
 <sup>1</sup> Les subventions doivent répondre aux principes généraux de l'activité de l'Etat et en particulier à ceux de la légalité, de l’opportunité, de la subsidiarité, de l’efficacité et de l’efficience.
 
-<sup>2</sup> En outre, les autorités compétentes prennent en considération les répercussions financières  conformément à l'article 8 de la loi sur les finances cantonales[^art_7-1].
+<sup>2</sup> En outre, les autorités compétentes prennent en considération les répercussions financières conformément à l'article 8 de la loi sur les finances cantonales[^art_7-1].
 
-[^art_7-1]: RSJU 611 
+[^art_7-1]: RSJU 611 RSJU 651 
 
 ### Légalité
 
@@ -121,7 +121,7 @@ Le but visé par la subvention ne doit pas pouvoir être atteint par des moyens 
 
 <sup>2</sup> La capacité financière d’une commune est définie par l’indice des ressources conformément à la loi concernant la péréquation financière[^art_12-1].
 
-[^art_12-1]: RSJU 651 
+[^art_12-1]: 
 
 ### Conditions et charges
 
@@ -158,7 +158,8 @@ Les promesses de subvention ou les engagements similaires sont proscrits.
 L’octroi d’une subvention nécessite :
 
 - a) qu’elle respecte les principes de la présente loi;
-- b) que le requérant adresse une demande écrite complète à l’autorité compétente et offre la garantie d’accomplir les tâches en question, aux conditions et charges éventuelles qui lui sont liées.
+- b) que le requérant adresse une demande écrite complète à l’autorité compétente et offre la garantie d’accomplir les tâches en question, aux conditions et charges éventuelles qui lui sont liées;
+- c)<sup>9)</sup> le respect de l'égalité salariale entre femmes et hommes pour les requérants qui emploient du personnel.
 
 #### b) collaboration intercommunale
 
@@ -182,7 +183,7 @@ Les subventions accordées aux communes pour l’accomplissement de certaines t�
 
 La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art_20-1] doit être respectée lors de l'octroi de subventions.
 
-[^art_20-1]: RSJU 611 
+[^art_20-1]: RSJU 611 RSJU 651 
 
 #### Travaux en cours et mise en chantier
 
@@ -199,6 +200,11 @@ La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art
 <sup>1</sup> La demande de subvention, dûment motivée, doit être adressée par écrit à l’autorité compétente, accompagnée des pièces justificatives nécessaires.
 
 <sup>2</sup> Le bilan, les comptes, le budget, le plan financier et la planification des liquidités portant au minimum sur trois ans doivent être joints à la demande. Pour les subventions d’exploitation, l’organigramme et la description des conditions salariales doivent en outre accompagner la demande. Dans les cas de moindre importance, l'autorité peut renoncer à requérir tout ou partie de ces documents.
+
+<sup>3</sup> Lorsque le requérant emploie du personnel, la demande de subvention doit également être accompagnée :
+
+- a) d'une déclaration confirmant le respect de l'égalité salariale entre femmes et hommes;
+- b) si le requérant emploie au moins 20 travailleurs, les apprentis n'étant pas comptabilisés dans cet effectif, et si la subvention dépasse 20 000 francs, d'une analyse vérifiée de l'égalité des salaires effectuée en application des articles 13a et suivants de la loi fédérale sur l'égalité entre femmes et hommes<sup>10)</sup>, 5d ou 5f de la loi portant introduction à la loi fédérale sur l'égalité entre femmes et hommes<sup>11)</sup>.<sup>9)</sup>
 
 #### Demandes multiples
 
@@ -227,6 +233,18 @@ La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art
 <sup>2</sup> Le refus d'une subvention fait l'objet d'une décision.
 
 <sup>3</sup> Le requérant est informé par écrit et en priorité par l'autorité compétente.
+
+#### Contrôle du respect de l'égalité salariale
+
+##### Art. 25a<sup>9)</sup> <a id="art-25a"></a>
+
+<sup>1</sup> L'autorité compétente pour octroyer la subvention vérifie les documents exigés en matière de contrôle du respect de l'égalité salariale au sens de l'article 22, alinéa 3.
+
+<sup>2</sup> Si le requérant ne produit pas l'analyse vérifiée de l'égalité des salaires conformément à l'article 22, alinéa 3, lettre b, l'autorité compétente lui fixe un délai raisonnable pour la produire.
+
+<sup>3</sup> Si l situation n'est pas corrigée dans le délai imparti, l'autorité compétente refuse d'octroyer la subvention.
+
+<sup>4</sup> Les articles 39 et suivants sont applicables dans les cas où la subvention a déjà été versée en tout ou partie.
 
 #### Décision
 
@@ -260,7 +278,7 @@ La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art
 - d) les tâches à accomplir et leurs modalités d'exécution;
 - e) le délai imparti pour les accomplir.
 
-[^art_26-1]: RSJU 175.1 
+[^art_26-1]: RSJU 175.1 RS 220 
 
 #### Contrat
 
@@ -344,14 +362,13 @@ Un dépassement du montant de la subvention fixé par décision ou contrat de dr
 
 ##### Art. 34 <a id="art-34"></a>
 
-<sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes du bénéficiaire en faveur de l'Etat. A cette fin, elle obtient les informations nécessaires auprès d'autre unités administratives, y compris auprès des autorités fiscales. Le cas échéant, l'autorité compétente peut compenser la subvention à verser avec lesdites dettes.[^art_34-1]
+<sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes du bénéficiaire en faveur de l'Etat. A cette fin, elle obtient les informations nécessaires auprès d'autre unités administratives, y compris auprès des autorités fiscales. Le cas échéant, l'autorité compétente peut compenser la subvention à verser avec lesdites dettes.<sup>8)</sup>
 
-<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_34-2] et les règles particulières en cas de poursuite pour dettes et faillite.
+<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_34-1] et les règles particulières en cas de poursuite pour dettes et faillite.
 
 <sup>3</sup> L'autorité compétente informe sans délai le bénéficiaire concerné par la compensation et, si nécessaire, rend une décision.
 
-[^art_34-1]: Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 
-[^art_34-2]: RS 220 
+[^art_34-1]: 
 
 ### Section 5 : Surveillance et révision
 
@@ -492,7 +509,7 @@ La surveillance du Contrôle des finances s’étend, sous réserve de dispositi
 
 Les décisions rendues en vertu de la présente loi sont susceptibles d’opposition et de recours conformément au Code de procédure administrative[^art_47-1].
 
-[^art_47-1]: RSJU 175.1 
+[^art_47-1]: RSJU 175.1 RS 220 
 
 ## Chapitre V : Dispositions d'exécution, transitoires et finales
 
@@ -550,12 +567,14 @@ La présente loi est soumise au référendum facultatif.
 
 #### Art. 54 <a id="art-54"></a>
 
-Le Gouvernement fixe l’entrée en vigueur[^art_54-1] de la présente loi.
+Le Gouvernement fixe l’entrée en vigueur<sup>7)</sup> de la présente loi.
 
 Delémont, le 29 octobre 2008
 
 AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : François-Xavier Boillat Le secrétaire : Jean-Claude Montavon
+Le président : François-Xavier Boillat Le secrétaire : Jean-Claude Montavon 7)  <sup>1</sup><sup>er</sup> février 2009 Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1<sup>er</sup> janvier 8)
 
-[^art_54-1]: 
+<sup>2023</sup> Introduit(e) par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1<sup>er</sup> octobre 2025 9)
+
+10\) <sup>RS 151.1</sup> 11) RSJU 151.1
