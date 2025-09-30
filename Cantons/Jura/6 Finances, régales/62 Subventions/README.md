@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [621](621%20Loi%20sur%20les%20subventions%20%28LSubv%29.md) | Loi sur les subventions | LSubv | 2009-02-01 | 2023-01-01 |
+| [621](621%20Loi%20sur%20les%20subventions%20%28LSubv%29.md) | Loi sur les subventions | LSubv | 2009-02-01 | 2025-10-01 |
