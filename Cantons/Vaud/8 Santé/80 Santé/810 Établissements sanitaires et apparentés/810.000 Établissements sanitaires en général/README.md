@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [810.05.1](810.05.1%20R%C3%88GLEMENT%20fixant%20les%20normes%20relatives%20%C3%A0%20la%20comptabilit%C3%A9%2C%20au%20syst%C3%A8me%20d%27information%2C%20%C3%A0%20la%20r%C3%A9vision%E2%80%A6.md) | RÈGLEMENT fixant les normes relatives à la comptabilité, au système d'information, à la révision du reporting annuel et au système de contrôle interne des hôpitaux reconnus d'intérêt public |  | 2005-07-01 | 2025-01-01 |
 | [810.112](810.112%20D%C3%89CRET%20ratifiant%20la%20composition%20du%20Conseil%20strat%C3%A9gique%20du%20CHUV%20%28DCstrat-CHUV%29.md) | DÉCRET ratifiant la composition du Conseil stratégique du CHUV | DCstrat-CHUV | 2024-01-01 | 2024-01-01 |
 | [810.311](810.311%20D%C3%89CRET%20autorisant%20l%27acc%C3%A8s%20de%20la%20Policlinique%20m%C3%A9dicale%20universitaire%20et%20dispensaire%20central%E2%80%A6%20%28D-RVT%29.md) | DÉCRET autorisant l'accès de la Policlinique médicale universitaire et dispensaire central de Lausanne (Unisanté) au Registre cantonal des personnes dans le cadre de la gestion du Registre vaudois des tumeurs et des programmes vaudois de dépistage du cancer | D-RVT | 2023-03-01 | 2023-03-01 |
+| [810.95.1](810.95.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20Convention%20intercantonale%20sur%20l%27H%C3%B4pital%20intercantonal%E2%80%A6%20%28RC-HIB%29.md) | RÈGLEMENT d'application de la Convention intercantonale du 21 août 2013 sur l'Hôpital intercantonal de la Broye (HIB) Vaud-Fribourg, relatif à l'exploitation de l'établissement | RC-HIB | 2025-10-06 | 2025-10-06 |
