@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2025-09-01"
+version_date: "2025-10-22"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -37,32 +37,32 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(31)</sup>
 
-<sup>3</sup> En application de l’article 18a de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, pour autant que les coûts des travaux et de l’installation ne soient pas répercutés sur les loyers des logements existants, les installations solaires ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département du territoire (ci-après : département).<sup>(84)</sup>
+<sup>3</sup> En application de l’article 18a de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, pour autant que les coûts des travaux et de l’installation ne soient pas répercutés sur les loyers des logements existants, les installations solaires ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département du territoire (ci-après : département).<sup>(85)</sup>
 
-<sup>4</sup> En application de l’article 18a, alinéa 3, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, les installations solaires sur des biens culturels ou dans des sites d’importance nationale ou cantonale restent soumises à autorisation de construire et ne doivent pas porter d’atteinte majeure à ces biens ou sites.<sup>(84)</sup>
+<sup>4</sup> En application de l’article 18a, alinéa 3, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, les installations solaires sur des biens culturels ou dans des sites d’importance nationale ou cantonale restent soumises à autorisation de construire et ne doivent pas porter d’atteinte majeure à ces biens ou sites.<sup>(85)</sup>
 
-<sup>5</sup> Sont des biens culturels ou des sites d’importance nationale ou cantonale les biens et sites définis à l’article 32b de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000, qui comprend en particulier les bâtiments classés, ainsi que les bâtiments inscrits à l’inventaire.<sup>(84)</sup>
+<sup>5</sup> Sont des biens culturels ou des sites d’importance nationale ou cantonale les biens et sites définis à l’article 32b de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000, qui comprend en particulier les bâtiments classés, ainsi que les bâtiments inscrits à l’inventaire.<sup>(85)</sup>
 
-<sup>6</sup> L’installation de panneaux solaires sur des bâtiments situés dans un site construit d’importance nationale à protéger en Suisse et assorti d’un objectif de sauvegarde A (périmètre ISOS A), mais qui ne sont pas au bénéfice d’une protection individuelle, sont autorisés moyennant le respect des conditions de l’article 32a de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000.<sup>(84)</sup>
+<sup>6</sup> L’installation de panneaux solaires sur des bâtiments situés dans un site construit d’importance nationale à protéger en Suisse et assorti d’un objectif de sauvegarde A (périmètre ISOS A), mais qui ne sont pas au bénéfice d’une protection individuelle, sont autorisés moyennant le respect des conditions de l’article 32a de l’ordonnance sur l’aménagement du territoire, du 28 juin 2000.<sup>(85)</sup>
 
-<sup>7</sup> Pour les autres objets visés à l’alinéa 5, les dispositions patrimoniales sont réservées.<sup>(84)</sup>
+<sup>7</sup> Pour les autres objets visés à l’alinéa 5, les dispositions patrimoniales sont réservées.<sup>(85)</sup>
 
-<sup>8</sup> En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 9 n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(84)</sup>
+<sup>8</sup> En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 9 n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(85)</sup>
 
 <sup>9</sup> Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
 
 - a)  les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m<sup>2</sup> au sol et 2 m de hauteur;
 - b)  les pergolas non couvertes;
 - c)  les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour les installations collectives;
-- d)  en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m<sup>2</sup>.<sup>(84)</sup>
+- d)  en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m<sup>2</sup>.<sup>(85)</sup>
 
-<sup>10</sup> Dès que les conditions légales sont réunies, le département est tenu de délivrer l'autorisation de construire.<sup>(84)</sup>
+<sup>10</sup> Dès que les conditions légales sont réunies, le département est tenu de délivrer l'autorisation de construire.<sup>(85)</sup>
 
-<sup>11</sup> Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.<sup>(84)</sup>
+<sup>11</sup> Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.<sup>(85)</sup>
 
 #### Pompes à chaleur
 
-<sup>12</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(84)</sup>
+<sup>12</sup> La mise en place d’une pompe à chaleur, à l’intérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire.<sup>(85)</sup>
 
 <sup>13</sup> La mise en place d’une pompe à chaleur, à l’extérieur d’un bâtiment existant situé en zone à bâtir, est dispensée d’autorisation de construire lorsque les conditions cumulatives suivantes sont réalisées :
 
@@ -71,11 +71,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c)  elle ne porte pas atteinte à des intérêts publics prépondérants, notamment en matière de protection du patrimoine;
 - d)  elle est installée par des professionnels certifiés;
 - e)  elle respecte les prescriptions fédérales et cantonales en matière de protection contre le bruit, notamment la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986;
-- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(84)</sup>
+- f)   les coûts des travaux et de l’installation ne sont pas répercutés sur les loyers des logements existants.<sup>(85)</sup>
 
-<sup>14</sup> Le département précise les conditions énumérées à l’alinéa 13.<sup>(84)</sup>
+<sup>14</sup> Le département précise les conditions énumérées à l’alinéa 13.<sup>(85)</sup>
 
-<sup>15</sup> Les installations visées aux alinéas 12 et 13 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(84)</sup>
+<sup>15</sup> Les installations visées aux alinéas 12 et 13 doivent être annoncées avant le début des travaux à l’autorité cantonale chargée de l’énergie, au moyen du formulaire de déclaration de conformité aux prescriptions légales et réglementaires, en y joignant le plan de situation et la fiche technique.<sup>(85)</sup>
 
 ##### Art. 2 Demande d’autorisation <a id="art-2"></a>
 
@@ -87,7 +87,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>4</sup> Le département peut exiger, aux frais du requérant, un piquetage sommaire de la construction ou de l’installation projetée et, dans certains cas, la pose de gabarits.
 
-<sup>5</sup> La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le permis d’occuper.<sup>(79)</sup>
+<sup>5</sup> La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le permis d’occuper.<sup>(80)</sup>
 
 ##### Art. 3 Procédure d’autorisation Publication  <a id="art-3"></a>
 
@@ -126,7 +126,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>9</sup> Les communes et les organismes intéressés consultés doivent formuler leur préavis dans un délai de 15 jours; toutefois, les départements consultés se déterminent, en règle générale, sans délai. A l'échéance du délai de 15 jours, le département peut statuer, considérant que le défaut de réponse équivaut à une approbation sans réserve.<sup>(57)</sup>
 
-<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. Le refus doit être motivé.<sup>(81)</sup>
+<sup>10</sup> Les demandes de pièces complémentaires ou de projet modifié sont motivées et formulées dans les 5 jours dès réception du dossier par les entités consultées. Le requérant dispose d’un délai de 10 jours pour y répondre. Passé ce délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. Le refus doit être motivé.<sup>(82)</sup>
 
 #### Procédure par annonce de travaux
 
@@ -146,7 +146,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 <sup>2</sup> Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit.
 
-<sup>3</sup> Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou renseignements complémentaires motivée par le département ne suspend pas le délai.<sup>(81)</sup>
+<sup>3</sup> Lorsque le département demande de manière motivée des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. Dans le cadre de travaux améliorant la performance énergétique d’un bâtiment existant, la demande de pièces ou renseignements complémentaires motivée par le département ne suspend pas le délai.<sup>(82)</sup>
 
 <sup>4</sup> Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux.
 
@@ -224,7 +224,7 @@ ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt
 
 <sup>2</sup> Toutefois les logements habités ne peuvent être visités que si cela est nécessaire pour contrôler l’application de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des travaux y sont ou y ont été exécutés.
 
-<sup>3</sup> Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un commissaire de police ou d’un membre du conseil administratif de la commune pour faire ouvrir les locaux.<sup>(78)</sup>
+<sup>3</sup> Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un commissaire de police ou d’un membre du conseil administratif de la commune pour faire ouvrir les locaux.<sup>(79)</sup>
 
 <sup>4</sup> Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
 
@@ -382,7 +382,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 5
 
 <sup>2</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.
 
@@ -433,9 +433,9 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 2
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 2
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H - 6 ).<sup>(41)</sup> 2
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H − 6 ).<sup>(41)</sup> 2
 
 <sup>3</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.<sup>(41)</sup>
 
@@ -486,9 +486,9 @@ de façade dont la hauteur est définie à l’article 27.
 
 <sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
 
-H - 3). (D ≥
+H − 3). (D ≥
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 (D ≥ H - 6).<sup>(41)</sup> 5
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 (D ≥ H − 6).<sup>(41)</sup> 5
 
 <sup>3</sup> Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).<sup>(41)</sup>
 
@@ -1121,9 +1121,9 @@ Sous réserve des dispositions de l’article 15 de la loi d’application de la
 
 <sup>3</sup> Les préavis sont motivés.
 
-<sup>4</sup> En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et selon les modalités de l’article 1, alinéa 3, de la présente loi, la pose d’installations solaires n’est pas soumise à autorisation de construire, sous réserve de l’alinéa 5 et dans les limites fixées par le droit fédéral, en particulier à l’article 32a de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000.<sup>(77)</sup>
+<sup>4</sup> En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et selon les modalités de l’article 1, alinéa 3, de la présente loi, la pose d’installations solaires n’est pas soumise à autorisation de construire, sous réserve de l’alinéa 5 et dans les limites fixées par le droit fédéral, en particulier à l’article 32a de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000.<sup>(78)</sup>
 
-<sup>5</sup> La pose d’installations solaires sur des bâtiments au bénéfice d’une mesure de protection individuelle au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ou désignés par le droit fédéral comme bien culturel d’importance nationale est soumise à autorisation de construire, sur préavis de l’office du patrimoine et des sites.<sup>(77)</sup>
+<sup>5</sup> La pose d’installations solaires sur des bâtiments au bénéfice d’une mesure de protection individuelle au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ou désignés par le droit fédéral comme bien culturel d’importance nationale est soumise à autorisation de construire, sur préavis de l’office du patrimoine et des sites.<sup>(78)</sup>
 
 ##### Art. 107 Dispositions applicables <a id="art-107"></a>
 
@@ -1230,7 +1230,25 @@ En cas de transformation ou de rénovation importante d’un immeuble existant, 
 
 Au surplus, les dispositions de la loi sur l’énergie, du 18 septembre 1986, sont réservées.
 
-### [Art. 117, 118, 119]<sup>(30)</sup> <a id="art-117"></a> <a id="art-118"></a> <a id="art-119"></a>
+### Titre IIIA<sup>(77)</sup> Empreinte carbone des matériaux de construction
+
+#### Art. 117<sup>(77)</sup> Principes <a id="art-117"></a>
+
+<sup>1</sup> Toute construction ou rénovation importante doit être conçue et réalisée à base de matériaux propres à minimiser son empreinte carbone.
+
+<sup>2</sup> En premier lieu, il y a lieu de privilégier, dans la mesure du possible, le réemploi des matériaux de construction existants.
+
+<sup>3</sup> A défaut, il faut privilégier les matériaux de construction recyclés ou à faible empreinte carbone.
+
+#### Art. 118<sup>(77)</sup> Prescriptions applicables <a id="art-118"></a>
+
+<sup>1</sup> L’empreinte carbone de chaque matériau d’une construction ou d’une rénovation importante correspond au bilan des émissions de gaz à effet de serre de ce matériau, et cela durant l’ensemble de son cycle de vie.
+
+<sup>2</sup> Le calcul de l’empreinte carbone se fait selon l’état de la technique. Le Conseil d’Etat fixe par voie réglementaire les modalités précises de ce calcul, en concertation avec les milieux professionnels intéressés.
+
+<sup>3</sup> Le Conseil d’Etat peut définir, par voie réglementaire, des seuils d’empreinte carbone maximale à respecter par matériau de construction, après concertation des milieux professionnels intéressés.
+
+#### Art. 119<sup>(30)</sup> <a id="art-119"></a>
 
 ## Titre IV Sécurité des constructions et installations
 
@@ -1257,7 +1275,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 #### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la santé et des mobilités<sup>(80)</sup>.
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la santé et des mobilités<sup>(81)</sup>.
 
 #### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -1529,9 +1547,7 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 <sup>5</sup> L’article 59, alinéas 3bis, 4 et 5, dans leur teneur du 1<sup>er</sup> octobre 2020 s’applique aux demandes d’autorisation déposées après leur entrée en vigueur.<sup>(74)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
-
-### L 5 05 L sur les constructions et les 14.04.1988 11.06.1988 installations diverses 
+### Date Entrée en RSG Intitulé d'adoption vigueur L 5 05 L sur les constructions et les 14.04.1988 11.06.1988 installations diverses 
 
 Modifications :
 
@@ -1612,12 +1628,14 @@ Modifications :
 | 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 | 01.10.2020 28.11.2020 |
 | 75. a. : 1/1h, 156/4 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2021) | 15.04.2021 15.04.2021 |
 | 76. n.t. : rectification selon 7C/1, B 2 05 (123) | 31.08.2021 31.08.2021 |
-| 77. n. : 106/5; n.t. : 106/4 | 25.11.2022 28.01.2023 |
-| 78. n.t. : 8/3 | 03.03.2023 01.06.2025 |
-| 79. n. : 2/5 | 12.05.2023 08.07.2023 |
-| 80. n.t. : rectification selon 7C/1, B 2 05 (123) | 29.08.2023 29.08.2023 |
-| 81. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
-| 82. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
-| 83. n. : 1/8, 1/9, 1/10, 1/11 | 24.01.2025 22.03.2025 |
-| 84. n. : (d. : 1/4-11 >> 1/8-15) 1/4, 1/5, 1/6, 1/7; n.t. : 1/3 | 18.05.2025 01.09.2025 |
-| 85. a. : section 8 du chap. V du titre II, 57A, 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025) | 26.06.2025 26.06.2025 |
+| 77. n. : titre IIIA, 117, 118 | 10.12.2021 22.10.2025 |
+| 78. n. : 106/5; n.t. : 106/4 | 25.11.2022 28.01.2023 |
+| 79. n.t. : 8/3 | 03.03.2023 01.06.2025 |
+| 80. n. : 2/5 | 12.05.2023 08.07.2023 |
+| 81. n.t. : rectification selon 7C/1, B 2 05 (123) | 29.08.2023 29.08.2023 |
+| 82. n.t. : 3/10, 4/3 | 25.01.2024 23.03.2024 |
+| 83. n. : section 8 du chap. V du titre II, 57A, 57B, 57C [Décision de la chambre constitutionnelle de la Cour de justice du 23 janvier 2025 sur effet suspensif (ad 57A, 57B, 57C) ACST/3/2025] | 30.08.2024 02.11.2024 |
+| 84. n. : 1/8, 1/9, 1/10, 1/11 | 24.01.2025 22.03.2025 |
+| 85. n. : (d. : 1/4-11 >> 1/8-15) 1/4, 1/5, 1/6, | 18.05.2025 01.09.2025 |
+
+1/7; n.t. : 1/3 86. a. : section 8 du chap. V du titre II, 57A, 26.06.2025 26.06.2025 57B, 57C (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/31/2025)
