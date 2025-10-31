@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -18,7 +18,6 @@
 | [152.511.105](152.511.105%20R%C3%A8glement%20concernant%20la%20protection%20de%20la%20sant%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20du%20travail%20au%20sein%20de%20l%E2%80%99administration%E2%80%A6.md) | Règlement concernant la protection de la santé et la sécurité du travail au sein de l’administration cantonale |  | 2025-04-01 | 2025-04-01 |
 | [152.511.106](152.511.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20subvention%20aux%20abonnements%20de%20transports%20publics.md) | Arrêté concernant la subvention aux abonnements de transports publics |  | 2017-01-01 | 2025-05-27 |
 | [152.511.14](152.511.14%20Arr%C3%AAt%C3%A9%20relatif%20aux%20apprenti-e-s%20et%20aux%20stagiaires%20pr%C3%A9parant%20une%20maturit%C3%A9%20professionnelle.md) | Arrêté relatif aux apprenti-e-s et aux stagiaires préparant une maturité professionnelle |  | 2010-06-14 | 2025-10-01 |
-| [152.511.15](152.511.15%20Arr%C3%AAt%C3%A9%20fixant%20les%20salaires%20des%20apprentis%20et%20des%20stagiaires%20pr%C3%A9parant%20une%20maturit%C3%A9%20professionnelle%E2%80%A6.md) | Arrêté fixant les salaires des apprentis et des stagiaires préparant une maturité professionnelle dans un des services de l’administration cantonale |  | 2002-08-01 | 2018-08-20 |
 | [152.511.16](152.511.16%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20r%C3%A9mun%C3%A9ration%20des%20%C3%A9tudiants%20ayant%20l%27obligation%20l%C3%A9gale%20ou%20r%C3%A9glementaire%E2%80%A6.md) | Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation de niveau tertiaire |  | 1998-05-13 | 2025-03-01 |
 | [152.511.2](152.511.2%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20titulaires%20de%20fonctions%20publiques.md) | Règlement concernant les indemnités versées aux titulaires de fonctions publiques |  | 2006-01-01 | 2025-05-27 |
 | [152.511.20](152.511.20%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27indemnit%C3%A9%20kilom%C3%A9trique%20vers%C3%A9e%20aux%20titulaires%20de%20fonctions%20publiques.md) | Arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de fonctions publiques |  | 2004-01-01 | 2018-07-01 |
