@@ -15,7 +15,7 @@
 | [H 1 05.16](H%201%2005.16%20R%C3%A8glement%20sur%20les%20patrouilleurs%20et%20patrouilleuses%20scolaires%20adultes%20%28RPSA%29.md) | Règlement sur les patrouilleurs et patrouilleuses scolaires adultes | RPSA | 1994-01-01 | 2023-08-29 |
 | [H 1 10.03](H%201%2010.03%20R%C3%A8glement%20concernant%20la%20circulation%20et%20le%20stationnement%20des%20v%C3%A9hicules%20sur%20les%20terrains%20priv%C3%A9s%20%28RCSV%29.md) | Règlement concernant la circulation et le stationnement des véhicules sur les terrains privés | RCSV | 1994-01-01 | 2023-08-29 |
 | [H 1 13](H%201%2013%20Loi%20sur%20la%20Fondation%20des%20parkings%20%28LFPark%29.md) | Loi sur la Fondation des parkings | LFPark | 2004-03-13 | 2018-05-01 |
-| [H 1 20](H%201%2020%20Loi%20sur%20la%20mobilit%C3%A9%20%28LMob%29.md) | Loi sur la mobilité | LMob | 2016-11-19 | 2022-04-30 |
+| [H 1 20](H%201%2020%20Loi%20sur%20la%20mobilit%C3%A9%20%28LMob%29.md) | Loi sur la mobilité | LMob | 2016-11-19 | 2025-11-01 |
 | [H 1 21](H%201%2021%20Loi%20pour%20une%20mobilit%C3%A9%20coh%C3%A9rente%20et%20%C3%A9quilibr%C3%A9e%20%28LMCE%29.md) | Loi pour une mobilité cohérente et équilibrée | LMCE | 2016-07-02 | 2020-10-17 |
 | [H 1 21.03](H%201%2021.03%20R%C3%A8glement%20relatif%20aux%20plans%20de%20mobilit%C3%A9%20d%27entreprises%20%28RPMob%29.md) | Règlement relatif aux plans de mobilité d'entreprises | RPMob | 2021-06-23 | 2021-06-23 |
 | [H 1 31](H%201%2031%20Loi%20sur%20les%20taxis%20et%20les%20voitures%20de%20transport%20avec%20chauffeur%20%28LTVTC%29.md) | Loi sur les taxis et les voitures de transport avec chauffeur | LTVTC | 2017-07-01 | 2024-02-23 |
@@ -28,5 +28,5 @@
 | [H 1 55.04](H%201%2055.04%20Cahier%20des%20charges%20relatif%20%C3%A0%20l%E2%80%99utilisation%20du%20domaine%20public%20en%20vue%20de%20l%E2%80%99exploitation%E2%80%A6%20%28CCTPG%29.md) | Cahier des charges relatif à l’utilisation du domaine public en vue de l’exploitation des Transports publics genevois | CCTPG | 1989-01-01 | 2025-01-15 |
 | [H 1 60](H%201%2060%20Loi%20sur%20le%20d%C3%A9veloppement%20des%20infrastructures%20ferroviaires%20%28LDIF-GE%29.md) | Loi sur le développement des infrastructures ferroviaires | LDIF-GE | 2011-03-29 | 2023-08-29 |
 | [H 1 70](H%201%2070%20Loi%20sur%20les%20infrastructures%20de%20transport%20issues%20du%20projet%20d%27agglom%C3%A9ration%E2%80%A6%20%28LITAgglo%29.md) | Loi sur les infrastructures de transport issues du projet d'agglomération franco-valdo-genevois | LITAgglo | 2011-03-29 | 2011-03-29 |
-| [H 1 80](H%201%2080%20Loi%20sur%20la%20mobilit%C3%A9%20douce%20%28LMD%29.md) | Loi sur la mobilité douce | LMD | 2011-08-30 | 2016-11-19 |
+| [H 1 80](H%201%2080%20Loi%20sur%20la%20mobilit%C3%A9%20douce%20%28LMD%29.md) | Loi sur la mobilité douce | LMD | 2011-08-30 | 2025-11-01 |
 | [H 1 80.01](H%201%2080.01%20R%C3%A8glement%20sur%20la%20mobilit%C3%A9%20douce%20%28RMD%29.md) | Règlement sur la mobilité douce | RMD | 2013-12-04 | 2023-08-29 |

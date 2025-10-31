@@ -4,7 +4,7 @@ nr: "H 1 20"
 title: "Loi sur la mobilité"
 short: "LMob"
 link: "https://www.lexfind.ch/fe/de/tol/31156"
-version_date: "2022-04-30"
+version_date: "2025-11-01"
 type: "Loi"
 in_force_since: "2016-11-19"
 source_format: "pdf"
@@ -45,6 +45,8 @@ La présente loi a pour objet de définir la politique globale de la mobilité e
 <sup>1</sup> Tout en tenant compte des principes définis précédemment, la politique globale de la mobilité veille à optimiser l’utilisation de chaque mode de transport afin de couvrir les besoins en déplacement sur le territoire cantonal.
 
 <sup>2</sup> Elle vise à favoriser l’usage des transports collectifs et de la mobilité douce, tout en proposant une offre de mobilité pour le transport individuel motorisé et professionnel répondant aux besoins en déplacement.
+
+<sup>3</sup> L’Etat favorise la mobilité des personnes en situation de handicap sur le domaine public. L’aménagement des cheminements piétonniers tient compte des besoins particuliers des personnes à mobilité réduite.<sup>(2)</sup>
 
 ### Art. 5 Coordination avec la politique de l’aménagement du territoire <a id="art-5"></a>
 
@@ -153,6 +155,4 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-H 1 20     L sur la mobilité 23.09.2016 19.11.2016 Modification :
-
-1\. n. : 8A 25.02.2022 30.04.2022
+H 1 20     L sur la mobilité 23.09.2016 19.11.2016 Modifications : 1. n. : 8A 25.02.2022 30.04.2022 2. n. : 4/3 28.09.2025 01.11.2025
