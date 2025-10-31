@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2024-09-21"
+version_date: "2025-11-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -29,8 +29,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a)  acquiert des terrains en usant notamment des droits de préemption et d’expropriation que lui confère la présente loi;
 - b)  encourage la construction de logements, en particulier à but non lucratif, par voie notamment de caution simple d’emprunts hypothécaires, d’octroi de prêts avec ou sans intérêt, de subventions, d’avantages fiscaux, de mises à disposition, dans la mesure des disponibilités, de terrains à bâtir en droit de superficie, d’aide à l’équipement de terrains à bâtir. Il peut également faire usage des aides et moyens que les lois et ordonnances fédérales fournissent aux cantons dans le même dessein;<sup>(25)</sup>
 - c)  construit des logements par l’intermédiaire de fondations de droit public;<sup>(25)</sup>
-- d)  veille à la qualité des logements et de leur environnement, ainsi qu’à l’économie des coûts de production et d’exploitation;<sup>(25)</sup>
-- e)  favorise, dans le cadre du développement durable, les projets utilisant des produits et des matériaux de construction respectueux de l’environnement, présentant une aptitude maximale au recyclage.<sup>(25)</sup>
+- d)  s'assure qu'un socle de 10% de l'ensemble du parc de logements soit détenu par des coopératives d'habitation sans but lucratif. Il utilise à cette fin les outils d'acquisition de terrains et de bien-fonds immobiliers du chapitre II de la présente loi;<sup>(54)</sup>
+- e)  veille à la qualité des logements et de leur environnement, ainsi qu’à l’économie des coûts de production et d’exploitation;<sup>(54)</sup>
+- f)   favorise, dans le cadre du développement durable, les projets utilisant des produits et des matériaux de construction respectueux de l’environnement, présentant une aptitude maximale au recyclage.<sup>(54)</sup>
 
 <sup>3</sup> L’Etat instaure un contrôle des loyers sur tous les logements ou locaux construits par ou avec l’aide de l’Etat de Genève.<sup>(25)</sup> Les logements et les locaux situés dans des immeubles construits avec l’aide de l’Etat au sens de l’alinéa 2, lettre b, sont soumis à ce contrôle aussi longtemps qu’ils bénéficient de cette aide; ceux construits en vertu de l’alinéa 2, lettre c, et ceux visés à l’article 2 de la loi du 21 juin 1991 au bénéfice d’un capital de dotation fourni par l’Etat sont soumis à un contrôle permanent des loyers tant qu’ils sont propriété de l’Etat, de corporations de droit public ou d’un organisme visé à l’article 2 de la loi du 21 juin 1991.<sup>(16)</sup>
 
@@ -334,6 +335,18 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 <sup>4</sup> Les conseils de fondation dont la dissolution est prévue à l’alinéa 1 nomment, d’ici au 31 janvier 2002, des liquidateurs; ces nominations sont soumises à l’approbation du Conseil d’Etat.
 
 <sup>5</sup> Les immeubles visés à l'alinéa 2, du présent article, destinés au logement des personnes âgées, sont transférés à la Fondation René et Kate Block au 31 décembre 2005.<sup>(31)</sup>
+
+#### Chapitre IIB<sup>(54)</sup> Coopératives d'habitation sans but lucratif
+
+##### Art. 14H<sup>(54)</sup> Plan de développement de l'habitat coopératif <a id="art-14h"></a>
+
+<sup>1</sup> L'Etat et les communes utilisent les outils d'acquisition de terrains et de bien-fonds immobiliers du chapitre II de la présente loi pour atteindre le socle de 10% fixé à l'article 1, alinéa 2, lettre d, d'ici à 2030, en particulier par la construction de logements par des coopératives d'habitation sans but lucratif.
+
+<sup>2</sup> Le Conseil d'Etat fait un rapport annuel au Grand Conseil sur les moyens mis en œuvre et les indicateurs permettant d'atteindre le socle fixé à l'article 1, alinéa 2, lettre d.
+
+<sup>3</sup> Si ce socle de 10% n'est pas atteint en 2030, un nouveau plan de développement de l'habitat coopératif doit être lancé par le Conseil d'Etat.
+
+<sup>4</sup> Une fois ce socle atteint, l'Etat et les communes mettent en œuvre les moyens nécessaires pour qu'il soit maintenu.
 
 ## Chapitre III Encouragement à la construction de logements d’utilité publique
 
@@ -881,3 +894,4 @@ Modifications et commentaires:
 | 52. n.t. : 10/3 | 11.05.2023 01.01.2024 |
 | 53. n. : 14A/4; | 21.06.2024 01.01.2022 |
 | n. : 14A/5; n.t. : 10/3 phr. 2 | 21.09.2024 |
+| 54. n. : (d. : 1/2d-e >> 1/2e-f) 1/2d, chap. IIB, 14H | 28.09.2025 01.11.2025 |
