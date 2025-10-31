@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2024-09-21"
+version_date: "2025-11-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -29,8 +29,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a)  acquiert des terrains en usant notamment des droits de préemption et d’expropriation que lui confère la présente loi;
 - b)  encourage la construction de logements, en particulier à but non lucratif, par voie notamment de caution simple d’emprunts hypothécaires, d’octroi de prêts avec ou sans intérêt, de subventions, d’avantages fiscaux, de mises à disposition, dans la mesure des disponibilités, de terrains à bâtir en droit de superficie, d’aide à l’équipement de terrains à bâtir. Il peut également faire usage des aides et moyens que les lois et ordonnances fédérales fournissent aux cantons dans le même dessein;<sup>(25)</sup>
 - c)  construit des logements par l’intermédiaire de fondations de droit public;<sup>(25)</sup>
-- d)  veille à la qualité des logements et de leur environnement, ainsi qu’à l’économie des coûts de production et d’exploitation;<sup>(25)</sup>
-- e)  favorise, dans le cadre du développement durable, les projets utilisant des produits et des matériaux de construction respectueux de l’environnement, présentant une aptitude maximale au recyclage.<sup>(25)</sup>
+- d)  s'assure qu'un socle de 10% de l'ensemble du parc de logements soit détenu par des coopératives d'habitation sans but lucratif. Il utilise à cette fin les outils d'acquisition de terrains et de bien-fonds immobiliers du chapitre II de la présente loi;<sup>(54)</sup>
+- e)  veille à la qualité des logements et de leur environnement, ainsi qu’à l’économie des coûts de production et d’exploitation;<sup>(54)</sup>
+- f)   favorise, dans le cadre du développement durable, les projets utilisant des produits et des matériaux de construction respectueux de l’environnement, présentant une aptitude maximale au recyclage.<sup>(54)</sup>
 
 <sup>3</sup> L’Etat instaure un contrôle des loyers sur tous les logements ou locaux construits par ou avec l’aide de l’Etat de Genève.<sup>(25)</sup> Les logements et les locaux situés dans des immeubles construits avec l’aide de l’Etat au sens de l’alinéa 2, lettre b, sont soumis à ce contrôle aussi longtemps qu’ils bénéficient de cette aide; ceux construits en vertu de l’alinéa 2, lettre c, et ceux visés à l’article 2 de la loi du 21 juin 1991 au bénéfice d’un capital de dotation fourni par l’Etat sont soumis à un contrôle permanent des loyers tant qu’ils sont propriété de l’Etat, de corporations de droit public ou d’un organisme visé à l’article 2 de la loi du 21 juin 1991.<sup>(16)</sup>
 
@@ -334,6 +335,18 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 <sup>4</sup> Les conseils de fondation dont la dissolution est prévue à l’alinéa 1 nomment, d’ici au 31 janvier 2002, des liquidateurs; ces nominations sont soumises à l’approbation du Conseil d’Etat.
 
 <sup>5</sup> Les immeubles visés à l'alinéa 2, du présent article, destinés au logement des personnes âgées, sont transférés à la Fondation René et Kate Block au 31 décembre 2005.<sup>(31)</sup>
+
+#### Chapitre IIB<sup>(54)</sup> Coopératives d'habitation sans but lucratif
+
+##### Art. 14H<sup>(54)</sup> Plan de développement de l'habitat coopératif <a id="art-14h"></a>
+
+<sup>1</sup> L'Etat et les communes utilisent les outils d'acquisition de terrains et de bien-fonds immobiliers du chapitre II de la présente loi pour atteindre le socle de 10% fixé à l'article 1, alinéa 2, lettre d, d'ici à 2030, en particulier par la construction de logements par des coopératives d'habitation sans but lucratif.
+
+<sup>2</sup> Le Conseil d'Etat fait un rapport annuel au Grand Conseil sur les moyens mis en œuvre et les indicateurs permettant d'atteindre le socle fixé à l'article 1, alinéa 2, lettre d.
+
+<sup>3</sup> Si ce socle de 10% n'est pas atteint en 2030, un nouveau plan de développement de l'habitat coopératif doit être lancé par le Conseil d'Etat.
+
+<sup>4</sup> Une fois ce socle atteint, l'Etat et les communes mettent en œuvre les moyens nécessaires pour qu'il soit maintenu.
 
 ## Chapitre III Encouragement à la construction de logements d’utilité publique
 
@@ -821,17 +834,12 @@ Les dispositions suivantes sont abrogées :
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 4 05 L générale sur le logement et la 04.12.1977 01.01.1978 protection des locataires 
 
-Modifications et commentaires:
+Modifications et commentaires: 1. n.t. : 48 19.05.1978 01.07.1978 2. n.t. : 25, 26 18.01.1979 03.03.1979 a. ad 41/1 : ne saurait viser les immeubles 14.03.1980 14.03.1980 propriété privée de l’Etat (ATF 106 Ia
 
-- 1. n.t. : 48 19.05.1978 01.07.1978
-- 2. n.t. : 25, 26 18.01.1979 03.03.1979
-- a. ad 41/1 : ne saurait viser les immeubles 14.03.1980 14.03.1980 propriété privée de l’Etat (ATF 106 Ia
 - 389)
-- 3. n. : 41/2b 4° 08.05.1980 28.06.1980
-- 4. n.t. : 51 19.06.1980 01.09.1980
-- 5. n.t. : 35/2 07.05.1981 01.01.1982
-- 6. n. : 31A, 31B, 31C, (d. : 42/2-7 >> 42/3- 25.06.1981 01.08.1981 8) 42/2; n.t. : 16/2, 30, 31
-- 7. n.t. : 37 19.03.1982 15.05.1982 8. n.t. : 29/1, 31/1, 39 24.06.1982 01.01.1983 9. n. : 42/1 phr. 2; 24.03.1983 28.05.1983 n.t. : 23/2, 24/1c, 24/2, 51/5b;
+
+3\. n. : 41/2b 4° 08.05.1980 28.06.1980 4. n.t. : 51 19.06.1980 01.09.1980 5. n.t. : 35/2 07.05.1981 01.01.1982 6. n. : 31A, 31B, 31C, (d. : 42/2-7 >> 42/3- 25.06.1981 01.08.1981 8) 42/2; n.t. : 16/2, 30, 31 7. n.t. : 37 19.03.1982 15.05.1982 8. n.t. : 29/1, 31/1, 39 24.06.1982 01.01.1983 9. n. : 42/1 phr. 2; 24.03.1983 28.05.1983 n.t. : 23/2, 24/1c, 24/2, 51/5b;
+
 - a. : 24/3, 51/5c
 
 b. ad 41/1 : est fondé sur l’art. 80A Cst. 10.03.1985 30.03.1985 pour les immeubles propriété privée de l’Etat (cf. a) 10. n. : 26/d, 32A, 37A; n.t. : 27 19.04.1985 01.06.1985 11. n.t. : 23/1a 20.03.1986 24.05.1986 12. n. : 23A 27.11.1986 24.01.1987 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi. 13. n.t. : 42/3, 42/4, 42/5, 42/6, 42/7, 43, 44 05.06.1987 01.08.1987 14. n.t. : 23 23.02.1989 22.04.1989 15. n.t. : 42/7 17.01.1991 01.07.1991 16. n.t. : 1/3 21.06.1991 17.08.1991 17. n.t. : 23A 13.09.1991 09.11.1991 18. n. : 31C/1d, 31C/1e, 39/3, chap. IIIA, 18.06.1992 01.10.1992 section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B, 39C; n.t. : 24/1a, 24/1b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50;
@@ -850,4 +858,4 @@ b. ad 41/1 : est fondé sur l’art. 80A Cst. 10.03.1985 30.03.1985 pour les imm
 
 - a. : section 5 du chap. II
 
-27\. n. : chap. IIIB, 39D, 39E; n.t. : 37/3 30.08.2001 27.10.2001 28. n. : section 2 du chap. IIA, 14A, 14B, 05.10.2001 01.12.2001 14C, 14D, 14E, 14F, 14G 29. n. : 10/2h, 11/4; n.t. : 13/1 23.01.2004 20.03.2004 30. n. : 34/4 07.10.2005 10.12.2005 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; 17.02.2006 29.04.2006 n.t. : 14F/1 32. n.t. : 4/3 20.05.2007 19.06.2007 33. n. : 23B/4, 39A/4; 20.05.2007 01.04.2013 n.t. : 30/3, 31/4, 31B/2, 31C/1a 34. n.t. : 15/2 16.12.2007 29.01.2008 35. n.t. : 14B/1, 27 14.03.2008 13.01.2009 36. n.t. : 36 26.06.2008 01.01.2009 37. a. : 51/2h, 51/3 10.10.2008 13.12.2008 38. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009 39. n.t. : 31C/1a 27.09.2009 01.01.2010 40. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011 41. n.t. : 35/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 43. n.t. : 23B/2, 30/3 05.12.2014 01.04.2015 44. n.t. : 14B/3 23.01.2015 21.03.2015 45. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016 46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 22.09.2017 01.05.2018 14F/4b, 14F/4c; n.t. : 13/1, 14D/1 phr. 1 47. n.t. : 19 24.11.2017 27.01.2018 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 03.09.2019 03.09.2019 5/1 phr. 1, 5/1d, 5/4) 49. n.t. : 31C (note), 31C/1g 30.10.2020 19.12.2020 50. n.t. : 31B/3 02.07.2021 19.03.2022 51. n.t. : 23B/4, 39A/4 12.11.2021 01.02.2022 52. n.t. : 10/3 11.05.2023 01.01.2024 53. n. : 14A/4; 21.06.2024 01.01.2022 n. : 14A/5; n.t. : 10/3 phr. 2 21.09.2024
+27\. n. : chap. IIIB, 39D, 39E; n.t. : 37/3 30.08.2001 27.10.2001 28. n. : section 2 du chap. IIA, 14A, 14B, 05.10.2001 01.12.2001 14C, 14D, 14E, 14F, 14G 29. n. : 10/2h, 11/4; n.t. : 13/1 23.01.2004 20.03.2004 30. n. : 34/4 07.10.2005 10.12.2005 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; 17.02.2006 29.04.2006 n.t. : 14F/1 32. n.t. : 4/3 20.05.2007 19.06.2007 33. n. : 23B/4, 39A/4; 20.05.2007 01.04.2013 n.t. : 30/3, 31/4, 31B/2, 31C/1a 34. n.t. : 15/2 16.12.2007 29.01.2008 35. n.t. : 14B/1, 27 14.03.2008 13.01.2009 36. n.t. : 36 26.06.2008 01.01.2009 37. a. : 51/2h, 51/3 10.10.2008 13.12.2008 38. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009 39. n.t. : 31C/1a 27.09.2009 01.01.2010 40. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011 41. n.t. : 35/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 43. n.t. : 23B/2, 30/3 05.12.2014 01.04.2015 44. n.t. : 14B/3 23.01.2015 21.03.2015 45. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016 46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 22.09.2017 01.05.2018 14F/4b, 14F/4c; n.t. : 13/1, 14D/1 phr. 1 47. n.t. : 19 24.11.2017 27.01.2018 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 03.09.2019 03.09.2019 5/1 phr. 1, 5/1d, 5/4) 49. n.t. : 31C (note), 31C/1g 30.10.2020 19.12.2020 50. n.t. : 31B/3 02.07.2021 19.03.2022 51. n.t. : 23B/4, 39A/4 12.11.2021 01.02.2022 52. n.t. : 10/3 11.05.2023 01.01.2024 53. n. : 14A/4; 21.06.2024 01.01.2022 n. : 14A/5; n.t. : 10/3 phr. 2 21.09.2024 54. n. : (d. : 1/2d-e >> 1/2e-f) 1/2d, chap. IIB, 28.09.2025 01.11.2025 14H
