@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
@@ -21,3 +21,4 @@
 | [513.11](513.11%20Ordonnance%20sur%20les%20structures%20de%20l%27arm%C3%A9e%20%28OStrA%29.md) | Ordonnance du 29 mars 2017 sur les structures de l'armée (OStrA) | OStrA | 2018-01-01 | 2024-01-01 ([RO 2023 746](https://fedlex.data.admin.ch/eli/oc/2023/746)) |
 | [513.111](513.111%20Ordonnance%20du%20DDPS%20sur%20l%27organisation%20d%C3%A9taill%C3%A9e%20de%20l%27arm%C3%A9e%20%28OODA%29.md) | Ordonnance du DDPS du 29 mars 2017 sur l'organisation détaillée de l'armée (OODA) | OODA | 2018-01-01 | 2023-01-01 ([RO 2022 796](https://fedlex.data.admin.ch/eli/oc/2022/796)) |
 | [513.12](513.12%20Ordonnance%20relative%20%C3%A0%20l%27%C3%A9tat-major%20Centrale%20nationale%20d%27alarme%20du%20Conseil%20f%C3%A9d%C3%A9ral%20%28OEMCN%29.md) | Ordonnance du 21 mai 2008 relative à l'état-major Centrale nationale d'alarme du Conseil fédéral (OEMCN) | OEMCN | 2008-06-15 | 2023-04-01 ([RO 2023 133](https://fedlex.data.admin.ch/eli/oc/2023/133)) |
+| [513.13](513.13%20Ordonnance%20sur%20l%E2%80%99%C3%A9tat-major%20Appui%20%C3%A0%20l%E2%80%99engagement%20du%20gouvernement%20%28OEMAEG%29.md) | Ordonnance du 26 septembre 2025 sur l’état-major Appui à l’engagement du gouvernement (OEMAEG) | OEMAEG | 2025-11-01 | 2025-11-01 ([RO 2025 610](https://fedlex.data.admin.ch/eli/oc/2025/610)) |
