@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2024-02-27"
+version_date: "2025-11-05"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -383,6 +383,36 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 <sup>3</sup> Les équipements soumis à autorisation et la procédure de régulation sont fixés par voie réglementaire.
 
+### Chapitre IVB<sup>(39)</sup> Admission des fournisseurs de prestations à pratiquer à la charge de l’assurance obligatoire des soins 
+
+#### Art. 33B<sup>(39)</sup> Admission <a id="art-33b"></a>
+
+<sup>1</sup> Les fournisseurs de prestations visés à l’article 35, alinéa 2, lettres a à g, m et n, de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, doivent être au bénéfice d’une admission pour fournir des prestations ambulatoires à la charge de l’assurance obligatoire des soins.
+
+<sup>2</sup> L’admission est délivrée par le département aux conditions prévues par la législation fédérale. Demeurent réservées les dispositions limitant le nombre de fournisseurs de prestations.
+
+<sup>3</sup> L’admission à pratiquer à la charge de l’assurance obligatoire des soins des fournisseurs de prestations soumis à limitation dont il n’a pas été fait usage durant plus de 6 mois devient caduque. Le département peut, pour de justes motifs, notamment la maladie, l’accident, la maternité ou la formation postgrade ou continue, prolonger ce délai, sur demande écrite du titulaire formulée avant l’expiration du délai.
+
+<sup>4</sup> Le département est l’autorité de surveillance chargée de veiller au respect des conditions d’admission.
+
+<sup>5</sup> Les mesures prévues par la législation fédérale en cas de non-respect des conditions d’admission sont applicables.
+
+<sup>6</sup> Les procédures d’admission et de surveillance, ainsi que les communications obligatoires des fournisseurs de prestations, sont fixées par voie réglementaire.
+
+#### Art. 33C<sup>(39)</sup> Limitation du nombre de médecins fournissant des prestations ambulatoires à la charge de l’assurance obligatoire des soins  <a id="art-33c"></a>
+
+<sup>1</sup> Le Conseil d’Etat limite, dans un ou plusieurs domaines de spécialisation, le nombre de médecins qui fournissent des prestations ambulatoires à la charge de l’assurance obligatoire des soins, conformément à la législation fédérale sur l’assurance-maladie.
+
+<sup>2</sup> Lorsqu’il détermine les nombres maximaux de médecins admis à fournir des prestations ambulatoires à la charge de l’assurance obligatoire des soins, le Conseil d’Etat peut prévoir des facteurs de pondération différents selon les domaines de spécialisation concernés. Ces facteurs sont fixés, notamment, après consultation des associations des médecins du canton de Genève, des hôpitaux et des cliniques et celles représentant les patientes et patients, sur la base d’indicateurs relatifs à l’évolution des besoins de la population, et revus au moins tous les 4 ans.
+
+<sup>3</sup> Le Conseil d’Etat, soit pour lui le département, peut lever momentanément la limitation, dans chaque domaine de spécialisation, si des raisons de santé publique l’imposent, notamment afin d’assurer une couverture sanitaire suffisante.
+
+<sup>4</sup> Le département peut exceptionnellement, dans des cas particuliers, déroger aux nombres maximaux fixés, afin d’adapter l’offre de soins au plus près des besoins de la population, en tenant compte notamment des compétences médicales particulières concernées dans un domaine de sous-spécialisation reconnue par les sociétés de disciplines cantonales pour accéder à un traitement spécifique en temps utile, après consultation des associations des représentants des patients et de la commission quadripartite constituée d’un représentant pour chacune des entités suivantes : de l’Association des médecins du canton de Genève (AMGe), de l’Association des médecins d’institutions de Genève (AMIG), des Hôpitaux universitaires de Genève (HUG) et de l’Association des cliniques privées, chacun étant nommé par le Conseil d’Etat.
+
+<sup>5</sup> Les fournisseurs de prestations, les assureurs et leurs fédérations respectives communiquent gratuitement, sur demande du département, toutes les données nécessaires pour fixer les nombres maximaux de médecins.
+
+<sup>6</sup> Le Conseil d’Etat édicte les dispositions d’application du présent article. Il fixe notamment la procédure applicable concernant les consultations et la coordination prévues par le droit fédéral, ainsi que les modalités de communication des données nécessaires pour fixer les nombres maximaux de médecins admis à pratiquer à la charge de l’assurance obligatoire des soins.
+
 ## Chapitre V Relations entre patients et professionnels de la santé
 
 ### Section 1 Dispositions générales
@@ -433,9 +463,9 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1°  est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
+- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
 
-2°  souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
 
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
 
@@ -1092,9 +1122,9 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 <sup>2</sup> Il a notamment les attributions suivantes :
 
-- a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
+- a)  ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
 
-3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
+3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 
 - b)  participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
 
@@ -1392,8 +1422,14 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 12. n.t. : 12/2, 68/1, 69 | 26.04.2013 01.10.2013 |
 | 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 138/3; n.t. : 58/1, 58/3 | 29.11.2013 01.02.2014 |
 | 14. n. : 55A | 29.11.2013 01.02.2014 |
-| 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1; a. : 41 | 14.03.2014 10.05.2014 |
+| 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. | 14.03.2014 10.05.2014 |
+
+134/1 phr. 1, 135/1;
+
+- a. : 41
+
 | 16. n.t. : 61, 62, 63, 64 | 29.01.2016 30.03.2016 |
+|---|---|
 | 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 | 18.03.2016 14.05.2016 |
 | 18. n. : 37/5; n.t. : 37/4 | 26.04.2018 09.03.2019 |
 | 19. n. : 12A, 39A | 24.05.2018 28.07.2018 |
@@ -1416,3 +1452,4 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 36. n.t. : 14/2 | 23.03.2023 01.07.2023 |
 | 37. n. : 113/4, 113A | 01.09.2023 04.11.2023 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (6/4, 8 (note), 8/1, 12/2, 12A/6, 31/3, 58/1, 58/3, 85/4, 85/6, 121/1, 122B/1) | 27.02.2024 27.02.2024 |
+| 39. n. : chap. IVB, 33B, 33C | 20.06.2025 05.11.2025 |
