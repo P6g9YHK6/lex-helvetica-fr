@@ -4,7 +4,7 @@ nr: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 short: "LTVTC"
 link: "https://www.lexfind.ch/fe/de/tol/32030"
-version_date: "2024-02-23"
+version_date: "2025-11-22"
 type: "Loi"
 in_force_since: "2017-07-01"
 source_format: "pdf"
@@ -61,9 +61,9 @@ Au sens de la présente loi et de ses dispositions d’application, on entend pa
 
 - a)  « taxi » : une voiture automobile des catégories M1 ou M2 jusqu’à 3,5 tonnes au sens du droit fédéral, dont le chauffeur se met à la disposition de tout public pour effectuer le transport professionnel de personnes et de leurs effets personnels, contre rémunération dans les limites maximales de la loi, offrant une complémentarité en matière de transport public et bénéficiant de l’usage accru du domaine public ainsi que du droit exclusif de faire usage de la dénomination « Taxi », notamment dans le cadre de sa publicité;
 - b)  « voiture de transport avec chauffeur » (ci-après : VTC) : une voiture automobile des catégories M1 ou M2 jusqu’à 3,5 tonnes au sens du droit fédéral, dont le chauffeur se met à la disposition de tout public pour effectuer le transport professionnel de personnes et de leurs effets personnels, par commande ou réservation préalable uniquement, contre rémunération convenue d’entente avec le client, ne bénéficiant ni de l’usage accru du domaine public ni du droit de faire usage de la dénomination « Taxi »;
-- c)  « entreprise de transport » : toute personne physique ou morale qui : 1° est liée avec un ou plusieurs chauffeurs par un contrat de travail au sens de l’article 319 du code des obligations ou de l’article 10 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, ou
+- c)  « entreprise de transport » : toute personne physique ou morale qui : 1°  est liée avec un ou plusieurs chauffeurs par un contrat de travail au sens de l’article 319 du code des obligations ou de l’article 10 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, ou
 
-2° met une ou plusieurs VTC à la disposition d’une entreprise, respectivement d’un ou de plusieurs chauffeurs employés ou indépendants, ou 3° est détentrice de plus d’une plaque d’immatriculation au sens des articles 12, alinéa 1, et 14, alinéa 1, de la présente loi;
+2°  met une ou plusieurs VTC à la disposition d’une entreprise, respectivement d’un ou de plusieurs chauffeurs employés ou indépendants, ou 3°  est détentrice de plus d’une plaque d’immatriculation au sens des articles 12, alinéa 1, et 14, alinéa 1, de la présente loi;
 
 - d)  « entreprise de diffusion de courses » : toute personne physique ou morale qui sert d’intermédiaire entre le client et le transporteur par le biais de moyens de transmission téléphoniques, informatiques ou autres pour offrir au client l’accès au transporteur et pour transmettre au transporteur une offre de course.
 
@@ -287,11 +287,10 @@ Les offreurs externes ne peuvent utiliser de manière accrue le domaine public a
 - a)  immatriculées, équipées et utilisées conformément à leur catégorie;
 - b)  équipées d’un système de paiement par carte bancaire.
 
-<sup>2</sup> Afin de limiter progressivement les émissions de CO<sup>2</sup>, les voitures utilisées doivent :
+<sup>2</sup> Afin de limiter progressivement les émissions de CO<sup>2</sup> :
 
-- a)  dès le 1<sup>er</sup> juillet 2024, avoir une efficacité énergétique correspondant aux catégories étiquette-énergie A, B, C ou D;
-- b)  dès le 1<sup>er</sup> juillet 2027, avoir une efficacité énergétique correspondant à la catégorie étiquette-énergie A;
-- c)  dès le 1<sup>er</sup> juillet 2030, ne plus émettre de CO<sup>2</sup>.
+- a)  les voitures mises en circulation dès le 1<sup>er</sup> janvier 2028 doivent ne plus émettre de CO<sup>2</sup>;
+- b)  toutes les voitures circulant dès le 1<sup>er</sup> juillet 2030 doivent ne plus émettre de CO<sup>2</sup>.<sup>(2)</sup>
 
 <sup>3</sup> Lorsqu’une voiture de taxi est utilisée en tant que VTC, l’équipement visé à l’article 21, alinéa 1, lettres b et c, de la présente loi doit être retiré. Durant le changement d’affectation, la section 3 du présent chapitre s’applique à l’activité déployée, à l’exclusion de la section 2.
 
@@ -399,7 +398,7 @@ Les VTC ne peuvent être équipées de caractéristiques créant une confusion a
 
 <sup>1</sup> Toute entreprise de transport tient à jour un registre contenant les informations relatives :
 
-- a)  aux chauffeurs de taxis qu’elle emploie, respectivement les chauffeurs de VTC qu’elle emploie ou auxquels elle met à disposition des voitures destinées au transport professionnel de personnes;
+- a)  aux chauffeurs de taxi qu’elle emploie, respectivement les chauffeurs de VTC qu’elle emploie ou auxquels elle met à disposition des voitures destinées au transport professionnel de personnes;
 - b)  aux taxis, respectivement aux VTC qu’elle utilise pour offrir sa prestation;
 - c)  aux VTC qu’elle met à disposition d’entreprises ou de chauffeurs;
 - d)  aux entreprises de diffusion de courses et aux entreprises de transport avec lesquels elle collabore;
@@ -630,3 +629,4 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Modifications :
 
 - 1. a. : 10/2c phr. 2, 26/2 23.02.2024 23.02.2024 (Arrêt TF 2C_79/2023)
+- 2. n.t. : 18/2 25.09.2025 22.11.2025
