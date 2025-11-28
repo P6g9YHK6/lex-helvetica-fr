@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2025-08-28"
+version_date: "2025-11-29"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -332,7 +332,9 @@ Les prix nets des mets et boissons servis par les entreprises doivent être clai
 
 <sup>1</sup> L’exploitant et le personnel des entreprises ont en principe l’obligation de servir toute personne disposée à payer les mets ou boissons qu’elle commande et ayant un comportement approprié à la catégorie et au style de l’établissement.
 
-<sup>2</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
+<sup>2</sup> L’exploitant et le personnel des entreprises doivent accepter les paiements en espèces.<sup>(13)</sup>
+
+<sup>3</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.<sup>(13)</sup>
 
 ###### Art. 29A<sup>(12)</sup> Vins locaux <a id="art-29a"></a>
 
@@ -567,12 +569,13 @@ Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les sa
 
 <sup>1</sup> Le montant des émoluments est fixé par le règlement d’exécution de la présente loi dans les limites suivantes :
 
-- a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
-- b) autorisation d’animation (article 36) 50 à 150 fr.
-- c) diplôme (article 16) 200 à 600 fr.
-- d) réclamation, opposition ou demande en reconsidération en rapport avec les 200 à 400 fr.
+- a) autorisation d’exploiter et traitement des demandes de changements y relatifs
 
-examens du diplôme
+| (articles 8, 47 et 57) | 50 à 1 000 fr. |
+|---|---|
+| b) autorisation d’animation (article 36) | 50 à 150 fr. |
+| c) diplôme (article 16) | 200 à 600 fr. |
+| d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme | 200 à 400 fr. |
 
 <sup>2</sup> Les montants prévus à l’alinéa 1 sont adaptés tous les 4 ans à l’évolution du coût de la vie selon l’indice genevois des prix à la consommation, calculée à partir de la date d’entrée en vigueur de la présente loi, puis à partir de la dernière adaptation. Lors des adaptations, les montants sont arrondis à la dizaine.
 
@@ -766,3 +769,4 @@ Modifications :
 | 10. n.t. : 71/3 | 28.01.2022 26.03.2022 |
 | 11. n. : 4A | 23.03.2023 01.07.2023 |
 | 12. n. : 29A | 28.08.2025 28.08.2025 |
+| 13. n. : (d. : 29/2 >> 29/3) 29/2 | 03.10.2025 29.11.2025 |
