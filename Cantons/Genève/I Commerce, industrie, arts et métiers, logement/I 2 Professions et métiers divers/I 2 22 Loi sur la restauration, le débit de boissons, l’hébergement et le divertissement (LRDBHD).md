@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2025-08-28"
+version_date: "2025-11-29"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -332,7 +332,9 @@ Les prix nets des mets et boissons servis par les entreprises doivent être clai
 
 <sup>1</sup> L’exploitant et le personnel des entreprises ont en principe l’obligation de servir toute personne disposée à payer les mets ou boissons qu’elle commande et ayant un comportement approprié à la catégorie et au style de l’établissement.
 
-<sup>2</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
+<sup>2</sup> L’exploitant et le personnel des entreprises doivent accepter les paiements en espèces.<sup>(13)</sup>
+
+<sup>3</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.<sup>(13)</sup>
 
 ###### Art. 29A<sup>(12)</sup> Vins locaux <a id="art-29a"></a>
 
@@ -570,9 +572,7 @@ Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les sa
 - a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
 - b) autorisation d’animation (article 36) 50 à 150 fr.
 - c) diplôme (article 16) 200 à 600 fr.
-- d) réclamation, opposition ou demande en reconsidération en rapport avec les 200 à 400 fr.
-
-examens du diplôme
+- d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme 200 à 400 fr.
 
 <sup>2</sup> Les montants prévus à l’alinéa 1 sont adaptés tous les 4 ans à l’évolution du coût de la vie selon l’indice genevois des prix à la consommation, calculée à partir de la date d’entrée en vigueur de la présente loi, puis à partir de la dernière adaptation. Lors des adaptations, les montants sont arrondis à la dizaine.
 
@@ -753,6 +753,4 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
 
-Modifications :
-
-1\. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14 2. n.t. : 2/1b 01.03.2018 19.05.2018 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1) 4. n.t. : 2/1b 12.09.2019 01.01.2020 5. n.t. : 2°cons. 13.09.2019 13.02.2020 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021 10. n.t. : 71/3 28.01.2022 26.03.2022 11. n. : 4A 23.03.2023 01.07.2023 12. n. : 29A 28.08.2025 28.08.2025
+Modifications : 1. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14 2. n.t. : 2/1b 01.03.2018 19.05.2018 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1) 4. n.t. : 2/1b 12.09.2019 01.01.2020 5. n.t. : 2°cons. 13.09.2019 13.02.2020 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021 10. n.t. : 71/3 28.01.2022 26.03.2022 11. n. : 4A 23.03.2023 01.07.2023 12. n. : 29A 28.08.2025 28.08.2025 13. n. : (d. : 29/2 >> 29/3) 29/2 03.10.2025 29.11.2025
