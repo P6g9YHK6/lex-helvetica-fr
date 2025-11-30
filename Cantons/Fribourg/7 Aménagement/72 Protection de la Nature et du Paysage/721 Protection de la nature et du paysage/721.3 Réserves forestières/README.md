@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -37,3 +37,4 @@
 | [721.3.38](721.3.38%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20La%20Patta.md) | Ordonnance concernant la réserve forestière spéciale La Patta |  | 2025-12-01 | 2025-12-01 ([FR 2026_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11755/pdf_file)) |
 | [721.3.39](721.3.39%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Les%20Planeys.md) | Ordonnance concernant la réserve forestière Les Planeys |  | 2025-12-01 | 2025-12-01 ([FR 2026_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11749/pdf_file)) |
 | [721.3.40](721.3.40%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20du%20Bois%20des%20Combes.md) | Ordonnance concernant la réserve forestière du Bois des Combes |  | 2025-12-01 | 2025-12-01 ([FR 2026_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11823/pdf_file)) |
+| [721.3.41](721.3.41%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Le%20Canada.md) | Ordonnance concernant la réserve forestière Le Canada |  | 2025-12-01 | 2025-12-01 ([FR 2026_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11837/pdf_file)) |
