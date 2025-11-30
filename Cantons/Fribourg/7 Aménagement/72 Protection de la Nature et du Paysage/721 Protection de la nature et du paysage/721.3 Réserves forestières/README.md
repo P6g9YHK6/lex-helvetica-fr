@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -33,3 +33,4 @@
 | [721.3.34](721.3.34%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20Les%20Gr%C3%A8ves%20de%20la%20Corbi%C3%A8re%2C%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance concernant la réserve forestière spéciale Les Grèves de la Corbière, sur le territoire de la commune d'Estavayer |  | 2023-03-01 | 2023-03-01 ([FR 2023_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9215/pdf_file)) |
 | [721.3.35](721.3.35%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Cheyres-Font.md) | Ordonnance concernant la réserve forestière Cheyres-Font |  | 2025-12-01 | 2025-12-01 ([FR 2025_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11635/pdf_file)) |
 | [721.3.36](721.3.36%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Breccaschlund.md) | Ordonnance concernant la réserve forestière Breccaschlund |  | 2025-12-01 | 2025-12-01 ([FR 2025_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11637/pdf_file)) |
+| [721.3.37](721.3.37%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20Chablais%20de%20Sugiez.md) | Ordonnance concernant la réserve forestière spéciale Chablais de Sugiez |  | 2025-12-01 | 2025-12-01 ([FR 2025_095](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11641/pdf_file)) |
