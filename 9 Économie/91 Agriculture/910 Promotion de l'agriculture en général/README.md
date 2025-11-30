@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [910.124](910.124%20Ordonnance%20du%20DEFR%20sur%20les%20exigences%20minimales%20relatives%20au%20contr%C3%B4le%20des%20appellations%20d%27origine%E2%80%A6.md) | Ordonnance du DEFR du 11 juin 1999 sur les exigences minimales relatives au contrôle des appellations d'origine et des indications géographiques protégées (Ordonnance sur le contrôle des AOP et des IGP) |  | 1999-07-01 | 2017-01-01 ([RO 2016 3289](https://fedlex.data.admin.ch/eli/oc/2016/559)) |
 | [910.13](910.13%20Ordonnance%20sur%20les%20paiements%20directs%20vers%C3%A9s%20dans%20l%27agriculture%20%28Ordonnance%20sur%20les%20paiements%E2%80%A6.md) | Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD) | OPD | 2014-01-01 | 2025-12-01 ([RO 2025 565](https://fedlex.data.admin.ch/eli/oc/2025/565)) |
 | [910.132.81](910.132.81%20Ordonnance%20de%20l%E2%80%99OFAG%20sur%20le%20coefficient%20de%20calcul%20de%20la%20contribution%20de%20transition%20pour%20l%E2%80%99ann%C3%A9e%202024.md) | Ordonnance de l’OFAG du 24 octobre 2024 sur le coefficient de calcul de la contribution de transition pour l’année 2024 |  | 2024-12-01 | 2024-12-01 ([RO 2024 599](https://fedlex.data.admin.ch/eli/oc/2024/599)) |
+| [910.132.81](910.132.81%20Ordonnance%20de%20l%E2%80%99OFAG%20sur%20le%20coefficient%20de%20calcul%20de%20la%20contribution%20de%20transition%20pour%20l%E2%80%99ann%C3%A9e%202025.md) | Ordonnance de l’OFAG du 28 octobre 2025 sur le coefficient de calcul de la contribution de transition pour l’année 2025 |  | 2025-12-01 | 2025-12-01 ([RO 2025 666](https://fedlex.data.admin.ch/eli/oc/2025/666)) |
 | [910.15](910.15%20Ordonnance%20sur%20la%20coordination%20des%20contr%C3%B4les%20dans%20les%20exploitations%20agricoles%20%28OCCEA%29.md) | Ordonnance du 31 octobre 2018 sur la coordination des contrôles dans les exploitations agricoles (OCCEA) | OCCEA | 2020-01-01 | 2025-01-01 ([RO 2024 624](https://fedlex.data.admin.ch/eli/oc/2024/624)) |
 | [910.16](910.16%20Ordonnance%20sur%20la%20promotion%20de%20la%20qualit%C3%A9%20et%20de%20la%20durabilit%C3%A9%20dans%20le%20secteur%20agroalimentaire%20%28OQuaDu%29.md) | Ordonnance du 1<sup>er</sup> novembre 2023 sur la promotion de la qualité et de la durabilité dans le secteur agroalimentaire (OQuaDu) | OQuaDu | 2024-01-01 | 2024-01-01 ([RO 2023 698](https://fedlex.data.admin.ch/eli/oc/2023/698)) |
 | [910.17](910.17%20Ordonnance%20sur%20les%20contributions%20%C3%A0%20des%20cultures%20particuli%C3%A8res%20dans%20la%20production%20v%C3%A9g%C3%A9tale%E2%80%A6.md) | Ordonnance du 23 octobre 2013 sur les contributions à des cultures particulières dans la production végétale et sur le supplément pour les céréales (Ordonnance sur les contributions à des cultures particulières, OCCP) | OCCP | 2014-01-01 | 2023-01-01 ([RO 2022 264](https://fedlex.data.admin.ch/eli/oc/2022/264)) |
