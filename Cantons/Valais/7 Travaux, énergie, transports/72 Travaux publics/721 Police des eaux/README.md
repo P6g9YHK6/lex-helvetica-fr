@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [721.800](721.800%20R%C3%A8glement%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27utilisation%20des%20forces%20hydrauliques%20%28RELcFH%29.md) | Règlement concernant l'exécution de la loi sur l'utilisation des forces hydrauliques | RELcFH | 1990-07-04 | 2025-01-01 ([VS RO/AGS 2025-005](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2666/pdf_file)) |
 | [721.801](721.801%20R%C3%A8glement%20concernant%20l%27application%20de%20l%27article%2046%20de%20la%20loi%E2%80%A6%20%28R%C3%A8glement%20sur%20l%27assurance%20RC%29.md) | Règlement concernant l'application de l'article 46 de la loi sur l'utilisation des forces hydrauliques | Règlement sur l'assurance RC | 1990-11-23 | 1990-11-23 |
 | [721.802](721.802%20Arr%C3%AAt%C3%A9%20sur%20l%27utilisation%20des%20bisses%20d%C3%A9rivant%20l%27eau%20des%20rivi%C3%A8res%20concessionn%C3%A9es.md) | Arrêté sur l'utilisation des bisses dérivant l'eau des rivières concessionnées |  | 1924-10-17 | 1924-10-17 |
+| [721.803](721.803%20R%C3%A8glement%20sur%20les%20b%C3%A9n%C3%A9fices%20issus%20de%20la%20solidarit%C3%A9%20%28RBS%29.md) | Règlement sur les bénéfices issus de la solidarité | RBS | 2025-12-01 | 2025-12-01 ([VS RO/AGS 2025-127](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2964/pdf_file)) |
 | [721.805](721.805%20Arr%C3%AAt%C3%A9%20sur%20les%20purges%2C%20vidanges%20de%20bassins%20et%20galeries%20de%20retenue%20et%20le%20curage%20des%20cours%20d%27eau.md) | Arrêté sur les purges, vidanges de bassins et galeries de retenue et le curage des cours d'eau |  | 2002-12-20 | 2002-12-20 |
