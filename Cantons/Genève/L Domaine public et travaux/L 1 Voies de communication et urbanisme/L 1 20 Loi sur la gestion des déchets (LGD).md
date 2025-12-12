@@ -4,7 +4,7 @@ nr: "L 1 20"
 title: "Loi sur la gestion des déchets"
 short: "LGD"
 link: "https://www.lexfind.ch/fe/de/tol/31108"
-version_date: "2020-01-01"
+version_date: "2025-12-13"
 type: "Loi"
 in_force_since: "2002-06-22"
 source_format: "pdf"
@@ -149,6 +149,20 @@ L’Etat veille à ce que soient mises à la disposition des communes et des par
 <sup>2</sup> Le Conseil d’Etat met en œuvre des mesures qui favorisent l’utilisation de sacs réutilisables (compostables, en tissu ou en papier).
 
 <sup>3</sup> Il encourage les commerces de manière générale à éviter les emballages plastiques.
+
+### Art. 11B<sup>(16)</sup> Limitation et valorisation des mâchefers d’incinération <a id="art-11b"></a>
+
+<sup>1</sup> L’Etat prend toutes les mesures utiles afin de limiter la toxicité et la production de mâchefers issus de l’incinération des déchets et veille à favoriser leur recyclage et leur valorisation matière, dans le respect de la santé publique et de l’environnement.
+
+<sup>2</sup> Dans ce sens, le Conseil d’Etat prend toutes les mesures appropriées, notamment :
+
+- a)  l’évaluation régulière de la composition des déchets incinérés et l’identification des déchets fortement contributeurs à la toxicité des mâchefers;
+- b)  le tri à la source ciblé sur les fractions spécifiques susceptibles d’influencer le volume ou la toxicité des mâchefers;
+- c)  le développement de procédés, d’installations pilotes et de filières industrielles visant à réduire le volume ou la toxicité des mâchefers et à promouvoir la production de matériaux recyclés tels que les sables de mâchefers valorisables au sens du droit fédéral;
+- d)  dans le respect du droit fédéral, la proposition de la taxation ou de l’interdiction de la mise sur le marché ou de l’incinération de produits identifiés comme contribuant fortement à la production de mâchefers ou à leur toxicité;
+- e)  la réalisation de campagnes de sensibilisation, de formation et d’accompagnement du public.
+
+<sup>3</sup> Le Conseil d’Etat peut préciser, par voie réglementaire et en fonction de l’évolution du droit et de la technique, les modalités d’application des mesures prévues aux alinéas précédents.
 
 ## Chapitre II Organisation de la collecte, du transport et d’élimination des déchets
 
@@ -635,17 +649,6 @@ Modifications :
 - 1. n.t. : 49, 50, 51 11.06.1999 01.01.2000
 - 2. n. : chap. IVA, 32A, 32B, 32C, 32D, 32E, 31.08.2000 01.01.2001 32F, 32G, 32H, 32I
 - 3. n.t. : 35/1 26.04.2002 22.06.2002
-- 4. n.t. : 43/2; a. : 43/3, 43/4 17.11.2006 27.01.2007
-- 5. n. : 32B/5, (d. : 32E/2 >> 32E/3) 32E/2; 25.01.2007 01.01.2008 n.t. : 32A, 32B/2a, 32D/2, 32D/3;
-- a. : 32F, 32H
-- 6. n.t. : 50 18.09.2008 01.01.2009
-- 7. n.t. : 43/1 phr. 1 25.06.2009 25.08.2009
-- 8. n.t. : 5/1 02.07.2010 31.08.2010
-- 9. a. : 51 26.09.2010 01.01.2011
-- 10. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (50 (note), 50)
-- 11. n. : 3/6, 3/7, section 3 du chap. III, 29/c, 13.10.2011 07.11.2012 30/5, 30A, 58; n.t. : 3/5, 30/4;
-- a. : chap. IV (d. : chap. IVA >> chap. IV)
-- 12. n. : 43/3; n.t. : 43/2 13.10.2011 07.11.2012
-- 13. n.t. : 34/1; a. : 34/3 04.10.2013 01.01.2014
-- 14. n. : cons.; n.t. : 32B/2a 23.01.2015 21.03.2015
-- 15. n. : 11A 01.03.2019 01.01.2020
+- 4. n.t. : 43/2; a. : 43/3, 43/4 17.11.2006 27.01.2007 5. n. : 32B/5, (d. : 32E/2 >> 32E/3) 32E/2; 25.01.2007 01.01.2008 n.t. : 32A, 32B/2a, 32D/2, 32D/3;
+- a. : 32F, 32H 6. n.t. : 50 18.09.2008 01.01.2009 7. n.t. : 43/1 phr. 1 25.06.2009 25.08.2009 8. n.t. : 5/1 02.07.2010 31.08.2010 9. a. : 51 26.09.2010 01.01.2011 10. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (50 (note), 50) 11. n. : 3/6, 3/7, section 3 du chap. III, 29/c, 13.10.2011 07.11.2012 30/5, 30A, 58; n.t. : 3/5, 30/4;
+- a. : chap. IV (d. : chap. IVA >> chap. IV) 12. n. : 43/3; n.t. : 43/2 13.10.2011 07.11.2012 13. n.t. : 34/1; a. : 34/3 04.10.2013 01.01.2014 14. n. : cons.; n.t. : 32B/2a 23.01.2015 21.03.2015 15. n. : 11A 01.03.2019 01.01.2020 16. n. : 11B 28.08.2025 13.12.2025
