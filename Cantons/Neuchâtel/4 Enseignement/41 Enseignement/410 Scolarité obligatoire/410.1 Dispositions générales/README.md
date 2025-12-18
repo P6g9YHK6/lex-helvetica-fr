@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20scolarisation%20des%20%C3%A9l%C3%A8ves%20relevant%20du%20domaine%20de%20l%E2%80%99asile%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Arrêté relatif à la scolarisation des élèves relevant du domaine de l’asile et des élèves sans-papiers dans la scolarité obligatoire |  | 1993-02-01 | 2025-05-27 |
 | [410.109](410.109%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20place%20d%E2%80%99une%20structure%20de%20suivi%20scolaire%20pour%20les%20enfants%20et%20adolescents%E2%80%A6.md) | Arrêté concernant la mise en place d’une structure de suivi scolaire pour les enfants et adolescents hospitalisés |  | 2011-08-01 | 2025-05-27 |
 | [410.110](410.110%20Arr%C3%AAt%C3%A9%20concernant%20le%20soutien%20imm%C3%A9diat%20et%20temporaire.md) | Arrêté concernant le soutien immédiat et temporaire |  | 2017-08-14 | 2025-05-27 |
+| [410.111](410.111%20Arr%C3%AAt%C3%A9%20concernant%20la%20scolarisation%20%C3%A0%20domicile%20d%E2%80%99un-e%20enfant%20en%20%C3%A2ge%20de%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant la scolarisation à domicile d’un-e enfant en âge de scolarité obligatoire |  | 2025-12-19 | 2025-12-19 |
 | [410.131](410.131%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Loi sur l'enseignement secondaire supérieur |  | 2005-05-31 | 2025-05-27 |
 | [410.131.0](410.131.0%20D%C3%A9cret%20concernant%20la%20r%C3%A9organisation%20de%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Décret concernant la réorganisation de l'enseignement secondaire supérieur |  | 2005-01-01 | 2005-01-01 |
 | [410.131.5](410.131.5%20Arr%C3%AAt%C3%A9%20concernant%20les%20mesures%20pour%20les%20personnes%20vivant%20avec%20un%20handicap%20dans%20la%20formation%E2%80%A6.md) | Arrêté concernant les mesures pour les personnes vivant avec un handicap dans la formation postobligatoire |  | 2008-01-01 | 2024-08-19 |
