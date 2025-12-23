@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -37,6 +37,7 @@
 | [D 3 20.02](D%203%2020.02%20R%C3%A8glement%20fixant%20les%20bar%C3%A8mes%20d%27imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%20et%20morales%20%28RISP-Bar%C3%A8mes%29.md) | Règlement fixant les barèmes d'imposition à la source des personnes physiques et morales | RISP-Barèmes | 2021-01-01 | 2025-01-01 |
 | [D 3 20.03](D%203%2020.03%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20%C3%A0%20la%20source%20%28RCIS%29.md) | Règlement instituant une commission consultative en matière d'impôt à la source | RCIS | 2008-02-28 | 2023-08-29 |
 | [D 3 25](D%203%2025%20Loi%20sur%20les%20droits%20de%20succession%20%28LDS%29.md) | Loi sur les droits de succession | LDS | 2004-06-01 | 2025-01-20 |
+| [D 3 25.03](D%203%2025.03%20R%C3%A8glement%20d%27application%20des%20articles%206%2C%20alin%C3%A9a%202%2C%20de%20la%20loi%20sur%20les%20droits%20de%20succession%E2%80%A6%20%28RDS-6-RDE-28%29.md) | Règlement d'application des articles 6, alinéa 2, de la loi sur les droits de succession et 28, alinéa 2, de la loi sur les droits d'enregistrement | RDS-6-RDE-28 | 2025-12-24 | 2025-12-24 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 25.09](D%203%2025.09%20Bar%C3%A8me%20pour%20le%20calcul%20des%20droits%20de%20succession%20%28BCDS%29.md) | Barème pour le calcul des droits de succession | BCDS | 2004-06-01 | 2004-06-01 |
 | [D 3 30](D%203%2030%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LDE%29.md) | Loi sur les droits d’enregistrement | LDE | 2005-01-01 | 2025-01-20 |
