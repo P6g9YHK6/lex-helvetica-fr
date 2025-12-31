@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [281.1](281.1%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20poursuite%20pour%20dettes%20et%20la%20faillite%20%28LiLP%29.md) | Loi portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite | LiLP | 2003-08-01 | 2020-11-01 ([BE 20-088](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3685/pdf_file)) |
+| [281.1](281.1%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20poursuite%20pour%20dettes%20et%20la%20faillite%20%28LiLP%29.md) | Loi portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite | LiLP | 2003-08-01 | 2026-01-01 ([BE 25-023](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4745/pdf_file)) |
