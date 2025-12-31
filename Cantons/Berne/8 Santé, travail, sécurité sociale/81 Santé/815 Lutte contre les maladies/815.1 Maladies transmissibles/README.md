@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [815.122](815.122%20Ordonnance%20portant%20introduction%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pid%C3%A9mies%20%28OiLEp%29.md) | Ordonnance portant introduction de la législation fédérale sur les épidémies | OiLEp | 1998-01-01 | 2022-07-01 ([BE 22-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4173/pdf_file)) |
+| [815.122](815.122%20Ordonnance%20portant%20introduction%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pid%C3%A9mies%20%28OiLEp%29.md) | Ordonnance portant introduction de la législation fédérale sur les épidémies | OiLEp | 1998-01-01 | 2026-01-01 ([BE 25-096](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4907/pdf_file)) |
