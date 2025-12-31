@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [170.211](170.211%20Ordonnance%20sur%20les%20conf%C3%A9rences%20r%C3%A9gionales%20%28OCR%29.md) | Ordonnance sur les conférences régionales | OCR | 2008-01-01 | 2024-01-01 ([BE 23-071](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4473/pdf_file)) |
+| [170.211](170.211%20Ordonnance%20sur%20les%20conf%C3%A9rences%20r%C3%A9gionales%20%28OCR%29.md) | Ordonnance sur les conférences régionales | OCR | 2008-01-01 | 2026-01-01 ([BE 25-077](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4867/pdf_file)) |
 | [170.212](170.212%20Ordonnance%20sur%20le%20r%C3%A8glement%20d%27organisation%20des%20conf%C3%A9rences%20r%C3%A9gionales%20%28OROCR%29.md) | Ordonnance sur le règlement d'organisation des conférences régionales | OROCR | 2008-01-01 | 2023-03-01 ([BE 23-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4343/pdf_file)) |
