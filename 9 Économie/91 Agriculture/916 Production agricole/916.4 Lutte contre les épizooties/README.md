@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [916.407](916.407%20Ordonnance%20concernant%20l%27allocation%20de%20contributions%20pour%20payer%20les%20frais%20d%27%C3%A9limination%E2%80%A6.md) | Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux |  | 2005-01-01 | 2022-01-01 ([RO 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
 | [916.408](916.408%20Ordonnance%20concernant%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99OSAV%20li%C3%A9s%20%C3%A0%20la%20cha%C3%AEne%20agroalimentaire%20%28O-SICAL%29.md) | Ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire (O-SICAL) | O-SICAL | 2022-06-01 | 2026-01-01 ([RO 2025 724](https://fedlex.data.admin.ch/eli/oc/2025/724)) |
 | [916.441.22](916.441.22%20Ordonnance%20concernant%20les%20sous-produits%20animaux%20%28OSPA%29.md) | Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA) | OSPA | 2011-07-01 | 2026-01-01 ([RO 2025 785](https://fedlex.data.admin.ch/eli/oc/2025/785)) |
+| [916.441.224.1](916.441.224.1%20Ordonnance%20du%20DFI%20concernant%20la%20valorisation%20des%20sous-produits%20animaux%20comme%20aliments%20pour%E2%80%A6%20%28OUSPA%29.md) | Ordonnance du DFI du 26 novembre 2025 concernant la valorisation des sous-produits animaux comme aliments pour animaux ou comme engrais (OUSPA) | OUSPA | 2026-01-01 | 2026-01-01 ([RO 2025 786](https://fedlex.data.admin.ch/eli/oc/2025/786)) |
 | [916.443.10](916.443.10%20Ordonnance%20r%C3%A9glant%20les%20%C3%A9changes%20d%27importation%2C%20de%20transit%20et%20d%27exportation%20d%27animaux%E2%80%A6%20%28OITE-PT%29.md) | Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT) | OITE-PT | 2016-01-01 | 2026-01-01 ([RO 2025 723](https://fedlex.data.admin.ch/eli/oc/2025/723)) |
 | [916.443.104](916.443.104%20Ordonnance%20de%20l%27OVF%20relative%20%C3%A0%20des%20mesures%20de%20lutte%20contre%20le%20syndrome%20dysg%C3%A9n%C3%A9sique%20et%20respiratoire%E2%80%A6.md) | Ordonnance de l'OVF du 5 décembre 2012 relative à des mesures de lutte contre le syndrome dysgénésique et respiratoire du porc |  | 2012-12-05 | 2012-12-05 ([RO 2012 7177](https://fedlex.data.admin.ch/eli/oc/2012/872)) |
 | [916.443.106](916.443.106%20Ordonnance%20du%20DFI%20r%C3%A9glant%20les%20%C3%A9changes%20d%27importation%2C%20de%20transit%20et%20d%27exportation%E2%80%A6%20%28OITE-PT-DFI%29.md) | Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI) | OITE-PT-DFI | 2016-01-01 | 2025-11-21 ([RO 2025 730](https://fedlex.data.admin.ch/eli/oc/2025/730)) |
