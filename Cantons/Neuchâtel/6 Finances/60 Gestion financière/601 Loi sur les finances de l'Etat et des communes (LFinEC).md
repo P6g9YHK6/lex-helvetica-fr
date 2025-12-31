@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2025-08-01"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -411,7 +411,8 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 <sup>4</sup> Ne sont pas pris en considération dans le volume défini selon les alinéas 1 et 2:
 
 - a) les investissements qui doivent entraîner des flux financiers nets positifs sur une période de dix ans;
-- b) les investissements reconnus d'intérêt cantonal majeur. La nature de l’intérêt cantonal majeur doit être reconnue au moment du vote par une décision du Grand Conseil prise à la majorité des trois cinquièmes de ses membres.
+- b) les investissements reconnus d'intérêt cantonal majeur. La nature de l’intérêt cantonal majeur doit être reconnue au moment du vote par une décision du Grand Conseil prise à la majorité des trois cinquièmes de ses membres;
+- c) l’octroi et le remboursement de prêts.
 
 <sup>4bis</sup> En sus des exigences figurant à l'alinéa 1, lettre b, le résultat budgétaire doit dégager un excédent de revenus équivalent à au moins 20% des déficits annuels constatés tant et aussi longtemps que ceux-ci n’ont pas été intégralement compensés par des excédents de revenus aux comptes, à compter du budget du deuxième exercice qui suit la clôture de l’exercice déficitaire.
 
@@ -421,7 +422,7 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 
 <sup>6</sup> En cas de refus du budget par le Grand Conseil, les lois et décrets adoptés lors du débat consacré au budget deviennent caducs.
 
-[^art_30-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019), L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat et L du 22 novembre 2023 (FO 2023 N°42) avec effet immédiat 
+[^art_30-1]: Teneur selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat, L du 22 novembre 2023 (FO 2023 N°42) avec effet immédiat et L du 4 novembre 2025 (FO 2025 N° 46) avec effet au 10 décembre 
 
 #### Circonstances extraordinaires
 
@@ -646,7 +647,9 @@ Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est pas 
 
 ### Chapitre 4 Modes de financements spéciaux 
 
-#### Art. 48[^art_48-1] <a id="art-48"></a>
+#### Financement spécial
+
+##### Art. 48[^art_48-1] <a id="art-48"></a>
 
 <sup>1</sup> Un financement spécial ou un fonds est une affectation obligatoire de moyens à la réalisation d'une tâche publique définie. Il requiert une base légale. Les impôts généraux ne doivent pas être affectés.
 
@@ -729,7 +732,9 @@ Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est pas 
 
 [^art_50a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) et modifié par L du 30 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 
 
-##### Art. 50b[^art_50b-1] <a id="art-50b"></a>
+##### Réserve de lissage de revenus
+
+###### Art. 50b[^art_50b-1] <a id="art-50b"></a>
 
 <sup>1</sup> La différence entre les revenus budgétés ou comptabilisés et les revenus tendanciels selon l’article 11a est débitée ou créditée à la réserve de lissage de revenus par le biais du compte de résultat extraordinaire.
 
@@ -760,6 +765,22 @@ Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est pas 
 <sup>3</sup> Le Conseil général en fixe les modalités d’alimentation et de prélèvement dans un règlement.
 
 [^art_50d-1]: Introduit par L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022
+
+##### Réserve de lissage des revenus de l’impôt communal sur le bénéfice et le capital des personnes morales
+
+###### Art. 50e[^art_50e-1] <a id="art-50e"></a>
+
+<sup>1</sup> Chaque commune crée une réserve de lissage des revenus de l’impôt communal sur le bénéfice et le capital des personnes morales. Sous réserve de l’alinéa 3, une attribution à celle-ci est obligatoire si un excédent est constaté entre, d’une part, les revenus provenant de l’impôt communal sur le bénéfice et le capital des personnes morales et, d’autre part, la moyenne de ces revenus sur les exercices précédents, majorée d’un pourcentage fixé par le Conseil d’Etat, entre 10 et 30%. La part du produit de l’impôt redistribuée entre toutes les communes en application de la loi sur la redistribution du produit de l’impôt communal sur le bénéfice et le capital des personnes morales entre les communes, du 2 décembre 2013, est prise en compte dans le calcul.
+
+<sup>2</sup> L’attribution doit correspondre à un pourcentage minimum fixé par le Conseil d’Etat, entre 20 et 60%, de l’excédent tel que défini à l’alinéa précédent.
+
+<sup>3</sup> L’attribution n’intervient que si le montant de la réserve inscrit au bilan ne dépasse pas un pourcentage fixé par le Conseil d’Etat, entre 30 et 60%, de la moyenne de ces revenus sur les exercices précédents et si le résultat total du compte d’exploitation de la commune demeure excédentaire ou à l’équilibre après l’attribution.
+
+<sup>4</sup> Un prélèvement à la réserve de lissage des revenus de l’impôt communal sur le bénéfice et le capital des personnes morales ne peut intervenir qu’en cas de baisse de ces revenus au regard de leur moyenne sur les exercices précédents. Le montant prélevé doit être inférieur à un pourcentage maximal, fixé entre 20 et 40% par le Conseil d’Etat, de la baisse observée.
+
+<sup>5</sup> Le Conseil d’Etat fixe le nombre d’exercices précédents pris en compte pour le calcul des moyennes.
+
+[^art_50e-1]: Introduit par L du 4 novembre 2025 (FO 2025 N° 46) avec effet au 1er janvier 2026
 
 ## Titre IV Présentation des comptes 
 
@@ -800,8 +821,6 @@ La présentation des comptes repose sur le principe du produit brut, de la compt
 <sup>3</sup> Les engagements sont portés au bilan lorsque leur exécution entraînera vraisemblablement une sortie de fonds et que leur valeur peut être déterminée de manière fiable.
 
 <sup>4</sup> Des provisions sont constituées en vue de couvrir des engagements existants dont la date d'exécution ou le montant des sorties de fonds qu'ils entraîneront sont incertains.
-
-#### Evaluation des capitaux de tiers et du patrimoine financier
 
 ##### Art. 55[^art_55-1] <a id="art-55"></a>
 
@@ -1034,8 +1053,6 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 - j) procéder par la voie de l'exécution forcée au recouvrement des créances de la collectivité lorsqu'un autre département ou dicastère ne peut les recouvrer autrement;
 - k) s’agissant du département cantonal en charges des finances, élaborer la statistique financière.
 
-### Départements ou dicastères
-
 #### Art. 74[^art_74-1] <a id="art-74"></a>
 
 <sup>1</sup> Les départements et dicastères de l'administration tout comme les secrétariats généraux des autorités législatives et judiciaires planifient, dirigent, coordonnent, contrôlent et valident la gestion financière de leurs domaines respectifs, selon leurs compétences, en émettant au besoin des directives complémentaires, dans les limites de l’application des articles 72 et 73.
@@ -1070,8 +1087,6 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 
 <sup>2</sup> Elles ne peuvent assumer des engagements ou ordonner des paiements que dans les limites des crédits qui leur sont ouverts.
 
-### Recouvrement de créances
-
 #### Art. 76[^art_76-1] <a id="art-76"></a>
 
 <sup>1</sup> L'organe cantonal compétent peut procéder au recouvrement, y compris par la voie de l'exécution forcée ou de la compensation de créance, pour les personnes physiques et morales:
@@ -1099,6 +1114,8 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 <sup>2</sup> Dans l'intervalle sont appliquées les normes du MCH1, dans le respect du principe de continuité.
 
 [^art_77-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+
+### Retraitement du bilan
 
 #### Art. 78[^art_78-1] <a id="art-78"></a>
 
@@ -1178,9 +1195,9 @@ Cinq ans après l'entrée en vigueur du mécanisme de correction des pics conjon
 
 <sup>3</sup> La réserve peut être utilisée pour financer les charges et les dépenses visées à l’alinéa 2 jusqu’à concurrence de 50% de celles-ci. Le détail des montants à prélever de la réserve et de leur affectation est intégré au rapport sur le budget.
 
-<sup>4</sup> Pour les exercices 2022 et 2023, la part des revenus de la BNS qui ne peut pas être attribuée à la réserve de politique conjoncturelle en raison de l’atteinte de la limite fixée à l’article 50, alinéa 2, est attribuée, le cas échéant, à la réserve en faveur du développement durable.
+<sup>4</sup> Pour les exercices 2022 et 2023 ainsi que 2025 à 2032, la part des revenus de la BNS qui ne peut pas être attribuée à la réserve de politique conjoncturelle en raison de l’atteinte de la limite fixée à l’article 50, alinéa 2, est attribuée, le cas échéant, à la réserve en faveur du développement durable.
 
-[^art_82b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) et modifié par L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 
+[^art_82b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019), modifié par L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 et L du 30 septembre 2025 (FO 2025 N° 40) avec effet au 12 novembre 
 
 #### Art. 82c[^art_82c-1] <a id="art-82c"></a>
 
@@ -1204,7 +1221,7 @@ Les actes législatifs suivants sont abrogés:
 [^art_83-2]: FO 2010 N° 50
 [^art_83-3]: RLN IV 567
 
-### Modification du droit en vigueur
+### Modification du
 
 #### Art. 84 <a id="art-84"></a>
 
@@ -1226,11 +1243,11 @@ La présente loi est soumise au référendum facultatif.
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202046-1]
+### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202047-1]
 
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30 septembre 2020.
 
-[^modification_temporaire_du_26_mai_202046-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
+[^modification_temporaire_du_26_mai_202047-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
 
 ### Modification temporaire du 29 septembre 2020[^modification_temporaire_du_29_septembre_-1]
 
@@ -1243,6 +1260,12 @@ En vue de mettre en œuvre des mesures urgentes dans le cadre de la gestion de l
 Pour l’exercice 2022, en raison des effets (coûts et baisses de recettes) engendrés par la crise sanitaire liée à la Covid-19, le prélèvement à la réserve de politique conjoncturelle peut déroger aux règles relatives au prélèvement figurant à l’article 50. Le prélèvement ne peut servir qu’à compenser des effets identifiés comme relatifs à la Covid-19 sur l’exercice 2022.
 
 [^modification_temporaire_du_7_décembre_20-1]: Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
+
+### Modification temporaire du 2 décembre 2025[^modification_temporaire_du_2_décembre_20-1]
+
+Pour l’exercice 2026, en raison du risque de crise induit par l’introduction des droits de douane états-uniens, le prélèvement à la réserve de politique conjoncturelle peut déroger aux règles relatives au prélèvement figurant à l’article 50. Le prélèvement ne peut servir qu’à compenser les charges liées aux mesures proposées sur l’exercice 2026.
+
+[^modification_temporaire_du_2_décembre_20-1]: Teneur selon L du 2 décembre 2025 (FO 2025 N° 50) avec effet au 1er janvier 2026
 
 ### ANNEXE
 
