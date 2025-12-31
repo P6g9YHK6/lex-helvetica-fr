@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [832.102.15](832.102.15%20Ordonnance%20du%20DFI%20sur%20les%20r%C3%A9serves%20dans%20l%27assurance-maladie%20sociale%20%28ORe-DFI%29.md) | Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI) | ORe-DFI | 2012-01-01 | 2025-01-01 ([RO 2024 593](https://fedlex.data.admin.ch/eli/oc/2024/593)) |
 | [832.102.2](832.102.2%20Ordonnance%20du%20DFI%20sur%20l%E2%80%99%C3%A9change%20de%20donn%C3%A9es%20relatif%20au%20non-paiement%20des%20primes%20et%20des%20participations%E2%80%A6.md) | Ordonnance du DFI du 7 mars 2025 sur l’échange de données relatif au non-paiement des primes et des participations aux coûts et relatif à la réduction des primes |  | 2025-07-01 | 2025-07-01 ([RO 2025 172](https://fedlex.data.admin.ch/eli/oc/2025/172)) |
 | [832.102.4](832.102.4%20Ordonnance%20sur%20la%20garantie%20de%20la%20qualit%C3%A9%20des%20programmes%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20r%C3%A9alis%C3%A9%20par%E2%80%A6.md) | Ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein réalisé par mammographie |  | 1999-07-01 | 1999-07-01 ([RO 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
-| [832.102.5](832.102.5%20Ordonnance%20sur%20la%20fixation%20et%20l%27adaptation%20de%20structures%20tarifaires%20dans%20l%27assurance-maladie.md) | Ordonnance du 20 juin 2014 sur la fixation et l'adaptation de structures tarifaires dans l'assurance-maladie |  | 2014-10-01 | 2018-05-08 ([RO 2018 1783](https://fedlex.data.admin.ch/eli/oc/2018/266)) |
 | [832.104](832.104%20Ordonnance%20sur%20le%20calcul%20des%20co%C3%BBts%20et%20le%20classement%20des%20prestations%20par%20les%20h%C3%B4pitaux%2C%20les%20maisons%E2%80%A6%20%28OCP%29.md) | Ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l'assurance-maladie (OCP) | OCP | 2003-01-01 | 2025-06-01 ([RO 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
 | [832.105](832.105%20Ordonnance%20sur%20la%20carte%20d%27assur%C3%A9%20pour%20l%27assurance%20obligatoire%20des%20soins%20%28OCA%29.md) | Ordonnance du 14 février 2007 sur la carte d'assuré pour l'assurance obligatoire des soins (OCA) | OCA | 2007-03-01 | 2023-01-01 ([RO 2022 658](https://fedlex.data.admin.ch/eli/oc/2022/658)) |
 | [832.105.1](832.105.1%20Ordonnance%20du%20DFI%20concernant%20les%20exigences%20techniques%20et%20graphiques%20relatives%20%C3%A0%20la%20carte%E2%80%A6%20%28OCA-DFI%29.md) | Ordonnance du DFI du 20 mars 2008 concernant les exigences techniques et graphiques relatives à la carte d'assuré pour l'assurance obligatoire des soins (OCA-DFI) | OCA-DFI | 2008-04-01 | 2022-01-01 ([RO 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
