@@ -3,7 +3,7 @@ canton: "JU"
 nr: "102"
 title: "Acte relatif à l’approbation du concordat entre le canton de Berne et la République et Canton du Jura concernant le transfert de la commune municipale de Moutier dans le canton du Jura et à l’abrogation de l’article 139 de la Constitution"
 link: "https://www.lexfind.ch/fe/de/tol/34936"
-version_date: "2025-10-01"
+version_date: "2026-01-01"
 type: "Concordat"
 in_force_since: "2025-01-01"
 source_format: "pdf"
@@ -55,14 +55,6 @@ La présidente :  Pauline Godat Le secrétaire général : Fabien Kohler
 
 des 14/15 novembre 2023
 
-Les articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 sont entrés en vigueur le 1<sup>er</sup> janvier 2025.
-
-L'article 28 est entré en vigueur le 1<sup>er</sup> juillet 2025.
-
-Les articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a, et 19 sont entrés en vigueur le 1<sup>er</sup> octobre 2025.
-
-Les autres dispositions entreront en vigueur ultérieurement et sont publiées en caractères gris à titre informatif.
-
 Le canton de Berne et la République et Canton du Jura,
 
 vu l’article 53, alinéa 3, de la Constitution fédérale[^concordat_entre_le_canton_de_berne_et_la-1],
@@ -71,7 +63,7 @@ vu l'article 10 de la loi du 26 janvier 2016 sur l’organisation de votations r
 
 conviennent :
 
-[^concordat_entre_le_canton_de_berne_et_la-1]: er octobre 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
+[^concordat_entre_le_canton_de_berne_et_la-1]: er octobre 2025 Les autres dispositions : 1er janvier 2026 
 [^concordat_entre_le_canton_de_berne_et_la-2]: RSB 105.233 
 
 ## Chapitre premier : Dispositions générales
@@ -82,7 +74,7 @@ conviennent :
 
 Le présent concordat règle le transfert de la commune municipale de Moutier (ci-après : « la commune de Moutier ») au sein de la République et Canton du Jura (ci-après : « le canton du Jura »), la modification territoriale en découlant ainsi que les principes généraux de ce transfert.
 
-### Transfert de la commune de
+### Transfert de la commune de Moutier
 
 #### Art. 2 <a id="art-2"></a>
 
@@ -457,7 +449,7 @@ autorités compétentes en matière de contrôle des habitantes et des habitants
 
 <sup>3</sup> Après l’approbation du présent concordat par les deux cantons, les gouvernements soumettent conjointement la modification territoriale à l’approbation de l’Assemblée fédérale, conformément à l’article 53, alinéa 3, de la Constitution fédérale[^art_34-1].
 
-[^art_34-1]: er octobre 2025 Les autres dispositions : 1er janvier 2026, sous réserve d'une entrée en vigueur anticipée pour certains articles. 
+[^art_34-1]: er octobre 2025 Les autres dispositions : 1er janvier 2026 
 
 ### Fin des processus
 
@@ -473,7 +465,9 @@ Par le présent concordat, les deux cantons mettent un terme définitif à tout 
 
 <sup>2</sup> Ils peuvent mettre en vigueur de façon anticipée[^art_36-2] des règles spécifiques du présent concordat ainsi que les accords d’exécution qui en découlent.
 
-<sup>3</sup> Le présent concordat n'entre cependant en vigueur qu’à la condition que l’article 139 de la Constitution de la République et Canton du Jura[^art_36-3] soit abrogé. Adopté à Delémont par le Gouvernement de la République et Canton du Jura le 14 novembre 2023
+<sup>3</sup> Le présent concordat n'entre cependant en vigueur qu’à la condition que l’article 139 de la Constitution de la République et Canton du Jura[^art_36-3] soit abrogé.
+
+Adopté à Delémont par le Gouvernement de la République et Canton du Jura le 14 novembre 2023
 
 Adopté à Berne par le Conseil-exécutif du canton de Berne le 15 novembre 2023
 
@@ -481,7 +475,7 @@ Signé à Moutier le 24 novembre 2023
 
 Suivent les signatures
 
-La procédure d’approbation fédérale de la modification territoriale est en cours.
+La modification territoriale a été approuvée par l'Assemblée fédérale le 21 mars 2025 (RS 132.213)
 
 [^art_36-1]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a, et 19 : 
 [^art_36-2]: Articles 4, alinéa 3, 6, 10 à 12, 24, 25, 29 à 34 et 36 : 1er janvier 2025 Article 28 : 1er juillet 2025 Articles 5, 7, 8, 15, alinéas 2 et 4, 17, alinéa 1, lettre a, et alinéa 2, lettre a, et 19 : 
@@ -535,4 +529,4 @@ La procédure d’approbation fédérale de la modification territoriale est en 
 [^liste_des_flux_financiers-1]: RS 832.10 
 [^liste_des_flux_financiers-2]: RS 814.681 
 
-![](../../../../assets/fca9525d2c1d2cf4e394b759c129317faa69bbe3a0ee74ed0791bc1e1621d7a7.jpg)
+![](../../../../assets/40c5b60ab8839ffce8d99292074c8ec20e7494dd9c386985a0a68d87de3812d3.jpg)

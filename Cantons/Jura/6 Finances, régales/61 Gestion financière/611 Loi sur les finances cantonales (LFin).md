@@ -4,7 +4,7 @@ nr: "611"
 title: "Loi sur les finances cantonales"
 short: "LFin"
 link: "https://www.lexfind.ch/fe/de/tol/9312"
-version_date: "2023-01-01"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -228,7 +228,7 @@ La gestion financière s'appuie notamment sur le plan financier, la planificatio
 
 <sup>4</sup> Le Canton encourage les efforts tendant à harmoniser et à coordonner la planification financière des collectivités publiques ainsi que celle de leurs exploitations et établissements.
 
-[^art_18-1]: législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
+[^art_18-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### b) Contenu
 
@@ -259,7 +259,7 @@ Le plan financier indique principalement, pour la période de planification :
 
 <sup>4</sup> Le Parlement est périodiquement informé de toute modification importante apportée à la planification.
 
-[^art_20-1]: législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
+[^art_20-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### Budget a) Généralités
 
@@ -385,13 +385,11 @@ Une statistique financière doit être tenue, apte à orienter et à appuyer eff
 
 <sup>2</sup> La comptabilisation des avoirs et des engagements doit être effectuée, en liaison avec le bouclement des comptes, au plus tard à la fin de l'année déterminante.
 
-<sup>1</sup> L'intégralité des dépenses et des recettes doit être
-
 ### Produit brut
 
 #### Art. 32 <a id="art-32"></a>
 
-comptabilisée.
+<sup>1</sup> L'intégralité des dépenses et des recettes doit être comptabilisée.
 
 <sup>2</sup> Les opérations de compensation entre dépenses et recettes sont prohibées.
 
@@ -672,9 +670,9 @@ objet.
 
 <sup>5</sup> Les crédits supplémentaires urgents sont intégrés dans le rapport annuel sur les comptes en vue de leur ratification par le Parlement.[^art_57-3]
 
-[^art_57-1]: 
-[^art_57-2]: 
-[^art_57-3]: 
+[^art_57-1]: Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
+[^art_57-2]: Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
+[^art_57-3]: Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 2013 
 
 #### Dépassement de crédit
 
@@ -727,7 +725,7 @@ objet.
 
 [^art_61a-1]: Introduit par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 
 [^art_61a-2]: Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
-[^art_61a-3]: RS 220 Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
+[^art_61a-3]: RS 220
 
 #### Echange de données concernant le paiement
 
@@ -861,7 +859,7 @@ Fonction et statut Art. 70  <sup>1</sup> Le Contrôle des finances est l'organe 
 
 <sup>4</sup> Le Contrôle des finances peut s'adjoindre des spécialistes lorsqu'un contrôle nécessite des connaissances particulières.
 
-[^chapitre_ix_contrôle_des_finances-1]: législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
+[^chapitre_ix_contrôle_des_finances-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### Critères et étendue du contrôle
 
@@ -984,7 +982,29 @@ La surveillance du Contrôle des finances s'étend, sous réserve de disposition
 
 <sup>2</sup> Il établit chaque année un rapport d'activité à l'intention du Parlement et du Gouvernement. Le rapport est transmis au Parlement en même temps que les comptes annuels.
 
-## Chapitre X : Dispositions finales
+## Chapitre X : Dispositions transitoires et finales<sup>16)</sup>
+
+### Intégration de Moutier a) Neutralisation des effets
+
+#### Art. 80a<sup>17)</sup> <a id="art-80a"></a>
+
+<sup>1</sup> Pendant les années 2026 à 2031, le résultat du compte de fonctionnement au sens de l’article 17a, alinéa 2, lettre b, est augmenté de la part supplémentaire de revenus provenant de la péréquation financière fédérale que le canton du Jura aurait reçue s’il avait été tenu compte dès l’année 2026 du potentiel de ressources de la commune de Moutier.
+
+<sup>2</sup> Pendant les années 2026 à 2031, les investissements en lien avec le déplacement d’unités administratives sur le territoire de la commune de Moutier sont soustraits du montant total des investissements nets au sens de l’article 17a, alinéa 2, lettre c.
+
+<sup>3</sup> Les montants neutralisés et leur amortissement au sens des alinéas 1 et 2 font l'objet d'un suivi dans un compte de compensation fonctionnant comme un instrument de contrôle hors bilan.
+
+### b) Modalités de compensation après la période
+
+#### Art. 80b<sup>17)</sup> <a id="art-80b"></a>
+
+<sup>1</sup> L'excédent obtenu par la dissolution du fonds en vue du transfert de la commune de Moutier dans le canton du Jura est utilisé pour l'amortissement du compte de compensation.
+
+<sup>2</sup> Une charge d'amortissement annuelle d'au minimum trois millions de francs intitulée "Amortissement du compte de compensation" est inscrite au compte de résultat, avec une contrepartie au bilan dans le résultat cumulé des années précédentes. Lorsque plus aucun montant n'est concerné par la neutralisation des effets en application de l'article 80a, alinéa 1, la charge d'amortissement est inscrite dès le premier budget qui intègre les recettes supplémentaires prévues par la Confédération. En tous les cas, elle doit être inscrite au plus tard dès le budget de l'année 2032.
+
+<sup>3</sup> En fonction de la situation financière du canton, un amortissement supplémentaire du compte de compensation est autorisé.
+
+<sup>4</sup> Le solde négatif cumulé du compte de compensation doit être entièrement compensé au plus tard à la clôture du dixième exercice comptable à partir du premier amortissement annuel du compte de compensation, mais au plus tard en 2042.
 
 ### Clause dérogatoire
 
@@ -1024,8 +1044,10 @@ Delémont, le 18 octobre 2000
 
 AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
-La présidente : Elisabeth Baume-Schneider Le vice-chancelier : Jean-Claude Montavon
+La présidente : Elisabeth Baume-Schneider Le vice-chancelier : Jean-Claude Montavon 16) Nouvelle teneur selon le ch. I de la loi du 24 septembre 2025, en vigueur depuis le
+
+<sup>1</sup> <sup>er</sup>janvier 2026 17) Introduit par le ch. I de la loi du 24 septembre 2025, en vigueur depuis le 1<sup>er</sup>janvier
+
+<sup>2026</sup>
 
 [^art_84-1]: 
-
-<sup>2013</sup> Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 2013 

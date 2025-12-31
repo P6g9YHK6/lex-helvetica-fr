@@ -4,7 +4,7 @@ nr: "651"
 title: "Loi concernant la péréquation financière"
 short: "LPF"
 link: "https://www.lexfind.ch/fe/de/tol/9241"
-version_date: "2025-01-01"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -332,23 +332,17 @@ Les prestations octroyées aux communes sont publiées dans le Journal officiel.
 
 ##### Art. 36 <a id="art-36"></a>
 
-<sup>1</sup> Dès l'année d'entrée en vigueur de la présente loi, et pour les trois premières années, un montant de 1 million de francs est affecté annuellement au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes[^art_36-1] par le fonds de péréquation financière. Dès la quatrième année, l'alimentation passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds d'aide aux fusions atteigne 13 millions de francs.<sup>34)</sup>
+<sup>1</sup> Dès l'année d'entrée en vigueur de la présente loi, et pour les trois premières années, un montant de 1 million de francs est affecté annuellement au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes<sup>3)</sup>) par le fonds de péréquation financière. Dès la quatrième année, l'alimentation passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds d'aide aux fusions atteigne 13 millions de francs.<sup>34)</sup>
 
-<sup>2</sup> Si les besoins dépassent temporairement la fortune du fonds d'aide aux fusions, le Gouvernement procède à une avance, conformément à l'article 35, alinéa 4, de la loi sur les finances cantonales[^art_36-2]. Les futures recettes affectées au fonds d'aide aux fusions servent prioritairement à rembourser les éventuelles avances effectuées.
-
-[^art_36-1]: RSJU 190.31
-[^art_36-2]: RSJU 611
+<sup>2</sup> Si les besoins dépassent temporairement la fortune du fonds d'aide aux fusions, le Gouvernement procède à une avance, conformément à l'article 35, alinéa 4, de la loi sur les finances cantonales<sup>4)</sup>. Les futures recettes affectées au fonds d'aide aux fusions servent prioritairement à rembourser les éventuelles avances effectuées.
 
 #### Renvoi
 
 ##### Art. 37 <a id="art-37"></a>
 
-<sup>1</sup> La loi sur les communes[^art_37-1] et le décret sur la fusion de communes[^art_37-2] règlent l’utilisation et la gestion du fonds d’aide aux fusions.
+<sup>1</sup> La loi sur les communes<sup>5)</sup> et le décret sur la fusion de communes<sup>3)</sup> règlent l’utilisation et la gestion du fonds d’aide aux fusions.
 
 <sup>2</sup> Le Service des communes évalue régulièrement le degré de réalisation des objectifs et en rapporte au Gouvernement.
-
-[^art_37-1]: RSJU 190.11
-[^art_37-2]: RSJU 190.31
 
 ### Section 2 : Aide de transition
 
@@ -472,6 +466,26 @@ générales selon les articles 152 et 153 de la loi scolaire[^art_42c-1] et frai
 
 <sup>3</sup> Sur proposition du délégué aux affaires communales, le département auquel celui-ci est rattaché fixe annuellement, par voie d'arrêté, la répartition du montant de la compensation entre les communes proportionnellement aux pertes fiscales attendues par ces dernières dans le cadre de l'imposition des personnes morales, sur la base des acomptes facturés aux personnes morales pour l'année considérée.<sup>35)</sup>
 
+#### Intégration de Moutier a) Fixation du revenu fiscal harmonisé
+
+##### Art. 42e<sup>36)</sup> <a id="art-42e"></a>
+
+<sup>1</sup> Pour la fixation du revenu fiscal harmonisé des années 2026 et 2027 de la commune municipale de Moutier, le rendement net des recettes fiscales ordinaires des années 2024 et 2025 est calculé sur la base des comptes 2024 et 2025 approuvés par l’organe communal compétent.
+
+<sup>2</sup> Sur proposition du délégué aux affaires communales, le Gouvernement arrête une quotité technique à appliquer aux comptes des années 2024 et 2025, en lieu et place de la quotité ordinaire de la commune municipale de Moutier au sens de l’article 6, alinéa 2.
+
+<sup>3</sup> Le Gouvernement fixe les modalités par voie d’ordonnance si nécessaire.
+
+#### b) Utilisation du fonds de péréquation financière
+
+##### Art. 42f<sup>36)</sup> <a id="art-42f"></a>
+
+<sup>1</sup> Durant les années 2026 à 2031, le fonds de péréquation financière peut être utilisé pour compenser les éventuels effets défavorables occasionnés aux communes en raison de l’intégration de la commune municipale de Moutier dans le système de la péréquation des ressources.
+
+<sup>2</sup> Durant le deuxième semestre de l’année 2028, le Gouvernement effectue un bilan intermédiaire concernant l’utilisation du fonds de péréquation financière.
+
+<sup>3</sup> Le Gouvernement fixe les modalités par voie d’ordonnance.
+
 #### Modification du droit en vigueur
 
 ##### Art. 43 <a id="art-43"></a>
@@ -482,65 +496,45 @@ générales selon les articles 152 et 153 de la loi scolaire[^art_42c-1] et frai
 
 ##### Article 153, alinéa 2 <a id="art-153"></a>
 
-…[^art_153-1]
-
-[^art_153-1]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 154, alinéas 1 et 3 <a id="art-154"></a>
 
-<sup>2</sup> Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires[^art_154-1] entre les communes est modifié comme il suit :
+…<sup>6)</sup>
 
-[^art_154-1]: RSJU 410.16
+<sup>2</sup> Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires<sup>7)</sup> entre les communes est modifié comme il suit :
 
 ##### Article 2 <a id="art-2-2"></a>
 
-… [^art_2-1]
-
-[^art_2-1]: Texte inséré dans ledit décret
+… <sup>8)</sup>
 
 #### Articles 3, 4, 8 et 9
 
 Abrogés.
 
-<sup>3</sup> Le décret du 6 décembre 1978 concernant le service dentaire scolaire[^articles_3_4_8_et_9-1] est modifié comme il suit :
-
-[^articles_3_4_8_et_9-1]: RSJU 410.72
+<sup>3</sup> Le décret du 6 décembre 1978 concernant le service dentaire scolaire<sup>9)</sup> est modifié comme il suit :
 
 ##### Article 19, alinéa 4 <a id="art-19-2"></a>
 
-… [^art_19-1]
+… <sup>8)</sup>
 
-<sup>4</sup> La loi du 26 octobre 1978 sur la construction et l'entretien des routes[^art_19-2] est modifiée comme il suit :
-
-[^art_19-1]: Texte inséré dans ledit décret
-[^art_19-2]: RSJU 722.11
+<sup>4</sup> La loi du 26 octobre 1978 sur la construction et l'entretien des routes<sup>10)</sup> est modifiée comme il suit :
 
 ##### Article 39, alinéa 4 <a id="art-39-2"></a>
 
-…[^art_39-1]
-
-<sup>5</sup> La loi sanitaire du 14 décembre 1990[^art_39-2] est modifiée comme il suit :
-
-[^art_39-1]: Texte inséré dans ladite loi
-[^art_39-2]: RSJU 810.01
+<sup>5</sup> La loi sanitaire du 14 décembre 1990<sup>11)</sup> est modifiée comme il suit :
 
 ##### Article 13, lettre a <a id="art-13-2"></a>
 
-…[^art_13-1]
-
-[^art_13-1]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 39, lettre a <a id="art-39-3"></a>
 
-…[^art_39-3]
-
-[^art_39-3]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 64, alinéa 8 <a id="art-64"></a>
 
-…[^art_64-1]
-
-[^art_64-1]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 65, alinéa 6 <a id="art-65"></a>
 
@@ -548,117 +542,81 @@ Abrogé
 
 ##### Article 68 <a id="art-68"></a>
 
-…[^art_68-1]
+…<sup>6)</sup>
 
-<sup>6</sup> La loi sur les hôpitaux du 22 juin 1994[^art_68-2] est modifiée comme il suit :
-
-[^art_68-1]: Texte inséré dans ladite loi
-[^art_68-2]: RSJU 810.11
+<sup>6</sup> La loi sur les hôpitaux du 22 juin 1994<sup>12)</sup> est modifiée comme il suit :
 
 ##### Article 67, note marginale et alinéa 2 <a id="art-67"></a>
+
+…<sup>6)</sup>
 
 ##### Article 68 Abrogé <a id="art-68-2"></a>
 
 ##### Article 99 <a id="art-99"></a>
 
-…[^art_99-1]
+…<sup>6)</sup>
 
-<sup>7</sup> L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la République et Canton du Jura[^art_99-2] est modifié comme il suit :
-
-[^art_99-1]: Texte inséré dans ladite loi
-[^art_99-2]: RSJU 811.21
+<sup>7</sup> L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la République et Canton du Jura<sup>13)</sup> est modifié comme il suit :
 
 ##### Article 6 <a id="art-6-2"></a>
 
-…[^art_6-1]
+…<sup>14)</sup>
 
-<sup>8</sup> Le décret du 24 mars 1999 sur le financement de la gestion des déchets[^art_6-2] est modifié comme il suit :
-
-[^art_6-1]: Texte inséré dans ledit arrêté
-[^art_6-2]: RSJU 814.015.6
+<sup>8</sup> Le décret du 24 mars 1999 sur le financement de la gestion des déchets<sup>15)</sup> est modifié comme il suit :
 
 ##### Article 9, alinéa 3 <a id="art-9-2"></a>
 
-…[^art_9-1]
-
-<sup>9</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 20 décembre 1946[^art_9-2] sur l'assurance vieillesse et survivants est modifiée comme il suit :
-
-[^art_9-1]: Texte inséré dans ledit décret
-[^art_9-2]: RSJU 831.10
+<sup>9</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 20 décembre 1946<sup>16)</sup> sur l'assurance vieillesse et survivants est modifiée comme il suit :
 
 ##### Article 23 <a id="art-23-2"></a>
 
-…[^art_23-1]
-
-[^art_23-1]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 24 <a id="art-24-2"></a>
 
 Abrogé.
 
-<sup>10</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 19 juin 1959[^art_24-1] sur l'assurance invalidité est modifiée comme il suit :
-
-[^art_24-1]: RSJU 831.20
+<sup>10</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 19 juin 1959<sup>17)</sup> sur l'assurance invalidité est modifiée comme il suit :
 
 ##### Article 7, alinéa 1 <a id="art-7-2"></a>
 
-…[^art_7-1]
-
-[^art_7-1]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 7, alinéa 2 <a id="art-7-3"></a>
 
 Abrogé.
 
-<sup>11</sup> La loi du 9 décembre 1998 portant introduction à la loi fédérale sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité[^art_7-2] est modifiée comme il suit :
-
-[^art_7-2]: RSJU 831.30
+<sup>11</sup> La loi du 9 décembre 1998 portant introduction à la loi fédérale sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité<sup>18)</sup> est modifiée comme il suit :
 
 ##### Article 11, alinéa 1 <a id="art-11-2"></a>
 
-…[^art_11-1]
+…<sup>6)</sup>
 
-<sup>12</sup> La loi du 6 décembre 2000 portant introduction de la loi fédérale sur le service de l'emploi et la location de services et de la loi fédérale sur l'assurance chômage obligatoire et l'indemnité en cas d'insolvabilité[^art_11-2] est modifiée comme il suit :
-
-[^art_11-1]: Texte inséré dans ladite loi
-[^art_11-2]: RSJU 837.0
+<sup>12</sup> La loi du 6 décembre 2000 portant introduction de la loi fédérale sur le service de l'emploi et la location de services et de la loi fédérale sur l'assurance chômage obligatoire et l'indemnité en cas d'insolvabilité<sup>19)</sup> est modifiée comme il suit :
 
 ##### Article 22, alinéa 2 <a id="art-22-2"></a>
 
-…[^art_22-1]
+…<sup>6)</sup>
 
-<sup>13</sup> La loi du 15 décembre 2000 sur l'action sociale[^art_22-2] est modifiée comme il suit :
-
-[^art_22-1]: Texte inséré dans ladite loi
-[^art_22-2]: RSJU 850.1
+<sup>13</sup> La loi du 15 décembre 2000 sur l'action sociale<sup>20)</sup> est modifiée comme il suit :
 
 ##### Article 69, alinéa 2 <a id="art-69"></a>
 
-…[^art_69-1]
-
-[^art_69-1]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 70, alinéa 2 <a id="art-70"></a>
 
-…[^art_70-1]
-
 <sup>14</sup> Le décret du 21 novembre 2001 sur la répartition des dépenses de l'action sociale<sup>21)</sup> est modifié comme il suit :
-
-[^art_70-1]: Texte inséré dans ladite loi
 
 ##### Article 2 <a id="art-2-3"></a>
 
-…[^art_2-2]
+…<sup>8)</sup>
 
 <sup>15</sup> La loi du 26 octobre 1978 sur les allocations familiales dans l'agriculture<sup>22)</sup> est modifiée comme il suit :
 
-[^art_2-2]: Texte inséré dans ledit décret
-
 ##### Article 10, alinéa 1 <a id="art-10-2"></a>
 
-…[^art_10-1]
-
-[^art_10-1]: Texte inséré dans ladite loi
+…<sup>6)</sup>
 
 ##### Article 10, alinéa 2 <a id="art-10-3"></a>
 
@@ -688,7 +646,7 @@ Delémont, le 20 octobre 2004
 
 AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon 21) RSJU 857.1 22) RSJU 917.14 23)<sup>1</sup><sup>er</sup> janvier 2005 24) Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
+Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon 3) RSJU 190.31 4) RSJU 611 5) RSJU 190.11 6) Texte inséré dans ladite loi 7) RSJU 410.16 8) Texte inséré dans ledit décret 9) RSJU 410.72 10) RSJU 722.11 11) RSJU 810.01 12) RSJU 810.11 13) RSJU 811.21 14) Texte inséré dans ledit arrêté 15) RSJU 814.015.6 16) RSJU 831.10 17) RSJU 831.20 18) RSJU 831.30 19) RSJU 837.0 20) RSJU 850.1 21) RSJU 857.1 22) RSJU 917.14 23)<sup>1</sup><sup>er</sup> janvier 2005 24) Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
 
 <sup>1</sup> <sup>er</sup>février 2007 25) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1<sup>er</sup>mars
 
@@ -702,4 +660,4 @@ Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon 21
 
 <sup>2021</sup> 35) Nouvelle teneur selon le ch. l de la loi du 18 juin 2025, en vigueur depuis le 1<sup>er</sup> janvier
 
-<sup>2025</sup>
+<sup>2025</sup> 36) Introduit par le ch. l de la loi du 24 septembre 2025, en vigueur depuis le 1<sup>er</sup> janvier 2026
