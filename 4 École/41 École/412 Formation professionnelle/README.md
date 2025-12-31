@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 230](https://img.shields.io/badge/Actes-230-A3261F)
+![Actes: 229](https://img.shields.io/badge/Actes-229-A3261F)
 
 ## Actes
 
@@ -81,7 +81,6 @@
 | [412.101.220.87](412.101.220.87%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20en%20m%C3%A9canique%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de praticienne en mécanique AFP / praticien en mécanique AFP |  | 2026-01-01 | 2026-01-01 ([RO 2025 571](https://fedlex.data.admin.ch/eli/oc/2025/571)) |
 | [412.101.220.88](412.101.220.88%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20polym%C3%A9canicienne%20CFC-polym%C3%A9canicien%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de polymécanicienne CFC / polymécanicien CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 572](https://fedlex.data.admin.ch/eli/oc/2025/572)) |
 | [412.101.220.90](412.101.220.90%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99%C3%A9lectronicienne%20CFC-%C3%A9lectronicien%E2%80%A6.md) | Ordonnance du SEFRI del 29 août 2025 sur la formation professionnelle initiale d’électronicienne CFC / électronicien CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 574](https://fedlex.data.admin.ch/eli/oc/2025/574)) |
-| [412.101.220.91](412.101.220.91%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27automaticienne-automaticien%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale d'automaticienne/automaticien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.92](412.101.220.92%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale de monteuse-automaticienne/monteur-automaticien avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.93](412.101.220.93%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 11 novembre 2008 sur la formation professionnelle initiale de maréchale-ferrante/maréchal-ferrant avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2024-04-01 ([RO 2024 156](https://fedlex.data.admin.ch/eli/oc/2024/156)) |
 | [412.101.220.94](412.101.220.94%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20libraire%20avec%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale de libraire avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
