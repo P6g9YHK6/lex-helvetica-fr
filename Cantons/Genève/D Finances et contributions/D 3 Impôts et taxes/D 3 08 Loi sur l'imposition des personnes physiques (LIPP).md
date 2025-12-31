@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2025-02-28"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -50,13 +50,13 @@ Au titre de la présente loi, le canton perçoit un impôt sur le revenu et un i
 - d)  elles font commerce d’immeubles sis dans le canton;<sup>(20)</sup>
 - e)  elles exercent une activité lucrative dans le canton; les règles du droit fiscal intercantonal sont réservées.
 
-<sup>2</sup> Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour en Suisse sont assujetties à l’impôt à raison du rattachement économique lorsque :<sup>(20)</sup> a)  elles exercent une activité lucrative dans le canton;
+<sup>2</sup> Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour en Suisse sont assujetties à l’impôt à raison du rattachement économique dans les cas suivants :<sup>(37)</sup> a)  elles exercent : 1°  une activité lucrative dépendante ou indépendante dans le canton, ou 2°  une activité lucrative dépendante pour un employeur ayant son siège, son administration effective ou un établissement stable dans le canton, et un droit d’imposition sur les revenus de l’activité lucrative exercée à l’étranger est accordé à la Suisse en vertu de l’accord fiscal international applicable conclu avec l’Etat limitrophe concerné;<sup>(37)</sup>
 
 - b)  en leur qualité de membres de l’administration ou de la direction d’une personne morale qui a son siège ou un établissement stable dans le canton, elles reçoivent des tantièmes, jetons de présence, indemnités fixes, participations de collaborateur ou autres rémunérations;<sup>(6)</sup>
 - c)  elles sont titulaires ou usufruitières de créances garanties par un gage sur des immeubles sis dans le canton;
 - d)  ensuite d'une activité pour le compte d'autrui régie par le droit public, elles reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance qui a son siège dans le canton;
 - e)  elles perçoivent des revenus de la prévoyance professionnelle ou d'autres formes reconnues de prévoyance individuelle liée provenant d'institutions de droit privé ayant leur siège ou leur établissement stable dans le canton;
-- f)   en raison de leur activité dans le trafic international à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, elles reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou son établissement stable dans le canton;
+- f)   en raison de leur activité dans le trafic international à bord d’un bateau, d’un aéronef ou d’un véhicule de transports routiers, elles reçoivent un salaire ou d’autres rémunérations d’un employeur ayant son siège, son administration effective ou un établissement stable dans le canton; les marins travaillant à bord d’un navire battant pavillon suisse exploité par un tel employeur sont exemptés de cet impôt;<sup>(37)</sup>
 - g)  elles servent d’intermédiaires dans des opérations de commerce portant sur des immeubles sis dans le canton.<sup>(20)</sup>
 
 <sup>3</sup> On entend par établissement stable toute installation fixe dans laquelle s'exerce tout ou partie de l'activité d'une entreprise, d'une personne exerçant une activité lucrative indépendante ou une profession libérale. Sont notamment considérés comme établissements stables les succursales, usines, ateliers, comptoirs de vente, représentations permanentes, mines et autres lieux d'exploitation de ressources naturelles, ainsi que les chantiers de construction ou de montage ouverts pendant 12 mois au moins.
@@ -252,7 +252,7 @@ Si le contribuable n’était ni domicilié ni en séjour en Suisse au regard du
 
 #### Art. 19B IB. Imposition partielle des revenus produits par les participations de la fortune commerciale  <a id="art-19b"></a>
 
-<sup>1</sup> Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation ainsi que les bénéfices provenant de l’aliénation de tels droits de participation sont imposables, après déduction des charges imputables, à hauteur de 60%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative.<sup>(15)</sup>
+<sup>1</sup> Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation ainsi que les bénéfices provenant de l’aliénation de tels droits de participation sont imposables, après déduction des charges imputables, à hauteur de 60%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative. <sup>(15)</sup>
 
 <sup>2</sup> L’imposition partielle n’est accordée sur les bénéfices d’aliénation que si les droits de participation sont restés propriété du contribuable ou de l’entreprise de personnes pendant un an au moins.
 
@@ -387,7 +387,7 @@ Le revenu net se calcule en défalquant du total des revenus imposables les déd
 
 <sup>1</sup> Sont déduits du revenu :
 
-- a)  les frais de déplacement nécessaires entre le domicile et le lieu de travail jusqu’à concurrence de 500 francs;<sup>(10)</sup>
+- a)  les frais de déplacement nécessaires entre le domicile et le lieu de travail jusqu’à concurrence de 500 francs; <sup>(10)</sup>
 - b)  les frais supplémentaires résultant des repas pris hors du domicile et du travail par équipe;
 - c)  les autres frais indispensables à l'exercice de la profession; l'article 36B est réservé.
 
@@ -409,9 +409,9 @@ Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou 
 - b)  le loyer des locaux et des immeubles qui sont affectés à l'exercice d'un commerce, d'une industrie, d'une profession ou d'un métier, le prix du fermage des biens ruraux exploités par le contribuable, sauf la valeur du loyer afférent à l'habitation;
 - c)  les traitements et salaires des employés et ouvriers, autres que ceux des employés de maison attachés au ménage, ainsi que les prestations en nature qui leur sont faites sous forme de nourriture, de logement, d'entretien ou de toute autre manière et les primes d'assurance que le contribuable est tenu de payer pour ses employés et ouvriers;
 - d)  les amortissements justifiés par l’usage commercial à la condition qu’ils soient comptabilisés ou, en cas de tenue d’une comptabilité simplifiée en vertu de l’article 957, alinéa 2, du code des obligations, qu’ils apparaissent dans un plan spécial d’amortissement;<sup>(32)</sup>
-- e)  les provisions constituées à la charge du compte de résultat pour : 1° les engagements de l'exercice, dont le montant est encore indéterminé, 2° les risques de pertes sur des actifs, notamment sur les marchandises et les débiteurs, 3° les autres risques de pertes imminentes durant l’exercice; les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable,
+- e)  les provisions constituées à la charge du compte de résultat pour : 1°  les engagements de l'exercice, dont le montant est encore indéterminé, 2°  les risques de pertes sur des actifs, notamment sur les marchandises et les débiteurs, 3°  les autres risques de pertes imminentes durant l’exercice; les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable,
 
-4° les futurs mandats de recherche et de développement confiés à des tiers, jusqu'à 10% au plus du bénéfice commercial imposable, mais au total jusqu'à 1 000 000 de francs au maximum;
+4°  les futurs mandats de recherche et de développement confiés à des tiers, jusqu'à 10% au plus du bénéfice commercial imposable, mais au total jusqu'à 1 000 000 de francs au maximum;
 
 - f)   les pertes subies durant les 7 exercices ayant précédé la période fiscale, pour la part qui n'a pas pu être prise en considération lors du calcul du revenu imposable des années antérieures. Les pertes des exercices antérieurs qui n’ont pas encore pu être déduites du revenu peuvent être soustraites des prestations de tiers destinées à équilibrer un bilan déficitaire dans le cadre d’un assainissement. Ces principes sont aussi applicables en cas de transfert de domicile au regard du droit fiscal ou du lieu d’exploitation de l’entreprise à l’intérieur de la Suisse;
 - g)  les versements légaux, les cotisations et les primes aux caisses de compensation, en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurance contre le chômage;
@@ -432,9 +432,9 @@ Sont déduits du revenu les versements dans un but de prévoyance et les revenus
 - a)  les cotisations versées par le contribuable aux caisses de compensation en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurances contre le chômage, ainsi que celles versées en vertu des dispositions sur l’assurance-accidents obligatoire, en totalité;
 - b)  les versements du contribuable à une institution de prévoyance professionnelle, au sens et dans les limites du droit fédéral;
 - c)  les versements du contribuable en vue d'acquérir des droits contractuels dans une institution reconnue de prévoyance individuelle liée, au sens et dans les limites du droit fédéral;
-- d)  1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 francs pour les époux vivant en ménage commun, respectivement 2 200 francs pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
+- d)  1°  les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 francs pour les époux vivant en ménage commun, respectivement 2 200 francs pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
 
-Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2° cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 francs lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
+Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2°  cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 francs lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
 
 #### Art. 32 Déductions de santé <a id="art-32"></a>
 
@@ -457,7 +457,7 @@ Sont déduits du revenu :
 - c)  les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
 - d)  les frais nécessaires à l’entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d’assurances relatives à ces immeubles et les frais d’administration par des tiers. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes.
 
-Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, est la suivante : 1° 15%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans, 2° 25%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans;<sup>(33)</sup>
+Cette déduction forfaitaire, calculée sur la valeur locative selon l’article 24, alinéa 2, est la suivante : 1°  15%, si l’âge du bâtiment au début de la période fiscale est inférieur ou égal à 10 ans, 2°  25%, si l’âge du bâtiment au début de la période fiscale est supérieur à 10 ans;<sup>(33)</sup>
 
 - e)  les coûts d’investissement destinés à économiser l’énergie et à ménager l’environnement concernant les bâtiments existants en tant que frais d’entretien. Il en va de même des frais de démolition en vue d’une construction de remplacement. Ces frais sont déductibles selon les conditions fixées, en collaboration avec le canton, par le Département fédéral des finances en matière d’impôt fédéral direct. Lorsque ces frais ne peuvent pas être entièrement pris en considération durant la période fiscale en cours pendant laquelle les dépenses ont été effectuées, ces coûts sont déductibles au cours des deux périodes fiscales suivantes. Pour son propre logement, le contribuable peut choisir de faire valoir, au lieu du montant effectif de ces frais, la déduction forfaitaire prévue à la lettre d;<sup>(18)</sup>
 - f)   les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.<sup>(18)</sup>
@@ -476,7 +476,7 @@ Sont déduits des gains unitaires provenant des jeux d’argent non exonérés d
 
 #### Art. 36B<sup>(8)</sup> Frais de formation et de formation continue à des fins professionnelles<sup>(20)</sup> <a id="art-36b"></a>
 
-Sont déduits du revenu les frais de formation et de formation continue à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que le contribuable remplisse l’une des conditions suivantes :<sup>(20)</sup> a)  il est titulaire d’un diplôme du degré secondaire II;
+Sont déduits du revenu les frais de formation et de formation continue à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que le contribuable remplisse l’une des conditions suivantes : <sup>(20)</sup> a)  il est titulaire d’un diplôme du degré secondaire II;
 
 - b)  il a atteint l’âge de 20 ans et suit une formation visant à l’obtention d’un diplôme autre qu’un premier diplôme du degré secondaire II.
 
@@ -572,7 +572,9 @@ Revenu déterminant Déduction
 
 #### Art. 41 Taux de l’impôt <a id="art-41"></a>
 
-<sup>1</sup> L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après : Taux de Revenu déterminant la tranche
+<sup>1</sup> L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après :
+
+Taux de Revenu déterminant la tranche
 
 | 0 fr. | à | 17 493 fr. | 0,00% |
 |---|---|---|---|
@@ -618,7 +620,7 @@ Lorsque le revenu comprend des versements de capitaux remplaçant des prestation
 
 <sup>4</sup> La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu. Elle verse à l’autorité fiscale compétente les impôts encaissés.
 
-<sup>5</sup> Le droit à une commission de perception selon l’article 18, alinéa 4, de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994, est transféré à la caisse de compensation AVS compétente.
+<sup>5</sup> Le droit à une commission de perception selon l’article 38A, alinéa 3, de la loi de procédure fiscale, du 4 octobre 2001, est transféré à la caisse de compensation AVS compétente.<sup>(37)</sup>
 
 <sup>6</sup> Le Conseil d’Etat règle les modalités en tenant compte des articles 38A de la loi de procédure fiscale, du 4 octobre 2001, et 19 de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020.<sup>(19)</sup>
 
@@ -789,29 +791,9 @@ Les personnes qui, outre les biens soumis à l'impôt dans le canton, possèdent
 
 <sup>1</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est divisée en tranches taxées conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 
-Impôt Taux réel Taux de la
+<sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 
-| Tranches | maximum | Impôt total |
-|---|---|---|
-| tranche | du maximum |
-| de la | de la tranche |
-
-tranche
-
-| 1 fr. à         111 059 fr. | 1,49‰ | 165,50 fr. | 165,50 fr. | 1,49‰ |
-|---|---|---|---|---|
-| 111 060 fr. à        222 117 fr. | 1,91‰ | 212,10 fr. | 377,60 fr. | 1,70‰ |
-| 222 118 fr. à        333 176 fr. | 2,34‰ | 259,90 fr. | 637,50 fr. | 1,91‰ |
-| 333 177 fr. à        444 234 fr. | 2,55‰ | 283,20 fr. | 920,70 fr. | 2,07‰ |
-| 444 235 fr. à        666 352 fr. | 2,76‰ | 613,05 fr. | 1 533,75 fr. | 2,30‰ |
-| 666 353 fr. à        888 469 fr. | 2,98‰ | 661,90 fr. | 2 195,65 fr. | 2,47‰ |
-| 888 470 fr. à      1 110 586 fr. | 3,19‰ | 708,55 fr. | 2 904,20 fr. | 2,62‰ |
-| 1 110 587 fr. à     1 332 703 fr. | 3,40‰ | 755,20 fr. | 3 659,40 fr. | 2,75‰ |
-| 1 332 704 fr. à     1 665 879 fr. | 3,61‰ | 1 202,75 fr. | 4 862,15 fr. | 2,92‰ |
-
-3,83‰ tendant vers plus de 1 665 879 fr. 3,83‰<sup>(27)</sup>
-
-<sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun. Impôt Taux réel du Taux de la
+Impôt Taux réel du Taux de la
 
 | Tranches | maximum | Impôt total |
 |---|---|---|
@@ -820,19 +802,19 @@ tranche
 
 tranche
 
-| 1 fr. à         111 059 fr. | 0,0000‰ | 0,00 fr. | 0,00 fr. | 0,0000‰ |
+| 1 fr. à          111 059 fr. | 0,0000‰ | 0,00 fr. | 0,00 fr. | 0,0000‰ |
 |---|---|---|---|---|
-| 111 060 fr. à        222 117 fr. | 0,0956‰ | 10,60 fr. | 10,60 fr. | 0,0477‰ |
-| 222 118 fr. à        333 176 fr. | 0,1169‰ | 13,00 fr. | 23,60 fr. | 0,0708‰ |
-| 333 177 fr. à        444 234 fr. | 0,2550‰ | 28,30 fr. | 51,90 fr. | 0,1168‰ |
-| 444 235 fr. à        666 352 fr. | 0,2763‰ | 61,35 fr. | 113,25 fr. | 0,1700‰ |
-| 666 353 fr. à        888 469 fr. | 0,4463‰ | 99,15 fr. | 212,40 fr. | 0,2391‰ |
+| 111 060 fr. à         222 117 fr. | 0,0956‰ | 10,60 fr. | 10,60 fr. | 0,0477‰ |
+| 222 118 fr. à         333 176 fr. | 0,1169‰ | 13,00 fr. | 23,60 fr. | 0,0708‰ |
+| 333 177 fr. à         444 234 fr. | 0,2550‰ | 28,30 fr. | 51,90 fr. | 0,1168‰ |
+| 444 235 fr. à         666 352 fr. | 0,2763‰ | 61,35 fr. | 113,25 fr. | 0,1700‰ |
+| 666 353 fr. à         888 469 fr. | 0,4463‰ | 99,15 fr. | 212,40 fr. | 0,2391‰ |
 | 888 470 fr. à      1 110 586 fr. | 0,4781‰ | 106,20 fr. | 318,60 fr. | 0,2869‰ |
-| 1 110 587 fr. à     1 332 703 fr. | 0,6800‰ | 151,05 fr. | 469,65 fr. | 0,3524‰ |
-| 1 332 704 fr. à     1 665 879 fr. | 0,7225‰ | 240,70 fr. | 710,35 fr. | 0,4264‰ |
-| 1 665 880 fr. à     3 331 758 fr. | 0,9563‰ | 1 593,10 fr. | 2 303,45 fr. | 0,6914‰ |
+| 1 110 587 fr. à      1 332 703 fr. | 0,6800‰ | 151,05 fr. | 469,65 fr. | 0,3524‰ |
+| 1 332 704 fr. à      1 665 879 fr. | 0,7225‰ | 240,70 fr. | 710,35 fr. | 0,4264‰ |
+| 1 665 880 fr. à      3 331 758 fr. | 0,9563‰ | 1 593,10 fr. | 2 303,45 fr. | 0,6914‰ |
 
-1,1475‰ tendant vers plus de 3 331 758 fr. 1,1475‰<sup>(27)</sup>
+1,1475‰ plus de 3 331 758 fr. tendant vers 1,1475‰<sup>(27)</sup>
 
 Il n'est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -1008,7 +990,7 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2010, à l’excepti
 
 <sup>18</sup> L’alinéa 4 s’applique à l’indexation des barèmes de l’impôt sur la fortune prévus à l’article 59, alinéas 1 et 2.<sup>(27)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur D 3 08 L sur l’imposition des personnes 27.09.2009 01.01.2010 physiques 
+### Date Entrée en RSG Intitulé d'adoption vigueur D 3 08 L sur l’imposition des 27.09.2009 01.01.2010 personnes physiques 
 
 Modifications et commentaires :
 
@@ -1050,3 +1032,4 @@ Modifications et commentaires :
 | 34. n.t. : 41/1 | 24.11.2024 01.01.2025 |
 | 35. n.t. : 25/3, 34/b | 13.12.2024 15.02.2025 |
 | 36. a. : 52/5 phr. 2, 52/5 phr. 3, 52/6 phr. 2, 52/6 phr. 3 (Arrêt TF 9C_606/2024) | 28.02.2025 28.02.2025 |
+| 37. n.t. : 3/2 phr. 1, 3/2a, 3/2f, 44/5 | 31.10.2025 01.01.2026 |
