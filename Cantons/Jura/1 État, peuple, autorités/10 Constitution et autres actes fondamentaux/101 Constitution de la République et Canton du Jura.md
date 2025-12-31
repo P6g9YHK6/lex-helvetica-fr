@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2025-08-01"
+version_date: "2026-01-01"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -21,7 +21,7 @@ la Constitution
 
 dont la teneur suit :
 
-[^constitution-1]: Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février 1977. Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749. Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1er, 4, 5 et 10 des dispositions finales et transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266). 
+[^constitution-1]: Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février 1977. Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749. 
 
 ## Préambule
 
@@ -271,7 +271,7 @@ L'aide sociale incombe à l'Etat et aux communes.
 
 #### Organisation du système hospitalier
 
-##### Art. 26<sup>4)</sup> <a id="art-26"></a>
+##### Art. 26[^n4] <a id="art-26"></a>
 
 <sup>1</sup> L'Etat organise et coordonne l'ensemble du système hospitalier et des services médicaux annexes.
 
@@ -581,9 +581,9 @@ La loi prévoit que des compétences dérogeant à la Constitution peuvent, en c
 
 <sup>3</sup> Les juges permanents ne peuvent faire partie d'une autorité communale ou d'une autre autorité de district.
 
-<sup>4</sup> Le mandat de parlementaire fédéral est incompatible avec les fonctions suivantes : député au parlement cantonal, juge permanent, procureur et membre du Gouvernement.<sup>3)</sup>
+<sup>4</sup> Le mandat de parlementaire fédéral est incompatible avec les fonctions suivantes : député au parlement cantonal, juge permanent, procureur et membre du Gouvernement.[^n3]
 
-<sup>5</sup> ...<sup>3)</sup>
+<sup>5</sup> ...[^n3]
 
 <sup>6</sup> La loi règle les cas d'incompatibilité s'agissant des juges non permanents et des fonctionnaires.
 
@@ -1343,9 +1343,7 @@ Revision partielle Art. 136  <sup>1</sup> La revision partielle suit la procédu
 
 <sup>3</sup> Si l'additif constitutionnel est rejeté, le Parlement soumet au peuple un nouveau projet dans le délai d'un an.
 
-#### Art. 138[^art_138-1] <a id="art-138"></a>
-
-[^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
+#### Art. 138[^n2] <a id="art-138"></a>
 
 #### Art. 139[^n12] [^n15] <a id="art-139"></a>
 
@@ -1435,21 +1433,21 @@ Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
 <sup>4</sup> Dès l'entrée en vigueur de la présente modification, les membres du Gouvernement ne sont rééligibles que deux fois, les élections et réélections antérieures à l'entrée en vigueur de la présente modification étant comptabilisées.
 
+### Art. 15[^n17] <a id="art-15-2"></a>
+
+<sup>1</sup> Pendant les années 2026 à 2031, il peut être dérogé aux alinéas 1 et de 2 de l'article 123a pour neutraliser les effets de l'accueil de la commune municipale de Moutier dans le canton du Jura. La loi règle les modalités.
+
+<sup>2</sup> La totalité des montants neutralisés dans le calcul du mécanisme du frein à l'endettement en application de l'alinéa 1 doit être compensée.
+
 Delémont, le 3 février 1977
 
 AU NOM DE L'ASSEMBLEE CONSTITUANTE DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : François Lachat Le secrétaire général : Joseph Boinay 3)<sup>Modification de l'article 62 (Incompatibilité entre la fonction de parlementaire fédéral et de</sup> membre du Gouvernement).
+Le président : François Lachat Le secrétaire général : Joseph Boinay Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1<sup>er</sup><sup>, 4, 5 et 10 des dispositions finales et</sup> transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266).
 
-Acceptée en votation populaire le 5 avril 1987.
-
-Garantie fédérale accordée le 9 mars 1988.
-
-4)<sup>Modification de l'article 26 (Organisation du système hospitalier).</sup>
-
-Acceptée en votation populaire le 28 novembre 1993.
-
-Garantie fédérale accordée le 3 juin / 16 septembre 1996.
+[^n2]: L'article 138 n'a pas obtenu la garantie fédérale.
+[^n3]: Modification de l'article 62 (Incompatibilité entre la fonction de parlementaire fédéral et de membre du Gouvernement). Acceptée en votation populaire le 5 avril 1987. Garantie fédérale accordée le 9 mars 1988.
+[^n4]: Modification de l'article 26 (Organisation du système hospitalier). Acceptée en votation populaire le 28 novembre 1993. Garantie fédérale accordée le 3 juin / 16 septembre 1996.
 
 [^n5]: Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions finales et transitoires (Réforme de l'organisation judiciaire). Acceptée en votation populaire le 29 novembre 1998. Entrée en vigueur le 1 er janvier 2001 Garantie fédérale accordée le 5 juin / 14 juin 2000.
 [^n6]: Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et transitoires (Transfert des charges de la santé à l'Etat). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er janvier 2005. Garantie fédérale accordée le 5 octobre / 6 octobre 2005.
@@ -1467,6 +1465,8 @@ Garantie fédérale accordée le 3 juin / 16 septembre 1996.
 [^n13]: Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit d'initiative et de référendum des communes). Acceptée en votation populaire le 5 juin 2016. Garantie fédérale accordée le 29 mai / 12 juin 2017.
 [^n14]: Introduction de l'article 66a (Destitution). Acceptée en votation populaire le 18 juin 2023. Garantie fédérale accordée le 10 septembre / 18 septembre 2024.
 
-[^n15]: Abrogation de l'article 139 Acceptée en votation populaire le 22 septembre 2024 Entrée en vigueur le 1 er janvier 2025. Procédure de garantie fédérale en cours.
+[^n15]: Abrogation de l'article 139 Acceptée en votation populaire le 22 septembre 2024 Entrée en vigueur le 1 er janvier 2025. Garantie fédérale accordée le 5 mars / 10 mars 2025.
 
-[^n16]: Modification de l'article 109, alinéa 1 (Création du district de Moutier) Acceptée en votation populaire le 24 novembre 2024 Entrée en vigueur le 1 er août 2025. Procédure de garantie fédérale en cours.
+[^n16]: Modification de l'article 109, alinéa 1 (Création du district de Moutier) Acceptée en votation populaire le 24 novembre 2024 Entrée en vigueur le 1 er août 2025. Garantie fédérale accordée le 15 juin / 16 juin 2026.
+
+[^n17]: Introduction de l'article 15 des dispositions transitoires et finales (Dérogation au frein à l'endettement). Acceptée en votation populaire le 18 mai 2025. Entrée en vigueur le 1 er janvier 2026. Garantie fédérale accordée le 15 juin / 16 juin 2026.

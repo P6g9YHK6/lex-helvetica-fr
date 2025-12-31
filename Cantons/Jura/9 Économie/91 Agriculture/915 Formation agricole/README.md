@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [915.11](915.11%20Loi%20sur%20la%20formation%20professionnelle%20en%20agriculture%20et%20en%20%C3%A9conomie%20familiale.md) | Loi sur la formation professionnelle en agriculture et en économie familiale |  | 2004-08-01 | 2004-08-01 |
-| [915.111](915.111%20Ordonnance%20sur%20la%20formation%20professionnelle%20en%20agriculture%20et%20en%20%C3%A9conomie%20familiale.md) | Ordonnance sur la formation professionnelle en agriculture et en économie familiale |  | 2005-05-01 | 2012-07-01 |
+| [915.111](915.111%20Ordonnance%20sur%20la%20formation%20professionnelle%20en%20agriculture%20et%20en%20%C3%A9conomie%20familiale.md) | Ordonnance sur la formation professionnelle en agriculture et en économie familiale |  | 2005-05-01 | 2026-01-01 |
 | [915.116](915.116%20D%C3%A9cret%20concernant%20le%20financement%20de%20la%20formation%20professionnelle%20en%20agriculture%20et%20en%20%C3%A9conomie%E2%80%A6.md) | Décret concernant le financement de la formation professionnelle en agriculture et en économie familiale |  | 2004-08-01 | 2015-01-01 |
 | [915.119](915.119%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20sur%20le%20contributions%20aux%20co%C3%BBts%E2%80%A6.md) | Arrêté portant adhésion à la Convention intercantonale du 7 février 1997 sur le contributions aux coûts de la formation professionnelle agricole |  | 1999-10-05 | 1999-10-05 |
