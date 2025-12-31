@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
+![Actes: 58](https://img.shields.io/badge/Actes-58-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [832.102.15](832.102.15%20Ordonnance%20du%20DFI%20sur%20les%20r%C3%A9serves%20dans%20l%27assurance-maladie%20sociale%20%28ORe-DFI%29.md) | Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI) | ORe-DFI | 2012-01-01 | 2025-01-01 ([RO 2024 593](https://fedlex.data.admin.ch/eli/oc/2024/593)) |
 | [832.102.2](832.102.2%20Ordonnance%20du%20DFI%20sur%20l%E2%80%99%C3%A9change%20de%20donn%C3%A9es%20relatif%20au%20non-paiement%20des%20primes%20et%20des%20participations%E2%80%A6.md) | Ordonnance du DFI du 7 mars 2025 sur l’échange de données relatif au non-paiement des primes et des participations aux coûts et relatif à la réduction des primes |  | 2025-07-01 | 2025-07-01 ([RO 2025 172](https://fedlex.data.admin.ch/eli/oc/2025/172)) |
 | [832.102.4](832.102.4%20Ordonnance%20sur%20la%20garantie%20de%20la%20qualit%C3%A9%20des%20programmes%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20r%C3%A9alis%C3%A9%20par%E2%80%A6.md) | Ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein réalisé par mammographie |  | 1999-07-01 | 1999-07-01 ([RO 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
+| [832.102.5](832.102.5%20Ordonnance%20sur%20la%20fixation%20de%20structures%20tarifaires%20dans%20l%E2%80%99assurance-maladie.md) | Ordonnance du 30 avril 2025 sur la fixation de structures tarifaires dans l’assurance-maladie |  | 2026-01-01 | 2026-01-01 ([RO 2025 315](https://fedlex.data.admin.ch/eli/oc/2025/315)) |
 | [832.103](832.103%20Ordonnance%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%20de%20prestations%20%C3%A0%20pratiquer%E2%80%A6%20%28OLAF%29%20%282002%29.md) | Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) | OLAF | 2002-07-04 | 2010-01-01 ([RO 2009 5339](https://fedlex.data.admin.ch/eli/oc/2009/638)) |
 | [832.103](832.103%20Ordonnance%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%20de%20prestations%20%C3%A0%20pratiquer%E2%80%A6%20%28OLAF%29.md) | Ordonnance du 3 juillet 2013 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) | OLAF | 2013-07-05 | 2019-07-01 ([RO 2019 1623](https://fedlex.data.admin.ch/eli/oc/2019/313)) |
 | [832.104](832.104%20Ordonnance%20sur%20le%20calcul%20des%20co%C3%BBts%20et%20le%20classement%20des%20prestations%20par%20les%20h%C3%B4pitaux%2C%20les%20maisons%E2%80%A6%20%28OCP%29.md) | Ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l'assurance-maladie (OCP) | OCP | 2003-01-01 | 2025-06-01 ([RO 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
