@@ -4,7 +4,7 @@ nr: "L 2 10"
 title: "Loi sur l'occupation des eaux publiques"
 short: "LOEP"
 link: "https://www.lexfind.ch/fe/de/tol/31801"
-version_date: "2012-02-21"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2008-11-25"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Les eaux publiques figurent sur la carte des cours d'eau du canton de Genève, annexée à la loi sur les eaux, du 5 juillet 1961.
 
-<sup>3</sup> Les amarrages, dépôts, stationnements et louages de bateaux sur les eaux publiques ou à terre sont régis par la loi sur la navigation dans les eaux genevoises, du 17 mars 2006.
+<sup>3</sup> Les amarrages, dépôts, stationnements et activités professionnelles sur les eaux publiques ou à terre sont régis par la loi sur la navigation dans les eaux genevoises, du 14 février 2025.<sup>(3)</sup>
 
 <sup>4</sup> L'utilisation de l'eau et de son lit, notamment par pompage, captage ou dérivation à des fins hydrauliques, hydrothermiques, industrielles ou agricoles, est régie par les dispositions de la loi sur les eaux, du 5 juillet 1961.
 
@@ -277,5 +277,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 Modifications :
 
-- 1. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (34 (note), 34)
-- 2. n.t. : rectification selon 7C/1, B 2 05 21.02.2012 21.02.2012 (33 (note), 33)
+| 1. n.t. : rectification selon 7C/1, B 2 05 (34 (note), 34) | 01.01.2011 01.01.2011 |
+|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (33 (note), 33) | 21.02.2012 21.02.2012 |
+| 3. n.t. : 1/3 | 14.02.2025 01.01.2026 |

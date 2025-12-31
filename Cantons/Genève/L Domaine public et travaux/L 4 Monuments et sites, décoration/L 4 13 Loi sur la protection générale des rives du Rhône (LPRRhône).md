@@ -4,7 +4,7 @@ nr: "L 4 13"
 title: "Loi sur la protection générale des rives du Rhône"
 short: "LPRRhône"
 link: "https://www.lexfind.ch/fe/de/tol/31315"
-version_date: "2023-11-04"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -42,9 +42,9 @@ La présente loi a pour but de protéger le site du Rhône, de ses rives et de l
 
 <sup>3</sup> La réalisation de certains ouvrages utiles à la protection contre l’érosion demeure réservée. Il en est de même pour l’extraction de gravier dans des périmètres agréés par le Conseil d’Etat ou pour l’extension des secteurs boisés, mais pour autant que celles-ci n’entrent pas en contradiction avec le but de la présente loi et qu’elles ne portent pas une atteinte permanente au site.
 
-## Art. 5<sup>(3)</sup> Navigation <a id="art-5"></a>
+## Art. 5<sup>(10)</sup> Navigation <a id="art-5"></a>
 
-Le Conseil d’Etat peut prendre des mesures de restriction concernant la navigation à moteur sur le Rhône en complément à celles prévues par la loi sur la navigation dans les eaux genevoises, du 17 mars 2006.
+Le Conseil d’Etat peut prendre des mesures de restriction concernant la navigation à moteur sur le Rhône en complément à celles prévues par la loi sur la navigation dans les eaux genevoises, du 14 février 2025.
 
 ## Art. 6 Mesures sectorielles <a id="art-6"></a>
 
@@ -70,3 +70,4 @@ Modifications :
 | 7. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 15.05.2014 15.05.2014 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 04.09.2018 04.09.2018 |
 | 9. n.t. : 4/2 | 01.09.2023 04.11.2023 |
+| 10. n.t. : 5 | 14.02.2025 01.01.2026 |

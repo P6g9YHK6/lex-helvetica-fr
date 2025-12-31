@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2025-08-16"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -81,7 +81,7 @@ Sont radiés d’office des rôles électoraux :
 
 #### Art. 12<sup>(9)</sup> Consultation <a id="art-12"></a>
 
-Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations<sup>(61)</sup>, soit auprès des mairies.
+Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations <sup>(61)</sup>, soit auprès des mairies.
 
 #### Art. 13<sup>(9)</sup> Réclamations <a id="art-13"></a>
 
@@ -458,7 +458,7 @@ L’urne scellée à l’issue du dépouillement, respectivement du tri, contena
 <sup>1</sup> Par bulletins, il faut comprendre :
 
 - a)  les bulletins de vote destinés aux votations comportant les questions posées aux électeurs;
-- b)  les bulletins électoraux, destinés aux élections sans dépouillement par lecture électronique, comprenant : 1° les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de sièges à pourvoir, 2° les bulletins de partis reproduisant la liste des candidats déposée par les partis politiques, autres associations ou groupements en vertu de l’article 24;<sup>(66)</sup>
+- b)  les bulletins électoraux, destinés aux élections sans dépouillement par lecture électronique, comprenant : 1°  les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de sièges à pourvoir, 2°  les bulletins de partis reproduisant la liste des candidats déposée par les partis politiques, autres associations ou groupements en vertu de l’article 24;<sup>(66)</sup>
 - c)  le bulletin officiel spécifique aux élections avec dépouillement par lecture électronique.<sup>(66)</sup>
 
 <sup>2</sup> Par bulletin électronique, il faut comprendre le formulaire électronique au moyen duquel l'électeur, lors d'un vote électronique, répond aux questions faisant l'objet du scrutin.<sup>(38)</sup>
@@ -542,11 +542,11 @@ Le droit fédéral fixe les conditions d'expédition du matériel de vote aux é
 
 Le vote ne peut être exercé que par l’utilisation :
 
-- a)  pour les votations : 1° du bulletin de vote sur lequel la réponse à la question ou aux questions posées doit être cochée à la main, pour le vote à l'urne ou par correspondance,
+- a)  pour les votations : 1°  du bulletin de vote sur lequel la réponse à la question ou aux questions posées doit être cochée à la main, pour le vote à l'urne ou par correspondance,
 
-2° du bulletin électronique, pour le vote électronique;<sup>(38)</sup>
+2°  du bulletin électronique, pour le vote électronique;<sup>(38)</sup>
 
-- b)  pour les élections avec bulletins des partis, associations ou groupements : 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites, 2° d’un bulletin officiel rempli à la main;<sup>(66)</sup>
+- b)  pour les élections avec bulletins des partis, associations ou groupements : 1°  d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites, 2°  d’un bulletin officiel rempli à la main;<sup>(66)</sup>
 - c)  du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique;<sup>(66)</sup>
 - d)  du bulletin électronique spécifique aux élections pour le vote électronique.<sup>(72)</sup>
 
@@ -665,7 +665,7 @@ Le vote par procuration est interdit.
 - e)  si, lors d'une élection, ils indiquent un nom de fantaisie;
 - f)   si, lors de l'élection au Conseil national, ils ne portent aucun nom des candidats présentés dans l’arrondissement électoral;
 - g)  si, lors d'une élection avec dépouillement par lecture électronique, la quantité des cases cochées est supérieure à celle des sièges à repourvoir;<sup>(66)</sup>
-- h)  si plusieurs bulletins ont été introduits dans une enveloppe de vote, indépendamment du contenu des bulletins.<sup>(66)</sup>
+- h)  si plusieurs bulletins pour l’élection d’une même fonction ou pour une même votation ont été introduits dans une enveloppe de vote, indépendamment du contenu des bulletins.<sup>(93)</sup>
 
 <sup>2</sup> Les bulletins électroniques sont nuls s'ils ne peuvent être correctement lus.
 
@@ -822,7 +822,7 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 <sup>1</sup> Les registres, les cartes de vote et les bulletins de vote, ainsi que les données relatives au vote électronique, sont détruits, sur décision du directeur du service des votations et élections, en présence d’un délégué du service :
 
 - a)  à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
-- b)  le cas échéant : 1° après le prononcé des autorités de recours, 2° après l'achèvement des contrôles et des travaux de statistique qui peuvent être ordonnés.<sup>(46)</sup>
+- b)  le cas échéant : 1°  après le prononcé des autorités de recours, 2°  après l'achèvement des contrôles et des travaux de statistique qui peuvent être ordonnés.<sup>(46)</sup>
 
 <sup>2</sup> Cette destruction fait l’objet d’un procès-verbal.
 
@@ -932,7 +932,7 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 - a)  informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le conseil administratif de leur commune;<sup>(90)</sup>
 - b)  désigner un mandataire chargé d’agir en leur nom et auquel les communications officielles sont adressées valablement;
 - c)  soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures;<sup>(16)</sup>
-- d)  pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale, 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale.<sup>(7)</sup>
+- d)  pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1°  9 électeurs autorisés à la retirer lors d’une initiative cantonale, 2°  5 électeurs autorisés à la retirer lors d’une initiative municipale.<sup>(7)</sup>
 
 <sup>2</sup> Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 
@@ -948,7 +948,7 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 
 - a)  être établies sous forme de listes ou de cartes pouvant contenir un minimum de 5 signatures;
 - b)  porter en tête, de manière précise et apparente, l’objet du référendum ou de l’initiative, ainsi que l’avis stipulant que celui qui appose une autre signature que la sienne ou plus d’une signature est passible d’une amende administrative pouvant s’élever à 100 francs et que les signatures obtenues par un procédé réprimé par la loi doivent être annulées;
-- c)  permettre à chaque signataire d’inscrire : 1° son nom, 2° son prénom usuel, 3° sa date de naissance complète, 4° son canton d’origine, ou sa nationalité, 5° son adresse complète (rue, numéro, numéro postal et localité), 6° sa signature.<sup>(46)</sup>
+- c)  permettre à chaque signataire d’inscrire : 1°  son nom, 2°  son prénom usuel, 3°  sa date de naissance complète, 4°  son canton d’origine, ou sa nationalité, 5°  son adresse complète (rue, numéro, numéro postal et localité), 6°  sa signature.<sup>(46)</sup>
 
 <sup>2</sup> Les mentions stipulées à l’alinéa 1, lettre c, doivent être apposées personnellement et à la main par l’intéressé.<sup>(46)</sup>
 
@@ -1058,7 +1058,7 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 <sup>3</sup> L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables.<sup>(76)</sup>
 
-<sup>4</sup> Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.<sup>(76)</sup>
+<sup>4</sup> Dans le cas d’une votation où un contreprojet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.<sup>(76)</sup>
 
 ### Chapitre II Elections majoritaires
 
@@ -1536,13 +1536,13 @@ Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des
 
 ##### Art. 183 Dispositions générales <a id="art-183"></a>
 
-Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal suisse, du 21 décembre 1937, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4° valide sans droit un bulletin électronique,<sup>(38)</sup> 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6° vote plus d’une fois dans une même opération électorale;
+Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal suisse, du 21 décembre 1937, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1°  se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2°  biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3°  obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4°  valide sans droit un bulletin électronique,<sup>(38)</sup> 5°  signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6°  vote plus d’une fois dans une même opération électorale;
 
 - b) <sup>(9)</sup>
-- c)  concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin, 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4° distribue des bulletins de vote dans les locaux de vote, 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
-- d)  concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup>
+- c)  concernant le bulletin : 1°  reproduit sans droit ou contrefait un bulletin, 2°  distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3°  détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4°  distribue des bulletins de vote dans les locaux de vote, 5°  modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
+- d)  concernant diverses opérations : 1°  renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup>
 
-2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup> 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
+2°  détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup> 3°  procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4°  participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5°  falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
 
 ##### Art. 184 Jurés électoraux <a id="art-184"></a>
 
@@ -1742,3 +1742,4 @@ Modifications :
 | 91. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 29.08.2023 29.08.2023 |
 | 92. a. : 116A, 123/4 (d. : 123/5-6 >> 123/4-5) | 23.01.2025 01.07.2025 |
 | 93. n. : 115A, 116B, 116C, 116D, (d. : paragraphe 6 de la section 2 du chap. II du titre II >> paragraphe 8 de la section 2 du chap. II du titre II) paragraphe 6 de la section 2 du chap. II du titre II, 116E, 116F, (d. : paragraphe 7 de la section 2 du chap. II du titre II >> paragraphe 9 de la section 2 du chap. II du titre II) paragraphe 7 de la section 2 du chap. II du titre II, 119B, 119C, 119D, 119E; n.t. : paragraphe 5 de la section 2 du chap. II du titre II, 115, 116 (note), 116/1, 117, 119A/2; a. : 119 | 23.01.2025 16.08.2025 |
+| n.t. : 64/1h | 01.01.2026 |

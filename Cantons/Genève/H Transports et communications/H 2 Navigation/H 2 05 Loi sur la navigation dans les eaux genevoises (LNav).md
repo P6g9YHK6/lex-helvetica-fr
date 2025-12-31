@@ -4,203 +4,264 @@ nr: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 short: "LNav"
 link: "https://www.lexfind.ch/fe/de/tol/31606"
-version_date: "2024-01-26"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la navigation dans les eaux genevoises (LNav) 
+# Refonte
 
-du 17 mars 2006
+## Loi sur la navigation dans les eaux genevoises (LNav) 
 
-(Entrée en vigueur : 16 mai 2006)
+du 14 février 2025
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 58 à 62 de la loi fédérale sur la navigation intérieure, du 3 octobre 1975 (ci-après : la loi fédérale); vu l’ordonnance sur la navigation dans les eaux suisses, du 8 novembre 1978 (ci-après : l'ordonnance); vu le règlement de la navigation sur le Léman, du 7 décembre 1976, décrète ce qui suit :
+(Entrée en vigueur : 1<sup>er</sup> janvier 2026)
+
+Le GRAND CONSEIL de la République et canton de Genève, vu l’accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la navigation sur le Léman, du 7 décembre 1976; vu le règlement de la navigation sur le Léman, du 7 décembre 1976; vu la loi fédérale sur la navigation intérieure, du 3 octobre 1975 (ci-après : la loi fédérale); vu l’ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre 1978 (ci-après : l’ordonnance fédérale), décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
 ### Art. 1 Champ d’application <a id="art-1"></a>
 
-<sup>1</sup> La loi sur la navigation dans les eaux genevoises (ci-après : la loi) règle la navigation sur le lac et les cours d’eau publics du canton, ainsi que l’utilisation des installations portuaires.
+<sup>1</sup> La présente loi règle la navigation sur le lac et les cours d’eau publics du canton, ainsi que l’utilisation des installations portuaires.
 
 <sup>2</sup> Sont réservées, en particulier, les dispositions :
 
-- a)  du droit fédéral sur la navigation;
-- b)  du droit fédéral et cantonal sur la pêche;
-- c)  du droit fédéral et cantonal sur les eaux;
-- d)  des accords internationaux, notamment de l’accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la navigation sur le Léman et du règlement de la navigation sur le Léman, du 7 décembre 1976.
+- a)  des accords internationaux, notamment de l’accord entre le Conseil fédéral suisse et le Gouvernement de la République française concernant la navigation sur le Léman, du 7 décembre 1976, et du règlement de la navigation sur le Léman, du 7 décembre 1976;
+- b)  du droit fédéral, notamment l’article 11 de la loi fédérale sur la chasse et la protection des mammifères et oiseaux sauvages, du 20 juin 1986, et l’ordonnance fédérale sur les réserves d’oiseaux d’eau et de migrateurs d’importance internationale et nationale, du 21 janvier 1991;
+- c)  du droit cantonal sur la pêche;
+- d)  du droit cantonal sur les eaux.
 
-### Art. 2 Compétences <a id="art-2"></a>
+### Art. 2 Définitions <a id="art-2"></a>
+
+Au sens de la présente loi, on entend par :
+
+- a)  détentrice ou détenteur, la personne physique ou morale enregistrée auprès de l’office cantonal des véhicules dont le nom figure sur le permis de navigation du bateau;
+- b)  propriétaire, la personne physique ou morale titulaire du titre de propriété du bateau;
+- c)  plaisancière ou plaisancier, la personne physique qui navigue pour son loisir;
+- d)  professionnelle ou professionnel, la personne physique ou morale développant une activité sportive, commerciale ou associative dans les eaux genevoises, avec ou sans but lucratif, ouverte ou non au public;
+- e)  corps-mort, tout type d’amarrage au large, qui n’a pas d’accès à un quai;
+- f)   digue nord du Port-Noir/SNG, la digue nord qui sépare les installations de Genève-Plage et de la Société nautique de Genève (SNG);
+- g)  zone riveraine intérieure, le plan d’eau s’étendant jusqu’à 150 m de la rive;
+- h)  zone riveraine extérieure, le plan d’eau s’étendant au-delà de la zone riveraine intérieure jusqu’à une distance de 300 m, soit de la rive, soit des champs de végétation aquatique situés devant la rive ou des constructions édifiées dans l’eau.
+
+### Art. 3 Compétences <a id="art-3"></a>
 
 Le Conseil d’Etat est compétent pour :
 
 - a)  interdire ou restreindre la navigation;
 - b)  limiter le nombre de bateaux admis sur une voie d’eau;
-- c)  éditer des prescriptions sur la sécurité de la navigation ou la protection de l'environnement;
-- d)  proposer au Conseil fédéral les services ou les personnes chargées des expertises;
+- c)  édicter des prescriptions sur la protection de l’environnement, sur la sécurité de la navigation et sur d’éventuels conflits d’usages du plan d’eau, notamment avec les activités nautiques et la baignade;
+- d)  proposer au Conseil fédéral les personnes ou les services chargés des expertises;
 - e)  prendre position au sujet des dispositions relatives aux concessions et aux autorisations pour le transport régulier et professionnel par bateau;
 - f)   donner les préavis requis par le Conseil fédéral.
 
-### Art. 3 Commission des ports <a id="art-3"></a>
+### Art. 4 Délégation de compétences <a id="art-4"></a>
 
-<sup>1</sup> Sous la désignation de « commission des ports » est constitué un organe consultatif, chargé de donner son avis sur les questions techniques concernant la rade et les aménagements des ports dans les eaux genevoises. En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé concerné. Si nécessaire, les exceptions sont définies par ladite commission.<sup>(4)</sup>
+<sup>1</sup> L’autorité compétente peut déléguer certaines compétences de gestion des ports aux communes ou groupements intercommunaux qui le souhaitent.
 
-<sup>2</sup> Le Conseil d'Etat définit par voie réglementaire la composition et le mode de fonctionnement de la commission.
+<sup>2</sup> Afin de permettre aux communes ou groupements intercommunaux d’assurer une gestion de proximité des ports, l’autorité compétente peut leur déléguer, par convention, des compétences dans le domaine de l’entretien courant des ports, soit notamment :
 
-## Chapitre II Exercice de la navigation sur le lac et les cours d'eau
+- a)  la gestion de l’accueil;
+- b)  la gestion des déchets; ou
+- c)  la gestion des éventuelles installations sanitaires.
 
-### Art. 4 Limites de la vitesse des bateaux à moteur <a id="art-4"></a>
+<sup>3</sup> Afin de permettre aux communes ou groupements intercommunaux d’assurer une gestion largement autonome des ports, l’autorité compétente peut leur déléguer, par concession, en sus des compétences énumérées à l’alinéa 2, les compétences suivantes :
 
-Sous réserve des prescriptions spéciales ou signalées, la vitesse maximale des bateaux à moteur est limitée à :
+- a)  la délivrance des autorisations d’amarrage, dans le respect des conditions fixées à l’article 11, alinéas 1 à 6, de la présente loi;
+- b)  la gestion des places d’amarrage au sein d’un port, en particulier les échanges de places et de corpsmorts;
+- c)  le prélèvement des émoluments et redevances, dans les limites fixées aux articles 12 et 13 de la présente loi;
+- d)  la surveillance des infrastructures portuaires, ainsi que des bateaux qui y sont amarrés;
+- e)  l’entretien courant des infrastructures portuaires (y compris le dragage et le faucardage), hors des jetées, des enrochements et de la signalisation liée à la navigation;
+- f)   la fourniture et l’entretien des systèmes d’amarrage (chaînes, bouées d’amarrage et corps-morts);
+- g)  la gestion des éventuelles grues;
+- h)  le développement de certaines infrastructures portuaires (électricité, eau, extensions d’estacades, etc.); et
+- i)   l’adoption des mesures administratives prévues par la présente loi.
 
-- a)  10 km/h sur les plans d’eau s’étendant jusqu’à 300 m de la rive et des ouvrages de protection des ports, sauf pour les bateaux remorquant des skieurs nautiques sur les plans d’eau réservés spécialement à cet effet;
-- b)  30 km/h au maximum sur le plan d’eau situé à plus de 300 m des rives et des jetées des ports des Eaux- Vives et des Pâquis, en aval d’une ligne tirée du monument du Port-Noir au débarcadère de la Perle-du- Lac;
+<sup>4</sup> Les concessions ou les conventions conclues avec les communes ou groupements intercommunaux précisent notamment les compétences déléguées, les modes de financement et de contrôle, ainsi que la durée de la délégation de compétence et ses motifs de dénonciation. Les concessions sont octroyées conformément à la loi sur l’occupation des eaux publiques, du 19 septembre 2008, applicable par analogie.
+
+### Art. 5 Commission de la navigation et des ports <a id="art-5"></a>
+
+<sup>1</sup> Une commission de la navigation et des ports est instituée, laquelle est notamment composée des représentants des communes riveraines du lac désignées par l’Association des communes genevoises, ainsi que de ceux des fédérations, associations ou organisations intéressées à l’aménagement des ports.
+
+<sup>2</sup> La commission est compétente pour proposer toute mesure technique de développement des infrastructures portuaires et autres aménagements nautiques dans les eaux genevoises.
+
+<sup>3</sup> Le Conseil d’Etat définit par voie réglementaire la composition et le mode de fonctionnement de la commission.
+
+## Chapitre II Exercice de la navigation sur le lac et les cours d’eau
+
+### Art. 6 Limites de la vitesse des bateaux à moteur <a id="art-6"></a>
+
+<sup>1</sup> Dans les ports, aux approches des estacades et dans les passes, les bateaux à moteur doivent régler leur vitesse afin d’éviter de créer des remous ou un effet de succion qui soient de nature à causer des dommages à des bateaux en stationnement ou en mouvement ou à des ouvrages, sans tomber toutefois au-dessous de la vitesse nécessaire pour gouverner avec sécurité.
+
+<sup>2</sup> Sous réserve des prescriptions spéciales, signalées ou réglementaires, la vitesse maximale des bateaux à moteur est limitée à :
+
+- a)  10 km/h sur les plans d’eau s’étendant dans les zones riveraines intérieure et extérieure, sauf pour les bateaux remorquant des skieuses et des skieurs nautiques sur les plans d’eau réservés spécialement à cet effet;
+- b)  30 km/h au maximum sur le plan d’eau situé à plus de 300 m des rives, en aval d’une ligne tirée de la digue nord du Port-Noir/SNG au débarcadère de la Perle-du-Lac;
 - c)  10 km/h au maximum sur tous les cours d’eau;
 - d)  15 km/h au maximum sur tous les cours d’eau pour les bateaux à moteur des entreprises de navigation concessionnaires et autorisées (ci-après : entreprises de navigation).
 
-### Art. 5 Limite et adaptation de la vitesse dans les ports <a id="art-5"></a>
-
-Aux approches des estacades et dans les passes, les bateaux doivent régler leur vitesse afin d'éviter de créer des remous ou un effet de succion qui soient de nature à causer des dommages à des bateaux en stationnement ou en mouvement ou à des ouvrages, sans tomber toutefois au-dessous de la vitesse nécessaire pour gouverner avec sécurité.
-
-### Art. 6 Navigation sous les ponts <a id="art-6"></a>
+### Art. 7 Navigation sous les ponts <a id="art-7"></a>
 
 <sup>1</sup> Sous les arches des ponts, la navigation peut être restreinte et réglée par panneaux.
 
-<sup>2</sup> Sont réservées les autorisations spéciales accordées par l'autorité compétente.
+<sup>2</sup> Sont réservées les autorisations spéciales accordées par l’autorité compétente.
 
-### Art. 7 Ski nautique, planches à voile et engins volants <a id="art-7"></a>
+### Art. 8 Ski nautique, bateaux à pagaie, planches à voile, kitesurfs et engins analogues <a id="art-8"></a>
 
-<sup>1</sup> La pratique du ski nautique est interdite sur les cours d’eau, dans la zone riveraine et sur les eaux du lac s’étendant en aval d’une ligne tirée du monument du Port-Noir au débarcadère de la Perle-du-Lac, à l’exception des plans d’eau réservés spécialement à cet effet.
+<sup>1</sup> La pratique du ski nautique est interdite sur les cours d’eau, dans les zones riveraines et sur les eaux du lac s’étendant en aval d’une ligne tirée de la digue nord du Port-Noir/SNG au débarcadère de la Perle-du-Lac, à l’exception des plans d’eau réservés spécialement à cet effet.
 
-<sup>2</sup> La navigation des planches à voile est interdite sur les cours d’eau, sur les eaux du lac en aval de la ligne mentionnée à l’alinéa 1 et aux abords des débarcadères.
+<sup>2</sup> La navigation des bateaux à pagaie, notamment le stand-up paddle, et des planches à voile est interdite sur les eaux du lac s’étendant en aval de la ligne mentionnée à l’alinéa 1 et aux abords des débarcadères, à l’exception des plans d’eau réservés spécialement à cet effet.
 
-<sup>3</sup> La navigation des engins tirés par un cerf-volant (Kite Surf) est interdite sur les eaux du lac en aval d'une ligne Vengeron-Tour-Carrée.
+<sup>3</sup> Les conditions permettant d’admettre une exception au sens des alinéas 1 et 2 sont fixées par voie réglementaire. Elles tiennent notamment compte des aspects sécuritaires tant pour la personne navigante que les autres usagers du lac et des caractéristiques physiques des sites envisagés.
 
-<sup>4</sup> Sauf dérogation, le remorquage simultané de plus de 2 skieurs nautiques et celui d’engins volants sont interdits.
+<sup>4</sup> La navigation des engins tirés par un cerf-volant (kitesurf) est interdite sur les eaux du lac en aval d’une ligne Vengeron-Tour-Carrée et aux abords des débarcadères.
 
-### Art. 8 Rhône, retenue de Verbois et autres cours d’eau <a id="art-8"></a>
+<sup>5</sup> Le remorquage simultané de plus de 2 personnes pratiquant le ski nautique et celui d’engins volants ou autres engins tractés sont interdits, sauf dérogations fixées par voie réglementaire.
 
-<sup>1</sup> La navigation sur le Rhône, entre le pont du Mont-Blanc et la signalisation à l'aval du barrage de régulation des eaux du lac (Seujet) est interdite, sauf pour les bateaux :
+### Art. 9 Rhône, retenue de Verbois et autres cours d’eau <a id="art-9"></a>
+
+<sup>1</sup> La navigation sur le Rhône, entre le pont du Mont-Blanc et la signalisation à l’aval du barrage de régulation des eaux du lac (Seujet), est interdite, sauf pour les bateaux :
 
 - a)  des entreprises de navigation;
-- b)  dont le détenteur est au bénéfice d’une autorisation;
-- c)  des services officiels.
+- b)  des services officiels.
 
 <sup>2</sup> Sont réservées les autorisations spéciales.
 
-<sup>3</sup> La navigation est également interdite à l'amont et à l'aval immédiats des barrages de Verbois et de Chancy- Pougny, dans les zones dûment signalées et qui seront précisées par voie réglementaire.
+<sup>3</sup> La navigation est également interdite à l’amont et à l’aval immédiats des barrages de Verbois et de Chancy- Pougny, dans les zones dûment signalées et qui sont précisées par voie réglementaire.
 
-<sup>4</sup> Sur les autres cours d’eau, elle est libre dans les limites des présentes dispositions et de la législation sur la faune et la pêche.
+<sup>4</sup> Dans les limites des présentes dispositions et de la législation sur la faune et la pêche, la navigation est autorisée uniquement sur le Rhône et l’Arve, sauf dérogation.
 
-### Art. 9 Navigation interdite <a id="art-9"></a>
+### Art. 10 Navigation interdite <a id="art-10"></a>
 
-<sup>1</sup> La navigation au moyen de bateaux et d’autres types d’embarcations sans moteur, de voiliers non lestés, de bateaux de louage, pilotés par d’autres personnes que les loueurs ou leur personnel, est interdite sur les eaux s’étendant entre la jetée des Pâquis et du Jet d’eau, les quais et le pont du Mont-Blanc. Des dérogations peuvent être accordées par l'autorité aux personnes devant rejoindre leur bateau au moyen d'une annexe.
+<sup>1</sup> La navigation au moyen de bateaux et d’autres types d’embarcations sans moteur, de bateaux de louage dont la conduite ne nécessite pas de permis de conduire, pilotés par d’autres personnes que les loueuses ou loueurs ou leur personnel, est interdite sur les eaux s’étendant en aval de la ligne tirée entre la jetée des Pâquis et la jetée du Jet d’eau. Des dérogations peuvent être accordées par l’autorité compétente.
 
-<sup>2</sup> La navigation peut être provisoirement interdite pour des raisons de sécurité ou d'intérêt public, notamment dans le périmètre des organisations internationales ou diplomatiques.
+<sup>2</sup> La navigation peut être provisoirement interdite pour des raisons de sécurité ou en raison d’un autre intérêt public, notamment dans le périmètre des organisations internationales ou diplomatiques.
 
 ## Chapitre III Amarrage, dépôt et stationnement des bateaux
 
-### Art. 10 Places d’amarrage <a id="art-10"></a>
+### Art. 11 Places d’amarrage <a id="art-11"></a>
 
-<sup>1</sup> L’amarrage et le dépôt de bateaux dans les eaux genevoises et sur le domaine public, le long des rives, sont subordonnés à une autorisation « à bien plaire », personnelle et intransmissible.
+<sup>1</sup> L’amarrage et le dépôt de bateaux dans les eaux genevoises et sur le domaine public le long des rives sont subordonnés à une autorisation « à bien plaire », personnelle et intransmissible sauf exception définie par voie réglementaire.
 
-<sup>2</sup> Les autorisations sont en priorité attribuées aux détenteurs de bateaux domiciliés dans le canton.
+<sup>2</sup> Les autorisations sont en priorité délivrées aux détentrices et détenteurs de bateaux domiciliés dans le canton, aux conditions qui sont fixées par voie réglementaire. Des distinctions peuvent être effectuées entre les plaisancières et plaisanciers et les professionnelles et professionnels.
 
-<sup>3</sup> Afin d'assurer une occupation rationnelle des ports, et notamment d'adapter les places d'amarrage aux dimensions des bateaux, l'autorité compétente peut, en cas de nécessité et après avoir consulté les propriétaires des bateaux, procéder ou faire procéder à des échanges de places.
+<sup>3</sup> Pour les plaisancières et les plaisanciers, les autorisations sont délivrées selon une liste d’attente cantonale des places d’amarrage, administrée de manière centralisée pour l’ensemble du canton. Les modalités d’administration de cette liste d’attente sont fixées par voie réglementaire.
 
-### Art. 11 Emoluments et redevances <a id="art-11"></a>
+<sup>4</sup> Afin d’assurer une occupation rationnelle des ports, l’autorité compétente peut réserver une part des places d’amarrage aux activités professionnelles.
 
-<sup>1</sup> Les autorisations « à bien plaire » ne sont délivrées que contre paiement d'un émolument administratif et d'une redevance annuelle.
+<sup>5</sup> De même, notamment afin d’adapter les places d’amarrage aux dimensions des bateaux, l’autorité compétente ou le concessionnaire peut, en cas de nécessité et après avoir informé les détentrices et détenteurs de bateaux, procéder ou faire procéder à des échanges de places et de corps-morts.
 
-<sup>2</sup> Les redevances annuelles ne sont ni fractionnables, ni remboursables; elles sont dues pour l'année entière même si l'occupation n'a subsisté qu'une partie de l'année.
+<sup>6</sup> L’autorité compétente ou le concessionnaire peut refuser l’amarrage des bateaux qui dépassent la capacité d’usage des installations portuaires existantes, que ce soit au sein d’un port ou en corps-morts.
 
-<sup>3</sup> Le montant de l'émolument administratif varie de 20 francs à 500 francs en fonction de la complexité ou de la durée d'examen du dossier.
+### Art. 12 Emoluments et redevances <a id="art-12"></a>
 
-<sup>4</sup> Le montant des redevances annuelles est fixé par le Conseil d’Etat par voie réglementaire et varie, hors indexation :<sup>(3)</sup> a)  entre 46 francs et 60 francs par m<sup>2</sup>, en fonction des dimensions globales des bateaux, pour les places d’amarrage sur le lac;<sup>(3)</sup>
+<sup>1</sup> Les autorisations « à bien plaire » ne sont délivrées que contre paiement d’un émolument administratif et d’une redevance annuelle.
 
-- b)  entre 100 francs et 200 francs pour les amarrages sur les cours d'eau;
-- c)  entre 26 francs et 60 francs par m<sup>2</sup>, en fonction des dimensions globales des bateaux, pour les places d’amarrage sur corps-morts;<sup>(3)</sup>
-- d)  entre 200 francs et 300 francs pour les places à terre;
-- e)  entre 50 francs et 200 francs pour les emplacements pour les planches à voile.
+<sup>2</sup> Les redevances annuelles sont calculées prorata temporis en fonction de la durée d’autorisation d’occupation de la place d’amarrage ou de dépôt.
 
-<sup>5</sup> Lorsque les chaînes et les corps-morts sont fournis par le bénéficiaire, le montant de la redevance est réduit.
+<sup>3</sup> Le montant de l’émolument administratif varie de 20 francs à 500 francs en fonction de la complexité ou de la durée d’examen du dossier.
 
-<sup>6</sup> Les services connexes, tels que la fourniture d'électricité, sont facturés séparément.
+<sup>4</sup> Le montant des redevances annuelles est fixé par le Conseil d’Etat de manière harmonisée pour l’ensemble du territoire du canton par arrêté, après consultation des communes riveraines du lac et des groupements intercommunaux bénéficiaires d’une concession en application de l’article 4, alinéa 3, et en tenant compte des diverses charges et investissements réalisés pour la gestion des ports.
 
-### Art. 12 Indexation <a id="art-12"></a>
+<sup>5</sup> Le montant des redevances annuelles varie, hors TVA :
 
-<sup>1</sup> Les tarifs et redevances pour l'amarrage ou le dépôt de bateaux sont indexés tous les 2 ans selon l’indice genevois des prix à la consommation, l’indice de base étant celui de 2005. L’indexation se fait en début d’année, pour les années concernées, et l’indice de référence est celui de novembre de l’année précédente.
+- a)   entre 45 francs et 70 francs par m<sup>2</sup>, en fonction des dimensions globales de la place, pour les places d’amarrage sur le lac et les cours d’eau, et au minimum 150 francs par bateau;
+- b)   entre 26 francs et 60 francs par m<sup>2</sup>, en fonction des dimensions globales des bateaux, pour les places d’amarrage sur corps-morts;
+- c)   entre 200 francs et 300 francs pour les places à terre;
+- d)   entre 50 francs et 200 francs pour les emplacements sur râteliers;
+- e)   entre 74 francs et 150 francs par semaine pour les places de travail à terre (dépôt provisoire).
 
-<sup>2</sup> Le calcul de l'indexation se fait en multipliant le quotient des deux indices (indice de référence divisé par indice de base) par le montant total de la redevance et en arrondissant le résultat au franc.
+<sup>6</sup> Lorsque les chaînes et les corps-morts sont fournis par les bénéficiaires, le montant de la redevance est réduit.
 
-### Art. 13 Dépôt provisoire et redevance <a id="art-13"></a>
+<sup>7</sup> Les services connexes, tels que la fourniture d’électricité, sont facturés séparément.
 
-<sup>1</sup> Les particuliers peuvent obtenir une autorisation de déposer temporairement leurs bateaux, chars et bers, sur les quais marchands des Eaux-Vives et des Pâquis, en dehors des dates fixées pour l'hivernage des bateaux.
+### Art. 13 Augmentation du montant des redevances annuelles <a id="art-13"></a>
 
-<sup>2</sup> Les places de dépôt provisoire sont soumises au paiement d'une redevance fixée en fonction de la durée du dépôt.
+<sup>1</sup> Lorsque des investissements sont effectués en vue d’améliorer notablement l’équipement des ports, le montant des redevances des places d’amarrage fixé conformément à l’article 12 peut être majoré jusqu’à 30% au maximum.
 
-### Art. 14 Interdiction d'amarrage, de stationnement et d'accès <a id="art-14"></a>
+<sup>2</sup> Le Conseil d’Etat, après consultation des communes riveraines du lac et des groupements intercommunaux bénéficiaires d’une concession en application de l’article 4, alinéa 3, détermine si les investissements considérés justifient l’augmentation des redevances. Il tient compte des méthodes de calcul et des modalités qui sont définies par voie réglementaire.
 
-<sup>1</sup> Il est interdit d'amarrer des bateaux :
+### Art. 14 Indexation <a id="art-14"></a>
+
+<sup>1</sup> Les tarifs et redevances pour l’amarrage ou le dépôt de bateaux sont indexés régulièrement selon l’indice genevois des prix à la consommation, l’indice de base étant celui de 2025. L’indexation se fait en début d’année, pour les années concernées, et l’indice de référence est celui de septembre de l’année précédente.
+
+<sup>2</sup> Le calcul de l’indexation se fait en multipliant le quotient des 2 indices (indice de référence divisé par indice de base) par le montant total de la redevance et en arrondissant le résultat au franc.
+
+### Art. 15 Autres autorisations et redevance <a id="art-15"></a>
+
+<sup>1</sup> Les détentrices et détenteurs peuvent obtenir une autorisation de déposer temporairement leurs bateaux, chars et bers, à terre, sur les lieux désignés à cet effet, en dehors des dates fixées pour l’hivernage des bateaux.
+
+<sup>2</sup> Les places d’amarrage disponibles en cours d’année peuvent faire l’objet d’une attribution provisoire de courte durée, non renouvelable, au maximum pour 3 mois sur une saison.
+
+<sup>3</sup> Les détentrices et détenteurs peuvent obtenir une autorisation d’amarrer leurs bateaux sur des places « visiteurs » désignées comme telles pour une durée limitée.
+
+<sup>4</sup> Ces autorisations sont soumises à des modalités spécifiques, fixées par voie réglementaire, et au paiement d’une redevance, fixée par voie d’arrêté, en fonction notamment de la durée du dépôt ou de l’amarrage.
+
+### Art. 16 Interdiction d’amarrage, de stationnement et d’accès <a id="art-16"></a>
+
+<sup>1</sup> Il est interdit d’amarrer, même temporairement :
 
 - a)  aux chaînes de sauvetage placées le long des quais;
-- b)  aux ouvrages et installations d'utilité publique;
+- b)  aux ouvrages et installations d’utilité publique;
 - c)  aux débarcadères réservés aux entreprises de navigation;
+- d)  aux bouées ou balises de signalisation.
 
-<sup>2</sup> Il est interdit de stationner :
+<sup>2</sup> Il est interdit de stationner (en quittant le bateau) :
 
-- a)  à l'extrémité des estacades;
-- b)  aux bouées bleues portant l’inscription « gréement », placées dans les ports ou à proximité de ceux-ci, ainsi qu’à toute bouée ou balise de signalisation;
-- c)  sur les cours d'eau autres que le Rhône;
+- a)  à l’extrémité des estacades;
+- b)  aux bouées bleues portant l’inscription « gréement », placées dans les ports ou à proximité de ceux-ci;
+- c)  sur les cours d’eau autres que le Rhône;
 - d)  dans les ports et leurs abords, sauf aux endroits réservés à cet effet.
 
-<sup>3</sup> Il est interdit de s'ancrer dans les ports, y compris dans la rade, en aval des jetées des Pâquis et du jet d'eau.
+<sup>3</sup> Il est interdit :
 
-<sup>4</sup> Seuls les ayants droit ont l'autorisation d'accéder aux pontons.
+- a)  d’ancrer dans les ports, y compris dans la rade, en aval des jetées des Pâquis et du Jet d’eau;
+- b)  d’ancrer dans les zones riveraines situées en aval d’une ligne tirée de la digue nord du Port-Noir/SNG au débarcadère de la Perle-du-Lac.
 
-### Art. 15 Responsabilité <a id="art-15"></a>
+<sup>4</sup> L’accès aux pontons est interdit sauf pour les ayants droit.
 
-L'Etat de Genève décline toute responsabilité pour les dommages de toute nature qui pourraient atteindre les bénéficiaires ou leurs ayants droit par le fait de tiers ou de cas fortuits, tels que vols, détériorations, intempéries.
+### Art. 17 Responsabilité <a id="art-17"></a>
 
-### Art. 16 Caducité et retrait de l'autorisation <a id="art-16"></a>
+L’Etat de Genève décline toute responsabilité pour les dommages de toute nature qui pourraient atteindre les bénéficiaires ou leurs ayants droit par le fait de tiers ou de cas fortuits, tels que vols, détériorations ou intempéries.
 
-<sup>1</sup> Le défaut de paiement de la redevance annuelle entraîne de plein droit la caducité de l'autorisation.
+### Art. 18 Caducité et retrait de l’autorisation <a id="art-18"></a>
 
-<sup>2</sup> Les autorisations d'amarrage ou de dépôt peuvent également être retirées :
+<sup>1</sup> Le défaut de paiement de la redevance annuelle entraîne de plein droit la caducité de l’autorisation.
 
-- a)  en cas de violation des prescriptions de police de la navigation;
+<sup>2</sup> Les autorisations d’amarrage ou de dépôt peuvent également être retirées :
+
+- a)  en cas de violation des prescriptions de la police de la navigation et des gardes-ports;
 - b)  en cas de non-conformité du bateau;
 - c)  en cas de mise en fourrière du bateau;
-- d)  en cas de retrait ou d'annulation du permis de navigation;
-- e)  lorsque le bénéficiaire ne peut être atteint;
-- f)   lorsque les conditions de la délivrance de l'autorisation ne sont plus remplies.
+- d)  en cas de retrait ou d’annulation du permis de navigation;
+- e)  lorsque la ou le bénéficiaire ne peut être atteint dans un délai raisonnable;
+- f)   lorsque les conditions de la délivrance de l’autorisation ne sont plus remplies;
+- g)  lorsque la ou le bénéficiaire enfreint de manière grave ou répétée la présente loi, les dispositions réglementaires ou les directives en la matière;
+- h)  lorsque la ou le bénéficiaire a induit l’autorité compétente en erreur ou a omis de la renseigner de manière complète.
 
-## Chapitre IV Conducteurs de bateaux et bateaux
+## Chapitre IV Bateaux, conductrices et conducteurs
 
-### Section 1 Permis de conduire et de navigation
+### Art. 19 Permis de conduire les bateaux <a id="art-19"></a>
 
-#### Art. 17 Permis de conduire les bateaux <a id="art-17"></a>
+Toute personne qui conduit un bateau doit répondre aux conditions fixées par la loi fédérale et l’ordonnance fédérale et être, selon les catégories qui l’imposent, détentrice d’un permis de conduire des bateaux.
 
-Tout conducteur de bateau doit répondre aux conditions fixées par la loi fédérale et son ordonnance d'application et être, en principe, détenteur d'un permis de conduire les bateaux.
+### Art. 20 Permis de navigation <a id="art-20"></a>
 
-#### Art. 18 Permis de navigation <a id="art-18"></a>
+<sup>1</sup> Les bateaux doivent être munis de permis de navigation et de signes distinctifs, conformément aux prescriptions de la loi fédérale.
 
-Les bateaux doivent être munis de permis de navigation et de signes distinctifs. Ils sont répertoriés dans un registre.
+<sup>2</sup> Ils sont répertoriés dans un registre.
 
-#### Art. 19 Refus et retrait <a id="art-19"></a>
+### Art. 21 Refus et retrait <a id="art-21"></a>
 
-<sup>1</sup> Des décisions de refus ou de retrait de permis de conduire et de navigation sont prononcées lorsque les conditions de leur délivrance ne sont plus remplies ou s'il existe un motif prévu par la loi fédérale.
+<sup>1</sup> Des décisions de refus ou de retrait de permis de conduire et de navigation sont prononcées lorsque les conditions de leur délivrance ne sont plus remplies ou s’il existe un motif prévu par la loi.
 
 <sup>2</sup> Sont réservées les attributions spéciales de la police telles que prévues par la loi fédérale.
 
-#### Art. 20 Autorisations pour bateaux étrangers <a id="art-20"></a>
+### Art. 22 Autorisations pour bateaux étrangers <a id="art-22"></a>
 
-Les détenteurs de bateaux habituellement stationnés à l'étranger doivent être au bénéfice d'une autorisation pour la mise à l’eau du bateau.
-
-#### Section 2<sup>(7)</sup>
-
-#### [Art. 21, 22]<sup>(7)</sup> <a id="art-21"></a> <a id="art-22"></a>
+Les détentrices et détenteurs de bateaux habituellement stationnés à l’étranger doivent être au bénéfice d’une autorisation pour la mise à l’eau du bateau.
 
 ## Chapitre V Usages particuliers
 
@@ -212,22 +273,24 @@ Aucune course de bateaux à moteur, régate, fête ou autre manifestation nautiq
 
 #### Art. 24 Conditions de l’autorisation <a id="art-24"></a>
 
-L’autorisation peut être accordée si :
+<sup>1</sup> L’autorisation peut être accordée si :
 
 - a)  des atteintes importantes au déroulement normal de la navigation, à la qualité de l’eau, à l’exercice de la pêche ou à l’environnement ne sont pas à craindre ou peuvent être écartées grâce à certaines obligations ou conditions;
-- b)  l’assurance responsabilité civile prescrite a été conclue.
+- b)  l’assurance-responsabilité civile prescrite a été conclue.
 
-#### Art. 25 Bateaux et conducteurs étrangers <a id="art-25"></a>
+<sup>2</sup> Demeurent réservées les prescriptions de la loi sur les manifestations sur le domaine public, du 26 juin 2008.
+
+#### Art. 25 Bateaux, conductrices et conducteurs étrangers <a id="art-25"></a>
 
 <sup>1</sup> Pour les bateaux étrangers, des dérogations à l’obligation de porter des signes distinctifs et d’être au bénéfice d’une autorisation de mise en service peuvent être accordées.
 
-<sup>2</sup> Les bateaux étrangers qui ne sont pas au bénéfice d’un permis de navigation conforme aux dispositions de l’ordonnance peuvent également être admis, sur dérogation, à prendre part à une manifestation.
+<sup>2</sup> Les bateaux étrangers qui ne sont pas au bénéfice d’un permis de navigation conforme aux dispositions de l’ordonnance fédérale peuvent également être admis, sur dérogation, à prendre part à une manifestation.
 
-<sup>3</sup> Cette règle s’applique par analogie aux conducteurs étrangers en ce qui concerne le permis de conduire.
+<sup>3</sup> Cette règle s’applique par analogie aux conductrices et conducteurs étrangers en ce qui concerne le permis de conduire.
 
 #### Art. 26 Dérogations <a id="art-26"></a>
 
-Dans le cadre d’une manifestation nautique autorisée, des dérogations à certaines dispositions relatives à la construction et à l’équipement de bateaux peuvent  être accordées, si la sécurité de la navigation n’en est pas affectée.
+Dans le cadre d’une manifestation nautique autorisée, des dérogations à certaines dispositions relatives à la construction et à l’équipement de bateaux peuvent être accordées, si la sécurité de la navigation n’en est pas affectée.
 
 #### Art. 27 Interdiction ou restriction de navigation et de stationnement <a id="art-27"></a>
 
@@ -237,13 +300,13 @@ La navigation et le stationnement dans la zone où se déroule la manifestation 
 
 <sup>1</sup> L’autorité compétente veille à ce qu’un contrôle particulier de la navigation ait lieu aux abords de la zone occupée par la manifestation.
 
-<sup>2</sup> Au besoin, elle y pourvoit elle-même. Dans ce cas, les frais sont mis à la charge des organisateurs.
+<sup>2</sup> Au besoin, l’autorité compétente y pourvoit elle-même. Dans ce cas, les frais sont mis à la charge des organisatrices et organisateurs.
 
 #### Art. 29 Signalisation <a id="art-29"></a>
 
 <sup>1</sup> L’autorité compétente fixe le lieu et le genre de signaux à installer ou à enlever durant la manifestation.
 
-<sup>2</sup> Les frais sont mis à la charge des organisateurs.
+<sup>2</sup> Les frais sont mis à la charge des organisatrices et organisateurs.
 
 ### Section 2 Transports
 
@@ -255,103 +318,121 @@ Sont soumis à autorisation préalable :
 - b)  le transport de personnes sur des bateaux à marchandises;
 - c)  les convois exceptionnels sur le Rhône.
 
-### Section 3 Louage de bateaux
+### Section 3 Activités professionnelles
 
-#### Art. 31 Autorisation <a id="art-31"></a>
+#### Art. 31 Permission d’exercer une activité professionnelle dans les eaux genevoises <a id="art-31"></a>
 
-<sup>1</sup> Le louage professionnel de bateaux est subordonné à l’octroi d’une autorisation personnelle et intransmissible, délivrée contre paiement d'un émolument administratif variant entre 20 francs et 500 francs en fonction de la complexité ou de la durée du dossier et des redevances annuelles suivantes :
+<sup>1</sup> Toute activité déployée par une professionnelle ou un professionnel au sens de l’article 2, même à titre accessoire, est subordonnée à l’octroi d’une permission d’exercer une activité professionnelle dans les eaux genevoises (ci-après : permission) personnelle et intransmissible, à l’exception des activités liées aux chantiers navals, à la pêche professionnelle et aux entreprises de travaux lacustres soumises à des dispositions spéciales, ainsi qu’aux entreprises de transport professionnel soumises à autorisations fédérales.
 
-- a) débarcadères : par débarcadère de 100 à 200 francs
-- b) perrés et installations : par installation de 175 à 350 francs plus le développement, le m linéaire de 10 à 30 francs
-- c) pour la location : par bateau de 10 à 30 francs
+<sup>2</sup> Un émolument administratif variant entre 100 francs et 800 francs, en fonction de la complexité et de la durée de traitement du dossier, est perçu lors de la délivrance, de la modification et du renouvellement de la permission.
 
-<sup>2</sup> Ces redevances annuelles ne sont ni fractionnables, ni remboursables; elles sont dues pour l'année entière quelle que soit la durée de l'utilisation.
+<sup>3</sup> Une redevance annuelle est également perçue, dont le montant est fixé par arrêté et varie entre 20 francs et 500 francs par embarcation, en fonction de son type et de l’activité concernée.
 
-<sup>3</sup> Les autorisations sont délivrées à titre précaire. Elles peuvent être suspendues, révoquées ou non renouvelées pour des raisons d'intérêt général, sans que le loueur de bateaux puisse prétendre à une indemnité quelconque.
+<sup>4</sup> L’autorité compétente peut renoncer à prélever ces redevances annuelles pour des activités sans but lucratif et relatives à des projets d’intérêt général.
+
+<sup>5</sup> La permission est accordée à titre précaire et peut être refusée, soumise à conditions ou retirée, en tout temps, sans indemnité, pour de justes motifs, notamment si l’intérêt général l’exige.
 
 #### Art. 32 Conditions <a id="art-32"></a>
 
-<sup>1</sup> L’autorisation est accordée si le requérant :
+<sup>1</sup> Peuvent en priorité requérir une permission les personnes physiques ayant l’exercice des droits civils et les personnes morales dont le domicile ou le siège est situé dans le canton de Genève.
 
-- a)  a l’exercice de ses droits civils;
-- b)  a des antécédents et une moralité offrant des garanties suffisantes;
-- c)  est familiarisé avec les conditions de navigation dans la région où ses bateaux sont à la disposition du public;
-- d)  établit que sa responsabilité civile est couverte par une assurance conforme aux exigences posées.
+<sup>2</sup> Si l’activité concernée requiert l’exploitation de bateaux enregistrés auprès de l’office cantonal des véhicules, la permission ne peut être accordée qu’à la détentrice ou au détenteur. Dans tous les cas, toute personne qui bénéficie d’une permission doit exploiter personnellement et effectivement l’activité concernée.
 
-<sup>2</sup> L’autorité peut fixer d’autres conditions justifiées par les circonstances.
+<sup>3</sup> La permission est attribuée pour une durée déterminée, selon une procédure d’appel à candidature dont les modalités sont fixées par voie réglementaire. Elle peut être renouvelée.
+
+<sup>4</sup> Toute personne qui bénéficie d’une permission doit, au surplus :
+
+- a)  être détentrice d’une place d’amarrage et/ou de stockage compatible avec les exigences liées à son activité;
+- b)  être au bénéfice d’un permis de conduire correspondant aux exigences liées à son activité; pour les personnes morales, la gérante ou le gérant doit être au bénéfice du permis de conduire;
+- c)  être au bénéfice d’une assurance-responsabilité civile, conforme aux exigences posées par l’activité concernée;
+- d)  donner des garanties de solvabilité suffisantes.
+
+<sup>5</sup> L’autorité compétente peut prévoir des conditions complémentaires, justifiées par les circonstances particulières de chaque cas d’espèce.
 
 #### Art. 33 Modalités <a id="art-33"></a>
 
-L’autorisation mentionne les conditions auxquelles elle est soumise, ainsi que le nombre, le type et le numéro de contrôle des bateaux que son titulaire loue.
+La permission mentionne les conditions auxquelles elle est soumise, ainsi que l’activité professionnelle concernée et toutes les indications utiles, notamment le nombre, le type d’embarcation et le numéro d’immatriculation des bateaux.
 
 #### Art. 34 Obligations <a id="art-34"></a>
 
-<sup>1</sup> Les loueurs de bateaux ont l’obligation d’indiquer à leurs clients, notamment les endroits où la navigation est interdite ou dangereuse, les limitations de vitesse et les particularités locales.
+<sup>1</sup> Toute personne qui bénéficie d’une permission a l’obligation d’indiquer à ses utilisatrices et utilisateurs, notamment, les endroits où la navigation est interdite ou dangereuse, les limitations de vitesse et les particularités locales.
 
-<sup>2</sup> L’autorité compétente peut exiger des loueurs de bateaux la tenue d’un registre sur lequel figurent le nom et le domicile des personnes auxquelles ils ont loué des embarcations sans batelier.
+<sup>2</sup> Elle doit tenir un registre sur lequel figurent le nom et le domicile de ses utilisatrices et utilisateurs ainsi qu’un contact utile.
 
-<sup>3</sup> Les loueurs de bateaux ont l’obligation de coopérer, au moyen de tout leur matériel, avec les services officiels de sauvetage.
+<sup>3</sup> Elle a l’obligation de transmettre chaque année à l’autorité compétente le nombre et l’immatriculation éventuelle de ses bateaux, pédalos, planches ou autres embarcations.
 
-<sup>4</sup> En cas de sinistre, ils sont tenus de porter immédiatement secours, même lorsque aucun de leurs bateaux ne navigue à ce moment-là.
+<sup>4</sup> Elle a l’obligation de coopérer, au moyen de tout son matériel, avec les services officiels de sauvetage et, en cas de sinistre, de porter immédiatement secours, même lorsqu’aucun de ses bateaux ne navigue à ce momentlà.
 
-#### Art. 35 Bateliers <a id="art-35"></a>
+#### Art. 35 Retrait de la permission <a id="art-35"></a>
 
-Les bateliers doivent être âgés de 18 ans révolus, savoir nager et être titulaires d'un permis de conduire pour bateaux de la catégorie utilisée.
+La permission peut être retirée :
 
-#### Art. 36 Retrait de l’autorisation <a id="art-36"></a>
-
-Les autorisations de louage de bateaux peuvent être retirées :
-
-- a)  en cas de défaut de paiement de l'émolument ou de la redevance annuelle;
-- b)  lorsque les conditions de sa délivrance ne sont plus remplies;
-- c)  en cas de violation des prescriptions de police de la navigation.
+- a)  en cas de défaut de paiement de l’émolument ou de la redevance annuelle;
+- b)  lorsque les conditions de sa délivrance ne sont plus remplies, notamment en cas de détournement de l’usage pour lequel elle a été délivrée;
+- c)  en cas de violation des règles de navigation;
+- d)  en cas de non-exploitation prolongée d’au moins 1 année, sauf exception.
 
 ## Chapitre VI Mesures administratives
 
-### Art. 37 Remise en état <a id="art-37"></a>
+### Art. 36 Remise en état <a id="art-36"></a>
 
-<sup>1</sup> L'autorité compétente peut ordonner la réparation ou la mise en conformité des amarres, amortisseurs ou pare-battages.
+<sup>1</sup> L’autorité compétente peut ordonner la réparation ou la mise en conformité du bateau, de son amarrage et de toute installation portuaire.
 
-<sup>2</sup> Elle notifie à l'intéressé, par lettre recommandée, les mesures qu'elle ordonne et fixe un délai pour leur exécution, à moins qu'elle n'invoque l'urgence.
+<sup>2</sup> Elle peut également décider le retrait ou le démontage de toute installation non autorisée sur les estacades et dans les infrastructures portuaires.
 
-### Art. 38 Travaux d'office <a id="art-38"></a>
+<sup>3</sup> Elle notifie à la personne concernée les mesures qu’elle ordonne et fixe un délai pour leur exécution, qui peut être réduit à 24 heures en cas d’urgence.
 
-<sup>1</sup> En cas d'urgence, les mesures qui n'ont pas été exécutées dans les 24 heures qui suivent la notification sont entreprises d'office.
+### Art. 37 Travaux d’office <a id="art-37"></a>
 
-<sup>2</sup> Dans les autres cas, si le délai d'exécution est expiré sans résultat, l'autorité impartit un nouveau délai de 5 jours au minimum. A l'échéance, si l'intéressé ne s'est toujours pas exécuté, les mesures sont entreprises d'office.
+<sup>1</sup> Lorsque la remise en état n’intervient pas dans le délai fixé, l’autorité compétente octroie un ultime délai de 5 jours au minimum. Si, à l’échéance de ce délai, la remise en état n’a toujours pas été effectuée, les travaux sont entrepris d’office.
 
-<sup>3</sup> Les travaux d'office sont exécutés aux frais, risques et périls du détenteur ou du propriétaire.
+<sup>2</sup> Sans remise en état à l’échéance du délai de 24 heures pour les cas d’urgence ou en cas de dommage imminent, les travaux sont entrepris d’office. Les personnes concernées sont informées dans les meilleurs délais.
 
-### Art. 39 Entraves à la navigation <a id="art-39"></a>
+<sup>3</sup> Les travaux d’office sont exécutés aux frais, risques et périls des détentrices ou détenteurs ou des propriétaires.
 
-<sup>1</sup> L'autorité compétente peut faire enlever, aux frais du détenteur ou du propriétaire, lorsque ceux-ci ne le font pas dans le délai imparti, les bateaux échoués, coulés ou inaptes à la navigation, ainsi que les autres objets qui entravent ou mettent en danger la navigation.
+<sup>4</sup> En cas de travaux d’office, l’autorité compétente peut, en sus des frais, infliger aux personnes physiques ou morales concernées une amende administrative de 60 000 francs au maximum.
 
-<sup>2</sup> Sont réservées les dispositions de la législation sur la pêche.
+### Art. 38 Enlèvement de bateaux ou autres objets <a id="art-38"></a>
 
-### Art. 40 Mise en fourrière des bateaux <a id="art-40"></a>
+<sup>1</sup> L’autorité compétente peut faire enlever, aux frais des détentrices ou détenteurs ou des propriétaires, les bateaux échoués, coulés ou inaptes à la navigation, ainsi que les autres objets qui entravent ou mettent en danger la navigation.
 
-<sup>1</sup> Est emmené à la fourrière, sur ordre de la police, aux frais, risques et périls de son détenteur ou de son propriétaire, tout bateau qui :
+<sup>2</sup> En cas d’enlèvement, l’autorité compétente peut, en sus des frais, infliger aux personnes physiques ou morales concernées une amende administrative de 60 000 francs au maximum.
+
+### Art. 39 Saisie des bateaux <a id="art-39"></a>
+
+<sup>1</sup> Lorsque la conductrice ou le conducteur d’un bateau se trouve en état d’ébriété ou d’incapacité de conduire et qu’aucune accompagnante ou aucun accompagnant ne peut reprendre la course, la police peut saisir le bateau aux frais, risques et périls des détentrices ou détenteurs ou des propriétaires.
+
+<sup>2</sup> Le bateau est tenu à disposition des détentrices ou détenteurs ou des propriétaires qui peuvent, durant un délai de 10 jours, le récupérer auprès de la police en s’acquittant des frais et émoluments consécutifs à la saisie et à la rétention.
+
+### Art. 40 Mise en fourrière des bateaux, accessoires, remorques ou de toute autre installation occupant sans droit le domaine public  <a id="art-40"></a>
+
+<sup>1</sup> Est emmené à la fourrière, sur ordre de la police, aux frais, risques et périls des détentrices ou détenteurs ou des propriétaires, tout bateau ou embarcation qui :
 
 - a)  est à l’eau ou entreposé sur le domaine public sans numéro de contrôle, ou sans être au bénéfice d’un permis de navigation;
 - b)  gêne la navigation;
-- c)  a coulé sur ses amarres ou se trouve en mauvais état d’entretien et constitue un danger de pollution;
+- c)  a coulé, est échoué, est inapte à la navigation ou constitue un danger de pollution, notamment par manque d’entretien;
 - d)  est entreposé sans droit sur le domaine public;
-- e)  occupe une place sans autorisation, au sens de l’article 10;
-- f)   occupe sans droit une place réservée aux visiteurs.
+- e)  occupe une place sans autorisation, au sens de l’article 11;
+- f)   occupe sans droit une place réservée aux visiteuses et visiteurs;
+- g)  n’a pas été réclamé auprès de la police au terme du délai de 10 jours après sa saisie.
 
-<sup>2</sup> Les mesures prévues à l'alinéa 1, lettres d à f, peuvent également être prises par les gardes-ports.
+<sup>2</sup> Sont emmenés à la fourrière, sur ordre de la police, aux frais, risques et périls des détentrices ou détenteurs ou des propriétaires, les accessoires de bateaux, les remorques ou toute autre installation occupant sans droit le domaine public.
 
-<sup>3</sup> Les bateaux enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais liés à la mise en fourrière.
+<sup>3</sup> Les mesures prévues aux alinéas 1 et 2 peuvent également être prises par les gardes-ports.
 
-<sup>4</sup> Si, après sommation, le bateau n'est pas retiré, il peut être vendu aux enchères ou de gré à gré ou détruit selon son état.
+<sup>4</sup> Les bateaux, les accessoires, les remorques ou toute autre embarcation ou installation occupant sans droit le domaine public, enlevés, saisis ou mis en fourrière, sont restitués à leur détentrice ou détenteur après paiement des émoluments et frais liés à la mise en fourrière.
 
-### Chapitre VII<sup>(6)</sup> Gardes-ports
+<sup>5</sup> Si, après sommation, les bateaux, les accessoires, les remorques ou toute autre embarcation ou installation occupant sans droit le domaine public ne sont pas retirés, ils peuvent être vendus aux enchères ou de gré à gré ou détruits selon leur état, aux frais de leur détentrice ou détenteur ou de leur propriétaire.
 
-#### Art. 40A<sup>(6)</sup> Compétences <a id="art-40a"></a>
+<sup>6</sup> En cas de vente ou de destruction, l’autorité compétente peut, en sus des frais, infliger aux personnes physiques ou morales concernées une amende administrative de 60 000 francs au maximum.
 
-<sup>1</sup> Les gardes-ports assument des tâches d’information et d’accueil des navigateurs, ainsi que de contrôle et de police portuaire, en particulier en vue du respect des règles de navigation dans les ports.
+## Chapitre VII Gardes-ports cantonaux
 
-<sup>2</sup> Ils peuvent notamment contrôler :
+### Art. 41 Compétences <a id="art-41"></a>
+
+<sup>1</sup> Les gardes-ports assument des tâches d’information et d’accueil des navigatrices et navigateurs, ainsi que de contrôle et de police portuaire, en particulier en vue du respect des règles de navigation dans les ports.
+
+<sup>2</sup> Les contrôles peuvent notamment porter sur :
 
 - a)  l’immatriculation des bateaux;
 - b)  l’ordre dans les ports et sur les quais;
@@ -360,69 +441,68 @@ Les autorisations de louage de bateaux peuvent être retirées :
 - e)  la conformité des bouées et l’état d’entretien des bateaux;
 - f)   l’utilisation des prises électriques, des prises d’eau et des autres installations.
 
-<sup>3</sup> Ils sont compétents pour prendre les dispositions nécessaires, afin de prévenir ou faire cesser les actes illicites, à savoir en particulier déplacer un bateau qui occupe sans droit une place d’amarrage, et pour dresser des procès-verbaux de contravention; au besoin, ils signalent les infractions à l’autorité compétente.
+<sup>3</sup> Les gardes-ports sont compétents pour prendre les dispositions nécessaires afin de prévenir ou faire cesser les actes illicites, à savoir en particulier déplacer un bateau qui occupe sans droit une place d’amarrage, et pour dresser des procès-verbaux de contravention; au besoin, les infractions sont signalées à l’autorité compétente.
 
-<sup>4</sup> Ils sont habilités, en tant qu’agents en uniforme, au sens de l’article 12, alinéa 2, de la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987, à infliger des amendes d’ordre dans les ports et sur les quais pour les infractions suivantes :
+<sup>4</sup> Les gardes-ports sont habilités, en tant qu’agentes ou agents en uniforme au sens de l’article 12, alinéa 2, de la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987, à infliger des amendes d’ordre dans les ports et sur les quais pour les infractions suivantes, au sens de la législation fédérale :
 
 - a)  s’arrêter à un endroit resserré (art. 18, al. 2, lettre b, de l’ordonnance fédérale sur les règles de la circulation routière, du 13 novembre 1962 (ci-après : OCR));
 - b)  gêner la circulation en s’arrêtant en double file à côté de véhicules stationnés le long de la route, pour charger ou décharger des marchandises (art. 18, al. 4, OCR);
-- c)  stationner hors des cases ou en dehors d’un revêtement clairement indiqué (art. 79, al. 1 et 1bis, de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979 (ci-après : OSR));
-- d)  stationner un véhicule sur une case de stationnement ou sur un revêtement clairement indiqué si cette aire de stationnement, par ses dimensions, n’est pas destinée à cette catégorie de véhicules (art. 79, al. 1bis et 1ter, OSR);
-- e)  stationner un véhicule sur une case de stationnement ou sur un revêtement clairement indiqué si cette aire de stationnement, compte tenu de la signalisation, n’est pas destinée à cette catégorie de véhicules (art. 79, al. 1bis et 1ter, OSR);
-- f)   stationner sur une case interdite au parcage (art. 79, al. 4, OSR);
+- c)  stationner hors des cases ou en dehors d’un revêtement clairement indiqué (art. 79, al. 1 et 2, de l’ordonnance fédérale sur la signalisation routière, du 5 septembre 1979 (ci-après : OSR));
+- d)  stationner un véhicule sur une case de stationnement ou sur un revêtement clairement indiqué si cette aire de stationnement, par ses dimensions, n’est pas destinée à cette catégorie de véhicules (art. 79, al. 2 et 6, OSR);
+- e)  stationner un véhicule sur une case de stationnement ou sur un revêtement clairement indiqué si cette aire de stationnement, compte tenu de la signalisation, n’est pas destinée à cette catégorie de véhicules (art. 79, al. 2 et 6, OSR);
+- f)   stationner sur une case interdite au parcage (art. 79a, al. 1, OSR);
 - g)  ne pas observer le signal de prescription : 1°  interdiction générale de circuler dans les deux sens (art. 27, al. 1, de la loi fédérale sur la circulation routière, du 19 décembre 1958 (ci-après : LCR), et art. 18, al. 1, OSR),
 
 2°  accès interdit (art. 27, al. 1, LCR, et art. 18, al. 3, OSR), 3°  circulation interdite aux voitures automobiles (art. 27, al. 1, LCR, et art. 19, al. 1, lettre a, OSR), 4°  circulation interdite aux motocycles (art. 27, al. 1, LCR, et art. 19, al. 1, lettre b, OSR), 5°  circulation interdite aux cycles et aux cyclomoteurs (art. 27, al. 1, LCR, et art. 19, al. 1, lettre c, OSR), 6°  circulation interdite aux cyclomoteurs (art. 27, al. 1, LCR, et art. 19, al. 1, lettre c, OSR).
 
-#### Art. 40B<sup>(6)</sup> Légitimation <a id="art-40b"></a>
+### Art. 42 Légitimation <a id="art-42"></a>
 
 <sup>1</sup> Les gardes-ports portent, en principe, l’uniforme.
 
-<sup>2</sup> L’uniforme sert de légitimation. Lors de missions effectuées en civil, ils présentent leur carte de légitimation, sauf si des circonstances exceptionnelles les en empêchent.
+<sup>2</sup> Leur uniforme sert de légitimation. Lors de missions effectuées en civil, leur carte de légitimation doit être présentée, sauf si des circonstances exceptionnelles les en empêchent.
 
-#### Art. 40C<sup>(6)</sup> Arme de défense personnelle <a id="art-40c"></a>
+### Art. 43 Arme de défense personnelle <a id="art-43"></a>
 
 <sup>1</sup> Les gardes-ports sont autorisés à porter une arme pour leur défense personnelle.
 
-<sup>2</sup> Les conditions de port et d’usage relèvent d’un ordre de service.
+<sup>2</sup> Les conditions de port et d’usage de l’arme sont fixées par voie réglementaire.
 
-### Chapitre VIII<sup>(6)</sup> Dispositions pénales
+## Chapitre VIII Dispositions pénales
 
-#### Art. 41 Contraventions <a id="art-41"></a>
+### Art. 44 Dispositions pénales <a id="art-44"></a>
 
-<sup>1</sup> Les contrevenants à la présente loi ou à ses règlements d’application sont passibles de l'amende.<sup>(1)</sup>
+<sup>1</sup> Quiconque contrevient à la présente loi ou à ses règlements d’application est passible de l’amende.
 
 <sup>2</sup> L’application d’autres dispositions pénales est réservée.
 
-### Chapitre IX<sup>(6)</sup> Dispositions finales et transitoires
+## Chapitre IX Recours
 
-#### Art. 42 Règlements d’application et délégation de pouvoirs <a id="art-42"></a>
+### Art. 45 Recours au Tribunal administratif de première instance <a id="art-45"></a>
+
+Les décisions, mesures et amendes administratives prises en vertu de la présente loi ou de ses règlements d’application peuvent faire l’objet d’un recours auprès du Tribunal administratif de première instance.
+
+## Chapitre X Dispositions finales et transitoires
+
+### Art. 46 Règlements d’application et délégation de pouvoirs <a id="art-46"></a>
 
 Le Conseil d’Etat fixe, par règlements, les dispositions relatives à l’application de la présente loi et en particulier :
 
 - a)  à l’usage des ports, des quais et des installations portuaires;
-- b)  à la composition et à l’organisation de la commission des ports, à la durée du mandat de ses membres et à ses frais d’administration;
-- c)  au montant des frais, émoluments et redevances perçus par les services de l’Etat.
+- b)  à la composition et à l’organisation de la commission de la navigation et des ports et à la durée du mandat de ses membres;
+- c)  au montant des frais et émoluments perçus par les services de l’Etat.
 
-#### Art. 43 Clause abrogatoire <a id="art-43"></a>
+### Art. 47 Clause abrogatoire <a id="art-47"></a>
 
-La loi sur la navigation dans les eaux genevoises, du 26 novembre 1987, est abrogée.
+La loi sur la navigation dans les eaux genevoises, du 17 mars 2006, est abrogée.
 
-#### Art. 44 Entrée en vigueur <a id="art-44"></a>
+### Art. 48 Entrée en vigueur <a id="art-48"></a>
 
-La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+### Art. 49 Dispositions transitoires <a id="art-49"></a>
 
-### H 2 05 L sur la navigation dans les eaux 17.03.2006 16.05.2006 genevoises 
+Les autorisations d’amarrage et les permissions de louage de bateaux dans les eaux genevoises délivrées avant l’entrée en vigueur de la présente loi restent valables et devront être adaptées aux nouvelles exigences et conditions légales dans un délai de 5 ans.
 
-Modifications :
+### Date Entrée en RSG Intitulé d'adoption vigueur H 2 05 L sur la navigation dans les 14.02.2025 01.01.2026 eaux genevoises 
 
-| 1. n.t. : 41/1 | 17.11.2006 27.01.2007 |
-|---|---|
-| 2. n.t. : section 2 du chap. IV, 21, 22 | 27.08.2009 01.01.2011 |
-| 3. n.t. : 11/4 phr. 1, 11/4a, 11/4c | 28.06.2013 01.01.2014 |
-| 4. n.t. : 3/1 | 24.01.2014 04.02.2015 |
-| 5. n.t. : rectification selon 7C/1, B 2 05 (21/1b, 21/2) | 15.04.2017 15.04.2017 |
-| 6. n. : (d. : chap. VII-VIII >> chap. VIII-IX) chap. VII, 40A, 40B, 40C | 31.08.2017 01.05.2018 |
-| 7. a. : section 2 du chap. IV, 21, 22 | 26.01.2024 26.01.2024 |
+Modification :  néant
