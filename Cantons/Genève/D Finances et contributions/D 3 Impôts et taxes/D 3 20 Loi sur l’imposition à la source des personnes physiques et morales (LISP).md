@@ -4,15 +4,13 @@ nr: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 short: "LISP"
 link: "https://www.lexfind.ch/fe/de/tol/31309"
-version_date: "2021-01-01"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur l’imposition à la source des personnes physiques et morales (LISP) 
+# Loi sur l’imposition à la source des personnes physiques et morales (LISP) 
 
 du 16 janvier 2020
 
@@ -88,9 +86,13 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 6 Travailleurs <a id="art-6"></a>
 
-<sup>1</sup> Les frontaliers, les résidents à la semaine et les résidents de courte durée domiciliés à l’étranger, qui exercent une activité lucrative dépendante en Suisse, sont soumis à l’impôt à la source sur le revenu de leur activité en Suisse, conformément aux articles 2 et 3 de la présente loi. En sont exclus les revenus soumis à l’imposition selon la procédure simplifiée de l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.
+<sup>1</sup> Les travailleurs domiciliés à l’étranger qui exercent une activité lucrative dépendante en Suisse sont soumis à l’impôt à la source sur le revenu de leur activité en Suisse, conformément aux articles 2 et 3.<sup>(1)</sup>
 
-<sup>2</sup> Sont également soumises à l’impôt à la source selon les articles 2 et 3 de la présente loi les personnes domiciliées à l’étranger qui travaillent dans le trafic international, à bord d’un bateau, d’un aéronef ou d’un véhicule de transports routiers et reçoivent un salaire ou d’autres rémunérations d’un employeur ayant son siège ou un établissement stable dans le canton; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
+<sup>2</sup> Les travailleurs domiciliés dans un Etat limitrophe qui exercent une activité lucrative dépendante pour un employeur ayant son siège, son administration effective ou un établissement stable dans le canton sont soumis à l’impôt à la source sur le revenu généré à l’étranger par cette activité, conformément aux articles 2 et 3, pour autant qu’un droit d’imposition sur les revenus de l’activité lucrative exercée à l’étranger soit accordé à la Suisse en vertu de l’accord fiscal international applicable conclu avec l’Etat limitrophe concerné.<sup>(1)</sup>
+
+<sup>3</sup> Sont également soumises à l’impôt à la source selon les articles 2 et 3 les personnes domiciliées à l’étranger qui travaillent dans le trafic international à bord d’un bateau, d’un aéronef ou d’un véhicule de transports routiers et qui reçoivent un salaire ou d’autres rémunérations d’un employeur ayant son siège, son administration effective ou un établissement stable dans le canton; les marins travaillant à bord d’un navire battant pavillon suisse exploité par un tel employeur sont exemptés de cet impôt.<sup>(1)</sup>
+
+<sup>4</sup> Ne sont pas soumis à l’impôt à la source les revenus soumis à l’imposition selon la procédure simplifiée de l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.<sup>(1)</sup>
 
 ### Art. 7 Artistes, sportifs et conférenciers <a id="art-7"></a>
 
@@ -206,4 +208,6 @@ L’impôt à la source pour les prestations échues jusqu’au 31 décembre 202
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur D 3 20 L sur l’imposition à la source 16.01.2020 01.01.2021 des personnes physiques et morales 
 
-Modification :  néant
+Modifications :
+
+- 1. n. : 6/3, 6/4; n.t. : 6/1, 6/2 31.10.2025 01.01.2026
