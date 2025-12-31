@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [128.31](128.31%20Ordonnance%20sur%20les%20contr%C3%B4les%20de%20s%C3%A9curit%C3%A9%20relatifs%20aux%20personnes%20%28OCSP%29.md) | Ordonnance du 8 novembre 2023 sur les contrôles de sécurité relatifs aux personnes (OCSP) | OCSP | 2024-01-01 | 2025-11-01 ([RO 2025 601](https://fedlex.data.admin.ch/eli/oc/2025/601)) |
 | [128.41](128.41%20Ordonnance%20sur%20la%20proc%C3%A9dure%20de%20s%C3%A9curit%C3%A9%20relative%20aux%20entreprises%20%28OPSEnt%29.md) | Ordonnance du 8 novembre 2023 sur la procédure de sécurité relative aux entreprises (OPSEnt) | OPSEnt | 2024-01-01 | 2024-01-01 ([RO 2023 737](https://fedlex.data.admin.ch/eli/oc/2023/737)) |
 | [128.51](128.51%20Ordonnance%20sur%20la%20cybers%C3%A9curit%C3%A9%20%28OCyS%29.md) | Ordonnance du 7 mars 2025 sur la cybersécurité (OCyS) | OCyS | 2025-04-01 | 2025-04-01 ([RO 2025 169](https://fedlex.data.admin.ch/eli/oc/2025/169)) |
+| [129](129%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20traitement%20des%20donn%C3%A9es%20relatives%20aux%20passagers%20a%C3%A9riens%20pour%20la%20lutte%20contre%E2%80%A6.md) | Loi fédérale du 21 mars 2025 sur le traitement des données relatives aux passagers aériens pour la lutte contre les infractions terroristes et les autres infractions pénales graves (Loi sur les données relatives aux passagers aériens, LDPa) | LDPa | 2026-01-01 | 2026-01-01 ([RO 2025 739](https://fedlex.data.admin.ch/eli/oc/2025/739)) |
