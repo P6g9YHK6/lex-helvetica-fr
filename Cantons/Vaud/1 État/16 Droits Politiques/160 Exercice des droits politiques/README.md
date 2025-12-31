@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [160.01](160.01%20Loi%20sur%20l%27exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l'exercice des droits politiques | LEDP | 2006-02-15 | 2022-01-01 |
+| [160.01](160.01%20Loi%20sur%20l%27exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l'exercice des droits politiques | LEDP | 2006-02-15 | 2026-01-01 |
 | [160.01.1](160.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27exercice%20des%20droits%20politiques%20%28RLEDP%29.md) | Règlement d'application de la loi du 16 mai 1989 sur l'exercice des droits politiques | RLEDP | 2005-08-01 | 2022-01-01 |
 | [160.03](160.03%20Loi%20concernant%20l%27%C3%A9lection%20des%20membres%20vaudois%20du%20Conseil%20des%20Etats%20%28LCE%29.md) | Loi concernant l'élection des membres vaudois du Conseil des Etats | LCE | 2003-09-01 | 2022-01-01 |
 | [160.05](160.05%20Loi%20sur%20les%20incompatibilit%C3%A9s%20r%C3%A9sultant%20de%20l%27octroi%20des%20droits%20politiques%20aux%20femmes%20%28LIDP%29.md) | Loi sur les incompatibilités résultant de l'octroi des droits politiques aux femmes | LIDP | 1959-05-22 | 2022-01-01 |
