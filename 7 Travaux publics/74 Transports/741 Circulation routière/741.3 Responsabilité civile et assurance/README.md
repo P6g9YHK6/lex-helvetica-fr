@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [741.31](741.31%20Ordonnance%20sur%20l%27assurance%20des%20v%C3%A9hicules%20%28OAV%29.md) | Ordonnance du 20 novembre 1959 sur l'assurance des véhicules (OAV) | OAV | 1959-11-20 | 2024-05-01 ([RO 2024 150](https://fedlex.data.admin.ch/eli/oc/2024/150)) |
+| [741.31](741.31%20Ordonnance%20sur%20l%27assurance%20des%20v%C3%A9hicules%20%28OAV%29.md) | Ordonnance du 20 novembre 1959 sur l'assurance des véhicules (OAV) | OAV | 1959-11-20 | 2026-01-01 ([RO 2025 645](https://fedlex.data.admin.ch/eli/oc/2025/645)) |
