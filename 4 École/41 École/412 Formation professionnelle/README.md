@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 229](https://img.shields.io/badge/Actes-229-A3261F)
+![Actes: 230](https://img.shields.io/badge/Actes-230-A3261F)
 
 ## Actes
 
@@ -80,6 +80,7 @@
 | [412.101.220.86](412.101.220.86%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20dessinatrice-constructrice%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de dessinatrice-constructrice industrielle CFC / dessinateur-constructeur industriel CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 570](https://fedlex.data.admin.ch/eli/oc/2025/570)) |
 | [412.101.220.87](412.101.220.87%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20en%20m%C3%A9canique%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de praticienne en mécanique AFP / praticien en mécanique AFP |  | 2026-01-01 | 2026-01-01 ([RO 2025 571](https://fedlex.data.admin.ch/eli/oc/2025/571)) |
 | [412.101.220.88](412.101.220.88%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20polym%C3%A9canicienne%20CFC-polym%C3%A9canicien%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de polymécanicienne CFC / polymécanicien CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 572](https://fedlex.data.admin.ch/eli/oc/2025/572)) |
+| [412.101.220.89](412.101.220.89%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9canicienne%20de%20production%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de mécanicienne de production CFC / mécanicien de production CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 573](https://fedlex.data.admin.ch/eli/oc/2025/573)) |
 | [412.101.220.90](412.101.220.90%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99%C3%A9lectronicienne%20CFC-%C3%A9lectronicien%E2%80%A6.md) | Ordonnance du SEFRI del 29 août 2025 sur la formation professionnelle initiale d’électronicienne CFC / électronicien CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 574](https://fedlex.data.admin.ch/eli/oc/2025/574)) |
 | [412.101.220.92](412.101.220.92%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20monteuse%20automaticienne%20CFC-monteur%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de monteuse automaticienne CFC / monteur automaticien CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 576](https://fedlex.data.admin.ch/eli/oc/2025/576)) |
 | [412.101.220.93](412.101.220.93%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 11 novembre 2008 sur la formation professionnelle initiale de maréchale-ferrante/maréchal-ferrant avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
