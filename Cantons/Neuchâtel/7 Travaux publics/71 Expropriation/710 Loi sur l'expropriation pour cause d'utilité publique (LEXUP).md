@@ -4,7 +4,7 @@ nr: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 short: "LEXUP"
 link: "https://www.lexfind.ch/fe/de/tol/10209"
-version_date: "2023-04-01"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -209,7 +209,7 @@ La décision du Conseil d'Etat statuant sur le caractère d'utilité publique du
 
 <sup>3</sup> Pour toute mise à l'enquête entre le 7 juillet et le 25 juillet, le délai d'opposition échoit le 25 août.
 
-<sup>4</sup> Le délai n'est pas suspendu pendant les vacances judiciaires prévues à l'article 145 du code de procédure civile (CPC), du 19 décembre 2008[^art_19-2]; au surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979[^art_19-3], et ses dispositions d'exécution sont applicables par analogie.
+<sup>4</sup> Le délai n'est pas suspendu pendant les vacances judiciaires prévues à l'article 145 du code de procédure civile (CPC), du 19 décembre 2008[^art_19-2]; au surplus, la loi sur la procédure administrative (LPA), du 18 mars 2025[^art_19-3], et ses dispositions d'exécution sont applicables par analogie.
 
 [^art_19-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 [^art_19-2]: RS 272
@@ -229,6 +229,8 @@ La décision du Conseil d'Etat statuant sur le caractère d'utilité publique du
 - d) des droits de durée limitée doivent être renouvelés.
 
 [^art_20-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+### Dossier d'enquête
 
 #### Art. 21 <a id="art-21"></a>
 
@@ -289,6 +291,8 @@ L'opposition doit être motivée et adressée en deux exemplaires à la commune 
 <sup>1</sup> Sitôt l'enquête terminée, le Conseil communal atteste la période de mise à l'enquête et vise tous les documents déposés.
 
 <sup>2</sup> Il indique la date du dépôt des oppositions si elles n'ont pas été envoyées par courrier postal.
+
+### Transmission du dossier
 
 #### Art. 28[^art_28-1] <a id="art-28"></a>
 
@@ -512,7 +516,7 @@ La commission décide d'office ou sur demande d'ordonner une expertise si aucun 
 
 La décision de la commission est notifiée aux parties.
 
-##### Titulaires de droits de gages, de charges foncières, d'usufruits et de droits d'habitation
+##### Titulaires de droits de gages, de charges foncières,
 
 ###### Art. 55 <a id="art-55"></a>
 
@@ -636,8 +640,6 @@ Les parties intégrantes ou accessoires d'un immeuble susceptibles d'en être s�
 
 <sup>2</sup> L'indemnité due pour des servitudes expropriées ne peut être payée qu'après le consentement des titulaires de droits de gage et de charges foncières du fonds dominant.
 
-##### b) procédure
-
 ###### Art. 68 <a id="art-68"></a>
 
 <sup>1</sup> L'inspection cantonale invite les intéressés à faire connaître leurs prétentions dans un délai de trente jours à défaut de quoi il n'est tenu compte de leurs droits que dans la mesure où ils figurent au registre foncier.
@@ -751,8 +753,6 @@ La prise de possession anticipée ne peut être autorisée qu'aux conditions sui
 <sup>2</sup> Elle en fixe la date.
 
 <sup>3</sup> Elle rend sa décision au plus tôt lors de la séance de conciliation prévue dans la procédure d'estimation, même en l'absence de l'exproprié.
-
-##### Sûretés
 
 ###### Art. 80 <a id="art-80"></a>
 
@@ -876,7 +876,9 @@ Les contestations relatives au droit de rétrocession sont soumises à la commis
 
 ## Chapitre 7 Expropriation matérielle 
 
-### Art. 94 <a id="art-94"></a>
+### Disposition générale
+
+#### Art. 94 <a id="art-94"></a>
 
 Les dispositions de la présente loi sont applicables à l'expropriation matérielle, sous réserve de celles qui suivent.
 
@@ -885,8 +887,6 @@ Les dispositions de la présente loi sont applicables à l'expropriation matéri
 #### Art. 95 <a id="art-95"></a>
 
 Celui qui est atteint dans ses intérêts par une expropriation matérielle et qui entend en obtenir réparation adresse une demande au président de la commission.
-
-### Prescription
 
 #### Art. 96[^art_96-1] <a id="art-96"></a>
 
@@ -944,14 +944,14 @@ Le droit de demander une indemnité se prescrit par cinq ans dès le jour où la
 
 <sup>2</sup> Il est suivi à la procédure nonobstant l'absence des parties.
 
+### Contenu de la décision
+
 #### Art. 102 <a id="art-102"></a>
 
 Dans sa décision, la commission fixe:
 
 - a) la valeur vénale du droit immobilier auquel une restriction a été apportée, compte tenu de tous ses avantages et de toutes ses charges au jour où ladite restriction est entrée en vigueur;
 - b) l'indemnité correspondant au montant du dommage résultant, à la même date, de l'expropriation matérielle.
-
-### Montant excessif
 
 #### Art. 103 <a id="art-103"></a>
 
@@ -1009,11 +1009,9 @@ L'indemnité versée à la suite d'une expropriation matérielle peut faire l'ob
 
 ## Chapitre 8 Dispositions finales 
 
-### Procédure
+### Art. 109[^art_109-1] <a id="art-109"></a>
 
-#### Art. 109[^art_109-1] <a id="art-109"></a>
-
-<sup>1</sup> Sous réserve de dispositions contraires, la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979[^art_109-2], est applicable.
+<sup>1</sup> Sous réserve de dispositions contraires, la loi sur la procédure administrative (LPA), du 18 mars 2025[^art_109-2], est applicable.
 
 <sup>2</sup> Sous réserve de dispositions contraires, les dispositions relatives à l’action de droit administratif s’appliquent en matière d’expropriation matérielle.
 
@@ -1115,7 +1113,7 @@ CHAPITRE PREMIER Article
 
 ### Section 2 Paiement des indemnités 
 
-#### Mesures d'exécution et autres mesures de disposition
+## Chapitre 6 Mesures d'exécution et autres mesures de disposition 
 
 ### Section 1 Acquisition du droit exproprié 
 
