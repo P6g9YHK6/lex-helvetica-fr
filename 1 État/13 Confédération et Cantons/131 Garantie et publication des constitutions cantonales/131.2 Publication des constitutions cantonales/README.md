@@ -14,7 +14,7 @@
 | [131.214](131.214%20Constitution%20du%20canton%20d%27Uri.md) | Constitution du canton d'Uri, du 28 octobre 1984 |  | 1985-01-01 | 2021-09-21 |
 | [131.215](131.215%20Constitution%20du%20canton%20de%20Schwyz.md) | Constitution du canton de Schwyz, du 24 novembre 2010 |  | 2013-01-01 | 2019-03-22 |
 | [131.216.1](131.216.1%20Constitution%20du%20canton%20d%27Obwald.md) | Constitution du canton d'Obwald, du 19 mai 1968 |  | 1969-04-27 | 2018-09-17 |
-| [131.216.2](131.216.2%20Constitution%20du%20canton%20de%20Nidwald.md) | Constitution du canton de Nidwald, du 10 octobre 1965 |  | 1965-10-10 | 2023-03-13 |
+| [131.216.2](131.216.2%20Constitution%20du%20canton%20de%20Nidwald.md) | Constitution du canton de Nidwald, du 10 octobre 1965 |  | 1965-10-10 | 2026-01-01 |
 | [131.217](131.217%20Constitution%20du%20canton%20de%20Glaris.md) | Constitution du canton de Glaris, du 1<sup>er</sup> mai 1988 |  | 1988-05-01 | 2025-05-04 |
 | [131.218](131.218%20Constitution%20du%20canton%20de%20Zoug.md) | Constitution du canton de Zoug, du 31 janvier 1894 |  | 1894-07-28 | 2024-09-27 |
 | [131.219](131.219%20Constitution%20du%20canton%20de%20Fribourg.md) | Constitution du canton de Fribourg, du 16 mai 2004 |  | 2005-01-01 | 2025-01-01 |
