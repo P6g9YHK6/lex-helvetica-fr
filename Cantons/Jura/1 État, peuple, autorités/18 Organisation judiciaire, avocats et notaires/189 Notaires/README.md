@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [189.11](189.11%20Loi%20sur%20le%20notariat.md) | Loi sur le notariat |  | 2000-01-01 | 2007-01-01 |
+| [189.11](189.11%20Loi%20sur%20le%20notariat.md) | Loi sur le notariat |  | 2000-01-01 | 2026-01-01 |
 | [189.111](189.111%20D%C3%A9cret%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat.md) | Décret concernant l'exécution de la loi sur le notariat |  | 2005-01-01 | 2012-06-01 |
 | [189.112](189.112%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20sur%20le%20notariat.md) | Ordonnance portant exécution de la loi sur le notariat |  | 1979-01-01 | 1979-01-01 |
 | [189.113](189.113%20Ordonnance%20sur%20les%20notaires.md) | Ordonnance sur les notaires |  | 1979-01-01 | 1979-01-01 |

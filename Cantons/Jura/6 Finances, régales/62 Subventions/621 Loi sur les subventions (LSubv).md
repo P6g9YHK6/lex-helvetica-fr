@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur les subventions"
 short: "LSubv"
 link: "https://www.lexfind.ch/fe/de/tol/9613"
-version_date: "2025-10-01"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2009-02-01"
 source_format: "pdf"
@@ -16,11 +16,9 @@ du 29 octobre 2008
 
 Le Parlement de la République et Canton du Jura,
 
-vu les articles 17 à 54, 100 et 123 de la Constitution cantonale[^loi-1],
+vu les articles 17 à 54, 100 et 123 de la Constitution cantonale<sup>1)</sup>,
 
 arrête :
-
-[^loi-1]: 
 
 ## Chapitre premier : Dispositions générales
 
@@ -79,9 +77,7 @@ Le présent chapitre s'applique au législateur et aux autorités octroyant des 
 
 <sup>1</sup> Les subventions doivent répondre aux principes généraux de l'activité de l'Etat et en particulier à ceux de la légalité, de l’opportunité, de la subsidiarité, de l’efficacité et de l’efficience.
 
-<sup>2</sup> En outre, les autorités compétentes prennent en considération les répercussions financières conformément à l'article 8 de la loi sur les finances cantonales[^art_7-1].
-
-[^art_7-1]: RSJU 611 RSJU 651 
+<sup>2</sup> En outre, les autorités compétentes prennent en considération les répercussions financières conformément à l'article 8 de la loi sur les finances cantonales<sup>2)</sup>.
 
 ### Légalité
 
@@ -119,9 +115,7 @@ Le but visé par la subvention ne doit pas pouvoir être atteint par des moyens 
 
 <sup>1</sup> La législation spéciale détermine dans quelle mesure il est tenu compte de la capacité financière du requérant pour l'octroi d'une subvention.
 
-<sup>2</sup> La capacité financière d’une commune est définie par l’indice des ressources conformément à la loi concernant la péréquation financière[^art_12-1].
-
-[^art_12-1]: 
+<sup>2</sup> La capacité financière d’une commune est définie par l’indice des ressources conformément à la loi concernant la péréquation financière<sup>3)</sup>.
 
 ### Conditions et charges
 
@@ -186,9 +180,7 @@ Les subventions accordées aux communes pour l’accomplissement de certaines t�
 
 ##### Art. 20 <a id="art-20"></a>
 
-La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art_20-1] doit être respectée lors de l'octroi de subventions.
-
-[^art_20-1]: RSJU 611 RSJU 651 
+La procédure de dépense arrêtée dans la loi sur les finances cantonales<sup>2)</sup> doit être respectée lors de l'octroi de subventions.
 
 #### Travaux en cours et mise en chantier
 
@@ -247,7 +239,7 @@ La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art
 
 <sup>2</sup> Si le requérant ne produit pas l'analyse vérifiée de l'égalité des salaires conformément à l'article 22, alinéa 3, lettre b, l'autorité compétente lui fixe un délai raisonnable pour la produire.
 
-<sup>3</sup> Si l situation n'est pas corrigée dans le délai imparti, l'autorité compétente refuse d'octroyer la subvention.
+<sup>3</sup> Si la situation n'est pas corrigée dans le délai imparti, l'autorité compétente refuse d'octroyer la subvention.
 
 <sup>4</sup> Les articles 39 et suivants sont applicables dans les cas où la subvention a déjà été versée en tout ou partie.
 
@@ -271,7 +263,7 @@ La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art
 - l) la rubrique budgétaire concernée;
 - m) la durée de la subvention;
 - n) la date et la signature;
-- o) sous réserve de l'article 86, alinéa 3, du Code de procédure administrative[^art_26-1], une motivation, les délais et les voies de droit.
+- o) sous réserve de l'article 86, alinéa 3, du Code de procédure administrative<sup>4)</sup>, une motivation, les délais et les voies de droit.
 
 <sup>2</sup> Si le montant de la subvention ne peut être définitivement fixé, ou si la subvention n’est pas forfaitaire ou globale, l’autorité détermine les frais susceptibles d’être pris en compte, le pourcentage de la participation et le montant maximum de la subvention.
 
@@ -282,8 +274,6 @@ La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art
 - c) la durée de l’affectation des biens pour lesquels la subvention est versée;
 - d) les tâches à accomplir et leurs modalités d'exécution;
 - e) le délai imparti pour les accomplir.
-
-[^art_26-1]: RSJU 175.1 RS 220 
 
 #### Contrat
 
@@ -369,11 +359,9 @@ Un dépassement du montant de la subvention fixé par décision ou contrat de dr
 
 <sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes du bénéficiaire en faveur de l'Etat. A cette fin, elle obtient les informations nécessaires auprès d'autre unités administratives, y compris auprès des autorités fiscales. Le cas échéant, l'autorité compétente peut compenser la subvention à verser avec lesdites dettes.<sup>8)</sup>
 
-<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_34-1] et les règles particulières en cas de poursuite pour dettes et faillite.
+<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations<sup>5)</sup> et les règles particulières en cas de poursuite pour dettes et faillite.
 
 <sup>3</sup> L'autorité compétente informe sans délai le bénéficiaire concerné par la compensation et, si nécessaire, rend une décision.
-
-[^art_34-1]: 
 
 ### Section 5 : Surveillance et révision
 
@@ -425,9 +413,7 @@ La surveillance du Contrôle des finances s’étend, sous réserve de dispositi
 
 <sup>5</sup> Lorsque le bénéficiaire est en faute ou que d’autres circonstances le justifient, les montants à restituer portent intérêt au taux arrêté par le Gouvernement dès que le motif de révocation est survenu.
 
-<sup>6</sup> La décision de révocation entrée en force vaut titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^art_39-1].
-
-[^art_39-1]: RS 281.1 
+<sup>6</sup> La décision de révocation entrée en force vaut titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite<sup>6)</sup>.
 
 ##### a) Changement de circonstances et faits nouveaux
 
@@ -512,9 +498,7 @@ La surveillance du Contrôle des finances s’étend, sous réserve de dispositi
 
 #### Art. 47 <a id="art-47"></a>
 
-Les décisions rendues en vertu de la présente loi sont susceptibles d’opposition et de recours conformément au Code de procédure administrative[^art_47-1].
-
-[^art_47-1]: RSJU 175.1 RS 220 
+Les décisions rendues en vertu de la présente loi sont susceptibles d’opposition et de recours conformément au Code de procédure administrative<sup>4)</sup>.
 
 ## Chapitre V : Dispositions d'exécution, transitoires et finales
 
@@ -533,6 +517,12 @@ Les décisions rendues en vertu de la présente loi sont susceptibles d’opposi
 <sup>1</sup> Les demandes de subvention, les promesses de subvention, les travaux en cours et les acquisitions déjà faits conformément à la législation, qui n'ont pas encore fait l’objet d’une décision d'octroi lors de l’entrée en vigueur de la présente loi, sont soumis à l'ancien droit.
 
 <sup>2</sup> Dans le délai prévu à l'article 48, les contrats qui sont contraires à la présente loi doivent être adaptés dans la mesure où les dispositions contractuelles le permettent.
+
+### Respect de l'égalité salariale pour les entreprises ayant leur siège à Moutier
+
+#### Art. 49a<sup>12)</sup> <a id="art-49a"></a>
+
+Les articles 22, alinéa 3, lettre b, et 25a de la présente loi ne s'appliquent qu'à partir du 1<sup>er</sup> juillet 2027 au requérant occupant entre 20 et 99 travailleurs dont l'entreprise a son siège à Moutier au moment de la date du transfert de la commune de Moutier dans le canton du Jura.
 
 ### Inventaire des subventions
 
@@ -578,8 +568,16 @@ Delémont, le 29 octobre 2008
 
 AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : François-Xavier Boillat Le secrétaire : Jean-Claude Montavon 7)  <sup>1</sup><sup>er</sup><sup>février 2009</sup> Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1<sup>er</sup><sup>janvier</sup> 8)
+Le président : François-Xavier Boillat Le secrétaire : Jean-Claude Montavon RSJU 101 1)
 
-<sup>2023</sup> Introduit(e) par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1<sup>er</sup><sup>octobre 2025</sup> 9)
+2\)  <sup>RSJU 611</sup> RSJU 651 3)
 
-10\) <sup>RS 151.1</sup> 11) <sup>RSJU 151.1</sup>
+4\)  <sup>RSJU 175.1</sup> RS 220 5)
+
+6\)  <sup>RS 281.1</sup>
+
+<sup>1</sup> <sup>er</sup><sup>février 2009</sup> 7)
+
+8\)  <sup>Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier</sup>
+
+<sup>2023</sup> 9)  <sup>Introduit(e) par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1</sup><sup>er</sup><sup>octobre 2025</sup> 10) <sup>RS 151.1</sup> 11) <sup>RSJU 151.1</sup> 12)<sup>Introduit par le ch. I de la loi du 3 septembre 2025, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier 2026</sup>

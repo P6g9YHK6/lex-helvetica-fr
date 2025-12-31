@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2025-08-01"
+version_date: "2026-01-01"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -21,7 +21,7 @@ la Constitution
 
 dont la teneur suit :
 
-[^constitution-1]: Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février 1977. Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749. Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1er, 4, 5 et 10 des dispositions finales et transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266). 
+[^constitution-1]: Adoptée par l'Assemblée constituante de la République et Canton du Jura le 3 février 1977. Acceptée par le peuple jurassien le 20 mars 1977, par 27 061 voix contre 5 749. 
 
 ## Préambule
 
@@ -1347,9 +1347,7 @@ Revision partielle Art. 136  <sup>1</sup> La revision partielle suit la procédu
 
 <sup>3</sup> Si l'additif constitutionnel est rejeté, le Parlement soumet au peuple un nouveau projet dans le délai d'un an.
 
-#### Art. 138[^art_138-1] <a id="art-138"></a>
-
-[^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
+#### Art. 138<sup>2)</sup> <a id="art-1382"></a>
 
 #### Art. 139<sup>12)</sup> <sup>15)</sup> <a id="art-13912"></a>
 
@@ -1439,11 +1437,21 @@ Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
 <sup>4</sup> Dès l'entrée en vigueur de la présente modification, les membres du Gouvernement ne sont rééligibles que deux fois, les élections et réélections antérieures à l'entrée en vigueur de la présente modification étant comptabilisées.
 
+### Art. 15<sup>17)</sup> <a id="art-1517"></a>
+
+<sup>1</sup> Pendant les années 2026 à 2031, il peut être dérogé aux alinéas 1 et de 2 de l'article 123a pour neutraliser les effets de l'accueil de la commune municipale de Moutier dans le canton du Jura. La loi règle les modalités.
+
+<sup>2</sup> La totalité des montants neutralisés dans le calcul du mécanisme du frein à l'endettement en application de l'alinéa 1 doit être compensée.
+
 Delémont, le 3 février 1977
 
 AU NOM DE L'ASSEMBLEE CONSTITUANTE DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : François Lachat Le secrétaire général : Joseph Boinay 3)<sup>Modification de l'article 62 (Incompatibilité entre la fonction de parlementaire fédéral et de</sup> membre du Gouvernement).
+Le président : François Lachat Le secrétaire général : Joseph Boinay Garantie par l'Assemblée fédérale le 28 septembre 1977, à l'exception de l'article 138 et sous réserve que les articles 1er et 80 de la Constitution fédérale soient modifiés, que la séparation du futur canton d'avec le canton de Berne, ainsi que son organisation soient assurées par le droit fédéral et que les articles 1<sup>er</sup><sup>, 4, 5 et 10 des dispositions finales et</sup> transitoires soient appliqués conformément au droit transitoire à établir par la Confédération (FF 1977 II 259, III 266).
+
+2\)  <sup>L'article 138 n'a pas obtenu la garantie fédérale.</sup>
+
+3)<sup>Modification de l'article 62 (Incompatibilité entre la fonction de parlementaire fédéral et de</sup> membre du Gouvernement).
 
 Acceptée en votation populaire le 5 avril 1987.
 
@@ -1471,9 +1479,7 @@ Entrée en vigueur le 1<sup>er</sup><sup>janvier 2005.</sup>
 
 Garantie fédérale accordée le 5 octobre / 6 octobre 2005.
 
-7\)  <sup>Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13</sup> des dispositions finales et transitoires (Introduction de l'initiative populaire rédigée de toutes pièces).
-
-Acceptée en votation populaire le 26 septembre 2004.
+7\)  <sup>Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13</sup> des dispositions finales et transitoires (Introduction de l'initiative populaire rédigée de toutes pièces). Acceptée en votation populaire le 26 septembre 2004.
 
 Entrée en vigueur le 1<sup>er</sup><sup>septembre 2006.</sup>
 
@@ -1481,7 +1487,9 @@ Garantie fédérale accordée le 5 octobre / 6 octobre 2005.
 
 8\)  <sup>Modification des articles 65, alinéa 1, et 66, alinéa 2; abrogation de l'article 6, alinéa 1 et</sup> introduction de l'article 14 des dispositions finales et transitoires (Augmentation de la durée de la législature).
 
-Acceptée en votation populaire le 7 mars 2010. Entrée en vigueur le 1<sup>er</sup><sup>juillet 2010.</sup>
+Acceptée en votation populaire le 7 mars 2010.
+
+Entrée en vigueur le 1<sup>er</sup><sup>juillet 2010.</sup>
 
 Garantie fédérale accordée le 28 février / 2 mars 2011.
 
@@ -1511,13 +1519,13 @@ Garantie fédérale accordée le 29 février/6 mars 2012.
 
 Acceptée en votation populaire le 24 novembre 2013.
 
-Garantie fédérale accordée le 5 mars / 11 mars 2015.
-
-13)<sup>Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit d'initiative et de</sup> référendum des communes).
+Garantie fédérale accordée le 5 mars / 11 mars 2015. 13)<sup>Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit d'initiative et de</sup> référendum des communes).
 
 Acceptée en votation populaire le 5 juin 2016.
 
-Garantie fédérale accordée le 29 mai / 12 juin 2017. 14)<sup>Introduction de l'article 66a (Destitution).</sup>
+Garantie fédérale accordée le 29 mai / 12 juin 2017.
+
+14)<sup>Introduction de l'article 66a (Destitution).</sup>
 
 Acceptée en votation populaire le 18 juin 2023.
 
@@ -1529,7 +1537,7 @@ Acceptée en votation populaire le 22 septembre 2024
 
 Entrée en vigueur le 1<sup>er</sup><sup>janvier 2025.</sup>
 
-Procédure de garantie fédérale en cours.
+Garantie fédérale accordée le 5 mars / 10 mars 2025.
 
 16\) <sup>Modification de l'article 109, alinéa 1 (Création du district de Moutier)</sup>
 
@@ -1537,4 +1545,12 @@ Acceptée en votation populaire le 24 novembre 2024
 
 Entrée en vigueur le 1<sup>er</sup><sup>août 2025.</sup>
 
-Procédure de garantie fédérale en cours.
+Garantie fédérale accordée le 15 juin / 16 juin 2026.
+
+17\) <sup>Introduction de l'article 15 des dispositions transitoires et finales (Dérogation au frein à</sup> l'endettement).
+
+Acceptée en votation populaire le 18 mai 2025.
+
+Entrée en vigueur le 1<sup>er</sup><sup>janvier 2026.</sup>
+
+Garantie fédérale accordée le 15 juin / 16 juin 2026.

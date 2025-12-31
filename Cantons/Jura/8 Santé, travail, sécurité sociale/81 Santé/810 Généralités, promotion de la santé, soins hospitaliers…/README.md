@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [810.01](810.01%20Loi%20sanitaire.md) | Loi sanitaire |  | 2005-03-01 | 2022-09-01 |
+| [810.01](810.01%20Loi%20sanitaire.md) | Loi sanitaire |  | 2005-03-01 | 2026-01-01 |
 | [810.011](810.011%20Arr%C3%AAt%C3%A9%20d%27approbation%20du%20plan%20sanitaire.md) | Arrêté d'approbation du plan sanitaire |  | 1998-12-09 | 1998-12-09 |
 | [810.012](810.012%20Ordonnance%20relative%20au%20registre%20cantonal%20des%20tumeurs.md) | Ordonnance relative au registre cantonal des tumeurs |  | 2020-01-01 | 2020-01-01 |
 | [810.015](810.015%20Ordonnance%20concernant%20les%20appareils%20de%20bronzage%20ainsi%20que%20la%20vente%20des%20produits%20du%20tabac%E2%80%A6.md) | Ordonnance concernant les appareils de bronzage ainsi que la vente des produits du tabac, des cigarettes électroniques et de produits similaires |  | 2014-09-01 | 2023-03-01 |
