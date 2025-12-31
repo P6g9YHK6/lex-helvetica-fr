@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [701.0](701.0%20Loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LCAT%29.md) | Loi cantonale sur l'aménagement du territoire | LCAT | 2006-01-01 | 2024-04-01 |
+| [701.0](701.0%20Loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LCAT%29.md) | Loi cantonale sur l'aménagement du territoire | LCAT | 2006-01-01 | 2026-01-01 |
 | [701.01](701.01%20D%C3%A9cret%20sur%20la%20conception%20directrice%20cantonale%20de%20l%27am%C3%A9nagement%20du%20territoire%202004.md) | Décret sur la conception directrice cantonale de l'aménagement du territoire 2004 |  | 2005-03-21 | 2005-03-21 |
 | [701.012](701.012%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99octroi%20d%E2%80%99un%20d%C3%A9lai%20suppl%C3%A9mentaire%20pour%20l%E2%80%99adaptation%20des%20plans%20d%E2%80%99affectation%E2%80%A6.md) | Arrêté concernant l’octroi d’un délai supplémentaire pour l’adaptation des plans d’affectation à l’AIHC |  | 2018-05-02 | 2018-05-02 |
 | [701.02](701.02%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28RELCAT%29.md) | Règlement d'exécution de la loi cantonale sur l'aménagement du territoire | RELCAT | 2006-03-01 | 2023-05-10 |
@@ -20,7 +20,7 @@
 | [701.20](701.20%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20mobilit%C3%A9%20douce.md) | Règlement d’exécution de la loi sur la mobilité douce |  | 2018-04-01 | 2018-04-01 |
 | [701.22](701.22%20Arr%C3%AAt%C3%A9%20concernant%20les%20organisations%20priv%C3%A9es%20sp%C3%A9cialis%C3%A9es%20en%20mati%C3%A8re%20de%20mobilit%C3%A9%20douce.md) | Arrêté concernant les organisations privées spécialisées en matière de mobilité douce |  | 2018-04-01 | 2018-04-01 |
 | [701.5](701.5%20Convention%20relative%20%C3%A0%20la%20communaut%C3%A9%20d%27%C3%A9tudes%20pour%20l%27am%C3%A9nagement%20du%20territoire.md) | Convention relative à la communauté d'études pour l'aménagement du territoire |  | 1974-03-15 | 1974-03-15 |
-| [701.6](701.6%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%E2%80%A6%20%28LI-LCPR%29.md) | Loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre | LI-LCPR | 1997-01-01 | 2011-01-01 |
+| [701.6](701.6%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%E2%80%A6%20%28LI-LCPR%29.md) | Loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre | LI-LCPR | 1997-01-01 | 2026-01-01 |
 | [701.60](701.60%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%E2%80%A6.md) | Règlement d'exécution de la loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre |  | 1989-06-19 | 2013-08-01 |
 | [701.61](701.61%20Arr%C3%AAt%C3%A9%20concernant%20les%20organisations%20priv%C3%A9es%20sp%C3%A9cialis%C3%A9es.md) | Arrêté concernant les organisations privées spécialisées |  | 1990-06-05 | 1990-06-05 |
 | [701.7](701.7%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20r%C3%A9sidences%20secondaires%20%28RELRS%29.md) | Règlement d’exécution de la loi fédérale sur les résidences secondaires | RELRS | 2022-07-04 | 2022-07-04 |
