@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
+![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
 
 ## Domaines
 
@@ -68,3 +68,4 @@
 | [439.38-1](439.38-1%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20offrant%20des%20formations%20sp%C3%A9cifiques%20aux%20%C3%A9l%C3%A8ves%20surdou%C3%A9s.md) | Accord intercantonal sur les écoles offrant des formations spécifiques aux élèves surdoués |  | 2015-08-01 | 2022-08-01 ([BE 22-033](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4139/pdf_file)) |
 | [439.51-1](439.51-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20instituant%E2%80%A6%20%28CIFPAEF%29.md) | Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2026-01-01 |
 | [439.52-1](439.52-1%20Contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%20de%20Berne%20concernant%20le%20Centre%20MITIC%E2%80%A6.md) | Contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
+| [439.54-1](439.54-1%20Accord%20intercantonal%20sur%20les%20offres%20scolaires%20en%20milieu%20hospitalier%20%28AOSH%29.md) | Accord intercantonal sur les offres scolaires en milieu hospitalier | AOSH | 2026-01-01 | 2026-01-01 |
