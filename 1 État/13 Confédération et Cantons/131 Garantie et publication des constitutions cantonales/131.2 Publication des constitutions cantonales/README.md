@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [131.211](131.211%20Constitution%20du%20canton%20de%20Zurich.md) | Constitution du canton de Zurich, du 27 février 2005 |  | 2006-01-01 | 2024-07-01 |
-| [131.212](131.212%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne, du 6 juin 1993 (ConstC) | ConstC | 1995-01-01 | 2024-03-03 |
+| [131.212](131.212%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne, du 6 juin 1993 (ConstC) | ConstC | 1995-01-01 | 2026-01-01 |
 | [131.213](131.213%20Constitution%20du%20canton%20de%20Lucerne.md) | Constitution du canton de Lucerne, du 17 juin 2007 |  | 2008-01-01 | 2016-03-03 |
 | [131.214](131.214%20Constitution%20du%20canton%20d%27Uri.md) | Constitution du canton d'Uri, du 28 octobre 1984 |  | 1985-01-01 | 2021-09-21 |
 | [131.215](131.215%20Constitution%20du%20canton%20de%20Schwyz.md) | Constitution du canton de Schwyz, du 24 novembre 2010 |  | 2013-01-01 | 2019-03-22 |
