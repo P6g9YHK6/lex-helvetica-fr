@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [730.0](730.0%20Loi%20sur%20l%27%C3%A9nergie%20%28LEne%29.md) | Loi du 30 septembre 2016 sur l'énergie (LEne) | LEne | 2018-01-01 | 2025-10-01 ([RO 2025 589](https://fedlex.data.admin.ch/eli/oc/2025/589)) |
+| [730.0](730.0%20Loi%20sur%20l%27%C3%A9nergie%20%28LEne%29.md) | Loi du 30 septembre 2016 sur l'énergie (LEne) | LEne | 2018-01-01 | 2026-01-01 ([RO 2022 543](https://fedlex.data.admin.ch/eli/oc/2022/543)) |
 | [730.01](730.01%20Ordonnance%20sur%20l%27%C3%A9nergie%20%28OEne%29.md) | Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne) | OEne | 2018-01-01 | 2025-10-30 ([RO 2025 664](https://fedlex.data.admin.ch/eli/oc/2025/664)) |
 | [730.010.1](730.010.1%20Ordonnance%20du%20DETEC%20sur%20la%20garantie%20d%27origine%20et%20le%20marquage%20de%20l%27%C3%A9lectricit%C3%A9%20%28OGOM%29.md) | Ordonnance du DETEC du 1<sup>er</sup> novembre 2017 sur la garantie d'origine et le marquage de l'électricité (OGOM) | OGOM | 2018-01-01 | 2025-01-01 ([RO 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
 | [730.010.2](730.010.2%20Ordonnance%20du%20DETEC%20sur%20la%20garantie%20d%E2%80%99origine%20pour%20les%20combustibles%20et%20les%20carburants%20%28OGOC%29.md) | Ordonnance du DETEC du 20 novembre 2024 sur la garantie d’origine pour les combustibles et les carburants (OGOC) | OGOC | 2025-01-01 | 2025-06-01 ([RO 2025 249](https://fedlex.data.admin.ch/eli/oc/2025/249)) |
