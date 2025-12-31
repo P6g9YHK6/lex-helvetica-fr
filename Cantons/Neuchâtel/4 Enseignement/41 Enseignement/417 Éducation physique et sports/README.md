@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [417.10](417.10%20Loi%20sur%20le%20sport%20%28LSport%29.md) | Loi sur le sport | LSport | 2005-05-31 | 2025-05-27 |
-| [417.103](417.103%20R%C3%A8glement%20relatif%20aux%20programmes%20Sports-Arts-%C3%89tudes%E2%80%A6%20%28sports-arts%20et%20formation%29.md) | Règlement relatif aux programmes Sports-Arts-Études, Sports-Arts-Apprentissage et Sport-Élite dans l’enseignement postobligatoire (sports-arts et formation) |  | 2015-08-17 | 2025-05-27 |
+| [417.103](417.103%20R%C3%A8glement%20relatif%20aux%20programmes%20Sports-Arts-%C3%89tudes%E2%80%A6%20%28sports-arts%20et%20formation%29.md) | Règlement relatif aux programmes Sports-Arts-Études, Sports-Arts-Apprentissage et Sport-Élite dans l’enseignement postobligatoire (sports-arts et formation) |  | 2015-08-17 | 2026-01-01 |
 | [417.105](417.105%20R%C3%A8glement%20du%20sport%20scolaire%20facultatif.md) | Règlement du sport scolaire facultatif |  | 1988-01-01 | 2025-05-27 |
 | [417.106](417.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20proc%C3%A9dure%20relative%20aux%20demandes%20d%27autorisations%20de%20manifestations%20sportives.md) | Arrêté concernant la procédure relative aux demandes d'autorisations de manifestations sportives |  | 1996-06-21 | 2024-01-01 |

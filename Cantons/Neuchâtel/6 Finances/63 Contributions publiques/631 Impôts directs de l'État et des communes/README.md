@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [631.0](631.0%20Loi%20sur%20les%20contributions%20directes%20%28LCdir%29.md) | Loi sur les contributions directes | LCdir | 2005-01-01 | 2024-09-01 |
-| [631.00](631.00%20D%C3%A9cret%20fixant%20les%20coefficients%20de%20l%27imp%C3%B4t%20cantonal%20direct%20et%20de%20l%27imp%C3%B4t%20communal%20direct%20dus%20par%E2%80%A6.md) | Décret fixant les coefficients de l'impôt cantonal direct et de l'impôt communal direct dus par les personnes physiques |  | 2005-01-01 | 2025-01-01 |
+| [631.0](631.0%20Loi%20sur%20les%20contributions%20directes%20%28LCdir%29.md) | Loi sur les contributions directes | LCdir | 2005-01-01 | 2026-01-01 |
+| [631.00](631.00%20D%C3%A9cret%20fixant%20les%20coefficients%20de%20l%27imp%C3%B4t%20cantonal%20direct%20et%20de%20l%27imp%C3%B4t%20communal%20direct%20dus%20par%E2%80%A6.md) | Décret fixant les coefficients de l'impôt cantonal direct et de l'impôt communal direct dus par les personnes physiques |  | 2005-01-01 | 2026-01-01 |
 | [631.00.1](631.00.1%20D%C3%A9cret%20fixant%20les%20coefficients%20de%20l%27imp%C3%B4t%20cantonal%20et%20communal%20sur%20le%20b%C3%A9n%C3%A9fice%20et%20le%20capital%E2%80%A6.md) | Décret fixant les coefficients de l'impôt cantonal et communal sur le bénéfice et le capital des personnes morales |  | 2014-01-01 | 2020-01-01 |
 | [631.01](631.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20les%20contributions%20directes%20%28RELCdir%29.md) | Règlement général d'application de la loi sur les contributions directes | RELCdir | 2006-01-01 | 2025-05-27 |
 | [631.011](631.011%20R%C3%A8glement%20concernant%20les%20remises%20d%E2%80%99imp%C3%B4t.md) | Règlement concernant les remises d’impôt |  | 2001-01-01 | 2024-09-01 |
