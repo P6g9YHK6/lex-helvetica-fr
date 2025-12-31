@@ -18,5 +18,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [150.6](150.6%20Loi%20sur%20la%20statistique%20cantonale%20%28LStat%29.md) | Loi sur la statistique cantonale | LStat | 2011-03-15 | 2011-03-15 |
+| [150.6](150.6%20Loi%20sur%20la%20statistique%20cantonale%20%28LStat%29.md) | Loi sur la statistique cantonale | LStat | 2011-03-15 | 2026-01-01 |
 | [150.60](150.60%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20statistique%20cantonale%20%28RELStat%29.md) | Règlement d'exécution de la loi sur la statistique cantonale | RELStat | 2016-07-01 | 2025-05-27 |

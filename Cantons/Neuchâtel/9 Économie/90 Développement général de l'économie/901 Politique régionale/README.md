@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [901.02](901.02%20Loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20politique%20r%C3%A9gionale%20%28LELPR%29.md) | Loi d'exécution de la loi fédérale sur la politique régionale | LELPR | 2008-01-01 | 2016-11-01 |
+| [901.02](901.02%20Loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20politique%20r%C3%A9gionale%20%28LELPR%29.md) | Loi d'exécution de la loi fédérale sur la politique régionale | LELPR | 2008-01-01 | 2026-01-01 |
 | [901.020](901.020%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20politique%20r%C3%A9gionale%20%28RALELPR%29.md) | Règlement d'application de la loi d'exécution de la loi fédérale sur la politique régionale | RALELPR | 2009-10-01 | 2025-05-27 |

@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.130](152.130%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2006-01-01 | 2021-10-01 |
+| [152.130](152.130%20Loi%20sur%20la%20proc%C3%A9dure%20administrative%20%28LPA%29.md) | Loi sur la procédure administrative | LPA | 2006-01-01 | 2026-01-01 |
