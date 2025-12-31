@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [170.511](170.511%20Ordonnance%20de%20Direction%20sur%20la%20gestion%20financi%C3%A8re%20des%20communes%20%28ODGFCo%29.md) | Ordonnance de Direction sur la gestion financière des communes | ODGFCo | 2005-05-01 | 2019-07-01 ([BE 19-034](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3399/pdf_file)) |
+| [170.511](170.511%20Ordonnance%20de%20Direction%20sur%20la%20gestion%20financi%C3%A8re%20des%20communes%20%28ODGFCo%29.md) | Ordonnance de Direction sur la gestion financière des communes | ODGFCo | 2005-05-01 | 2026-01-01 ([BE 24-053](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4679/pdf_file)) |
