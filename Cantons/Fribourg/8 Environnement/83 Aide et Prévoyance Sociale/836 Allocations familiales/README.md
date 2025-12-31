@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [836.14](836.14%20Ordonnance%20fixant%20les%20montants%20des%20allocations%20familiales.md) | Ordonnance fixant les montants des allocations familiales |  | 2005-01-01 | 2020-01-01 ([FR 2019_099](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5813/pdf_file)) |
 | [836.3](836.3%20Loi%20sur%20les%20allocations%20de%20maternit%C3%A9%20%28LAMat%29.md) | Loi sur les allocations de maternité | LAMat | 2003-01-01 | 2013-01-01 ([FR 2012_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3437/pdf_file)) |
 | [836.31](836.31%20R%C3%A8glement%20sur%20les%20allocations%20de%20maternit%C3%A9%20%28RAMat%29.md) | Règlement sur les allocations de maternité | RAMat | 2003-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
+| [836.4](836.4%20Loi%20sur%20les%20prestations%20compl%C3%A9mentaires%20pour%20les%20familles%20%28LPCFam%29.md) | Loi sur les prestations complémentaires pour les familles | LPCFam | 2026-01-01 | 2026-01-01 ([FR 2024_024](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9401/pdf_file)) |
