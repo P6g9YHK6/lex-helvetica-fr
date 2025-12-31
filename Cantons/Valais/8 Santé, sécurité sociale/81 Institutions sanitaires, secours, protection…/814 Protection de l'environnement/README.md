@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [814.206](814.206%20Arr%C3%AAt%C3%A9%20concernant%20l%27exploitation%20de%20gravi%C3%A8res.md) | Arrêté concernant l'exploitation de gravières |  | 1964-05-08 | 1964-05-08 |
 | [814.3](814.3%20Loi%20cantonale%20sur%20la%20protection%20des%20eaux%20%28LcEaux%29.md) | Loi cantonale sur la protection des eaux | LcEaux | 2014-01-01 | 2014-01-01 |
 | [814.7](814.7%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20contre%20les%20dangers%20li%C3%A9s%20au%20rayonnement%E2%80%A6%20%28LALRNIS%29.md) | Loi d'application de la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son | LALRNIS | 2022-12-01 | 2022-12-01 ([VS 2022-094](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1923/pdf_file)) |
+| [814.700](814.700%20Ordonnance%20concernant%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20contre%E2%80%A6%20%28OLALRNIS%29.md) | Ordonnance concernant la loi d'application de la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son | OLALRNIS | 2026-01-01 | 2026-01-01 ([VS RO/AGS 2025-125](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2960/pdf_file)) |
