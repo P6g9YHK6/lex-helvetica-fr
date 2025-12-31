@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [814.81](814.81%20Ordonnance%20sur%20la%20r%C3%A9duction%20des%20risques%20li%C3%A9s%20%C3%A0%20l%27utilisation%20de%20substances%2C%20de%20pr%C3%A9parations%E2%80%A6.md) | Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim) | ORRChim | 2005-08-01 | 2026-01-01 ([RO 2022 788](https://fedlex.data.admin.ch/eli/oc/2022/788)) |
 | [814.812.31](814.812.31%20Ordonnance%20du%20DFI%20relative%20au%20permis%20pour%20l%E2%80%99emploi%20des%20d%C3%A9sinfectants%20pour%20l%E2%80%99eau%20des%20piscines%E2%80%A6%20%28OPer-D%29.md) | Ordonnance du DFI du 28 novembre 2025 relative au permis pour l’emploi des désinfectants pour l’eau des piscines publiques (OPer-D) | OPer-D | 2026-01-01 | 2026-01-01 ([RO 2025 793](https://fedlex.data.admin.ch/eli/oc/2025/793)) |
-| [814.812.32](814.812.32%20Ordonnance%20du%20DFI%20relative%20au%20permis%20pour%20l%27emploi%20des%20pesticides%20en%20g%C3%A9n%C3%A9ral%20%28OPer-P%29%20%282005%29.md) | Ordonnance du DFI du 28 juin 2005 relative au permis pour l'emploi des pesticides en général (OPer-P) | OPer-P | 2005-08-01 | - |
 | [814.812.32](814.812.32%20Ordonnance%20du%20DFI%20relative%20au%20permis%20pour%20l%E2%80%99emploi%20des%20pesticides%20en%20g%C3%A9n%C3%A9ral%20%28OPer-P%29.md) | Ordonnance du DFI du 28 novembre 2025 relative au permis pour l’emploi des pesticides en général (OPer-P) | OPer-P | 2026-01-01 | 2026-01-01 ([RO 2025 794](https://fedlex.data.admin.ch/eli/oc/2025/794)) |
 | [814.812.33](814.812.33%20Ordonnance%20du%20DFI%20relative%20au%20permis%20pour%20l%E2%80%99emploi%20des%20fumigants%20%28OPer-Fu%29.md) | Ordonnance du DFI du 28 novembre 2025 relative au permis pour l’emploi des fumigants (OPer-Fu) | OPer-Fu | 2026-01-01 | 2026-01-01 ([RO 2025 795](https://fedlex.data.admin.ch/eli/oc/2025/795)) |
 | [814.812.34](814.812.34%20Ordonnance%20du%20DETEC%20relative%20au%20permis%20pour%20l%E2%80%99emploi%20de%20produits%20phytosanitaires%20dans%E2%80%A6%20%28OPer-A%29.md) | Ordonnance du DETEC du 24 novembre 2022 relative au permis pour l’emploi de produits phytosanitaires dans l’agriculture (OPer-A) | OPer-A | 2026-01-01 | 2026-01-01 ([RO 2022 864](https://fedlex.data.admin.ch/eli/oc/2022/864)) |
