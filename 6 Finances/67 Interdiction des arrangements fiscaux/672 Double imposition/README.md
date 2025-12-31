@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
+![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
 
 ## Actes
 
@@ -38,6 +38,7 @@
 | [672.934.9](672.934.9%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20nouvel%20avenant%20%C3%A0%20la%20Convention%20avec%20la%20France%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un nouvel avenant à la Convention entre la Suisse et la France contre les doubles impositions |  | 2010-11-04 | 2010-11-04 ([RO 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
 | [672.934.90](672.934.90%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20un%20compl%C3%A9ment%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20avec%E2%80%A6.md) | Arrêté fédéral du 23 décembre 2011 concernant un complément à la convention contre les doubles impositions entre la Suisse et la France |  | 2016-03-30 | 2016-03-30 ([RO 2016 1193](https://fedlex.data.admin.ch/eli/oc/2016/227)) |
 | [672.934.91](672.934.91%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20l%E2%80%99approbation%20et%20la%20mise%20en%20%C5%93uvre%20d%E2%80%99un%20avenant%20%C3%A0%20la%20convention%20contre%E2%80%A6.md) | Arrêté fédéral du 14 juin 2024 concernant l’approbation et la mise en œuvre d’un avenant à la convention contre les doubles impositions entre la Suisse et la France |  | 2026-01-01 | 2026-01-01 ([RO 2025 504](https://fedlex.data.admin.ch/eli/oc/2025/504)) |
+| [672.934.911](672.934.911%20Ordonnance%20sur%20les%20versements%20compensatoires%20au%20titre%20du%20t%C3%A9l%C3%A9travail%20en%20vertu%20de%20la%20convention%E2%80%A6.md) | Ordonnance du 13 août 2025 sur les versements compensatoires au titre du télétravail en vertu de la convention contre les doubles impositions entre la Suisse et la France |  | 2026-01-01 | 2026-01-01 ([RO 2025 524](https://fedlex.data.admin.ch/eli/oc/2025/524)) |
 | [672.936.7](672.936.7%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20avec%20le%20Royaume-Uni%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la convention entre la Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord contre les doubles impositions |  | 2010-12-15 | 2010-12-15 ([RO 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Ordonnance%20relative%20%C3%A0%20la%20convention%20de%20double%20imposition%20conclue%20avec%20la%20Grande-Bretagne.md) | Ordonnance du 15 octobre 2008 relative à la convention de double imposition conclue entre la Suisse et la Grande-Bretagne |  | 2008-12-22 | 2022-01-01 ([RO 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.937.2](672.937.2%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la convention contre les doubles impositions entre la Suisse et la Grèce |  | 2011-12-27 | 2011-12-27 ([RO 2012 635](https://fedlex.data.admin.ch/eli/oc/2012/97)) |
