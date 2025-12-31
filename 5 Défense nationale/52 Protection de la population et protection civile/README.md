@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -15,7 +15,6 @@
 | [520.151](520.151%20Ordonnance%20sur%20la%20coordination%20dans%20le%20domaine%20du%20service%20sanitaire%20%28OCSS%29.md) | Ordonnance du 21 mars 2025 sur la coordination dans le domaine du service sanitaire (OCSS) | OCSS | 2025-05-01 | 2025-05-01 ([RO 2025 201](https://fedlex.data.admin.ch/eli/oc/2025/201)) |
 | [520.16](520.16%20Ordonnance%20sur%20la%20coordination%20des%20transports%20en%20situation%20exceptionnelle%20%28OCTSE%29.md) | Ordonnance du 19 juin 2024 sur la coordination des transports en situation exceptionnelle (OCTSE) | OCTSE | 2024-08-01 | 2026-01-01 ([RO 2025 776](https://fedlex.data.admin.ch/eli/oc/2025/776)) |
 | [520.17](520.17%20Ordonnance%20sur%20l%27%C3%89tat-major%20f%C3%A9d%C3%A9ral%20Protection%20de%20la%20population%20%28OEMFP%29.md) | Ordonnance du 2 mars 2018 sur l'État-major fédéral Protection de la population (OEMFP) | OEMFP | 2018-04-01 | 2023-01-01 ([RO 2022 570](https://fedlex.data.admin.ch/eli/oc/2022/570)) |
-| [520.20](520.20%20Ordonnance%20sur%20la%20r%C3%A9quisition%20de%20constructions%20prot%C3%A9g%C3%A9es%20et%20de%20lits%20pour%20la%20ma%C3%AEtrise%E2%80%A6%20%28ORCPL%29.md) | Ordonnance du 11 mars 2016 sur la réquisition de constructions protégées et de lits pour la maîtrise de situations d'urgence en matière d'asile (ORCPL) | ORCPL | 2016-04-01 | 2024-01-01 ([RO 2023 541](https://fedlex.data.admin.ch/eli/oc/2023/541)) |
 | [520.3](520.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9%2C%20de%20catastrophe%E2%80%A6%20%28LPBC%29.md) | Loi fédérale du 20 juin 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (LPBC) | LPBC | 2015-01-01 | 2016-01-01 ([RO 2015 4747](https://fedlex.data.admin.ch/eli/oc/2015/779)) |
 | [520.31](520.31%20Ordonnance%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9%2C%20de%20catastrophe%E2%80%A6%20%28OPBC%29.md) | Ordonnance du 29 octobre 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (OPBC) | OPBC | 2015-01-01 | 2016-01-01 ([RO 2015 4751](https://fedlex.data.admin.ch/eli/oc/2015/780)) |
 | [520.311](520.311%20Ordonnance%20du%20DDPS%20sur%20l%27%C3%A9tablissement%20de%20documentations%20de%20s%C3%A9curit%C3%A9%20et%20de%20reproductions%E2%80%A6%20%28ODCS%29.md) | Ordonnance du DDPS du 5 avril 2016 sur l'établissement de documentations de sécurité et de reproductions photographiques de sécurité (ODCS) | ODCS | 2016-05-01 | 2016-05-01 ([RO 2016 1153](https://fedlex.data.admin.ch/eli/oc/2016/215)) |
