@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2025-01-20"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -26,8 +26,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 Il est perçu, chaque année, dans le canton de Genève :
 
-- a)  des personnes physiques : 1° un impôt sur le revenu; 2° un impôt supplémentaire sur leur revenu; 3° un impôt sur la fortune; 4° un impôt supplémentaire sur leur fortune;<sup>(127)</sup>
-- b)  des personnes morales : 1° un impôt sur leur bénéfice net; 2° un impôt sur leur capital;
+- a)  des personnes physiques : 1°  un impôt sur le revenu; 2°  un impôt supplémentaire sur leur revenu; 3°  un impôt sur la fortune; 4°  un impôt supplémentaire sur leur fortune;<sup>(127)</sup>
+- b)  des personnes morales : 1°  un impôt sur leur bénéfice net; 2°  un impôt sur leur capital;
 - c)  des personnes physiques et des personnes morales, un impôt complémentaire sur la valeur de leurs immeubles.
 
 #### Chapitre I Impôts directs sur le revenu et la fortune des personnes physiques
@@ -384,7 +384,7 @@ Pour les successions ouvertes hors du canton, le droit est dû sur les immeubles
 
 ###### Art. 106 Avances d’hoirie <a id="art-106"></a>
 
-Les droits de mutation sont dus sur tous les biens et sommes donnés de son vivant, à titre gratuit, à ses héritiers, par la personne décédée, lorsque ces donations peuvent être considérées comme des avancement d’hoirie ou ont été faites manifestement pour éluder le paiement des droits de succession et n’ont pas supporté des droits de mutation.
+Les droits de mutation sont dus sur tous les biens et sommes donnés de son vivant, à titre gratuit, à ses héritiers, par la personne décédée, lorsque ces donations peuvent être considérées comme des avancements d’hoirie ou ont été faites manifestement pour éluder le paiement des droits de succession et n’ont pas supporté des droits de mutation.
 
 ###### Art. 107 Tarif des droits de succession <a id="art-107"></a>
 
@@ -733,7 +733,7 @@ Ne sont soumises qu’à un droit fixe de 1 franc :
 
 ###### Art. 156 Taux <a id="art-156"></a>
 
-Toute acte de cession, transport ou subrogation de créance est soumis au droit de ⅜ du prix de la cession, si la créance résulte d’un titre déjà enregistré et, dans le cas contraire, de ¾% (art. 195).
+Tout acte de cession, transport ou subrogation de créance est soumis au droit de ⅜ du prix de la cession, si la créance résulte d’un titre déjà enregistré et, dans le cas contraire, de ¾% (art. 195).
 
 ###### Art. 157 Subrogation de plein droit <a id="art-157"></a>
 
@@ -801,7 +801,7 @@ La délégation par laquelle le débiteur est libéré est soumise au droit de �
 
 ###### Art. 169 Délégation sans libération <a id="art-169"></a>
 
-La délégation pure et simple, qui ne décharge pas le débiteur primitif, est soumis au droit de 1‰ sur le capital délégué. Si l’acte contient une reconnaissance de devoir, il est perçu le droit d’obligation et un droit fixe de 1 franc pour la délégation.
+La délégation pure et simple, qui ne décharge pas le débiteur primitif, est soumise au droit de 1‰ sur le capital délégué. Si l’acte contient une reconnaissance de devoir, il est perçu le droit d’obligation et un droit fixe de 1 franc pour la délégation.
 
 ###### § 14 Nantissements et constitutions d’hypothèques <a id="art-14"></a>
 
@@ -876,9 +876,9 @@ Si le jugement est rendu sur un titre enregistré qui ait été soumis à un dro
 Les jugements non compris dans les dispositions des deux articles précédents ne sont soumis qu’à un droit fixe, savoir :
 
 - a)  à un droit de 50 centimes : les jugements rendus par les tribunaux des justices de paix et les conciliations exécutoires intervenues par-devant les juges de paix;
-- b)  à un droit de 1 franc : 1° les jugements portant rectification d’actes de l’état civil ou suppléant à leur absence; 2° ceux qui ordonnent l’admission d’un créancier au passif d’une faillite; 3° ceux qui prononcent sur la validité d’une saisie de sommes ou d’objets mobiliers, lorsqu’ils ne portent pas condamnation en paiement de sommes excédant 1 200 francs;
+- b)  à un droit de 1 franc : 1°  les jugements portant rectification d’actes de l’état civil ou suppléant à leur absence; 2°  ceux qui ordonnent l’admission d’un créancier au passif d’une faillite; 3°  ceux qui prononcent sur la validité d’une saisie de sommes ou d’objets mobiliers, lorsqu’ils ne portent pas condamnation en paiement de sommes excédant 1 200 francs;
 
-4° ceux qui ordonnent à un locataire ou fermier d’évacuer les emplacements qu’il occupe, soit qu’ils portent ou non condamnation en paiement de sommes pour loyers et fermages;
+4°  ceux qui ordonnent à un locataire ou fermier d’évacuer les emplacements qu’il occupe, soit qu’ils portent ou non condamnation en paiement de sommes pour loyers et fermages;
 
 - c)  à un droit de 5 francs, tous les autres jugements.
 
@@ -886,9 +886,9 @@ Les jugements non compris dans les dispositions des deux articles précédents n
 
 Les jugements sur appel non compris dans les dispositions de l’article 176 sont soumis aux droits suivants, savoir :
 
-- a)  à un droit de 5 francs : 1° ceux sur requête en matière civile; 2° ceux sur les jugements en dernier ressort des tribunaux civils et des justices de paix dans les cas où la loi en permet l’appel;
+- a)  à un droit de 5 francs : 1°  ceux sur requête en matière civile; 2°  ceux sur les jugements en dernier ressort des tribunaux civils et des justices de paix dans les cas où la loi en permet l’appel;
 
-3° ceux sur les jugements compris sous la lettre b de l’article 178; 4° ceux sur les jugements de justice de paix pénale;
+3°  ceux sur les jugements compris sous la lettre b de l’article 178; 4°  ceux sur les jugements de justice de paix pénale;
 
 - b)  à un droit de 15 francs, tous les autres jugements.
 
@@ -999,7 +999,7 @@ Sont exemptés de la formalité de l’enregistrement, les actes, titres et piè
 - o)  les procès-verbaux de non-conciliation délivrés par les juges;
 - p)  les reconnaissances et les quittances délivrées par la caisse des consignations;
 - q)  les cautionnements pour mise en liberté provisoire de prévenus;
-- r)  les procès-verbaux d'apposition d'affiches mentionnés à l'article 218, alinéa 2, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;<sup>(241)</sup>
+- r)   les procès-verbaux d'apposition d'affiches mentionnés à l'article 218, alinéa 2, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;<sup>(241)</sup>
 - s)  les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres pièces dans les cas prévus par la loi;
 - t)   les pièces officielles concernant la poursuite pour dettes et la faillite;
 - u)  les actes de signification, actes d’ajournement et d’appel, citations et assignations, faits par le ministère d’un huissier ou par voie postale;
@@ -1063,7 +1063,7 @@ Lorsque, dans un acte quelconque, il existe plusieurs dispositions indépendante
 
 ###### Actes refaits
 
-<sup>2</sup> Il en est de même des actes refaits pour cause de nullité ou pour d’autres motifs, sans aucun changement qui ajouterait aux convention ou à la valeur des objets.
+<sup>2</sup> Il en est de même des actes refaits pour cause de nullité ou pour d’autres motifs, sans aucun changement qui ajouterait aux conventions ou à la valeur des objets.
 
 ###### Art. 209 Personnes ayant un intérêt distinct <a id="art-209"></a>
 
@@ -1236,7 +1236,7 @@ Les actes publics doivent être enregistrés dans les délais suivants :
 
 ###### Huissiers
 
-- a)  les actes des huissiers, savoir : 1° les protêts dans le délai de 3 jours; 2° les procès-verbaux de vente mobilière dans le délai de 10 jours; 3° les autres actes de leur ministère dans le délai de 2 jours;
+- a)  les actes des huissiers, savoir : 1°  les protêts dans le délai de 3 jours; 2°  les procès-verbaux de vente mobilière dans le délai de 10 jours; 3°  les autres actes de leur ministère dans le délai de 2 jours;
 
 ###### Notaires
 
@@ -1278,7 +1278,7 @@ Les exploits et les procès-verbaux d’huissiers qui n’ont pas été enregist
 
 ###### Art. 238 Cas particuliers <a id="art-238"></a>
 
-<sup>1</sup> Sont exemptés néanmoins des dispositions des articles 229 et 231, les jugements soumis à l’enregistrement sur minute, lorsque les partie n’ont pas remis aux greffiers, dans les délais prescrits, le montant des droits.
+<sup>1</sup> Sont exemptés néanmoins des dispositions des articles 229 et 231, les jugements soumis à l’enregistrement sur minute, lorsque les parties n’ont pas remis aux greffiers, dans les délais prescrits, le montant des droits.
 
 <sup>2</sup> Dans ce cas, le recouvrement est poursuivi, par le directeur de l’enregistrement, contre les parties qui supportent en outre une amende égale au demi-droit.
 
@@ -1432,7 +1432,7 @@ La même prescription a lieu :
 
 <sup>1</sup> En cas de contestation sur la quotité du droit, le redevable peut retirer, après enregistrement, l’acte qui donne lieu à la contestation, pourvu :
 
-- a)  qu’il se conforme, s’il y lieu, aux prescriptions de l’article 98;
+- a)  qu’il se conforme, s’il y a lieu, aux prescriptions de l’article 98;
 - b)  qu’il paie ce qu’il reconnaît devoir;
 - c)  que, pour le surplus, il fournisse une caution agréée par le département.
 
@@ -1522,7 +1522,7 @@ Lorsque les recettes d’une commune, provenant de ses propres biens, des alloca
 
 #### Art. 293 Impôts cantonaux auxquels des centimes additionnels sont applicables <a id="art-293"></a>
 
-Les communes peuvent percevoir des centimes additionnels : A) sur l’impôt cantonal sur le revenu et la fortune :
+Les communes peuvent percevoir des centimes additionnels : A)  sur l’impôt cantonal sur le revenu et la fortune :
 
 #### Personnes physiques sur le territoire de la commune
 
@@ -1542,11 +1542,11 @@ Les communes peuvent percevoir des centimes additionnels : A) sur l’impôt can
 
 #### Personnes morales
 
-B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital :<sup>(252)</sup> 1°  des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A, 2°  des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune, 3°  des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune;
+B)  sur 80% de l’impôt cantonal sur le bénéfice net et le capital :<sup>(252)</sup> 1°  des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A, 2°  des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune, 3°  des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune;
 
 #### Chiens
 
-C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune.<sup>(159)</sup>
+C)  sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune.<sup>(159)</sup>
 
 ##### Art. 294 Uniformité d’application des centimes additionnels <a id="art-294"></a>
 
@@ -1649,8 +1649,6 @@ En sus des centimes additionnels communaux afférents aux impôts sur les person
 
 <sup>5</sup> La clé de répartition est arrêtée pour chaque exercice fiscal et reste déterminante pour la répartition de tous les centimes additionnels complémentaires versés ultérieurement au fonds au terme des opérations de taxation et perception afférentes aux impôts dus pour ce même exercice. Elle s’applique également aux charges liées à la perception des centimes additionnels complémentaires (frais de perception, remises et irrécouvrables).
 
-##### Art. 303A<sup>(258)</sup> <a id="art-303a"></a>
-
 ##### Art. 304<sup>(258)</sup> Modalités de perception et de répartition <a id="art-304"></a>
 
 Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités que celle prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi.
@@ -1732,7 +1730,7 @@ Sont abrogés :
 - o)  la loi du 22 mars 1919, modifiée par la loi du 21 janvier 1922, instituant une taxe municipale dans la commune des Eaux-Vives;
 - p)  la loi du 14 mai 1919, instituant une taxe municipale dans la commune de Chêne-Bourg;
 - q)  la loi du 21 juin 1919, modifiée par la loi du 24 février 1923, taxe municipale de la commune de Genève;
-- r)  la loi du 27 mars 1920, instituant une taxe municipale dans la commune de Chêne-Bougeries;
+- r)   la loi du 27 mars 1920, instituant une taxe municipale dans la commune de Chêne-Bougeries;
 - s)  la loi du 30 juin 1920, taxe municipale de la commune de Plainpalais;
 - t)   la loi du 2 octobre 1920, modifiée par la loi du 5 juillet 1922, instituant un impôt sur la fortune;
 - u)  la loi du 16 octobre 1920, taxe municipale de la commune de Carouge;
@@ -2014,15 +2012,17 @@ L'impôt sur les ambulances est de 128 francs.
 
 <sup>1</sup> Les remorques et semi-remorques destinées au transport de choses sont taxées d’après leur poids total, à raison de 35 francs par tranche ou fraction de tranche de 500 kg.<sup>(209)</sup>
 
-<sup>2</sup> Les remorques et semi-remorques de travail et les remorques agricoles sont taxées d’après leur poids total à raison de 10 francs par tranche ou fraction de tranche de 500 kg.<sup>(209)</sup>
+<sup>2</sup> Les remorques et semi-remorques de travail sont taxées d’après leur poids total à raison de 10 francs par tranche ou fraction de tranche de 500 kg.<sup>(266)</sup>
 
-<sup>3</sup> L’impôt frappant une remorque ne peut excéder 640 francs; l’impôt frappant une semi-remorque ne peut excéder 960 francs.<sup>(209)</sup>
+<sup>3</sup> L’impôt sur les remorques et semi-remorques agricoles est de 51 francs.<sup>(266)</sup>
 
-<sup>4</sup> Les remorques et semi-remorques destinées au transport des personnes sont frappées d’un impôt de 20 francs par place.
+<sup>4</sup> L’impôt frappant une remorque ne peut excéder 640 francs; l’impôt frappant une semi-remorque ne peut excéder 960 francs.<sup>(266)</sup>
 
-<sup>5</sup> Les caravanes et semi-remorques caravanes sont frappées d’un impôt de 40 francs si leur poids total n’excède pas 600 kg et de 71 francs si ce poids excède 600 kg.<sup>(209)</sup>
+<sup>5</sup> Les remorques et semi-remorques destinées au transport des personnes sont frappées d’un impôt de 20 francs par place.<sup>(266)</sup>
 
-<sup>6</sup> Les remorques attelées à un motocycle sont frappées d’un impôt de 15 francs.<sup>(209)</sup>
+<sup>6</sup> Les caravanes et semi-remorques caravanes sont frappées d’un impôt de 40 francs si leur poids total n’excède pas 600 kg et de 71 francs si ce poids excède 600 kg.<sup>(266)</sup>
+
+<sup>7</sup> Les remorques attelées à un motocycle sont frappées d’un impôt de 15 francs.<sup>(266)</sup>
 
 #### Chapitre III Dispositions communes
 
@@ -2091,9 +2091,7 @@ La perception et le remboursement d’impôt se prescrivent dans un délai de 5 
 
 <sup>2</sup> Il fixe notamment l’impôt perçu en cas de délivrance d’un permis de circulation collectif.
 
-##### Titre VII<sup>(115)</sup> Impôt sur les bateaux
-
-##### Chapitre I<sup>(115)</sup> Principe
+##### Titre VII<sup>(115)</sup> Impôt sur les bateaux Chapitre I<sup>(115)</sup> Principe 
 
 ###### Art. 432<sup>(228)</sup> Assiette <a id="art-432"></a>
 
@@ -2259,14 +2257,14 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 <sup>7</sup> Pendant les périodes annuelles débutant le 1<sup>er</sup> janvier 2025, le 1<sup>er</sup> janvier 2026 et le 1<sup>er</sup> janvier 2027, l’impôt annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1<sup>er</sup> janvier 2025 ne peut excéder au total 200% de la charge fiscale qui aurait résulté d’un impôt calculé de la manière suivante :
 
-- a)  un barème de base dépendant de la puissance effective du moteur de la voiture calculée en kilowatts (kW) serait appliqué comme suit : 1° jusqu’à 31 kW                                                              182 fr. 2° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW                                                             5,50 fr.
+- a)  un barème de base dépendant de la puissance effective du moteur de la voiture calculée en kilowatts (kW) serait appliqué comme suit : 1°  jusqu’à 31 kW                                                              182 fr. 2°  en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW                                                             5,50 fr.
 
-3° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW                                                              22 fr. 4° en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW                                                              33 fr. 5° en sus, par tranche ou fraction de tranche de 5 kW          44 fr.
+3°  en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW                                                              22 fr. 4°  en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW                                                              33 fr. 5°  en sus, par tranche ou fraction de tranche de 5 kW          44 fr.
 
 - b)  pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant;
-- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur    bonus/malus 1° ≤ 120 g/km            0,5                                    bonus de 50% 2° > 120 g/km et ≤ 200 g/km           1                                      bonus de 0%
+- c)  au montant calculé selon le barème de base susmentionné s’appliquerait – pour les voitures dont la date de première mise en circulation est postérieure au 1<sup>er</sup> janvier 2010 – un coefficient multiplicateur selon le barème suivant : émissions de CO<sup>2</sup>  coefficient multiplicateur     bonus/malus 1°  ≤ 120 g/km            0,5                                    bonus de 50% 2°  > 120 g/km et ≤ 200 g/km           1                                      bonus de 0%
 
-3° > 200 g/km            1,5                                    malus de 50% Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
+3°  > 200 g/km            1,5                                    malus de 50% Le bonus décrit sous le chiffre 1 ne serait pas accordé aux voitures diesel non équipées d’un filtre à particules ou ne répondant pas aux normes EURO 05 et suivantes;
 
 - d)  pour les voitures de tourisme dont les émissions de CO<sup>2</sup>ne sont pas répertoriées, le système de coefficient multiplicateur de la lettre c ne s’appliquerait pas.<sup>(265)</sup>
 
@@ -2299,7 +2297,9 @@ Modifications et commentaires :
 - d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe
 - 1958)
 
-5\. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926) 6. Collationnement et coordination de la loi 20.10.1928 28.11.1928 générale sur les contributions publiques avec les autres lois d’impôts et de taxes 7. n.t. : 266-268 17.11.1928 01.01.1929 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928) 9. n.t. : 292/2 22.03.1930 19.05.1930 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930) 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
+5\. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926
+
+à ceux du ROLG 1926) 6. Collationnement et coordination de la loi 20.10.1928 28.11.1928 générale sur les contributions publiques avec les autres lois d’impôts et de taxes 7. n.t. : 266-268 17.11.1928 01.01.1929 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928) 9. n.t. : 292/2 22.03.1930 19.05.1930 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930) 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
 
 - a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
 
@@ -2307,7 +2307,9 @@ Modifications et commentaires :
 
 - a. : 394/2
 
-41\. n.t. : 295/2, 296 in fine 14.12.1956 01.01.1957 42. n. : 45a-45l; n.t. : 45 09.03.1957 01.01.1957 43. n. : 10bis; n.t. : 10/1 26.10.1957 06.12.1957 44. n.t. : 353/3 phr. 1 09.12.1957 01.12.1957 45. n.t. : 353/3 16.05.1958 23.05.1958 46. n.t. : 276/p 28.06.1958 08.08.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 47. n.t. : 386 in fine 15.11.1958 28.12.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; 15.11.1958 01.04.1959 n.t. : 111/1d Création du rs/GE 49. n. : 424; n.t. : 423/1 23.12.1958 01.01.1959 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958) 50. n. : 21/16° 18.02.1959 01.01.1959 51. n. : titre IV de la première partie, chap. II 18.02.1959 01.04.1959 du titre VI de la quatrième partie, chap. III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129, 130, 131, 133, 134, 143/4, 289, 302bis, 309/1, 355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430 52. n. : 74/2, 75/1f; 06.03.1959 01.01.1959 a. : 75/1c in fine, 75/1e in fine 53. n. : 406/a 3°; 19.12.1959 30.12.1959 n.t. : 400/2, 406/a 1°, 406/a 2° 54. n.t. : 117; a. : 121, 122, 123, 144 19.12.1959 01.01.1960 55. n.t. : 295/3 19.02.1960 01.01.1960 56. n.t. : 443/2 25.03.1960 06.05.1960 57. n. : 128/2; n.t. : 121, 122, 174/1d 29.04.1960 12.06.1960 58. n. : 4bis, 4ter; n.t. : 4 26.11.1960 01.01.1961 59. n.t. : restructuration du titre V de la 26.11.1960 01.01.1961 quatrième partie (400, 401, 402, 403, 404, 405, 406, 407, 408) 60. n.t. : restructuration du titre VI de la 26.11.1960 01.01.1961 quatrième partie (411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431);
+41\. n.t. : 295/2, 296 in fine 14.12.1956 01.01.1957 42. n. : 45a-45l; n.t. : 45 09.03.1957 01.01.1957 43. n. : 10bis; n.t. : 10/1 26.10.1957 06.12.1957 44. n.t. : 353/3 phr. 1 09.12.1957 01.12.1957 45. n.t. : 353/3 16.05.1958 23.05.1958 46. n.t. : 276/p 28.06.1958 08.08.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 47. n.t. : 386 in fine 15.11.1958 28.12.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; 15.11.1958 01.04.1959 n.t. : 111/1d Création du rs/GE 49. n. : 424; n.t. : 423/1 23.12.1958 01.01.1959
+
+à ceux du ROLG 1958) 50. n. : 21/16° 18.02.1959 01.01.1959 51. n. : titre IV de la première partie, chap. II 18.02.1959 01.04.1959 du titre VI de la quatrième partie, chap. III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129, 130, 131, 133, 134, 143/4, 289, 302bis, 309/1, 355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430 52. n. : 74/2, 75/1f; 06.03.1959 01.01.1959 a. : 75/1c in fine, 75/1e in fine 53. n. : 406/a 3°; 19.12.1959 30.12.1959 n.t. : 400/2, 406/a 1°, 406/a 2° 54. n.t. : 117; a. : 121, 122, 123, 144 19.12.1959 01.01.1960 55. n.t. : 295/3 19.02.1960 01.01.1960 56. n.t. : 443/2 25.03.1960 06.05.1960 57. n. : 128/2; n.t. : 121, 122, 174/1d 29.04.1960 12.06.1960 58. n. : 4bis, 4ter; n.t. : 4 26.11.1960 01.01.1961 59. n.t. : restructuration du titre V de la 26.11.1960 01.01.1961 quatrième partie (400, 401, 402, 403, 404, 405, 406, 407, 408) 60. n.t. : restructuration du titre VI de la 26.11.1960 01.01.1961 quatrième partie (411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431);
 
 - a. : 409, 410
 
@@ -2445,4 +2447,4 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 
 - a. : 426/2c
 
-263\.  n. : 233/3 01.11.2024 20.01.2025 264.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 265.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024
+263\.  n. : 233/3 01.11.2024 20.01.2025 264.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 265.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024 266.  n. : (d. : 422/3-6 >> 422/4-7) 422/3; 25.09.2025 01.01.2026 n.t. : 422/2

@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2025-02-15"
+version_date: "2026-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -127,7 +127,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 - o)  au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assuranceinvalidité, du 19 juin 1959;
 - p)  à l’office cantonal de l’inspection et des relations du travail<sup>(5)</sup>;
 - q)  au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
-- r)  au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;<sup>(31)</sup>
+- r)   au personnel du service cantonal d’avance et de recouvrement des pensions alimentaires, au sens de la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977;<sup>(31)</sup>
 - s)  au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du 19 mai 2005;<sup>(31)</sup>
 - t)   au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006;<sup>(31)</sup>
 - u)  au personnel de l’institution compétente chargée de l’orientation des bénéficiaires au sens de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021;<sup>(39)</sup>
@@ -367,6 +367,8 @@ Il doit signer personnellement la déclaration et la remettre au département, a
 
 <sup>2</sup> Lorsque, malgré sommation, le contribuable ne produit pas les attestations requises, le département peut les exiger directement du tiers. Le secret professionnel protégé légalement est réservé.
 
+<sup>3</sup> En cas de départ en cours d’année d’un travailleur visé à l’article 6, alinéas 1 et 2, de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020, l’ancien employeur doit, au moment de la fin des rapports de travail, lui délivrer, s’il en fait la demande, une attestation contenant les données pertinentes relatives à l’activité lucrative dépendante nécessaires à l’application de l’accord fiscal international concerné. Les modalités sont fixées par le Département fédéral des finances en collaboration avec les cantons.<sup>(47)</sup>
+
 ##### Art. 33 Renseignements de tiers <a id="art-33"></a>
 
 Les associés, les copropriétaires et les propriétaires communs doivent donner gratuitement à la demande du département des renseignements sur leurs rapports de droit avec le contribuable, notamment sur sa part, ses droits et ses revenus.
@@ -379,7 +381,7 @@ Les associés, les copropriétaires et les propriétaires communs doivent donner
 - b)  les institutions de prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations en capital fournies à leurs preneurs de prévoyance ou bénéficiaires, au plus tard trente jours avant le paiement;
 - c)  les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société;
 - d)  les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie;<sup>(28)</sup>
-- e)  <sup>(a)</sup>
+- e)  les employeurs, sur les données salariales relatives aux travailleurs visés à l’article 6, alinéas 1 et 2, de la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020, pour lesquels un accord fiscal international prévoit l’échange automatique de renseignements sur ces données.<sup>(47)</sup>
 
 <sup>2</sup> Un double de l’attestation doit être adressé au contribuable.<sup>(a)</sup>
 
@@ -896,9 +898,10 @@ Le contribuable marié qui vit en ménage commun avec son conjoint ne répond qu
 <sup>1</sup> La poursuite pénale se prescrit :
 
 - a)  en cas de violation des obligations de procédure par 3 ans et en cas de tentative de soustraction d’impôt par 6 ans à compter de la clôture définitive de la procédure au cours de laquelle la violation des obligations de procédure ou la tentative de soustraction a été commise;
-- b)  en cas de soustraction d’impôt consommée, par 10 ans : 1° à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69, al. 1),
+- b)  en cas de soustraction d’impôt consommée, par 10 ans : 1°  à compter de la fin de la période fiscale pour laquelle la taxation n’a pas été effectuée ou l’a été de façon incomplète ou pour laquelle l’impôt à la source n’a pas été perçu conformément à la loi (art. 69,
+- al. 1),
 
-2° à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise d’impôt injustifiée a été obtenue (art. 69, al. 1), ou des biens successoraux ont été dissimulés ou distraits dans la procédure d’inventaire (art. 72, al. 1 à 3).
+2°  à compter de la fin de l’année civile au cours de laquelle une restitution d’impôt illégale ou une remise d’impôt injustifiée a été obtenue (art. 69, al. 1), ou des biens successoraux ont été dissimulés ou distraits dans la procédure d’inventaire (art. 72, al. 1 à 3).
 
 <sup>2</sup> La prescription ne court plus si une décision a été rendue par l’autorité compétente (art. 75) avant l’échéance du délai de prescription.
 
@@ -978,12 +981,7 @@ Modifications et commentaire :
 - 4. n.t. : 79/1, 80, 81 17.11.2006 27.01.2007
 - 5. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (12/1p)
 - 6. n.t. : 12/1 phr. 1, 12/1i 22.03.2007 19.06.2007
-- 7. n.t. : 12/1 phr. 1 15.06.2007 01.01.2008
-- 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l 25.01.2008 08.04.2008
-- 9. n.t. : 12/1 phr. 1 25.04.2008 24.06.2008
-- 10. n.t. : 78; a. : 23 26.06.2008 01.01.2009
-- 11. n.: 12/1t; n.t. : 12/1 phr. 1 26.06.2008 01.02.2010
-- 12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 18.09.2008 01.01.2009 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
+- 7. n.t. : 12/1 phr. 1 15.06.2007 01.01.2008 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l 25.01.2008 08.04.2008 9. n.t. : 12/1 phr. 1 25.04.2008 24.06.2008 10. n.t. : 78; a. : 23 26.06.2008 01.01.2009 11. n.: 12/1t; n.t. : 12/1 phr. 1 26.06.2008 01.02.2010 12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 18.09.2008 01.01.2009 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54;
 - a. : 45, 46, 47, 48, 52/4
 
 13\. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (12/1f, 12/1n) 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2<sup>e</sup> partie 16. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012 17. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (12/1a) 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 23.09.2010 07.12.2010 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 01.01.2011 01.01.2011 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2<sup>e</sup> partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2<sup>e</sup> partie, 53 (note), 53, 54 (note),
@@ -995,4 +993,4 @@ Modifications et commentaire :
 | a.   annulation de la loi 11803 (ad 34/1e, | — | — |
 |---|---|---|
 
-34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024 45. n. : 41/4 01.11.2024 20.01.2025 46. n.t. : 32/1c 13.12.2024 15.02.2025
+34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024 45. n. : 41/4 01.11.2024 20.01.2025 46. n.t. : 32/1c 13.12.2024 15.02.2025 47. n. : 32/3, 34/1e 31.10.2025 01.01.2026
