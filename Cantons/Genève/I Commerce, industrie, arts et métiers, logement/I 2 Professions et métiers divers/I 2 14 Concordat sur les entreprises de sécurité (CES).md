@@ -4,7 +4,7 @@ nr: "I 2 14"
 title: "Concordat sur les entreprises de sécurité"
 short: "CES"
 link: "https://www.lexfind.ch/fe/de/tol/31555"
-version_date: "2014-04-01"
+version_date: "2026-01-04"
 type: "Concordat"
 in_force_since: "2004-01-01"
 source_format: "pdf"
@@ -93,7 +93,7 @@ a<sup>bis</sup>) responsable d’entreprise celui qui, à titre individuel ou co
 - b)  a l’exercice des droits civils;
 - c)  est solvable ou ne fait pas l'objet d'actes de défaut de biens définitifs;<sup>(1)</sup>
 - d)  offre, par ses antécédents, par son caractère et son comportement, toute garantie d'honorabilité concernant la sphère d'activité envisagée. La Commission concordataire édicte une directive fixant les exigences à cet égard; elle tient essentiellement compte de la gravité des actes commis précédemment à la requête d’autorisation, des circonstances subjectives de ces actes et du temps écoulé depuis ceux-ci;<sup>(2)</sup>
-- e) <sup>(2)</sup>
+- e)<sup>(2)</sup>
 - f)   a subi avec succès l’examen de responsable d’entreprise portant sur la connaissance de la législation applicable en la matière.<sup>(2)</sup>
 
 <sup>1bis</sup> En outre, elle ne peut être accordée que si l’entreprise de sécurité :
@@ -110,7 +110,7 @@ a<sup>bis</sup>) responsable d’entreprise celui qui, à titre individuel ou co
 
 - a)  est de nationalité suisse, ressortissant d'un Etat membre de l'Union européenne ou de l'Association européenne de libre-échange ou, pour les ressortissants d'autres Etats étrangers, titulaire d'un permis d'établissement ou d'un permis de séjour depuis deux ans au moins;<sup>(1)</sup>
 - b)  a l’exercice des droits civils;
-- c)  est solvable ou ne fait pas l’objet d’actes de défaut de biens définitifs;<sup>(2)</sup>
+- c)<sup>(4)</sup>
 - d)  offre, par ses antécédents, par son caractère et son comportement, toute garantie d’honorabilité concernant la sphère d’activité envisagée. La Commission concordataire édicte une directive à cet égard (art. 8, al. 1, lettre d, 2<sup>e</sup> phrase).<sup>(2)</sup>
 
 <sup>2</sup> En outre, le chef de succursale doit avoir subi avec succès l'examen prévu à l'article 8, alinéa 1, lettre f.<sup>(1)</sup>
@@ -410,9 +410,10 @@ Le concordat sur les entreprises de sécurité, du 18 octobre 1996, est modifié
 | 1. n. : 6/c, 7/1c, 9/1d, 10A, 10B, 11B, 14/1bis, 14A, 15/3, 15A, 18/4; n.t. : 5, 7/2, 7/3, 8/1a, 8/1c, 8/1d, 8/1f, 9/1a, 9/1c, 9/2, 10/1, 10/3, 11 note, 12, 13/1, 13/4, 14/1, 16/1, 18/1, 18/3, 22/1a, 22/1b, 28/1, 28/2 | 03.07.2003 01.01.2004 |
 | 2. n. : 6/a bis, 7/2bis, 8/1bis, 10/3 phr. 3, 10A/1 phr. 2, 10B/5, 11A, 12A, 15B, 15C, 18/2bis, 28/1 phr. 3, 28A, 30A; n.t. : 2, 4, 5, 6/a, 6/b, 7/1 phr. 1, 7/3, 8/1 phr. 1, 8/1d phr. 2, 8/1f, 8/2 phr. 2, 9/1c, 9/1d, 10/1, 10A/3 phr. 2, 11/1, 11B, 12, 13, 14/1bis, 14A, 15/1, 15/2, 15A, 18/1 phr. 2, 18/2, 22, 23, 26 phr. 1; a. : 8/1e | 05.10.2012 01.04.2014 |
 | 3. n. : avenant n° 1 | 05.10.2012 01.04.2014 |
-| 1.  Fribourg | 15.09.1997 01.01.1999 |
-| 2.  Neuchâtel | 01.01.1999 01.01.1999 |
-| 3.  Jura | 01.01.1999 01.01.1999 |
-| 4.  Vaud | 01.01.1999 01.01.1999 |
-| 5.  Valais | 01.10.1999 01.10.1999 |
-| 6.  Genève | 19.04.2000 01.05.2000 |
+| 4. a. : 9/1c | 30.03.2023 04.01.2025 |
+| 1. Fribourg | 15.09.1997 01.01.1999 |
+| 2. Neuchâtel | 01.01.1999 01.01.1999 |
+| 3. Jura | 01.01.1999 01.01.1999 |
+| 4. Vaud | 01.01.1999 01.01.1999 |
+| 5. Valais | 01.10.1999 01.10.1999 |
+| 6. Genève | 19.04.2000 01.05.2000 |
