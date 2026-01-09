@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2024-01-26"
+version_date: "2026-01-10"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -132,7 +132,9 @@ Les communes communiquent sans délai au département les réglementations local
 
 <sup>1</sup> Aux endroits où le parcage est de durée limitée, des parcomètres peuvent être installés pour contrôler la durée autorisée du stationnement des véhicules motorisés.<sup>(33)</sup>
 
-<sup>2</sup> Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 francs par heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement.<sup>(2)</sup>
+<sup>2</sup> Les véhicules deux-roues sont exempts de taxes de parcage sur la voie publique.<sup>(48)</sup>
+
+<sup>3</sup> Le Conseil d’Etat fixe les modalités de perception ainsi que le tarif applicable en tenant compte du lieu, du type de parcage ou d’autres éléments. Le tarif ne peut pas excéder 2 francs par heure. Ce montant peut être adapté à l’évolution de l’indice genevois des prix à la consommation par règlement.<sup>(48)</sup>
 
 ##### Art. 7D<sup>(21)</sup> Zones de parcage <a id="art-7d"></a>
 
@@ -370,3 +372,4 @@ Modifications et commentaire :
 | 45. n.t. : rectification selon 7C/1, B 2 05 (8B) | 28.02.2023 28.02.2023 |
 | 46. n. : 8I; n.t. : 8B | 03.03.2023 29.04.2023 |
 | 47. a. : 10 (d. : 9A >> 10) | 26.01.2024 26.01.2024 |
+| 48. n. : (d. : 7C/2 >> 7C/3) 7C/2 | 30.10.2025 10.01.2026 |
