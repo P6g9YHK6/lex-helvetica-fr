@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [531.215.31](531.215.31%20Ordonnance%20sur%20le%20stockage%20obligatoire%20de%20m%C3%A9dicaments.md) | Ordonnance du 10 mai 2017 sur le stockage obligatoire de médicaments |  | 2017-06-01 | 2026-01-15 ([RO 2025 726](https://fedlex.data.admin.ch/eli/oc/2025/726)) |
-| [531.215.311](531.215.311%20Ordonnance%20du%20DEFR%20sur%20le%20stockage%20obligatoire%20de%20m%C3%A9dicaments.md) | Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire de médicaments |  | 2019-07-01 | 2024-01-15 ([RO 2023 801](https://fedlex.data.admin.ch/eli/oc/2023/801)) |
+| [531.215.311](531.215.311%20Ordonnance%20du%20DEFR%20sur%20le%20stockage%20obligatoire%20de%20m%C3%A9dicaments.md) | Ordonnance du DEFR du 20 mai 2019 sur le stockage obligatoire de médicaments |  | 2019-07-01 | 2026-01-15 ([RO 2025 727](https://fedlex.data.admin.ch/eli/oc/2025/727)) |
