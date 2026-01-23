@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2024-05-29"
+version_date: "2026-01-24"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -561,7 +561,11 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 <sup>5</sup> Les modifications emportant une réorganisation de la police, soit les articles 4, 6, 7, 10, 19, alinéas 1 et 2, ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1<sup>er</sup> juin 2023 au plus tard.<sup>(7)</sup>
 
-<sup>6</sup> La modification liée au retour de la formation dans le canton de Genève, soit l’article 31, alinéa 1, doit être effective au 1<sup>er</sup> janvier 2025 au plus tard.<sup>(7)</sup>
+### Modifications du 20 novembre 2025
+
+<sup>6</sup> La modification liée au retour de la formation dans le canton de Genève, soit l’article 31, alinéa 1, doit être effective au 1<sup>er</sup> janvier 2029 au plus tard.<sup>(11)</sup>
+
+<sup>7</sup> La mise en œuvre de l’alinéa précédent fait l’objet d’un rapport annuel du Conseil d’Etat au Grand Conseil.<sup>(11)</sup>
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
@@ -578,4 +582,6 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 | 7. n. : (d. : 1/3 >> 1/4) 1/3, 20/3, 24/8, 67/5, 67/6; n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1, 19/2, 20 (note), 24/1, 31/1, 34, 37/1, 38/2; a. : 13, 14, 15, 22 | 03.11.2022 24.12.2022 |
 | 8. n.t. : 49/3 | 23.03.2023 01.07.2023 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 29.08.2023 29.08.2023 |
-| 10. n.t. : rectification selon 7C/1, B 2 05 (62/1, 62/3) | 29.05.2024 29.05.2024 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 | 29.05.2024 29.05.2024 |
+
+(62/1, 62/3) 11. n. : 67/7; n.t. : 67/6 20.11.2025 24.01.2026
