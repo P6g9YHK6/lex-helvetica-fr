@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2024-05-29 |
+| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2026-01-24 |
 | [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2022-12-24 |
 | [F 1 05.07](F%201%2005.07%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20le%20personnel%20de%20la%20police%20%28RGPPol%29.md) | Règlement général sur le personnel de la police | RGPPol | 2016-05-01 | 2025-06-04 |
 | [F 1 05.08](F%201%2005.08%20R%C3%A8glement%20sur%20l%27organe%20de%20m%C3%A9diation%20ind%C3%A9pendante%20entre%20la%20population%20et%20la%20police%20%28RMIPP%29.md) | Règlement sur l'organe de médiation indépendante entre la population et la police | RMIPP | 2016-05-01 | 2024-05-29 |
