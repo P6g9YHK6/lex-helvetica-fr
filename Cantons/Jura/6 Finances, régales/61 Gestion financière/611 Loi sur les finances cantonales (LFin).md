@@ -4,7 +4,7 @@ nr: "611"
 title: "Loi sur les finances cantonales"
 short: "LFin"
 link: "https://www.lexfind.ch/fe/de/tol/9312"
-version_date: "2026-01-01"
+version_date: "2026-02-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -829,9 +829,9 @@ Le Parlement :
 
 <sup>1</sup> Le Parlement exerce la haute surveillance sur la gestion des finances cantonales; il dispose des moyens découlant de sa haute surveillance sur l'administration et les tribunaux.
 
-<sup>2</sup> Il exerce la surveillance du chef du Contrôle des finances.
+<sup>2</sup> Il exerce la surveillance du contrôleur général des finances.<sup>18)</sup>
 
-<sup>3</sup> Il peut confier des mandats particuliers à sa commission de gestion et des finances et au Contrôle des finances
+<sup>3</sup> Il peut confier des mandats particuliers à sa commission de gestion et des finances et au Contrôle des finances.
 
 <sup>4</sup> La commission de gestion et des finances a accès à toutes les informations ayant une incidence sur la gestion financière, y compris aux rapports de mandats que le Gouvernement ou un chef de département ont confiés au Contrôle des finances.
 
@@ -849,138 +849,9 @@ Le Parlement :
 
 Le Département des Finances assure la surveillance directe des activités de gestion financière dans le cadre de ses compétences spécifiques.
 
-## Chapitre IX : Contrôle des finances
+## Chapitre IX : …<sup>19)</sup>
 
-Fonction et statut Art. 70  <sup>1</sup> Le Contrôle des finances est l'organe administratif supérieur chargé du contrôle financier et administratif.
-
-<sup>2</sup> Il est dirigé par le contrôleur général des finances, élu par le Parlement pour la législature; le contrôleur général des finances est rééligible.[^chapitre_ix_contrôle_des_finances-1]
-
-<sup>3</sup> Le Contrôle des finances exerce son activité de manière autonome et indépendante. Il est à disposition du Parlement, par l'intermédiaire de la commission de gestion et des finances, et du Gouvernement. Il est rattaché administrativement au Département des Finances.
-
-<sup>4</sup> Le Contrôle des finances peut s'adjoindre des spécialistes lorsqu'un contrôle nécessite des connaissances particulières.
-
-[^chapitre_ix_contrôle_des_finances-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
-
-### Critères et étendue du contrôle
-
-#### Art. 71 <a id="art-71"></a>
-
-<sup>1</sup> Le Contrôle des finances exerce son activité selon les règles qui régissent l'activité administrative, en particulier celles de la présente loi, et les principes généraux en matière de révision.
-
-<sup>2</sup> Il vérifie la conformité de la gestion financière et administrative sous les angles juridique, comptable, économique et informatique.
-
-### Réquisition
-
-#### Art. 72 <a id="art-72"></a>
-
-Le Contrôle des finances exerce ses activités :
-
-- a) sur mandat du Parlement, du Bureau, de la commission de gestion et des finances ou de toute autre commission parlementaire permanente, spéciale ou d'enquête;
-- b) sur mandat du Gouvernement et des départements;
-- c) de sa propre initiative.
-
-### Organes soumis au contrôle
-
-#### Art. 73 <a id="art-73"></a>
-
-La surveillance du Contrôle des finances s'étend, sous réserve de dispositions légales particulières :
-
-- a) aux départements, aux subdivisions de l'administration et aux tribunaux;
-- b) aux établissements cantonaux autonomes et non autonomes;
-- c) aux collectivités, établissements et organisations, indépendamment de leur statut juridique, qui se voient confier l'exécution de tâches publiques par l'Etat;
-- d) aux bénéficiaires de subventions ou d'une participation financière de l'Etat.
-
-### Attributions
-
-#### Art. 74 <a id="art-74"></a>
-
-<sup>1</sup> Le Contrôle des finances :
-
-- a) procède à l'examen courant de l'ensemble de la gestion financière, à tous les stades d'exécution;
-- b) contrôle les valeurs du patrimoine et les inventaires;
-- c) révise les comptes de constructions;
-- d) autorise l'élimination de créances irrécouvrables;
-- e) vérifie annuellement les comptes de l'Etat;
-- f) examine les taxations fiscales;
-- g) contribue au contrôle périodique de l'opportunité des financements spéciaux, en collaboration avec le Département des Finances;
-- h) examine l'organisation des services de caisse et de comptabilité, en veillant à l'efficacité des mesures de contrôle en vigueur;
-- i) examine la sécurité et la fonctionnalité des applications informatiques traitant des données de nature financière;
-- j) contrôle les flux financiers des organismes transfrontaliers, y compris les subventions communautaires;
-- k) examine l'organisation et les méthodes de travail, sous l'angle de la gestion financière, des unités administratives;
-- l) participe à l'élaboration des prescriptions touchant la gestion financière;
-- m) contrôle l'efficacité des offices de révision propres à certains organismes et coordonne les activités de contrôle.
-
-<sup>2</sup> Le Contrôle des finances ne peut, en règle générale, être chargé de missions qui incombent à l'administration.
-
-<sup>3</sup> Le Contrôle des finances a tous pouvoirs d'investigation, y compris en matière informatique; il peut intervenir en tout temps.
-
-### Obligation de renseigner
-
-#### Art. 75 <a id="art-75"></a>
-
-<sup>1</sup> Toutes les décisions qui touchent la gestion financière sont communiquées au Contrôle des finances, par écrit et sans délai. La Chancellerie transmet les décisions du Parlement et du Gouvernement. Les départements et les services transmettent directement leurs décisions.
-
-<sup>2</sup> Les organes soumis à surveillance remettent au Contrôle des finances, sur demande et nonobstant l'obligation de garder le secret, tout renseignement ou document nécessaire au contrôle.
-
-<sup>3</sup> Le Contrôle des finances a également accès aux fichiers tenus en vertu de la législation sur la protection des données. Il peut accéder, sur demande, à des données personnelles protégées traitées par l'organe contrôlé, pour autant que les besoins du contrôle l'exigent; le Contrôle des finances ne révèle pas de telles données dans son rapport ou dans tout autre document transmis ou accessible à des tiers.
-
-<sup>4</sup> Les organes soumis au contrôle fournissent l'aide requise.
-
-<sup>5</sup> Les organes de révision particuliers adressent leur rapport de contrôle au Contrôle des finances, qui peut établir des directives sur la suite à donner aux remarques des réviseurs.
-
-### Rapport de révision
-
-#### Art. 76 <a id="art-76"></a>
-
-<sup>1</sup> Le Contrôle des finances consigne dans un rapport écrit le résultat de toutes ses investigations. Il est signé par l'inspecteur qui a effectué la révision. Il est visé par le contrôleur général des finances qui certifie ainsi en avoir pris connaissance et en approuver la teneur.
-
-<sup>2</sup> Préalablement à la rédaction de son rapport, le Contrôle des finances clôt son examen par un entretien final avec les responsables de l'organe contrôlé. Il leur communique ses intentions de recommandations et de propositions et discute notamment des mesures correctives déjà prises ou à prendre.
-
-<sup>3</sup> Le rapport indique la voie de recours.
-
-### Notification du rapport
-
-#### Art. 77 <a id="art-77"></a>
-
-<sup>1</sup> Le Contrôle des finances transmet son rapport à l'organe contrôlé et au département concerné. L'entité contrôlée doit prendre position par écrit, dans le délai fixé par le Contrôle des finances, sur le rapport si celui-ci contient des recommandations ou des propositions.
-
-<sup>2</sup> Le Contrôle des finances adresse un exemplaire de chaque rapport de révision, accompagné de la prise de position intégrale de l'organe contrôlé, au président de la commission de gestion et des finances, au président du Gouvernement et au chef du Département des Finances.
-
-<sup>3</sup> Le rapport de mandat est transmis conformément aux exigences du mandant.
-
-### Suite à donner au rapport
-
-#### Art. 78 <a id="art-78"></a>
-
-<sup>1</sup> Le Gouvernement décide des mesures à prendre en cas de manquements graves.
-
-<sup>2</sup> Lorsque le Contrôle des finances découvre des irrégularités susceptibles de poursuites pénales, il prend immédiatement les mesures conservatoires nécessaires et en informe le procureur général, le président de la commission de gestion et des finances, le président du Gouvernement, le chef du département concerné et le chef du Département des Finances.
-
-<sup>3</sup> Les mesures conservatoires consistent au blocage des paiements, à la suppression du droit à la signature, à la mise en sécurité des données et des documents ou à la confiscation de clés.
-
-<sup>4</sup> Tout paiement ou tout engagement relatif à une affaire qui fait l'objet d'une recommandation ou d'une proposition du Contrôle des finances ne peut être réalisé ou contracté qu'avec l'aval de celui-ci. Cette mesure n'est pas touchée par le dépôt d'un recours contre le rapport du Contrôle des finances.
-
-<sup>5</sup> Sous réserve de dispositions légales particulières, le Gouvernement décide si et dans quelle mesure il y a lieu de demander le remboursement des dépenses effectuées indûment.
-
-<sup>6</sup> Les suites à donner au rapport de mandat ainsi que les modalités de diffusion figurent dans le rapport d'activité annuel du Contrôle des finances.
-
-### Recours
-
-#### Art. 79 <a id="art-79"></a>
-
-<sup>1</sup> L'organe contrôlé peut contester les recommandations et les propositions qui figurent dans le rapport du Contrôle des finances en adressant un recours au Gouvernement.
-
-<sup>2</sup> Le délai de recours est de 30 jours. Le recours indique les recommandations et les propositions contestées ainsi que les motifs de recours.
-
-<sup>3</sup> Le Gouvernement se prononce en dernier lieu.
-
-### Relations de service
-
-#### Art. 80 <a id="art-80"></a>
-
-<sup>1</sup> Le Contrôle des finances traite directement avec le Bureau du Parlement, la commission de gestion et des finances ou toute autre commission permanente, spéciale ou d'enquête, le Gouvernement, les départements, la Chancellerie, les unités administratives et les autres organes soumis au contrôle.
-
-<sup>2</sup> Il établit chaque année un rapport d'activité à l'intention du Parlement et du Gouvernement. Le rapport est transmis au Parlement en même temps que les comptes annuels.
+### Art. 70 à 80<sup>19)</sup> <a id="art-70"></a> <a id="art-71"></a> <a id="art-72"></a> <a id="art-73"></a> <a id="art-74"></a> <a id="art-75"></a> <a id="art-76"></a> <a id="art-77"></a> <a id="art-78"></a> <a id="art-79"></a> <a id="art-80"></a>
 
 ## Chapitre X : Dispositions transitoires et finales<sup>16)</sup>
 
@@ -1048,6 +919,6 @@ La présidente : Elisabeth Baume-Schneider Le vice-chancelier : Jean-Claude Mont
 
 <sup>1</sup> <sup>er</sup>janvier 2026 17) Introduit par le ch. I de la loi du 24 septembre 2025, en vigueur depuis le 1<sup>er</sup>janvier
 
-<sup>2026</sup>
+<sup>2026</sup> 18) Nouvelle teneur selon l'article 28, alinéa 4, de la loi du 29 octobre 2025 sur le Contrôle des finances (LCFi), en vigueur depuis le 1<sup>er</sup> février 2026 (RSJU 613<sup>)</sup> 19) Abrogé(s) par l'article 28, alinéa 4, de la loi du 29 octobre 2025 sur le Contrôle des finances (LCFi), en vigueur depuis le 1<sup>er</sup> février 2026 (RSJU 613<sup>)</sup>
 
 [^art_84-1]: 
