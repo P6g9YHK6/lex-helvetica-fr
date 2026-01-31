@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2025-02-01 |
-| [173.111](173.111%20Ordonnance%20sur%20le%20personnel%20de%20l%27Etat%20%28OPer%29.md) | Ordonnance sur le personnel de l'Etat | OPer | 2012-01-01 | 2026-01-01 |
+| [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2026-02-01 |
+| [173.111](173.111%20Ordonnance%20sur%20le%20personnel%20de%20l%27Etat%20%28OPer%29.md) | Ordonnance sur le personnel de l'Etat | OPer | 2012-01-01 | 2026-02-01 |
 | [173.111.1](173.111.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20d%C3%A9lai%20d%E2%80%99annonce%20selon%20l%27article%2098d%2C%20alin%C3%A9a%201%2C%20de%20la%20loi%20sur%20le%20personnel%20de%20l%27Etat.md) | Arrêté fixant le délai d’annonce selon l'article 98d, alinéa 1, de la loi sur le personnel de l'Etat |  | 2025-02-11 | 2025-02-11 |
 | [173.111.2](173.111.2%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20les%20postes%20de%20travail%20transf%C3%A9r%C3%A9s%20selon%20les%20articles%2098f%2C%20alin%C3%A9a%201%2C%20lettres%20b%E2%80%A6.md) | Arrêté déterminant les postes de travail transférés selon les articles 98f, alinéa 1, lettres b et c, et 98i, alinéa 1, lettres b et c, de la loi sur le personnel de l'Etat |  | 2025-02-11 | 2025-02-11 |
 | [173.113.2](173.113.2%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20I%E2%80%99Economie%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de I’Economie et de la Coopération concernant l’engagement d’employés de I’Etat financé totalement par le Fonds de I’assurance-chômage |  | 1997-02-19 | 1997-02-19 |
