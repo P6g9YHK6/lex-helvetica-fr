@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [935.51](935.51%20Loi%20sur%20le%20jeu.md) | Loi sur le jeu |  | 1979-01-01 | 2021-01-01 |
-| [935.52](935.52%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%E2%80%99argent%20%28LiLJAr%29.md) | Loi portant introduction de la loi fédérale sur les jeux d’argent | LiLJAr | 2002-06-01 | 2021-01-01 |
+| [935.52](935.52%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%E2%80%99argent%20%28LiLJAr%29.md) | Loi portant introduction de la loi fédérale sur les jeux d’argent | LiLJAr | 2002-06-01 | 2026-02-01 |
 | [935.521](935.521%20Ordonnance%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%E2%80%A6%20%28OLiLJAr%29.md) | Ordonnance d’exécution de la loi portant introduction de la loi fédérale sur les jeux d’argent | OLiLJAr | 2021-03-01 | 2026-01-01 |
 | [935.521.1](935.521.1%20R%C3%A8glement%20concernant%20le%20fonds%20d%E2%80%99utilit%C3%A9%20publique.md) | Règlement concernant le fonds d’utilité publique |  | 2021-06-01 | 2024-12-01 |
 | [935.521.2](935.521.2%20R%C3%A8glement%20concernant%20la%20D%C3%A9l%C3%A9gation%20jurassienne%20%C3%A0%20la%20Loterie%20Romande.md) | Règlement concernant la Délégation jurassienne à la Loterie Romande |  | 2021-06-01 | 2021-06-01 |
