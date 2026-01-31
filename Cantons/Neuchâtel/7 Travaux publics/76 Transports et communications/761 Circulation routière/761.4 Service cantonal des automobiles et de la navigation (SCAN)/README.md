@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [761.400](761.400%20Loi%20sur%20le%20service%20cantonal%20des%20automobiles%20et%20de%20la%20navigation%20%28LSCAN%29.md) | Loi sur le service cantonal des automobiles et de la navigation | LSCAN | 2009-01-01 | 2026-01-01 |
-| [761.41](761.41%20Arr%C3%AAt%C3%A9%20concernant%20la%20commission%20administrative%20du%20service%20cantonal%20des%20automobiles%E2%80%A6.md) | Arrêté concernant la commission administrative du service cantonal des automobiles et de la navigation |  | 2000-10-01 | 2026-01-01 |
-| [761.42](761.42%20Arr%C3%AAt%C3%A9%20concernant%20les%20prestations%20en%20ligne%20du%20service%20cantonal%20des%20automobiles%E2%80%A6%20%28SCAN%29.md) | Arrêté concernant les prestations en ligne du service cantonal des automobiles et de la navigation (SCAN) |  | 2005-05-04 | 2026-01-01 |
+| [761.41](761.41%20Arr%C3%AAt%C3%A9%20concernant%20la%20commission%20administrative%20du%20service%20cantonal%20des%20automobiles%E2%80%A6.md) | Arrêté concernant la commission administrative du service cantonal des automobiles et de la navigation |  | 2000-10-01 | 2026-02-01 |
 | [761.43](761.43%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20service%20cantonal%20des%20automobiles%20et%20de%20la%20navigation.md) | Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation |  | 2003-04-02 | 2026-01-01 |
