@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2025-11-01"
+version_date: "2026-02-14"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -309,7 +309,7 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 <sup>5</sup> Les frais de fonctionnement de la commission administrative et du secrétariat commun sont répartis proportionnellement entre les fondations immobilières, selon des modalités définies entre elles.
 
-<sup>6</sup> La commission administrative désigne des commissions formées par des membres des conseils des fondations immobilières afin d’étudier les question générales liées à l’activité des fondations immobilières.
+<sup>6</sup> La commission administrative désigne des commissions formées par des membres des conseils des fondations immobilières afin d’étudier les questions générales liées à l’activité des fondations immobilières.
 
 <sup>7</sup> Les fondations doivent respecter les décisions de la commission administrative prises en vertu du présent article.
 
@@ -378,7 +378,8 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 <sup>1</sup> Le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% de la valeur de l’immeuble, à dire d’expert, dans les cas suivants :
 
 - a)  les logements des catégories 1, 2 et 4;
-- b)  les logements détenus par des coopératives d’habitation remplissant les conditions de l’article 13B, dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.<sup>(45)</sup>
+- b)  les logements détenus par des coopératives d’habitation remplissant les conditions de l’article 13B, dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;<sup>(45)</sup>
+- c) l’acquisition par une coopérative d’habitation remplissant les conditions de l’article 13B, qui n’est pas encore propriétaire d’un terrain ou bénéficiaire d’un droit de superficie, dont les membres représentent au moins deux tiers de l’ensemble des futurs titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement, de terrains permettant la construction d’un ou plusieurs immeubles de logements collectifs.<sup>(55)</sup>
 
 <sup>2</sup> Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 80% de la valeur de l’immeuble.
 
@@ -386,7 +387,8 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 - a)  95% pour les logements des catégories 1, 2 et 4 détenus par une association ou une fondation ne poursuivant pas de but lucratif, ou encore une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;<sup>(45)</sup>
 - b)  100% lorsque l’immeuble est édifié par une corporation de droit public ou par des personnes morales dépendant d’une telle corporation.
-- c)  90% pour les logements à loyers libres détenus par une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.<sup>(45)</sup>
+- c)  90% pour les logements à loyers libres détenus par une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;<sup>(45)</sup>
+- d)  90% pour l’acquisition par une coopérative d’habitation remplissant les conditions de l’article 13B, qui n’est pas encore propriétaire d’un terrain ou bénéficiaire d’un droit de superficie, dont les membres représentent au moins deux tiers de l’ensemble des futurs titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement, de terrains permettant la construction d’un ou plusieurs immeubles de logements collectifs.<sup>(55)</sup>
 
 #### Art. 18 Durée <a id="art-18"></a>
 
@@ -726,7 +728,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 <sup>2</sup> Restent réservés à la compétence du Conseil d’Etat :
 
 - a)  l’approbation d’aliénations d’immeubles propriété d’une commune ou d’une fondation communale;
-- b)  les échanges et les transferts effectués dans le cadre d’opérations de remembrement foncier et d’aménagement du territoire ainsi que les opérations faisant l’objet des lois : 1° du 23 février 1968, zone industrielle de La Praille-Acacias, 2° du 20 juin 1969, zone industrielle de Meyrin-Satigny, 3° du 27 novembre 1970, zone industrielle de Plan-les-Ouates, 4° du 8 mai 1980, zone industrielle du Bois-de-Bay.<sup>(3)</sup>
+- b)  les échanges et les transferts effectués dans le cadre d’opérations de remembrement foncier et d’aménagement du territoire ainsi que les opérations faisant l’objet des lois : 1°  du 23 février 1968, zone industrielle de La Praille-Acacias, 2°  du 20 juin 1969, zone industrielle de Meyrin-Satigny, 3°  du 27 novembre 1970, zone industrielle de Plan-les-Ouates, 4°  du 8 mai 1980, zone industrielle du Bois-de-Bay.<sup>(3)</sup>
 
 ## Chapitre VI Protection des locataires
 
@@ -754,7 +756,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 <sup>1</sup> Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42.
 
-<sup>2</sup> La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un délai de 10 jours pour intervenir à la procédure et faire leurs observation écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la décision sur réclamation leur est opposable, qu’ils soient ou non intervenus.
+<sup>2</sup> La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un délai de 10 jours pour intervenir à la procédure et faire leurs observations écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la décision sur réclamation leur est opposable, qu’ils soient ou non intervenus.
 
 <sup>3</sup> Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours.
 
@@ -817,7 +819,7 @@ Les dispositions suivantes sont abrogées :
 - d)  immeubles soumis à la loi autorisant le Conseil d’Etat à octroyer des exemptions fiscales en vue d’encourager la construction de logements à loyers réduits, du 8 février 1964;
 - e)  immeubles soumis à la loi concernant l’encouragement à la construction de logements destinés à la classe moyenne, du 26 septembre 1969;
 - f)   immeubles soumis à la loi générale d’encouragement à la construction de logements à caractère social, du 28 juin 1974;
-- g)  immeubles appartenant aux fondations de droit public créées en vertu : 1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919, 2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923, 3° de la loi autorisant le Conseil d’Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948.
+- g)  immeubles appartenant aux fondations de droit public créées en vertu : 1°  de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919, 2°  de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923, 3°  de la loi autorisant le Conseil d’Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948.
 
 <sup>3</sup> <sup>(37)</sup>
 
@@ -834,16 +836,30 @@ Les dispositions suivantes sont abrogées :
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 4 05 L générale sur le logement et la 04.12.1977 01.01.1978 protection des locataires 
 
-Modifications et commentaires: 1. n.t. : 48 19.05.1978 01.07.1978 2. n.t. : 25, 26 18.01.1979 03.03.1979 a. ad 41/1 : ne saurait viser les immeubles 14.03.1980 14.03.1980 propriété privée de l’Etat (ATF 106 Ia
+Modifications et commentaires:
 
+- 1. n.t. : 48 19.05.1978 01.07.1978
+- 2. n.t. : 25, 26 18.01.1979 03.03.1979
+- a. ad 41/1 : ne saurait viser les immeubles 14.03.1980 14.03.1980 propriété privée de l’Etat (ATF 106 Ia
 - 389)
-
-3\. n. : 41/2b 4° 08.05.1980 28.06.1980 4. n.t. : 51 19.06.1980 01.09.1980 5. n.t. : 35/2 07.05.1981 01.01.1982 6. n. : 31A, 31B, 31C, (d. : 42/2-7 >> 42/3- 25.06.1981 01.08.1981 8) 42/2; n.t. : 16/2, 30, 31 7. n.t. : 37 19.03.1982 15.05.1982 8. n.t. : 29/1, 31/1, 39 24.06.1982 01.01.1983 9. n. : 42/1 phr. 2; 24.03.1983 28.05.1983 n.t. : 23/2, 24/1c, 24/2, 51/5b;
-
+- 3. n. : 41/2b 4° 08.05.1980 28.06.1980
+- 4. n.t. : 51 19.06.1980 01.09.1980
+- 5. n.t. : 35/2 07.05.1981 01.01.1982
+- 6. n. : 31A, 31B, 31C, (d. : 42/2-7 >> 42/3- 25.06.1981 01.08.1981 8) 42/2; n.t. : 16/2, 30, 31
+- 7. n.t. : 37 19.03.1982 15.05.1982
+- 8. n.t. : 29/1, 31/1, 39 24.06.1982 01.01.1983
+- 9. n. : 42/1 phr. 2; 24.03.1983 28.05.1983 n.t. : 23/2, 24/1c, 24/2, 51/5b;
 - a. : 24/3, 51/5c
-
-b. ad 41/1 : est fondé sur l’art. 80A Cst. 10.03.1985 30.03.1985 pour les immeubles propriété privée de l’Etat (cf. a) 10. n. : 26/d, 32A, 37A; n.t. : 27 19.04.1985 01.06.1985 11. n.t. : 23/1a 20.03.1986 24.05.1986 12. n. : 23A 27.11.1986 24.01.1987 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi. 13. n.t. : 42/3, 42/4, 42/5, 42/6, 42/7, 43, 44 05.06.1987 01.08.1987 14. n.t. : 23 23.02.1989 22.04.1989 15. n.t. : 42/7 17.01.1991 01.07.1991 16. n.t. : 1/3 21.06.1991 17.08.1991 17. n.t. : 23A 13.09.1991 09.11.1991 18. n. : 31C/1d, 31C/1e, 39/3, chap. IIIA, 18.06.1992 01.10.1992 section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B, 39C; n.t. : 24/1a, 24/1b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50;
-
+- b. ad 41/1 : est fondé sur l’art. 80A Cst. 10.03.1985 30.03.1985 pour les immeubles propriété privée de l’Etat (cf. a)
+- 10. n. : 26/d, 32A, 37A; n.t. : 27 19.04.1985 01.06.1985
+- 11. n.t. : 23/1a 20.03.1986 24.05.1986
+- 12. n. : 23A 27.11.1986 24.01.1987
+- c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi.
+- 13. n.t. : 42/3, 42/4, 42/5, 42/6, 42/7, 43, 44 05.06.1987 01.08.1987
+- 14. n.t. : 23 23.02.1989 22.04.1989
+- 15. n.t. : 42/7 17.01.1991 01.07.1991
+- 16. n.t. : 1/3 21.06.1991 17.08.1991
+- 17. n.t. : 23A 13.09.1991 09.11.1991 18. n. : 31C/1d, 31C/1e, 39/3, chap. IIIA, 18.06.1992 01.10.1992 section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B, 39C; n.t. : 24/1a, 24/1b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50;
 - a. : 30/4, 31/5, 32
 
 19\. n.t. : 13 15.10.1992 01.01.1994 20. n.t. : 3/1, 3/2, 4/1, 4/2, 5 11.02.1993 17.04.1993 21. n. : 23B, 24/1d, 30A; 13.10.1995 09.12.1995 n.t. : 16, 25/a, 26/d, 30/1, 31A 22. n.t. : 13 20.02.1998 25.04.1998 23. n. : 15/2, 39A/3; 11.06.1999 01.01.2000 n.t. : 5/1d phr. 1, 5/2d;
@@ -858,4 +874,4 @@ b. ad 41/1 : est fondé sur l’art. 80A Cst. 10.03.1985 30.03.1985 pour les imm
 
 - a. : section 5 du chap. II
 
-27\. n. : chap. IIIB, 39D, 39E; n.t. : 37/3 30.08.2001 27.10.2001 28. n. : section 2 du chap. IIA, 14A, 14B, 05.10.2001 01.12.2001 14C, 14D, 14E, 14F, 14G 29. n. : 10/2h, 11/4; n.t. : 13/1 23.01.2004 20.03.2004 30. n. : 34/4 07.10.2005 10.12.2005 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; 17.02.2006 29.04.2006 n.t. : 14F/1 32. n.t. : 4/3 20.05.2007 19.06.2007 33. n. : 23B/4, 39A/4; 20.05.2007 01.04.2013 n.t. : 30/3, 31/4, 31B/2, 31C/1a 34. n.t. : 15/2 16.12.2007 29.01.2008 35. n.t. : 14B/1, 27 14.03.2008 13.01.2009 36. n.t. : 36 26.06.2008 01.01.2009 37. a. : 51/2h, 51/3 10.10.2008 13.12.2008 38. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009 39. n.t. : 31C/1a 27.09.2009 01.01.2010 40. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011 41. n.t. : 35/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 43. n.t. : 23B/2, 30/3 05.12.2014 01.04.2015 44. n.t. : 14B/3 23.01.2015 21.03.2015 45. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016 46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 22.09.2017 01.05.2018 14F/4b, 14F/4c; n.t. : 13/1, 14D/1 phr. 1 47. n.t. : 19 24.11.2017 27.01.2018 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 03.09.2019 03.09.2019 5/1 phr. 1, 5/1d, 5/4) 49. n.t. : 31C (note), 31C/1g 30.10.2020 19.12.2020 50. n.t. : 31B/3 02.07.2021 19.03.2022 51. n.t. : 23B/4, 39A/4 12.11.2021 01.02.2022 52. n.t. : 10/3 11.05.2023 01.01.2024 53. n. : 14A/4; 21.06.2024 01.01.2022 n. : 14A/5; n.t. : 10/3 phr. 2 21.09.2024 54. n. : (d. : 1/2d-e >> 1/2e-f) 1/2d, chap. IIB, 28.09.2025 01.11.2025 14H
+27\. n. : chap. IIIB, 39D, 39E; n.t. : 37/3 30.08.2001 27.10.2001 28. n. : section 2 du chap. IIA, 14A, 14B, 05.10.2001 01.12.2001 14C, 14D, 14E, 14F, 14G 29. n. : 10/2h, 11/4; n.t. : 13/1 23.01.2004 20.03.2004 30. n. : 34/4 07.10.2005 10.12.2005 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; 17.02.2006 29.04.2006 n.t. : 14F/1 32. n.t. : 4/3 20.05.2007 19.06.2007 33. n. : 23B/4, 39A/4; 20.05.2007 01.04.2013 n.t. : 30/3, 31/4, 31B/2, 31C/1a 34. n.t. : 15/2 16.12.2007 29.01.2008 35. n.t. : 14B/1, 27 14.03.2008 13.01.2009 36. n.t. : 36 26.06.2008 01.01.2009 37. a. : 51/2h, 51/3 10.10.2008 13.12.2008 38. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009 39. n.t. : 31C/1a 27.09.2009 01.01.2010 40. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011 41. n.t. : 35/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 43. n.t. : 23B/2, 30/3 05.12.2014 01.04.2015 44. n.t. : 14B/3 23.01.2015 21.03.2015 45. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016 46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 22.09.2017 01.05.2018 14F/4b, 14F/4c; n.t. : 13/1, 14D/1 phr. 1 47. n.t. : 19 24.11.2017 27.01.2018 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 03.09.2019 03.09.2019 5/1 phr. 1, 5/1d, 5/4) 49. n.t. : 31C (note), 31C/1g 30.10.2020 19.12.2020 50. n.t. : 31B/3 02.07.2021 19.03.2022 51. n.t. : 23B/4, 39A/4 12.11.2021 01.02.2022 52. n.t. : 10/3 11.05.2023 01.01.2024 53. n. : 14A/4; 21.06.2024 01.01.2022 n. : 14A/5; n.t. : 10/3 phr. 2 21.09.2024 54. n. : (d. : 1/2d-e >> 1/2e-f) 1/2d, chap. IIB, 28.09.2025 01.11.2025 14H 55. n. : 17/1c, 17/3d 12.12.2025 14.02.2026
