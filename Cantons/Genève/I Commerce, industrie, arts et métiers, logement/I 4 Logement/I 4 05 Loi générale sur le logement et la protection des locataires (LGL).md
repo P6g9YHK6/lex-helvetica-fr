@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2025-11-01"
+version_date: "2026-02-14"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -309,7 +309,7 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 <sup>5</sup> Les frais de fonctionnement de la commission administrative et du secrétariat commun sont répartis proportionnellement entre les fondations immobilières, selon des modalités définies entre elles.
 
-<sup>6</sup> La commission administrative désigne des commissions formées par des membres des conseils des fondations immobilières afin d’étudier les question générales liées à l’activité des fondations immobilières.
+<sup>6</sup> La commission administrative désigne des commissions formées par des membres des conseils des fondations immobilières afin d’étudier les questions générales liées à l’activité des fondations immobilières.
 
 <sup>7</sup> Les fondations doivent respecter les décisions de la commission administrative prises en vertu du présent article.
 
@@ -378,7 +378,8 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 <sup>1</sup> Le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% de la valeur de l’immeuble, à dire d’expert, dans les cas suivants :
 
 - a)  les logements des catégories 1, 2 et 4;
-- b)  les logements détenus par des coopératives d’habitation remplissant les conditions de l’article 13B, dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.<sup>(45)</sup>
+- b)  les logements détenus par des coopératives d’habitation remplissant les conditions de l’article 13B, dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;<sup>(45)</sup>
+- c) l’acquisition par une coopérative d’habitation remplissant les conditions de l’article 13B, qui n’est pas encore propriétaire d’un terrain ou bénéficiaire d’un droit de superficie, dont les membres représentent au moins deux tiers de l’ensemble des futurs titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement, de terrains permettant la construction d’un ou plusieurs immeubles de logements collectifs.<sup>(55)</sup>
 
 <sup>2</sup> Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 80% de la valeur de l’immeuble.
 
@@ -386,7 +387,8 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 - a)  95% pour les logements des catégories 1, 2 et 4 détenus par une association ou une fondation ne poursuivant pas de but lucratif, ou encore une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;<sup>(45)</sup>
 - b)  100% lorsque l’immeuble est édifié par une corporation de droit public ou par des personnes morales dépendant d’une telle corporation.
-- c)  90% pour les logements à loyers libres détenus par une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.<sup>(45)</sup>
+- c)  90% pour les logements à loyers libres détenus par une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;<sup>(45)</sup>
+- d)  90% pour l’acquisition par une coopérative d’habitation remplissant les conditions de l’article 13B, qui n’est pas encore propriétaire d’un terrain ou bénéficiaire d’un droit de superficie, dont les membres représentent au moins deux tiers de l’ensemble des futurs titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement, de terrains permettant la construction d’un ou plusieurs immeubles de logements collectifs.<sup>(55)</sup>
 
 #### Art. 18 Durée <a id="art-18"></a>
 
@@ -726,7 +728,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 <sup>2</sup> Restent réservés à la compétence du Conseil d’Etat :
 
 - a)  l’approbation d’aliénations d’immeubles propriété d’une commune ou d’une fondation communale;
-- b)  les échanges et les transferts effectués dans le cadre d’opérations de remembrement foncier et d’aménagement du territoire ainsi que les opérations faisant l’objet des lois : 1° du 23 février 1968, zone industrielle de La Praille-Acacias, 2° du 20 juin 1969, zone industrielle de Meyrin-Satigny, 3° du 27 novembre 1970, zone industrielle de Plan-les-Ouates, 4° du 8 mai 1980, zone industrielle du Bois-de-Bay.<sup>(3)</sup>
+- b)  les échanges et les transferts effectués dans le cadre d’opérations de remembrement foncier et d’aménagement du territoire ainsi que les opérations faisant l’objet des lois : 1°  du 23 février 1968, zone industrielle de La Praille-Acacias, 2°  du 20 juin 1969, zone industrielle de Meyrin-Satigny, 3°  du 27 novembre 1970, zone industrielle de Plan-les-Ouates, 4°  du 8 mai 1980, zone industrielle du Bois-de-Bay.<sup>(3)</sup>
 
 ## Chapitre VI Protection des locataires
 
@@ -754,7 +756,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 <sup>1</sup> Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l’article 42.
 
-<sup>2</sup> La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un délai de 10 jours pour intervenir à la procédure et faire leurs observation écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la décision sur réclamation leur est opposable, qu’ils soient ou non intervenus.
+<sup>2</sup> La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un délai de 10 jours pour intervenir à la procédure et faire leurs observations écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la décision sur réclamation leur est opposable, qu’ils soient ou non intervenus.
 
 <sup>3</sup> Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours.
 
@@ -817,7 +819,7 @@ Les dispositions suivantes sont abrogées :
 - d)  immeubles soumis à la loi autorisant le Conseil d’Etat à octroyer des exemptions fiscales en vue d’encourager la construction de logements à loyers réduits, du 8 février 1964;
 - e)  immeubles soumis à la loi concernant l’encouragement à la construction de logements destinés à la classe moyenne, du 26 septembre 1969;
 - f)   immeubles soumis à la loi générale d’encouragement à la construction de logements à caractère social, du 28 juin 1974;
-- g)  immeubles appartenant aux fondations de droit public créées en vertu : 1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919, 2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923, 3° de la loi autorisant le Conseil d’Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948.
+- g)  immeubles appartenant aux fondations de droit public créées en vertu : 1°  de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919, 2°  de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923, 3°  de la loi autorisant le Conseil d’Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948.
 
 <sup>3</sup> <sup>(37)</sup>
 
@@ -895,3 +897,4 @@ Modifications et commentaires:
 | 53. n. : 14A/4; | 21.06.2024 01.01.2022 |
 | n. : 14A/5; n.t. : 10/3 phr. 2 | 21.09.2024 |
 | 54. n. : (d. : 1/2d-e >> 1/2e-f) 1/2d, chap. IIB, 14H | 28.09.2025 01.11.2025 |
+| 55. n. : 17/1c, 17/3d | 12.12.2025 14.02.2026 |
