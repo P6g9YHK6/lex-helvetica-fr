@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2023-01-01"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -591,7 +591,7 @@ La participation financière du canton en matière de contributions intercantona
 - g)  actions de promotion pour la formation professionnelle et continue;<sup>(22)</sup>
 - h)  mesures incitatives visant à une qualification professionnelle.<sup>(22)</sup>
 
-<sup>5</sup> Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l’économie et de l'emploi<sup>(21)</sup>.
+<sup>5</sup> Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l’économie, de l’emploi et de l’énergie<sup>(23)</sup>.
 
 #### Art. 61 Ressources de la fondation<sup>(5)</sup> <a id="art-61"></a>
 
@@ -868,7 +868,7 @@ Les articles 3, alinéa 2, 75, alinéas 4 et 5, 85, alinéa 2, 86, lettres d et 
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-C 2 05     L sur la formation 15.06.2007 01.01.2008
+C 2 05      L sur la formation 15.06.2007 01.01.2008
 
 #### professionnelle
 
@@ -901,4 +901,8 @@ Modifications :
 | 21. n.t. : rectification selon 7C/1, B 2 05 (60/5) | 31.08.2021 31.08.2021 |
 | 22. n. : 60/2e; n.t. : 35/4, 61/1, 62, 63, 64, 67/2, 68, 69 | 02.09.2022 01.01.2023 |
 
-(note), 69/1, 70, 71, 82/6; a. : 60/4d (d. : 60/4e-i >> 60/4d-h), 61/2, 61/3, 61/4, 61/5 (d. : 61/6 >> 61/2)
+(note), 69/1, 70, 71, 82/6;
+
+- a. : 60/4d (d. : 60/4e-i >> 60/4d-h), 61/2, 61/3, 61/4, 61/5 (d. : 61/6 >> 61/2)
+
+23\. n.t. : rectification selon 7C/1, B 2 05 27.02.2026 27.02.2026 (60/5)

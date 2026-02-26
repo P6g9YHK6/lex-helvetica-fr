@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2024-09-01"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Les formalités qui précèdent doivent être accomplies avant l’ouverture du 
 
 ### Art. 4<sup>(11)</sup> <a id="art-4"></a>
 
-<sup>1</sup> L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l’économie et de l’emploi<sup>(20)</sup> (ci-après : département).
+<sup>1</sup> L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l’économie, de l’emploi et de l’énergie<sup>(23)</sup> (ci-après : département).
 
 <sup>2</sup> La vente ambulante ou temporaire d’alcool, de produits du tabac et de produits assimilés au tabac est régie par la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020.<sup>(19)</sup>
 
@@ -397,3 +397,4 @@ Modifications :
 | 20. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 31.08.2021 31.08.2021 |
 | 21. n.t. : 20/2 | 02.03.2023 01.09.2024 |
 | 22. n.t. : rectification selon 7C/1, B 2 05 (1/1) | 29.08.2023 29.08.2023 |
+| 23. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 27.02.2026 27.02.2026 |
