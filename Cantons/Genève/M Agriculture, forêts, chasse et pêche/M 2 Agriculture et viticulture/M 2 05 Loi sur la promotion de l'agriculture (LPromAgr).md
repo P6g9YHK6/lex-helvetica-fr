@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2021-09-25"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -303,7 +303,7 @@ La conservation et l'amélioration du patrimoine génétique végétal et animal
 
 <sup>2</sup> Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
 
-<sup>3</sup> Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l’économie et de l’emploi<sup>(11)</sup>.
+<sup>3</sup> Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l’économie, de l’emploi et de l’énergie<sup>(12)</sup>.
 
 ### Art. 35 Délégation de compétences <a id="art-35"></a>
 
@@ -380,3 +380,4 @@ Modifications :
 | 9. n. : 5A; n.t. : 33 | 22.11.2019 25.01.2020 |
 | 10. n. : 5A (note), 5B, 6A (note), 8A, 8B, 8C, 9/3, 21A, 28/5, 33/4; n.t. : 1/1, 1/2, 4, 5A/1, chap. III, 9 (note), 9/2, 14/2, 29, 31 (note), 31/1; a. : 26, 27, 30, 32 | 01.07.2021 25.09.2021 |
 | 11. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 31.08.2021 31.08.2021 |
+| 12. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 27.02.2026 27.02.2026 |

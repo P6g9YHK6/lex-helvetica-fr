@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2024-09-01"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -57,7 +57,7 @@ La présente loi a pour objet de définir les objectifs généraux de l’instru
 
 - a)  le degré primaire, composé du cycle élémentaire et du cycle moyen;
 - b)  le degré secondaire I, soit le cycle d’orientation;
-- c)  le degré secondaire II : 1° formation générale, 2° formation professionnelle;
+- c)  le degré secondaire II : 1°  formation générale, 2°  formation professionnelle;
 - d)  le degré tertiaire A, regroupant les hautes écoles genevoises régies par des dispositions spécifiques;
 - e)  le degré tertiaire B, qui est régi, outre par la présente loi, par des dispositions spécifiques;
 - f)   le degré quaternaire, qui relève de la loi sur la formation continue des adultes, du 18 mai 2000.
@@ -944,7 +944,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 
 <sup>1</sup> Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
 
-<sup>2</sup> Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi<sup>(14)</sup>, en application de la loi sur la formation professionnelle, du 15 juin 2007.
+<sup>2</sup> Demeurent réservées les compétences dévolues au département de l’économie, de l’emploi et de l’énergie<sup>(20)</sup>, en application de la loi sur la formation professionnelle, du 15 juin 2007.
 
 ### Art. 105 Financement <a id="art-105"></a>
 
@@ -1315,11 +1315,11 @@ Afin de conserver la collaboration d’un membre de son personnel enseignant dif
 
 <sup>1</sup> Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit intentionnellement, soit par négligence, peuvent faire l’objet des sanctions suivantes dans l’ordre croissant de gravité :
 
-- a)  prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie : 1° le blâme;
-- b)  prononcées par le conseiller d’Etat chargé du département : 1° la suspension d’augmentation de traitement pendant une durée déterminée, 2° la réduction du traitement à l’intérieur de la classe de fonction;
-- c)  prononcés par le Conseil d’Etat à l’encontre d’un membre du personnel enseignant nommé : 1° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et personnelles requises pour occuper le nouveau poste,
+- a)  prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie : 1°  le blâme;
+- b)  prononcées par le conseiller d’Etat chargé du département : 1°  la suspension d’augmentation de traitement pendant une durée déterminée, 2°  la réduction du traitement à l’intérieur de la classe de fonction;
+- c)  prononcés par le Conseil d’Etat à l’encontre d’un membre du personnel enseignant nommé : 1°  le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le membre du personnel dispose des qualifications professionnelles et personnelles requises pour occuper le nouveau poste,
 
-2° la révocation, notamment en cas de violations incompatibles avec la mission éducative.
+2°  la révocation, notamment en cas de violations incompatibles avec la mission éducative.
 
 <sup>2</sup> Lorsqu’il prononce la révocation, le Conseil d’Etat peut stipuler que celle-ci déploie un effet immédiat si l’intérêt public le commande, en dérogation au délai de résiliation ordinaire de 3 mois pour la fin d’un mois.
 
@@ -1410,3 +1410,4 @@ Modifications :
 | 17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3 | 24.03.2023 20.05.2023 |
 | 18. n.t. : 137/2 | 23.11.2023 01.09.2024 |
 | 19. n. : 141A; n.t. : 147/2; a. : 147/1 | 26.01.2024 11.05.2024 |
+| 20. n.t. : rectification selon 7C/1, B 2 05 (104/2) | 27.02.2026 27.02.2026 |

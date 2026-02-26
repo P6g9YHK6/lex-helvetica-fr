@@ -4,7 +4,7 @@ nr: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 short: "LVVE"
 link: "https://www.lexfind.ch/fe/de/tol/30909"
-version_date: "2021-08-31"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 236 du c
 
 <sup>1</sup> Toute vente volontaire aux enchères publiques d’objets mobiliers doit être faite par l’intermédiaire d’un huissier judiciaire, agissant en qualité d’officier public.
 
-<sup>2</sup> L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de l’économie et de l’emploi<sup>(9)</sup> (ci-après : département).
+<sup>2</sup> L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de l’économie, de l’emploi et de l’énergie<sup>(10)</sup> (ci-après : département).
 
 ### Art. 2 Exception <a id="art-2"></a>
 
@@ -198,3 +198,4 @@ Modifications :
 - 7. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018
 - 8. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019
 - 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) 31.08.2021 31.08.2021
+- 10. n.t. : rectification selon 7C/1, B 2 05 (1/2) 27.02.2026 27.02.2026
