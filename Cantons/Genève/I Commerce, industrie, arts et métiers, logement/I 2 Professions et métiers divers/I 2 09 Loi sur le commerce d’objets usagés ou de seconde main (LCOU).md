@@ -4,7 +4,7 @@ nr: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 short: "LCOU"
 link: "https://www.lexfind.ch/fe/de/tol/31152"
-version_date: "2024-06-29"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ La loi sur le commerce d’objets usagés ou de seconde main (ci-après : la loi
 
 Ne sont pas soumis à la loi :
 
-- a)  le commerce d’objets acquis dans le cadre d’une reprise ou de tout autre transaction qui ne porte pas à titre principal sur un objet usagé ou de seconde main;
+- a)  le commerce d’objets acquis dans le cadre d’une reprise ou de toute autre transaction qui ne porte pas à titre principal sur un objet usagé ou de seconde main;
 - b)  la participation à des foires ou à des activités caritatives temporaires.
 
 ## Art. 3 Dispositions réservées <a id="art-3"></a>
@@ -35,7 +35,7 @@ Les dispositions de la législation sur les armes et les métaux précieux sont 
 
 ## Art. 4 Autorisation préalable <a id="art-4"></a>
 
-<sup>1</sup> Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de l’économie et de l’emploi<sup>(10)</sup> (ci-après : département).
+<sup>1</sup> Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de l’économie, de l’emploi et de l’énergie<sup>(12)</sup> (ci-après : département).
 
 ## Conditions et délivrance
 
@@ -155,3 +155,4 @@ Modifications :
 | 9. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 14.05.2019 14.05.2019 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 31.08.2021 31.08.2021 |
 | 11. n.t. : 8/1, 9/2; a. : 13/1a (d. : 13/1b-c >> 13/1a-b) | 03.05.2024 29.06.2024 |
+| 12. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 27.02.2026 27.02.2026 |
