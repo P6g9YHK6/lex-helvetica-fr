@@ -4,13 +4,15 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2025-01-01"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi en matière de chômage (LMC) 
+# Texte en vigueur
+
+## Loi en matière de chômage (LMC) 
 
 du 11 novembre 1983
 
@@ -171,7 +173,7 @@ Les prestations complémentaires cantonales de chômage sont :
 - c)  le stage de requalification;<sup>(18)</sup>
 - d)  les emplois de solidarité sur le marché complémentaire de l’emploi.<sup>(19)</sup>
 
-### Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail
+### Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail 
 
 #### Section 1 Conditions et prestations
 
@@ -530,7 +532,7 @@ La charge financière des stages de requalification cantonaux est assumée par l
 
 ###### Art. 45F<sup>(18)</sup> Organisation <a id="art-45f"></a>
 
-<sup>1</sup> Le département de l’économie et de l’emploi<sup>(25)</sup> (ci-après : département) organise la mise à disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs activités ordinaires.<sup>(19)</sup>
+<sup>1</sup> Le département de l’économie, de l’emploi et de l’énergie<sup>(28)</sup> (ci-après : département) organise la mise à disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs activités ordinaires.<sup>(19)</sup>
 
 <sup>2</sup> Les projets retenus doivent répondre à un besoin social et dégager des moyens financiers propres qui permettent de couvrir tout ou partie de leurs coûts.<sup>(19)</sup>
 
@@ -734,3 +736,4 @@ titre III, 45D, 45E, 45F, 45G, 48A, 48B, 55A/2, 55A/3; n.t. : titre I, 1/b, 3/1,
 | 25. n.t. : rectification selon 7C/1, B 2 05 (45F/1) | 31.08.2021 31.08.2021 |
 | 26. n. : 6I/2; n.t. : 34/2 | 23.06.2023 01.01.2025 |
 | 27. n. : 21A; n.t. : 10A/1, 10A/2, 14, 14A/3, 15, 18A/1, 21/1; a. : 9/2 (d. : 9/3-6 >> 9/2-5) | 03.05.2024 01.07.2024 |
+| 28. n.t. : rectification selon 7C/1, B 2 05 (45F/1) | 27.02.2026 27.02.2026 |

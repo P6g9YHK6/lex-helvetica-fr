@@ -4,7 +4,7 @@ nr: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 short: "LAE"
 link: "https://www.lexfind.ch/fe/de/tol/31458"
-version_date: "2022-06-04"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2003-05-08"
 source_format: "pdf"
@@ -97,7 +97,7 @@ La fondation peut prendre des participations dans les entreprises qu'elle soutie
 
 <sup>6</sup> Les montants qui doivent être restitués à l'entreprise en application de l'alinéa 5 ne portent pas intérêts. L'avance de liquidités fait l'objet d'une rémunération conforme au marché, versée par l'entreprise bénéficiaire.
 
-<sup>7</sup> Une pénalité pour non respect des conditions contractuelles relatives à l'avance de liquidités peut être prévue contractuellement, selon des modalités fixées dans le règlement de la fondation. Les sanctions prévues à l’article 12 sont réservées.
+<sup>7</sup> Une pénalité pour non-respect des conditions contractuelles relatives à l'avance de liquidités peut être prévue contractuellement, selon des modalités fixées dans le règlement de la fondation. Les sanctions prévues à l’article 12 sont réservées.
 
 <sup>8</sup> Lorsque la condition conjoncturelle décrite à l’alinéa 1 n’est plus réalisée, la fondation affecte le solde de la ligne de crédit aux autres formes d’aides financières.
 
@@ -226,7 +226,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 ### Art. 18 Compétence <a id="art-18"></a>
 
-Le département de l’économie et de l’emploi<sup>(13)</sup> est chargé de la mise en œuvre de la présente loi.
+Le département de l’économie, de l’emploi et de l’énergie<sup>(15)</sup> est chargé de la mise en œuvre de la présente loi.
 
 ### Art. 19<sup>(14)</sup> Entrée en vigueur <a id="art-19"></a>
 
@@ -251,3 +251,4 @@ Modifications :
 | 12. n. : 7E; n.t. : 14/1 | 29.01.2021 01.01.2021 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 31.08.2021 31.08.2021 |
 | 14. n. : 7C/5, (d. : 7D/3-5 >> 7D/4-6) 7D/3; n.t. : 3, 4/1a, 5, 7C/4, 7D/2, 9, 11/2, 12, 13, 14, 15/1, 16/2; a. : 4/1f (d. : 4/1g >> 4/1f), 7C (d. : 7D-7E >> 7C-7D), 16/4, 19 (d. : 20 >> 19), 21 | 08.04.2022 04.06.2022 |
+| 15. n.t. : rectification selon 7C/1, B 2 05 (18) | 27.02.2026 27.02.2026 |
