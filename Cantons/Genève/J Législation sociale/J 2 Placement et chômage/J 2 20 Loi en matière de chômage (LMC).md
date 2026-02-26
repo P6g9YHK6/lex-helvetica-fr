@@ -4,13 +4,15 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2025-01-01"
+version_date: "2026-02-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi en matière de chômage (LMC) 
+# Texte en vigueur
+
+## Loi en matière de chômage (LMC) 
 
 du 11 novembre 1983
 
@@ -158,9 +160,7 @@ Les mesures destinées à faciliter l’engagement d’un chômeur au titre des 
 
 <sup>4</sup> Sur la base de cette évaluation, portée à la connaissance du Grand Conseil, le Conseil d’Etat décide de leur poursuite.
 
-## Titre III Prestations complémentaires cantonales de chômage
-
-## Chapitre I Dispositions générales
+## Titre III Prestations complémentaires cantonales de chômage Chapitre I Dispositions générales 
 
 ### Art. 7 Genre de prestations <a id="art-7"></a>
 
@@ -171,7 +171,7 @@ Les prestations complémentaires cantonales de chômage sont :
 - c)  le stage de requalification;<sup>(18)</sup>
 - d)  les emplois de solidarité sur le marché complémentaire de l’emploi.<sup>(19)</sup>
 
-## Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail
+## Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail 
 
 ## Section 1 Conditions et prestations
 
@@ -530,7 +530,7 @@ La charge financière des stages de requalification cantonaux est assumée par l
 
 ### Art. 45F<sup>(18)</sup> Organisation <a id="art-45f"></a>
 
-<sup>1</sup> Le département de l’économie et de l’emploi<sup>(25)</sup> (ci-après : département) organise la mise à disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs activités ordinaires.<sup>(19)</sup>
+<sup>1</sup> Le département de l’économie, de l’emploi et de l’énergie<sup>(28)</sup> (ci-après : département) organise la mise à disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs activités ordinaires.<sup>(19)</sup>
 
 <sup>2</sup> Les projets retenus doivent répondre à un besoin social et dégager des moyens financiers propres qui permettent de couvrir tout ou partie de leurs coûts.<sup>(19)</sup>
 
@@ -712,4 +712,4 @@ Les dispositions d’application de la loi fédérale contenues dans la présent
 - a. : 7/e, chap. III du titre III, 22, 23, 24, 25, 26, 27, 28, 29, 35/3, section I du chap. V du titre III, section II du chap. V du titre III, section III du chap. V du titre III, 49/4 13. n. : 51/3 25.01.2008 08.04.2008 14. n.t. : 46/2, 48/4 27.08.2009 01.01.2011 15. n. : (d. : 30/2-4 >> 30/3-5) 30/2, 19.03.2010 18.05.2010 (d. : 45D/3 >> 45D/4) 45D/3; n.t. : 32/3a 16. n.t. : 49/3 26.09.2010 01.01.2011 17. n. : 6E/5e, (d. : 6F-6I >> 6G-6J) 6F; 11.02.2011 01.02.2012 n.t. : 33/1, 45G/1 18. n. : 6B/4, 6E/6, 14A, 15/2, 23, (d. : 39/2 11.05.2012 01.08.2012 >> 39/4) 39/2, 39/3, (d. : 45E-45G >> 45F-45H) 45E, 55A/4, 55A/5; n.t. : 6, 6B/1d, 6E (note), 6E/1, 6E/2, 6E/4, 6G, 7/c, 10A/1, 16, 17/1, 30/1, 30/3, 32/3a, 33/3, 34/4, 35/1, chap. V du titre III, 39/1, 41, 42/1, 43/1, 44 phr. 1, 45/1, 45/2, 45/4, 45A/2 phr. 1, 45B, 45C phr. 1, 45F/1, 45H/5, 48A/1 phr. 1;
 - a. : 10/3, 30/2, 32/3b, 33/2, 40, 44/a, 45D/3 19. n. : 55A/6 18.09.2015 19.12.2015 n.t. : 7/d, chap. VA du titre III, 45D/1, 45D/2, 45F/1, 45F/2, 45G (note), 45G/1, 45H/1, 45H/5 20. a. : 45H/2 15.10.2015 19.12.2015 21. n. : 52A 07.04.2017 03.06.2017 22. n. : 14/3, 30/2, 31/4, 31/5, 34A, 36A, 01.06.2017 01.10.2017 36B, 55A/7, 55A/8; n.t. : 14/2, 30/3, 31 (note), 32, 33, 34, 35, 36 (note), 36/2, 36/4, 37, 38, 45A (note);
 - a. : 45A/1 23. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45F/1) 24. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45F/1) 25. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45F/1) 26. n. : 6I/2; n.t. : 34/2 23.06.2023 01.01.2025 27. n. : 21A; 03.05.2024 01.07.2024 n.t. : 10A/1, 10A/2, 14, 14A/3, 15, 18A/1, 21/1;
-- a. : 9/2 (d. : 9/3-6 >> 9/2-5)
+- a. : 9/2 (d. : 9/3-6 >> 9/2-5) 28. n.t. : rectification selon 7C/1, B 2 05 27.02.2026 27.02.2026 (45F/1)
