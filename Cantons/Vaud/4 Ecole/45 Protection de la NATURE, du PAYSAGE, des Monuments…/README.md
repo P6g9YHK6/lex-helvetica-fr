@@ -14,5 +14,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [451.16](451.16%20LOI%20sur%20la%20protection%20du%20patrimoine%20culturel%20immobilier%20%28LPrPCI%29.md) | LOI sur la protection du patrimoine culturel immobilier | LPrPCI | 2022-06-01 | 2022-06-01 |
+| [451.16](451.16%20LOI%20sur%20la%20protection%20du%20patrimoine%20culturel%20immobilier%20%28LPrPCI%29.md) | LOI sur la protection du patrimoine culturel immobilier | LPrPCI | 2022-06-01 | 2026-03-01 |
 | [451.16.1](451.16.1%20R%C3%88GLEMENT%20sur%20la%20protection%20du%20patrimoine%20culturel%20immobilier%20%28RLPrPCI%29.md) | RÈGLEMENT sur la protection du patrimoine culturel immobilier | RLPrPCI | 2022-06-01 | 2022-06-01 |
