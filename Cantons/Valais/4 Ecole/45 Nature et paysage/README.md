@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [451.100](451.100%20Ordonnance%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28OcPN%29.md) | Ordonnance sur la protection de la nature, du paysage et des sites | OcPN | 2000-10-01 | 2018-01-01 |
 | [451.102](451.102%20Ordonnance%20sur%20l%27octroi%20de%20contributions%20%C3%A0%20l%27exploitation%20agricole%20du%20sol%20pour%20des%20prestations%E2%80%A6.md) | Ordonnance sur l'octroi de contributions à l'exploitation agricole du sol pour des prestations en faveur de la nature et du paysage |  | 2000-10-01 | 2000-10-01 |
 | [451.104](451.104%20R%C3%A8glement%20sur%20la%20gestion%20du%20fonds%20cantonal%20pour%20la%20protection%20des%20sites%20b%C3%A2tis%2C%20des%20monuments%E2%80%A6.md) | Règlement sur la gestion du fonds cantonal pour la protection des sites bâtis, des monuments historiques et du patrimoine archéologique |  | 2018-10-01 | 2018-10-01 ([VS 2018-055](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/496/pdf_file)) |
+| [451.106](451.106%20R%C3%A8glement%20sur%20l%27aide%20financi%C3%A8re%20en%20faveur%20de%20la%20biodiversit%C3%A9%2C%20du%20paysage%20et%20de%20l%27adaptation%E2%80%A6.md) | Règlement sur l'aide financière en faveur de la biodiversité, du paysage et de l'adaptation aux changements climatiques dans le milieu bâti |  | 2026-03-01 | 2026-03-01 ([VS RO/AGS 2026-107](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/3208/pdf_file)) |
 | [451.111](451.111%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20for%C3%AAt%20d%27Aletsch%2C%20commune%20de%20Riederalp.md) | Décision concernant la protection de la forêt d'Aletsch, commune de Riederalp |  | 1933-05-05 | 2011-06-17 |
 | [451.112](451.112%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20r%C3%A9gion%20du%20M%C3%A4rjelensee.md) | Décision concernant la protection de la région du Märjelensee |  | 1938-02-23 | 1938-02-23 |
 | [451.113](451.113%20D%C3%A9cision%20concernant%20la%20protection%20de%20G%C3%A9ronde%2C%20de%20Plantzette%2C%20de%20l%27Ancien-Sierre%20et%20de%20Rawyre.md) | Décision concernant la protection de Géronde, de Plantzette, de l'Ancien-Sierre et de Rawyre |  | 1959-04-07 | 1959-04-07 |
