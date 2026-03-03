@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [213.211](213.211%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20d%27adoption.md) | Arrêté fixant les émoluments en matière d'adoption |  | 2012-11-01 | 2012-11-01 |
+| [213.211](213.211%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20d%27adoption.md) | Arrêté fixant les émoluments en matière d'adoption |  | 2012-11-01 | 2026-03-04 |
