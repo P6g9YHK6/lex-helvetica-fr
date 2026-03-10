@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [162.1](162.1%20Tribunal%20cantonal/) | Tribunal cantonal | <details><summary>3 actes, voir le contenu</summary>📄 <a href="162.1%20Tribunal%20cantonal/162.104%20R%C3%A8glement%20du%20Tribunal%20cantonal.md">162.104</a> Règlement du Tribunal cantonal<br>📄 <a href="162.1%20Tribunal%20cantonal/162.105%20R%C3%A8glement%20du%20Tribunal%20d%27instance%20du%20Canton%20de%20Neuch%C3%A2tel.md">162.105</a> Règlement du Tribunal d&#x27;instance du Canton de Neuchâtel<br>📄 <a href="162.1%20Tribunal%20cantonal/162.114.1%20R%C3%A8glement%20d%27organisation%20du%20Tribunal%20administratif.md">162.114.1</a> Règlement d&#x27;organisation du Tribunal administratif</details> |
+| [162.1](162.1%20Tribunal%20cantonal/) | Tribunal cantonal | <details><summary>2 actes, voir le contenu</summary>📄 <a href="162.1%20Tribunal%20cantonal/162.104%20R%C3%A8glement%20du%20Tribunal%20cantonal.md">162.104</a> Règlement du Tribunal cantonal<br>📄 <a href="162.1%20Tribunal%20cantonal/162.105%20R%C3%A8glement%20du%20Tribunal%20d%27instance%20du%20Canton%20de%20Neuch%C3%A2tel.md">162.105</a> Règlement du Tribunal d&#x27;instance du Canton de Neuchâtel</details> |
 
 ## Actes
 
