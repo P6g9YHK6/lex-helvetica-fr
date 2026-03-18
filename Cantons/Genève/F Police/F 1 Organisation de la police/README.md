@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -36,3 +36,4 @@
 | [F 1 51](F%201%2051%20Loi%20sur%20le%20convoyage%20et%20la%20surveillance%20des%20d%C3%A9tenus%20hors%20des%20%C3%A9tablissements%20p%C3%A9nitentiaires%20%28LCSD%29.md) | Loi sur le convoyage et la surveillance des détenus hors des établissements pénitentiaires | LCSD | 2019-12-21 | 2024-01-20 |
 | [F 1 51.03](F%201%2051.03%20R%C3%A8glement%20sur%20la%20brigade%20de%20s%C3%A9curit%C3%A9%20et%20des%20audiences%20%28RBSA%29.md) | Règlement sur la brigade de sécurité et des audiences | RBSA | 2018-04-25 | 2025-02-28 |
 | [F 1 52](F%201%2052%20Loi%20sur%20la%20planification%20p%C3%A9nitentiaire%20%28LPP%C3%A9n%29.md) | Loi sur la planification pénitentiaire | LPPén | 2023-05-20 | 2023-05-20 |
+| [F 1 53](F%201%2053%20Loi%20sur%20l%E2%80%99affectation%20de%20la%20prison%20de%20Champ-Dollon%20%28LAPCD%29.md) | Loi sur l’affectation de la prison de Champ-Dollon | LAPCD | 2026-03-19 | 2026-03-19 |
