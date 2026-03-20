@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2025-01-20"
+version_date: "2026-03-21"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -94,12 +94,12 @@ Sont exempts de la formalité de l’enregistrement obligatoire :
 - o)  les actes d’huissier faits à la requête du Ministère public, dans les cas où ce dernier poursuit d’office en matière civile;
 - p)  les citations de prévenus, ainsi que les significations de jugements rendus en matière criminelle, correctionnelle et de police, faites à la requête du Ministère public;
 - q)  les certificats de vie;
-- r)  les actes, titres, pièces et documents mentionnés ou décrits dans un inventaire, un vidimus, une procuration, un acte de cautionnement, un acte portant décharge de mandat, un jugement, une ordonnance ou une expédition de jugement, à condition qu’ils ne soient pas de par leur nature soumis obligatoirement à cette formalité;
+- r)   les actes, titres, pièces et documents mentionnés ou décrits dans un inventaire, un vidimus, une procuration, un acte de cautionnement, un acte portant décharge de mandat, un jugement, une ordonnance ou une expédition de jugement, à condition qu’ils ne soient pas de par leur nature soumis obligatoirement à cette formalité;
 - s)  les actes et opérations mentionnés aux articles 121, 125 et 128;
 - t)   les actes, écrits et pièces portant partage sous seing privé de biens exclusivement mobiliers dépendant de successions ouvertes dans le canton de Genève, lorsque l'actif net successoral est inférieur à 50 000 francs et à la condition que cet actif soit dévolu aux héritiers mentionnés aux articles 6A et 17 de la loi sur les droits de succession, du 26 novembre 1960;<sup>(43)</sup>
 - u)  les donations faites aux institutions visées à l’article 28, alinéa 1;<sup>(67)</sup>
 - v)  les donations de biens mobiliers dont il est fait état à l’article 29, alinéa 5;
-- w) les autres actes et opérations spécialement exemptés par des dispositions légales.
+- w)  les autres actes et opérations spécialement exemptés par des dispositions légales.
 
 ## Titre II Assiette des droits
 
@@ -419,13 +419,23 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 
 <sup>2</sup> L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au moment de la donation, le donateur était au bénéfice d'une imposition d'après la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.<sup>(53)</sup>
 
-#### Art. 28<sup>(50)</sup> Exemptions <a id="art-28"></a>
+#### Art. 28<sup>(50)</sup> Exemptions Personnes morales ayant leur siège en Suisse<sup>(69)</sup>  <a id="art-28"></a>
 
 <sup>1</sup> Sont exemptes de tous droits, les donations à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements.
+
+### Personnes morales ayant leur siège à l’étranger<sup>(69)</sup>
 
 <sup>2</sup> Le Conseil d’Etat peut exempter partiellement ou totalement des droits les donations faites à des personnes morales qui ont leur siège à l’étranger, lorsqu’elles poursuivent un but de service public ou d’utilité publique. Les décisions du Conseil d’Etat peuvent faire l’objet d’un recours au Tribunal administratif de première instance.<sup>(67)</sup>
 
 <sup>3</sup> Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits d’enregistrement prévus au présent titre, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.<sup>(53)</sup>
+
+### Partis politiques
+
+<sup>4</sup> Sont exonérées, jusqu’à concurrence de 1 million de francs, toutes libéralités à titre gratuit sur une durée de 10 ans, au titre de donation à un parti politique, pour autant, alternativement, que ce parti :
+
+- a)  soit inscrit au registre des partis politiques conformément à l’article 76a de la loi fédérale sur les droits politiques, du 17 décembre 1976;
+- b)  soit représenté au Grand Conseil et ait prouvé à l’administration de l’enregistrement s’être conformé aux obligations prévues à l’article 29A, alinéa 1, de la loi sur l’exercice des droits politiques, du 15 octobre 1982;
+- c)  ait obtenu au moins 3 % des voix lors de la dernière élection du Grand Conseil et ait prouvé à l’administration de l’enregistrement s’être conformé aux obligations prévues à l’article 29A, alinéa 2, de la loi sur l’exercice des droits politiques, du 15 octobre 1982.<sup>(69)</sup>
 
 #### Art. 29 Capital de dotation d’une fondation <a id="art-29"></a>
 
@@ -443,9 +453,9 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 
 <sup>4</sup> Le capital constitutif des institutions de prévoyance en faveur du personnel, possédant la personnalité juridique, est soumis au droit de 1%, et au minimum de 200 francs lorsque ces institutions remplissent les conditions suivantes :
 
-- a)  les capitaux de ces institutions doivent être affectés exclusivement à l’un ou à plusieurs des buts ci-après : 1° verser à leurs membres et à leurs familles des prestations en cas de vieillesse, d’invalidité ou de décès, 2° venir en aide aux bénéficiaires qui seraient touchés par les conséquences économiques de la maternité, de la maladie, des accidents, du chômage ou de l’état de gêne exceptionnel,
+- a)  les capitaux de ces institutions doivent être affectés exclusivement à l’un ou à plusieurs des buts ci-après : 1°  verser à leurs membres et à leurs familles des prestations en cas de vieillesse, d’invalidité ou de décès, 2°  venir en aide aux bénéficiaires qui seraient touchés par les conséquences économiques de la maternité, de la maladie, des accidents, du chômage ou de l’état de gêne exceptionnel,
 
-3° améliorer la formation professionnelle, l’instruction et le développement scientifique ou technique du personnel;
+3°  améliorer la formation professionnelle, l’instruction et le développement scientifique ou technique du personnel;
 
 - b)  l’institution doit, en outre, bénéficier de l’exonération des impôts sur les biens affectés aux buts ci-dessus et, dans le cas où il s’agit d’une fondation, être soumise à la surveillance de l’autorité compétente.
 
@@ -538,9 +548,9 @@ En cas d’exercice d’un droit de préemption légal, les droits perçus sur l
 
 <sup>2</sup> Les droits sont dus sur le retour de l’immeuble au propriétaire primitif, sauf si l’autorité judiciaire a constaté, lors de la rescision de la vente, la bonne foi du débiteur des nouveaux droits et ordonné cette restitution.
 
-#### Art. 42<sup>(50)</sup> Acquisition d’immeubles par une entité visée à l’art. 28 <a id="art-42"></a>
+#### Art. 42<sup>(50)</sup> Acquisition d’immeubles par une entité visée à l’art. 28, al. 1 à 3<sup>(69)</sup> <a id="art-42"></a>
 
-<sup>1</sup> Les acquisitions d’immeubles faites dans un but d’utilité publique ou cultuel par les entités visées à l’article 28 sont exemptées des droits prévus au présent titre.
+<sup>1</sup> Les acquisitions d’immeubles faites dans un but d’utilité publique ou cultuel par les entités visées à l’article 28, alinéas 1 à 3, sont exemptées des droits prévus au présent titre.<sup>(69)</sup>
 
 <sup>2</sup> L’entité bénéficiaire de l’exonération doit, dans tous les cas, deux ans au maximum après l’enregistrement de l’acte d’acquisition, ou l’achèvement des travaux en cas de construction, remettre à l’administration la preuve de l’affectation de l’immeuble à un but d’utilité publique ou cultuel. Elle doit, en outre, dès ce moment, affecter l’immeuble à un but d’utilité publique ou cultuel pendant une période continue de trois ans. A défaut, le droit d’enregistrement est dû. Toutefois, le droit d’enregistrement demeure exonéré dans la mesure où l’entité vend l’immeuble avant l’expiration de la période de trois ans et affecte, dans un délai raisonnable, le produit de la vente à l’acquisition d’un immeuble affecté à un but d’utilité publique ou cultuel.
 
@@ -815,9 +825,9 @@ Les rectifications de limites de propriétés agricoles faites par voie d’éch
 
 ### Art. 74 Echanges d’utilité publique <a id="art-74"></a>
 
-<sup>1</sup> Lors d’échanges d’immeubles entre les institutions visées à l’article 28 et des personnes privées, physiques ou morales, le Conseil d’Etat accorde aux dites institutions l’exonération des droits si l’opération est reconnue comme poursuivant un but d’utilité publique ou cultuel. Dans ce cas, les personnes privées, physiques ou morales, restent soumises aux droits d’échange sur l’immeuble qu’elles acquièrent ainsi que sur la soulte dont elles sont débitrices. Au surplus, l’article 42, alinéas 2 et 3, est applicable par analogie.<sup>(50)</sup>
+<sup>1</sup> Lors d’échanges d’immeubles entre les institutions visées à l’article 28, alinéas 1 à 3, et des personnes privées, physiques ou morales, le Conseil d’Etat accorde aux dites institutions l’exonération des droits si l’opération est reconnue comme poursuivant un but d’utilité publique ou cultuel. Dans ce cas, les personnes privées, physiques ou morales, restent soumises aux droits d’échange sur l’immeuble qu’elles acquièrent ainsi que sur la soulte dont elles sont débitrices. Au surplus, l’article 42, alinéas 2 et 3, est applicable par analogie.<sup>(69)</sup>
 
-<sup>2</sup> Les échanges d’immeubles entre l’Etat, les communes et les institutions visées à l’article 28 sont exonérés des droits comme il est prévu à l’article 42.<sup>(50)</sup>
+<sup>2</sup> Les échanges d’immeubles entre l’Etat, les communes et les institutions visées à l’article 28, alinéas 1 à 3, sont exonérés des droits comme il est prévu à l’article 42.<sup>(69)</sup>
 
 <sup>3</sup> Le Conseil d’Etat constate, dans chaque cas, par un arrêté spécial, si l’échange a un but d’utilité publique et remplit les conditions exigées.
 
@@ -903,7 +913,7 @@ Les emprunts contractés par les communes du canton de Genève sont exempts des 
 
 ### Art. 89<sup>(50)</sup> Autres institutions <a id="art-89"></a>
 
-<sup>1</sup> Les emprunts contractés exclusivement dans un but d’utilité publique par les institutions visées à l’article 28 sont exemptés des droits d’enregistrement.
+<sup>1</sup> Les emprunts contractés exclusivement dans un but d’utilité publique par les institutions visées à l’article 28, alinéas 1 à 3, sont exemptés des droits d’enregistrement.<sup>(69)</sup>
 
 <sup>2</sup> Le Conseil d'Etat constate par arrêté si les conditions sont remplies.
 
@@ -1609,8 +1619,6 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 <sup>1</sup> L’administration de l’enregistrement<sup>(61)</sup> peut taxer d’office un acte ou une opération soumis à l’enregistrement, si les pièces et éléments justificatifs ne sont pas fournis dans le délai imparti, par l’envoi d’un avis recommandé adressé au débiteur des droits ou à celui qui est tenu de faire enregistrer l’acte ou l’opération.
 
-<sup>2</sup> <sup>(52)</sup>
-
 <sup>3</sup> L’administration de l’enregistrement<sup>(61)</sup> procède à la taxation d’office d’après les renseignements et indications dont elle dispose.
 
 #### Art. 171 Mesures de sûreté <a id="art-171"></a>
@@ -1809,13 +1817,13 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 <sup>1</sup> Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
 
-- a)  2 ans : 1° à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de l’acte ou de l’opération enregistrée, d’une erreur de calcul ou de taxation, et en outre, en cas de donation, de fausse indication sur les qualités et degrés de parenté,
+- a)  2 ans : 1°  à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de l’acte ou de l’opération enregistrée, d’une erreur de calcul ou de taxation, et en outre, en cas de donation, de fausse indication sur les qualités et degrés de parenté,
 
-2° à compter du jour de l’enregistrement d’un acte constatant une dette consécutive à une ouverture de crédit, sans égard à la date à laquelle le crédit a été effectivement réalisé, 3° à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 17A, alinéa 2,<sup>(13)</sup> 4° à compter de l'expiration du délai de 2 ans prévu aux articles 8A, alinéa 3, et 42, alinéa 2, ou du jour de la cessation d'affectation de l'immeuble, en cas de reprise conformément à ces dispositions; en cas de vente de l'immeuble selon l'article 42, alinéa 2, le droit de l'Etat se prescrit toutefois par 4 ans à compter de celle-ci;<sup>(50)</sup>
+2°  à compter du jour de l’enregistrement d’un acte constatant une dette consécutive à une ouverture de crédit, sans égard à la date à laquelle le crédit a été effectivement réalisé, 3°  à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 17A, alinéa 2,<sup>(13)</sup> 4°  à compter de l'expiration du délai de 2 ans prévu aux articles 8A, alinéa 3, et 42, alinéa 2, ou du jour de la cessation d'affectation de l'immeuble, en cas de reprise conformément à ces dispositions; en cas de vente de l'immeuble selon l'article 42, alinéa 2, le droit de l'Etat se prescrit toutefois par 4 ans à compter de celle-ci;<sup>(50)</sup>
 
-- b)  5 ans : 1° à compter de la date à laquelle l’acte ou l’opération obligatoirement soumis à l’enregistrement aurait dû être assujetti à cette formalité,
+- b)  5 ans : 1°  à compter de la date à laquelle l’acte ou l’opération obligatoirement soumis à l’enregistrement aurait dû être assujetti à cette formalité,
 
-2° à compter du jour de l’enregistrement de l’acte ou de l’opération en cas d’omission, de fausse déclaration des biens ou de simulation.
+2°  à compter du jour de l’enregistrement de l’acte ou de l’opération en cas d’omission, de fausse déclaration des biens ou de simulation.
 
 <sup>2</sup> Toutefois, la prescription de 5 ans ne court que du décès du donateur pour les donations faites aux héritiers légaux et institués.
 
@@ -1851,7 +1859,9 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1970.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-### D 3 30 L sur les droits d’enregistrement 09.10.1969 01.01.1970
+D 3 30      L sur les droits 09.10.1969 01.01.1970
+
+### d’enregistrement
 
 Modifications et commentaire :
 
@@ -1925,3 +1935,6 @@ Modifications et commentaire :
 | 66. n.t. : rectification selon 7C/1, B 2 05 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) | 29.08.2023 29.08.2023 |
 | 67. n.t. : 6/u, 28/2 | 13.10.2023 09.12.2023 |
 | 68. n. : 183/6 | 01.11.2024 20.01.2025 |
+| 69. n. : 28/1 (sous-note), 28/2 (sous-note), | 23.01.2026 21.03.2026 |
+
+28/4; n.t. : 42 (note), 42/1, 74/1, 74/2, 89/1
