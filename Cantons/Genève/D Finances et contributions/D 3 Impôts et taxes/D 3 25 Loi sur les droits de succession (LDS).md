@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2025-01-20"
+version_date: "2026-03-21"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -98,13 +98,23 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>6</sup> Les successions bénéficiant de la réduction restent soumises aux autres dispositions de la présente loi.
 
-#### Art. 6<sup>(30)</sup> Exonérations de certaines institutions <a id="art-6"></a>
+#### Art. 6<sup>(30)</sup> Exonérations de certaines institutions Personnes morales ayant leur siège en Suisse<sup>(47)</sup>  <a id="art-6"></a>
 
 <sup>1</sup> Sont exempts de tous droits, pour toute succession, les institutions d’héritiers, legs et autres libéralités à cause de mort à des personnes morales ayant leur siège en Suisse, qui sont exonérées des impôts sur le bénéfice et sur le capital, en raison de leur but de service public, d’utilité publique, cultuel, ou à la Confédération, aux cantons, aux communes et à leurs établissements.
+
+### Personnes morales ayant leur siège à l’étranger<sup>(47)</sup>
 
 <sup>2</sup> Le Conseil d’Etat peut exempter partiellement ou totalement des droits des personnes morales qui ont leur siège à l’étranger, lorsqu’elles poursuivent un but de service public ou d’utilité publique. Les décisions du Conseil d’Etat peuvent faire l’objet d’un recours au Tribunal administratif de première instance.<sup>(45)</sup>
 
 <sup>3</sup> Le Conseil d’Etat est autorisé à conclure des accords de réciprocité en matière d’exemption ou de réduction des droits de succession, à l'effet d'étendre la portée de l'alinéa 1 à des personnes morales ayant leur siège à l'étranger.<sup>(33)</sup>
+
+### Partis politiques
+
+<sup>4</sup> Pour toute succession, est exonérée, jusqu’à concurrence de 1 million de francs, toute libéralité pour cause de mort au titre d’institutions d’héritiers, legs et autres libéralités à cause de mort à un parti politique, pour autant, alternativement, que ce parti :
+
+- a)  soit inscrit au registre des partis politiques conformément à l’article 76a de la loi fédérale sur les droits politiques, du 17 décembre 1976;
+- b)  soit représenté au Grand Conseil et ait prouvé à l’administration de l’enregistrement s’être conformé aux obligations prévues à l’article 29A, alinéa 1, de la loi sur l’exercice des droits politiques, du 15 octobre 1982;
+- c)  ait obtenu au moins 3 % des voix lors de la dernière élection du Grand Conseil et ait prouvé à l’administration de l’enregistrement s’être conformé aux obligations prévues à l’article 29A, alinéa 2, de la loi sur l’exercice des droits politiques, du 15 octobre 1982.<sup>(47)</sup>
 
 #### Art. 6A<sup>(27)</sup> Exonération de certains bénéficiaires <a id="art-6a"></a>
 
@@ -348,18 +358,13 @@ Les droits de succession sont calculés :
 
 ### Art. 19 3<sup>e</sup> catégorie : frères et soeurs <a id="art-19"></a>
 
-<sup>1</sup> Le tarif des droits de succession entre frères et soeurs est fixé à :
-
-| 6% de | 501 à 2 000 fr. |
-|---|---|
-| 7,5% de | 2 001 à 5 000 fr. |
-| 8,5% de 10% de 11% au-dessus de | 5 001 à 100 000 fr. 100 001 à 200 000 fr. 200 000 fr. |
+<sup>1</sup> Le tarif des droits de succession entre frères et soeurs est fixé à : 6% de 501 à 2 000 fr. 7,5% de 2 001 à 5 000 fr. 8,5% de 5 001 à 100 000 fr. 10% de 100 001 à 200 000 fr. 11% au-dessus 200 000 fr. de
 
 <sup>2</sup> Pour les conjoints des frères et soeurs du défunt et pour les frères et soeurs du conjoint du défunt, les droits sont doublés.
 
-### Art. 20 4<sup>e</sup> catégorie : oncles, tantes, grands-oncles, grand-tantes, neveux, nièces, petits-neveux, petites-nièces  <a id="art-20"></a>
+### Art. 20 4<sup>e</sup> catégorie : oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, petites-nièces  <a id="art-20"></a>
 
-Le tarif des droits de succession entre oncles ou tantes, grands-oncles ou grand-tantes, et neveux ou nièces, petits-neveux ou petites-nièces est fixé à : 8% de 501 à 2 000 fr. 9,5% de 2 001 à 5 000 fr. 10,5% de 5 001 à 100 000 fr.
+Le tarif des droits de succession entre oncles ou tantes, grands-oncles ou grands-tantes, et neveux ou nièces, petits-neveux ou petites-nièces est fixé à : 8% de 501 à 2 000 fr. 9,5% de 2 001 à 5 000 fr. 10,5% de 5 001 à 100 000 fr.
 
 | 12% de | 100 001 à 200 000 fr. |
 |---|---|
@@ -399,11 +404,11 @@ En cas de répudiation d’une succession, de renonciation à celle-ci, à un le
 
 ### Art. 27 Usufruit <a id="art-27"></a>
 
-Lorsque la transmission a pour objet des biens grevés d’usufruit, a)  l’usufruitier paie : 1° s’il est âgé de moins de 50 ans, sur la moitié de leur valeur; 2° s’il est âgé de 50 à 59 ans révolus, sur le tiers de leur valeur; 3° s’il est âgé de 60 à 69 ans révolus, sur le quart de leur valeur; 4° s’il est âgé de plus de 69 ans, sur le huitième de leur valeur;
+Lorsque la transmission a pour objet des biens grevés d’usufruit, a)  l’usufruitier paie : 1°  s’il est âgé de moins de 50 ans, sur la moitié de leur valeur; 2°  s’il est âgé de 50 à 59 ans révolus, sur le tiers de leur valeur; 3°  s’il est âgé de 60 à 69 ans révolus, sur le quart de leur valeur; 4°  s’il est âgé de plus de 69 ans, sur le huitième de leur valeur;
 
 ### Nue-propriété
 
-- b)  le nu-propriétaire paie : 1° dans le premier cas, sur la moitié de la valeur des biens; 2° dans le second cas, sur les deux tiers de la valeur des biens; 3° dans le troisième cas, sur les trois quarts de la valeur des biens; 4° dans le quatrième cas, sur les sept huitièmes de la valeur des biens.
+- b)  le nu-propriétaire paie : 1°  dans le premier cas, sur la moitié de la valeur des biens; 2°  dans le second cas, sur les deux tiers de la valeur des biens; 3°  dans le troisième cas, sur les trois quarts de la valeur des biens; 4°  dans le quatrième cas, sur les sept huitièmes de la valeur des biens.
 
 #### Art. 28 Substitution <a id="art-28"></a>
 
@@ -432,8 +437,8 @@ Lorsque la transmission a pour objet des biens grevés d’usufruit, a)  l’usu
 - c)  les avances d’hoirie et donations résultant ou non d’actes enregistrés;
 - d)  le régime matrimonial applicable et sa justification;
 - e)  les reprises des époux ou des partenaires enregistrés et les attributions de biens résultant de dispositions contractuelles définies à l'article 1, alinéa 2, lettres b et c;<sup>(29)</sup>
-- f)  les dettes du défunt dont il est justifié conformément à l’article 14;
-- g) l’actif net délaissé par le défunt;
+- f)   les dettes du défunt dont il est justifié conformément à l’article 14;
+- g)  l’actif net délaissé par le défunt;
 - h)  la dévolution, c’est-à-dire l’état des parts héréditaires, des legs, des assurances et autres libéralités;
 - i)   la date et la signature de la personne responsable de l’exactitude de la déclaration ainsi que le domicile et les qualités de celle qui est chargée de la liquidation.
 
@@ -939,16 +944,11 @@ Modifications et commentaire :
 | 37. n.t. : 48 | 18.11.2011 01.01.2012 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (72/4) | 21.02.2012 21.02.2012 |
 | 39. n.t. : 6A/1b, 17/9, 31/1d, 33/5b, 45/2, 48/1, 54/2 | 11.10.2012 01.01.2013 |
-| 40. n.t. : 1/1; n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 9/3, 10/5, 14/3, 15/1, 15/2, 15/3, 15/4, 15/7, 15/8, 15/9, 15/10, 26, 29/2, 30/1, 30/2, 30/4 phr. 1, 31/1 phr. 1, 32/4, 33/1, 33/3 phr. 1, 33/3 in fine, 33/5 phr. 1, 34/1, 35/1 phr. 1, 36/1, 37/1, 38 (note), 38, 40, | 27.04.2018 01.01.2019 |
-
-41/1a, 42/1, 42/3, 43/1, 44/2, 45/1, 47/1 phr. 1, 47/3, 51/2, 58/2, 59/2, 60/5, 61/3, 62/2, 63/1, 65/1, 66/1, 70/1c, 73/1c, 73/1d;
-
-- a. : 39
-
+| 40. n.t. : 1/1; n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 9/3, 10/5, 14/3, 15/1, 15/2, 15/3, 15/4, 15/7, 15/8, 15/9, 15/10, 26, 29/2, 30/1, 30/2, 30/4 phr. 1, 31/1 phr. 1, 32/4, 33/1, 33/3 phr. 1, 33/3 in fine, 33/5 phr. 1, 34/1, 35/1 phr. 1, 36/1, 37/1, 38 (note), 38, 40, 41/1a, 42/1, 42/3, 43/1, 44/2, 45/1, 47/1 phr. 1, 47/3, 51/2, 58/2, 59/2, 60/5, 61/3, 62/2, 63/1, 65/1, 66/1, 70/1c, 73/1c, 73/1d; a. : 39 | 27.04.2018 01.01.2019 |
 | 41. n.t. : rectification selon 7C/1, B 2 05 (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) | 04.09.2018 04.09.2018 |
-|---|---|
 | 42. n.t. : rectification selon 7C/1, B 2 05 (8/2, 59 (note), 59/1, 59/2) | 18.02.2019 18.02.2019 |
 | 43. n.t. : 49 | 15.05.2019 01.01.2020 |
 | 44. n.t. : rectification selon 7C/1, B 2 05 (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) | 29.08.2023 29.08.2023 |
 | 45. n.t. : 6/2 | 13.10.2023 09.12.2023 |
 | 46. n. : 71/6 | 01.11.2024 20.01.2025 |
+| 47. n. : 6/1 (sous-note), 6/2 (sous-note), 6/4 | 23.01.2026 21.03.2026 |
