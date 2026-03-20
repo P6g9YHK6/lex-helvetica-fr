@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,4 +17,5 @@
 | [312.4](312.4%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20partage%20des%20valeurs%20patrimoniales%20confisqu%C3%A9es%20%28LVPC%29.md) | Loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées (LVPC) | LVPC | 2004-08-01 | 2023-01-23 ([RO 2022 600](https://fedlex.data.admin.ch/eli/oc/2022/600)) |
 | [312.5](312.5%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28Loi%20sur%20l%27aide%20aux%20victimes%2C%20LAVI%29.md) | Loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions (Loi sur l'aide aux victimes, LAVI) | LAVI | 2009-01-01 | 2025-01-01 ([RO 2024 163](https://fedlex.data.admin.ch/eli/oc/2024/163)) |
 | [312.51](312.51%20Ordonnance%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28Ordonnance%20sur%20l%27aide%20aux%20victimes%2C%20OAVI%29.md) | Ordonnance du 27 février 2008 sur l'aide aux victimes d'infractions (Ordonnance sur l'aide aux victimes, OAVI) | OAVI | 2009-01-01 | 2025-01-01 ([RO 2024 537](https://fedlex.data.admin.ch/eli/oc/2024/537)) |
+| [312.53](312.53%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20soutien%20en%20faveur%20des%20victimes%20de%20l%E2%80%99incendie%20de%20Crans%20Montana.md) | Loi fédérale du 20 mars 2026 sur le soutien en faveur des victimes de l’incendie de Crans Montana du 1<sup>er</sup> janvier 2026 |  | 2026-03-21 | 2026-03-21 ([RO 2026 124](https://fedlex.data.admin.ch/eli/oc/2026/124)) |
 | [312.81](312.81%20Ordonnance%20sur%20l%27investigation%20secr%C3%A8te%20%28OISec%29.md) | Ordonnance du 10 novembre 2004 sur l'investigation secrète (OISec) | OISec | 2005-01-01 | 2011-01-01 ([RO 2010 5999](https://fedlex.data.admin.ch/eli/oc/2010/862)) |
