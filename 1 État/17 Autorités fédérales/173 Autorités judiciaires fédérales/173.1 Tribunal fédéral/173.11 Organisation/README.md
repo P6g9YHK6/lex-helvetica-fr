@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.110](173.110%20Loi%20sur%20le%20Tribunal%20f%C3%A9d%C3%A9ral%20%28LTF%29.md) | Loi du 17 juin 2005 sur le Tribunal fédéral (LTF) | LTF | 2007-01-01 | 2025-01-01 ([RO 2023 491](https://fedlex.data.admin.ch/eli/oc/2023/491)) |
+| [173.110](173.110%20Loi%20sur%20le%20Tribunal%20f%C3%A9d%C3%A9ral%20%28LTF%29.md) | Loi du 17 juin 2005 sur le Tribunal fédéral (LTF) | LTF | 2007-01-01 | 2026-04-01 ([RO 2026 99](https://fedlex.data.admin.ch/eli/oc/2026/99)) |
 | [173.110.1](173.110.1%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20les%20postes%20de%20juge%20au%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Ordonnance de l'Assemblée fédérale du 30 septembre 2011 sur les postes de juge au Tribunal fédéral |  | 2012-01-01 | 2023-01-01 ([RO 2022 819](https://fedlex.data.admin.ch/eli/oc/2022/819)) |
 | [173.110.131](173.110.131%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20%28RTF%29.md) | Règlement du 20 novembre 2006 du Tribunal fédéral (RTF) | RTF | 2007-01-01 | 2026-02-01 ([RO 2025 856](https://fedlex.data.admin.ch/eli/oc/2025/856)) |
 | [173.110.132](173.110.132%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20relatif%20%C3%A0%20la%20surveillance%20du%20Tribunal%20p%C3%A9nal%20f%C3%A9d%C3%A9ral%2C%20du%20Tribunal%E2%80%A6.md) | Règlement du Tribunal fédéral du 11 septembre 2006 relatif à la surveillance du Tribunal pénal fédéral, du Tribunal administratif fédéral et du Tribunal fédéral des brevets (Règlement sur la surveillance par le Tribunal fédéral, RSTF) | RSTF | 2007-01-01 | 2023-09-01 ([RO 2023 408](https://fedlex.data.admin.ch/eli/oc/2023/408)) |
