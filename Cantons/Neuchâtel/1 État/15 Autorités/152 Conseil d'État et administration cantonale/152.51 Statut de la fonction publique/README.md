@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2026-01-01 |
+| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2026-04-01 |
 | [152.511](152.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28RSt%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique | RSt | 2006-01-01 | 2026-01-01 |
 | [152.511.10](152.511.10%20R%C3%A8glement%20concernant%20les%20traitements%20de%20la%20fonction%20publique%20%28RTFP%29.md) | Règlement concernant les traitements de la fonction publique | RTFP | 2005-01-01 | 2025-05-27 |
 | [152.511.100](152.511.100%20Arr%C3%AAt%C3%A9%20adoptant%20le%20tableau%20des%20fonctions%20des%20diff%C3%A9rents%20services%20de%20l%27administration%20cantonale.md) | Arrêté adoptant le tableau des fonctions des différents services de l'administration cantonale |  | 2005-04-20 | 2025-05-27 |
