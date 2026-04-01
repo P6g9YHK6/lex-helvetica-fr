@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -23,8 +23,6 @@
 | [412.352](412.352%20Ordonnance%20concernant%20les%20fili%C3%A8res%20de%20formation%20%C3%A0%20l%27Ecole%20de%20commerce.md) | Ordonnance concernant les filières de formation à l'Ecole de commerce |  | 2004-08-01 | 2026-01-01 |
 | [412.354](412.354%20Ordonnance%20concernant%20les%20personnes%20associ%C3%A9es%20aux%20examens%20des%20%C3%A9coles%20moyennes.md) | Ordonnance concernant les personnes associées aux examens des écoles moyennes |  | 2005-08-01 | 2005-08-01 |
 | [412.511.1](412.511.1%20R%C3%A8glement%20concernant%20l%E2%80%99organisation%20de%20la%20fili%C3%A8re%20menant%20au%20certificat%20d%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%E2%80%A6.md) | Règlement concernant l’organisation de la filière menant au certificat d’école de culture générale et à la maturité spécialisée |  | 2004-08-01 | 2023-08-01 |
-| [412.513](412.513%20Arr%C3%AAt%C3%A9%20cr%C3%A9ant%20un%20cycle%20de%20promotion%20%C3%A0%20l%27Ecole%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Arrêté créant un cycle de promotion à l'Ecole de culture générale |  | 1988-04-19 | 1988-04-19 |
-| [412.513.0](412.513.0%20Arr%C3%AAt%C3%A9%20portant%20sur%20le%20maintien%20du%20cycle%20de%20promotion%20de%20l%27Ecole%20de%20culture%20g%C3%A9n%C3%A9rale%20de%20Del%C3%A9mont%E2%80%A6.md) | Arrêté portant sur le maintien du cycle de promotion de l'Ecole de culture générale de Delémont jusqu'au terme de l'année scolaire 1995/1996 |  | 1996-08-01 | 1996-08-01 |
 | [412.513.1](412.513.1%20R%C3%A8glement%20concernant%20le%20cycle%20de%20promotion%20de%20l%E2%80%99Ecole%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Règlement concernant le cycle de promotion de l’Ecole de culture générale |  | 2000-08-18 | 2000-08-18 |
 | [412.515](412.515%20Ordonnance%20concernant%20la%20d%C3%A9livrance%20du%20certificat%20d%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20et%20du%20certificat%E2%80%A6.md) | Ordonnance concernant la délivrance du certificat d’école de culture générale et du certificat de maturité spécialisée |  | 2004-08-01 | 2023-08-01 |
 | [412.632](412.632%20Ordonnance%20concernant%20la%20prise%20en%20charge%20des%20frais%20de%20scolarit%C3%A9%20qui%20d%C3%A9coulent%20de%20la%20fr%C3%A9quentation%E2%80%A6.md) | Ordonnance concernant la prise en charge des frais de scolarité qui découlent de la fréquentation de lycées publics d'autres cantons |  | 1979-01-01 | 1979-01-01 |
