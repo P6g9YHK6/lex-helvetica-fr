@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2023-12-09"
+version_date: "2026-04-08"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -589,9 +589,11 @@ Les dispositions du présent chapitre ne sont pas applicables :
 
 <sup>2</sup> Pour le secteur économique visé par l'article 2, alinéa 1, lettre d, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce (LTr), du 13 mars 1964, le Conseil d'Etat peut, sur proposition du Conseil de surveillance du marché de l'emploi, fixer un salaire minimum dérogeant à l'alinéa 1 dans le respect de l'article 1, alinéa 4.
 
-<sup>3</sup> Chaque année, le salaire minimum est indexé sur la base de l'indice des prix à la consommation du mois d'août, par rapport à l'indice en vigueur le 1<sup>er</sup> janvier 2018. Le salaire minimum prévu à l'alinéa 1 n'est indexé qu'en cas d'augmentation de l'indice des prix à la consommation.
+<sup>3</sup> Pour les activités professionnelles occasionnelles exercées par des étudiants immatriculés dans un établissement de formation reconnu, durant les vacances scolaires et universitaires pour une durée maximale de 60 jours par année civile, le salaire minimum prévu aux alinéas 1 et 2 est fixé à 75% de sa valeur.<sup>(24)</sup>
 
-<sup>4</sup> Par salaire, il faut entendre le salaire déterminant au sens de la législation en matière d'assurance-vieillesse et survivants, à l'exclusion d'éventuelles indemnités payées pour jours de vacances et pour jours fériés.
+<sup>4</sup> Chaque année, le salaire minimum est indexé sur la base de l'indice des prix à la consommation du mois d'août, par rapport à l'indice en vigueur le 1<sup>er</sup> janvier 2018. Le salaire minimum prévu à l'alinéa 1 n'est indexé qu'en cas d'augmentation de l'indice des prix à la consommation.<sup>(24)</sup>
+
+<sup>5</sup> Par salaire, il faut entendre le salaire déterminant au sens de la législation en matière d'assurance-vieillesse et survivants, à l'exclusion d'éventuelles indemnités payées pour jours de vacances et pour jours fériés.<sup>(24)</sup>
 
 ##### Art. 39L<sup>(21)</sup> Primauté par rapport aux salaires prévus par les contrats individuels, les conventions collectives et les contrats-type  <a id="art-39l"></a>
 
@@ -757,8 +759,8 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 | du travail | 01.06.2004 |
 |---|---|
-| (a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 |  |
-| (b) Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992 |  |
+| (a)  Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 |  |
+| (b)  Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992 |  |
 | Modifications : |  |
 | 1. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 30.05.2006 |
 | 2. n.t. : 46, 48 | 17.11.2006 27.01.2007 |
@@ -783,3 +785,4 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 | 21. n. : 1/4, 23/2bis, chap. IVB, 39I, 39J, 39K, 39L, 39M, 39N; n.t. : 2/1, 2/5, 23/3, 45/1 | 27.09.2020 31.10.2020 |
 | 22. n. : 44A; n.t. : 25, 26 (note), 26A/1 | 03.03.2023 01.06.2023 |
 | 23. n.t. : 2A/2 | 13.10.2023 09.12.2023 |
+| 24. n. : (d. : 39K/3-4 >> 39K/4-5) 39K/3 | 08.03.2026 08.04.2026 |
