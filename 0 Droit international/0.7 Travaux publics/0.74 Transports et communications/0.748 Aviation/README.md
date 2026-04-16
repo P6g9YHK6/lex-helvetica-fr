@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 201](https://img.shields.io/badge/Actes-201-A3261F)
+![Actes: 202](https://img.shields.io/badge/Actes-202-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [0.748.127.191.58](0.748.127.191.58%20Accord%20avec%20le%20Gouvernement%20australien%20relatif%20aux%20services%20a%C3%A9riens%20%282008%29.md) | Accord du 28 novembre 2008 entre le Conseil fédéral suisse et le Gouvernement australien relatif aux services aériens (avec annexe) |  | 2011-05-10 | 2011-05-10 ([RO 2012 531](https://fedlex.data.admin.ch/eli/oc/2012/83)) |
 | [0.748.127.191.63](0.748.127.191.63%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20l%27Autriche%20%281949%29.md) | Accord du 19 décembre 1949 relatif aux services aériens entre la Suisse et l'Autriche |  | 1949-12-19 | 1949-12-19 ([RO 1950 40](https://fedlex.data.admin.ch/eli/oc/1950/40_40_40)) |
 | [0.748.127.191.64](0.748.127.191.64%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Azerba%C3%AFdjan%20relatif%20aux%20services%20a%C3%A9riens%E2%80%A6%20%282007%29.md) | Accord du 9 octobre 2007 entre le Conseil fédéral suisse et le Gouvernement de la République d'Azerbaïdjan relatif aux services aériens réguliers (avec annexe) |  | 2010-11-30 | 2010-11-30 ([RO 2011 1223](https://fedlex.data.admin.ch/eli/oc/2011/182)) |
+| [0.748.127.191.65](0.748.127.191.65%20Accord%20avec%20le%20Gouvernement%20du%20Commonwealth%20des%20Bahamas%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282018%29.md) | Accord du 13 décembre 2018 entre le Conseil fédéral suisse et le Gouvernement du Commonwealth des Bahamas relatif aux services aériens réguliers |  | 2026-04-17 | 2026-04-17 ([RO 2026 259](https://fedlex.data.admin.ch/eli/oc/2026/259)) |
 | [0.748.127.191.66](0.748.127.191.66%20Accord%20avec%20l%27%C3%89tat%20de%20Bahre%C3%AFn%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281986%29.md) | Accord du 4 février 1986 entre la Confédération suisse et l'État de Bahreïn relatif au trafic aérien de lignes (avec annexe) |  | 1993-12-25 | 2011-07-07 ([RO 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.191.67](0.748.127.191.67%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20du%20Bangladesh%20relatif%20aux%20services%E2%80%A6%20%282024%29.md) | Accord du 4 juin 2024 entre le Conseil fédéral suisse et le Gouvernement de la République populaire du Bangladesh relatif aux services aériens réguliers |  | 2024-06-04 | 2024-06-04 ([RO 2025 190](https://fedlex.data.admin.ch/eli/oc/2025/190)) |
 | [0.748.127.191.68](0.748.127.191.68%20Accord%20avec%20le%20Gouvernement%20de%20la%20Barbade%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282009%29.md) | Accord du 27 octobre 2009 entre le Conseil fédéral suisse et le Gouvernement de la Barbade relatif aux services aériens réguliers (avec annexe) |  | 2011-06-29 | 2011-06-29 ([RO 2011 3761](https://fedlex.data.admin.ch/eli/oc/2011/529)) |
