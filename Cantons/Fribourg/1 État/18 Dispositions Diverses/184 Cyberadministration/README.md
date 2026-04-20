@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [184.1](184.1%20Loi%20sur%20la%20cyberadministration%20%28LCyb%29.md) | Loi sur la cyberadministration | LCyb | 2017-01-01 | 2024-01-01 ([FR 2023_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9201/pdf_file)) |
-| [184.13](184.13%20Ordonnance%20sur%20le%20guichet%20virtuel%20%28OGV%29.md) | Ordonnance sur le guichet virtuel | OGV | 2017-06-01 | 2023-12-01 ([FR 2023_102](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9253/pdf_file)) |
+| [184.13](184.13%20Ordonnance%20sur%20le%20guichet%20virtuel%20%28OGV%29.md) | Ordonnance sur le guichet virtuel | OGV | 2017-06-01 | 2026-04-21 ([FR 2026_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11821/pdf_file)) |
 | [184.16](184.16%20Ordonnance%20concernant%20la%20mise%20en%20%C5%93uvre%20du%20R%C3%A9f%C3%A9rentiel%20cantonal%20de%20donn%C3%A9es%20de%20personnes%E2%80%A6%20%28projet%20pilote%29.md) | Ordonnance concernant la mise en œuvre du Référentiel cantonal de données de personnes, organisations et nomenclatures (projet pilote) |  | 2019-08-01 | 2025-02-01 ([FR 2025_003](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10885/pdf_file)) |
