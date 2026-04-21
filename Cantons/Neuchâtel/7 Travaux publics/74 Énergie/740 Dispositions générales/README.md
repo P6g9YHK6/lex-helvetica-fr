@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [740.12](740.12%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20des%20installations%20solaires%20photovolta%C3%AFques%20sur%20de%20grands%E2%80%A6%20%28ASPV%29.md) | Arrêté relatif au subventionnement des installations solaires photovoltaïques sur de grands toits | ASPV | 2023-10-01 | 2023-10-01 |
 | [740.13](740.13%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20des%20batteries%20de%20stockage%20d%E2%80%99%C3%A9lectricit%C3%A9%20photovolta%C3%AFque%20%28ASBaSt%29.md) | Arrêté relatif au subventionnement des batteries de stockage d’électricité photovoltaïque | ASBaSt | 2026-03-01 | 2026-03-01 |
 | [740.15](740.15%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9moluments%20de%20d%C3%A9cisions%20per%C3%A7us%20par%20les%20autorit%C3%A9s%20comp%C3%A9tentes%20en%20mati%C3%A8re%E2%80%A6%20%28AMOL%29.md) | Arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d'énergie | AMOL | 2003-01-01 | 2021-05-01 |
+| [740.16](740.16%20Arr%C3%AAt%C3%A9%20sur%20le%20contr%C3%B4le%20obligatoire%20des%20installations%20de%20distribution%20de%20carburant%20et%20des%20garages.md) | Arrêté sur le contrôle obligatoire des installations de distribution de carburant et des garages |  | 2026-04-22 | 2026-04-22 |
