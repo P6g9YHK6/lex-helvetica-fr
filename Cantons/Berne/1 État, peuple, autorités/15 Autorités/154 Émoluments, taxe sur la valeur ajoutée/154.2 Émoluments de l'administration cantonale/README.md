@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [154.21](154.21%20Ordonnance%20fixant%20les%20%C3%A9moluments%20de%20l%27administration%20cantonale%20%28Ordonnance%20sur%20les%20%C3%A9moluments%3B%20OEmo%29.md) | Ordonnance fixant les émoluments de l'administration cantonale | Ordonnance sur les émoluments; OEmo | 2006-11-01 | 2026-01-01 ([BE 24-052](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4677/pdf_file)) |
+| [154.21](154.21%20Ordonnance%20fixant%20les%20%C3%A9moluments%20de%20l%27administration%20cantonale%20%28Ordonnance%20sur%20les%20%C3%A9moluments%3B%20OEmo%29.md) | Ordonnance fixant les émoluments de l'administration cantonale | Ordonnance sur les émoluments; OEmo | 2006-11-01 | 2026-05-01 ([BE 26-010](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5007/pdf_file)) |
