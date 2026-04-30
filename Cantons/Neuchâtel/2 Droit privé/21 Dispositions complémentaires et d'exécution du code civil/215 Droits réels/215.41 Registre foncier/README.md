@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [215.411](215.411%20R%C3%A8glement%20sur%20le%20registre%20foncier%20%28RRF%29.md) | Règlement sur le registre foncier | RRF | 2004-06-28 | 2026-01-01 |
+| [215.411](215.411%20R%C3%A8glement%20sur%20le%20registre%20foncier%20%28RRF%29.md) | Règlement sur le registre foncier | RRF | 2004-06-28 | 2026-05-01 |
 | [215.411.3](215.411.3%20R%C3%A8glement%20sur%20l%27%C3%A9puration%20syst%C3%A9matique%20des%20servitudes%20au%20registre%20foncier.md) | Règlement sur l'épuration systématique des servitudes au registre foncier |  | 1993-12-22 | 2018-01-01 |
 | [215.411.4](215.411.4%20R%C3%A8glement%20concernant%20l%27introduction%20du%20registre%20foncier%20f%C3%A9d%C3%A9ral%20%28RI-RFF%29.md) | Règlement concernant l'introduction du registre foncier fédéral | RI-RFF | 1999-01-01 | 2026-01-01 |
 | [215.411.40](215.411.40%20R%C3%A8glement%20concernant%20la%20tenue%20du%20registre%20foncier%20par%20traitement%20informatique.md) | Règlement concernant la tenue du registre foncier par traitement informatique |  | 2005-02-01 | 2018-01-01 |
