@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2024-09-01"
+version_date: "2026-05-05"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -105,7 +105,7 @@ L’expression des vues et intérêts des membres de la communauté universitair
 
 <sup>1</sup> L’université est l’employeur de son personnel.
 
-<sup>2</sup> Pour ce qui a trait au personnel de l’université, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel, à teneur de la loi sur l’instruction publique, du 17 septembre 2015, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, sont transférées aux organes de l’université selon les modalités définies par le règlement interne sur le personnel de l’université approuvé par le Conseil d’Etat.<sup>(6)</sup>
+<sup>2</sup> Pour ce qui a trait au personnel de l’université, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel de l’Etat<sup>(14)</sup>, à teneur de la loi sur l’instruction publique, du 17 septembre 2015, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, sont transférées aux organes de l’université selon les modalités définies par le règlement interne sur le personnel de l’université approuvé par le Conseil d’Etat.<sup>(6)</sup>
 
 <sup>3</sup> Sauf dérogation prévue par le règlement sur le personnel de l’université, la procédure d’engagement de celuici s’ouvre par une inscription publique. Pour les postes renouvelables du corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche, à qualifications équivalentes, la préférence est donnée à la personne qui appartient au sexe sous-représenté.
 
@@ -307,13 +307,13 @@ Sous la direction de la rectrice ou du recteur, le rectorat assure le pilotage s
 - i)   élaborer et adopter le règlement sur le personnel de l’université, en vue de l’approbation du Conseil d’Etat;
 - j)   élaborer et adopter le plan d’assurance qualité;
 - k)  mettre en place un système de contrôle interne et les audits de la gestion administrative;
-- l)   décider les modalités d’auto-évaluation liées au respect de la convention d’objectifs;
+- l)   décider les modalités d’autoévaluation liées au respect de la convention d’objectifs;
 - m) décider l’affectation du fonds de réserve budgétaire et l’affectation du fonds d’innovation et de développement à long terme;
 - n)  organiser la valorisation de la recherche;
 - o)  décider la création, la transformation, la suppression et l’organisation des services et subdivisions de l’université;
 - p)  adopter des règlements cadres concernant les compétences des unités principales d’enseignement et de recherche;
 - q)  approuver les règlements des unités principales d’enseignement et de recherche et des autres unités adoptés par leur conseil participatif;
-- r)  adopter les règlements et programmes d’études, sur proposition des unités principales d’enseignement et de recherche;
+- r)   adopter les règlements et programmes d’études, sur proposition des unités principales d’enseignement et de recherche;
 - s)  décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de leur ratification par le Conseil d’Etat;
 - t)   nommer et mettre fin aux rapports de service des fonctionnaires. Cette compétence ne peut pas être déléguée, sous quelque forme que ce soit.<sup>(6)</sup>
 
@@ -571,7 +571,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-| C 1 30     L sur l’université | 13.06.2008 17.03.2009 |
+| C 1 30      L sur l’université | 13.06.2008 17.03.2009 |
 |---|---|
 | Modifications : |  |
 | 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3) | 31.08.2010 31.08.2010 |
@@ -587,3 +587,4 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 | 11. n. : 18A | 14.10.2022 10.12.2022 |
 | 12. n. : 3/3 | 23.03.2023 01.07.2023 |
 | 13. n. : 13/5; n.t. : 13/4 | 23.11.2023 01.09.2024 |
+| 14. n.t. : rectification selon 7C/1, B 2 05 (13/2) | 05.05.2026 05.05.2026 |
