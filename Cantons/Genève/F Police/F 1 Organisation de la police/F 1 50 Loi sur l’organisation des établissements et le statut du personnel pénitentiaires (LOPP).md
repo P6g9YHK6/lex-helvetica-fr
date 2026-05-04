@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2024-01-20"
+version_date: "2026-05-05"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -239,7 +239,7 @@ Les agents de détention prêtent le serment suivant avant d’entrer en fonctio
 
 <sup>1</sup> Si un membre du personnel pénitentiaire, bien qu’inapte à son service, reste capable de remplir un autre emploi, pour lequel il est qualifié, le Conseil d’Etat peut ordonner son transfert, prioritairement au sein de l’administration pénitentiaire ou dans un autre service de l’Etat, où il servira dans des conditions salariales égales. Dans cette éventualité, tout ce qui a trait à la prévoyance professionnelle est réglé conformément au règlement général de la caisse de prévoyance.
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.
+<sup>2</sup> Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat (ci-après : l’office du personnel)<sup>(4)</sup>.
 
 ## Chapitre III Procédure disciplinaire
 
@@ -308,7 +308,7 @@ Le Conseil d’Etat détermine par règlement la nature et le montant des indemn
 
 <sup>1</sup> Indépendamment des dispositions des articles 23 et 24, le Conseil d’Etat peut accorder des prestations spéciales aux membres du personnel pénitentiaire atteints d’une invalidité permanente, totale ou partielle, lorsque cette invalidité est la conséquence de lésions subies dans l’accomplissement du service.
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.
+<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel<sup>(4)</sup>.
 
 ### Art. 31 Habillement <a id="art-31"></a>
 
@@ -373,3 +373,4 @@ Modifications :
 - 1. n. : 36/6, 36/7, 36/8 25.05.2018 28.07.2018
 - 2. n. : 36/9, 36/10; n.t. : 32, 36/1, 36/2 29.04.2021 26.06.2021
 - 3. n.t. : 36/5 16.11.2023 20.01.2024
+- 4. n.t. : rectification selon 7C/1, B 2 05 05.05.2026 05.05.2026 (24/2, 30/2)
