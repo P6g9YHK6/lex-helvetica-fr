@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 short: "LHES-SO-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2024-09-01"
+version_date: "2026-05-05"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -109,7 +109,7 @@ La HES-SO Genève applique les dispositions en matière de qualité prévues par
 <sup>1</sup> La HES-SO Genève reçoit à titre de moyens nécessaires à l’accomplissement de ses missions notamment :
 
 - a)  les contributions de la HES-SO soumises au droit intercantonal;
-- b)  les indemnités allouées par l’Etat de Genève qui font l’objet du contrat de prestations défini à l’article 12. Ces indemnités sont soumises aux dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005, et comprennent : 1° une part destinée à la couverture des charges en lien avec les conditions locales particulières, 2° une part destinée au financement des activités de recherche et autres missions relevant de la stratégie cantonale ainsi que les autres engagements à la charge de l’Etat;
+- b)  les indemnités allouées par l’Etat de Genève qui font l’objet du contrat de prestations défini à l’article 12. Ces indemnités sont soumises aux dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005, et comprennent : 1°  une part destinée à la couverture des charges en lien avec les conditions locales particulières, 2°  une part destinée au financement des activités de recherche et autres missions relevant de la stratégie cantonale ainsi que les autres engagements à la charge de l’Etat;
 - c)  les éventuelles aides financières octroyées par la Confédération;
 - d)  les taxes d’études et contributions aux frais d’études.
 
@@ -191,7 +191,7 @@ La communauté de la HES-SO Genève est composée :
 
 <sup>2</sup> Le personnel administratif et technique est soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et de leurs règlements d’application.
 
-<sup>3</sup> Pour ce qui a trait au personnel de la HES-SO Genève, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel, à teneur de la loi sur l’instruction publique, du 17 septembre 2015, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, sont transférées aux organes de la HES-SO Genève selon les modalités définies par le règlement interne sur le personnel.<sup>(1)</sup>
+<sup>3</sup> Pour ce qui a trait au personnel de la HES-SO Genève, les compétences qui appartiennent au Conseil d’Etat, respectivement à l’office du personnel de l’Etat<sup>(8)</sup>, à teneur de la loi sur l’instruction publique, du 17 septembre 2015, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, sont transférées aux organes de la HES-SO Genève selon les modalités définies par le règlement interne sur le personnel.<sup>(1)</sup>
 
 <sup>4</sup> Le rapport d’emploi des personnes engagées au sein de la HES-SO Genève pour exercer des activités temporaires est soumis au droit privé lorsque ces dernières sont liées à des fonds extérieurs, publics ou privés; la HES-SO Genève favorise leur engagement prioritaire au titre des alinéas 1 et 2.
 
@@ -538,4 +538,4 @@ Modifications :
 - 1. n.t. : 19/1, 19/3 17.09.2015 01.01.2016
 - 2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. : 22.09.2017 01.05.2018 18/2
 - 3. n.t. : rectification selon 7C/1, B 2 05 (1/3) 04.09.2018 04.09.2018
-- 4. n.t. : 18/2, 23/4, 23/5, 23/6, 38/9 23.11.2018 26.01.2019 5. n. : 22/6, 22/7; n.t. : 22/5 10.04.2019 08.06.2019 6. n.t. : 3/2 23.03.2023 01.07.2023 7. n. : 20/5; n.t. : 20/4 23.11.2023 01.09.2024
+- 4. n.t. : 18/2, 23/4, 23/5, 23/6, 38/9 23.11.2018 26.01.2019 5. n. : 22/6, 22/7; n.t. : 22/5 10.04.2019 08.06.2019 6. n.t. : 3/2 23.03.2023 01.07.2023 7. n. : 20/5; n.t. : 20/4 23.11.2023 01.09.2024 8. n.t. : rectification selon 7C/1, B 2 05 05.05.2026 05.05.2026 (19/3)

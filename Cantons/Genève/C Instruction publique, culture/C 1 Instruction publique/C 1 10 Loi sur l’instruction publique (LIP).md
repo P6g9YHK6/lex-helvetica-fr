@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2026-02-27"
+version_date: "2026-05-05"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -802,7 +802,7 @@ Au terme de la scolarité obligatoire, une cérémonie est organisée dans chaqu
 
 - a)  des établissements scolaires du collège de Genève, du collège pour adultes, de l’école de culture générale et de l’école de culture générale pour adultes;
 - b)  du centre de formation pré-professionnelle<sup>(13)</sup> et du service de l’accueil du degré secondaire II;
-- c)  des centres de formation professionnelles;
+- c)  des centres de formation professionnelle;
 - d)  des passerelles conduisant aux filières supérieures ou tertiaires.
 
 <sup>2</sup> Les établissements scolaires du collège de Genève et de l’école de culture générale et les centres de formation professionnelle dispensent à tous les jeunes gens soumis à l’obligation de formation, conformément à l’article 37, l’enseignement leur permettant d’acquérir une première certification reconnue de formation professionnelle ou d’enseignement général.
@@ -1132,7 +1132,7 @@ Le Conseil d’Etat fixe la composition, les droits et devoirs ainsi que les car
 
 <sup>1</sup> Le Conseil d’Etat peut exiger des membres du personnel enseignant occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
+<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat (ci-après : l’office du personnel)<sup>(21)</sup>.
 
 ### Art. 127 Perfectionnement professionnel But  <a id="art-127"></a>
 
@@ -1162,7 +1162,7 @@ Le Conseil d’Etat fixe la composition, les droits et devoirs ainsi que les car
 
 #### Art. 129 Nomination Généralités  <a id="art-129"></a>
 
-<sup>1</sup> Le Conseil d’Etat est l’autorité de nomination. Il peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat.
+<sup>1</sup> Le Conseil d’Etat est l’autorité de nomination. Il peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel<sup>(21)</sup>.
 
 <sup>2</sup> En principe, la nomination intervient après 2 années passées au service du département en qualité de chargé d’enseignement. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient 1 année après l’obtention du titre professionnel requis. La nomination est subordonnée à l’obtention des titres requis et à un préavis positif du ou des directeurs sur la qualité des prestations et sur l’attitude générale de l’enseignant, à la production des extraits de casiers judiciaires et du certificat de bonne vie et mœurs ainsi qu’être occupé à 50% au moins, sauf dans des situations particulières justifiées.
 
@@ -1249,7 +1249,7 @@ Chaque membre du personnel enseignant fait l’objet d’une appréciation, sous
 
 <sup>1</sup> Pour les membres du corps enseignant non nommés, les conditions de résiliation des rapports de service avec préavis ou avec effet immédiat sont fixées par voie réglementaire.
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer la compétence de résiliation aux directions d’établissement scolaire agissant d’entente avec le service des ressources humaines compétent du département. Le Conseil d’Etat peut déléguer la compétence de résilier les rapports de service avec effet immédiat au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d’entente avec le service des ressources humaines compétent du département.
+<sup>2</sup> Le Conseil d’Etat peut déléguer la compétence de résiliation aux directions d’établissement scolaire agissant d’entente avec le service des ressources humaines compétent du département. Le Conseil d’Etat peut déléguer la compétence de résilier les rapports de service avec effet immédiat au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel<sup>(21)</sup>. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d’entente avec le service des ressources humaines compétent du département.
 
 #### Art. 137 Limite d’âge <a id="art-137"></a>
 
@@ -1285,7 +1285,7 @@ Afin de conserver la collaboration d’un membre de son personnel enseignant dif
 
 #### Art. 141 Résiliation des rapports de service pour motif fondé – Corps enseignant nommé <a id="art-141"></a>
 
-<sup>1</sup> Le Conseil d’Etat peut, pour motif fondé, résilier les rapports de service d’un membre du corps enseignant. Il peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat. La décision est motivée.
+<sup>1</sup> Le Conseil d’Etat peut, pour motif fondé, résilier les rapports de service d’un membre du corps enseignant. Il peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel<sup>(21)</sup>. La décision est motivée.
 
 <sup>2</sup> L’autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein de l’administration cantonale correspond aux capacités de l’intéressé. Les modalités sont définies par règlement.
 
@@ -1297,7 +1297,7 @@ Afin de conserver la collaboration d’un membre de son personnel enseignant dif
 
 <sup>4</sup> Le délai de résiliation est de 3 mois pour la fin d’un mois.
 
-<sup>5</sup> Lorsque l’intérêt des élèves l’exige, le conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat peut prendre des mesures provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
+<sup>5</sup> Lorsque l’intérêt des élèves l’exige, le conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel<sup>(21)</sup> peut prendre des mesures provisoires et en particulier éloigner le membre du corps enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
 
 #### Art. 141A<sup>(19)</sup> Convention de départ <a id="art-141a"></a>
 
@@ -1309,7 +1309,7 @@ Afin de conserver la collaboration d’un membre de son personnel enseignant dif
 
 <sup>4</sup> Les parties peuvent renoncer au délai de résiliation.
 
-<sup>5</sup> L’accord écrit doit être validé par l’office du personnel de l’Etat.
+<sup>5</sup> L’accord écrit doit être validé par l’office du personnel<sup>(21)</sup>.
 
 #### Art. 142 Sanctions disciplinaires <a id="art-142"></a>
 
@@ -1411,3 +1411,4 @@ Modifications :
 - 18. n.t. : 137/2 23.11.2023 01.09.2024
 - 19. n. : 141A; n.t. : 147/2; a. : 147/1 26.01.2024 11.05.2024
 - 20. n.t. : rectification selon 7C/1, B 2 05 27.02.2026 27.02.2026 (104/2)
+- 21. n.t. : rectification selon 7C/1, B 2 05 05.05.2026 05.05.2026 (126/2, 129/1, 136/2, 141/1, 141/5, 141A/5)

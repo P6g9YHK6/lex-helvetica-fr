@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2025-06-21"
+version_date: "2026-05-05"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -173,9 +173,9 @@ Lorsqu’un conseiller d’Etat souhaite s’entourer d’un ou de plusieurs col
 
 ### Art. 11<sup>(9)</sup> Délégation <a id="art-11"></a>
 
-<sup>1</sup> Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(18)</sup>, du 21 décembre 1973 (ci-après : la loi sur les traitements).
+<sup>1</sup> Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat (ci-après : l’office du personnel)<sup>(38)</sup>, à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(18)</sup>, du 21 décembre 1973 (ci-après : la loi sur les traitements).
 
-<sup>2</sup> Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.
+<sup>2</sup> Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du personnel<sup>(38)</sup>, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.
 
 <sup>3</sup> La commission de gestion du pouvoir judiciaire peut déléguer au secrétaire général du pouvoir judiciaire la compétence de procéder à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les traitements.<sup>(12)</sup>
 
@@ -207,7 +207,7 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 
 <sup>1</sup> Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d’un engagement de durée indéterminée l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.<sup>(12)</sup>
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence aux départements et à la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat.
+<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence aux départements et à la chancellerie d’Etat agissant d’entente avec l’office du personnel<sup>(38)</sup>.
 
 <sup>3</sup> La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du pouvoir judiciaire.<sup>(12)</sup>
 
@@ -221,9 +221,9 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 
 <sup>1</sup> Les fonctionnaires et les employés qui enfreignent leurs devoirs de service, soit intentionnellement soit par négligence, peuvent faire l'objet, selon la gravité de la violation, des sanctions suivantes :
 
-- a)  prononcé par le supérieur hiérarchique, en accord avec sa hiérarchie : 1° le blâme;
-- b)  prononcées, au sein de l'administration cantonale, par le chef du département ou le chancelier d'Etat, d'entente avec l'office du personnel de l'Etat; au sein des services centraux et des greffes du pouvoir judiciaire, par le secrétaire général du pouvoir judiciaire; au sein de l'établissement, par le directeur général : 2° la suspension d'augmentation du traitement pendant une durée déterminée, 3° la réduction de traitement à l'intérieur de la classe;
-- c)  prononcées, à l'encontre d'un fonctionnaire, au sein de l'administration cantonale, par le Conseil d'Etat; au sein des services centraux et des greffes du pouvoir judiciaire, par la commission de gestion du pouvoir judiciaire; au sein de l'établissement par le conseil d'administration : 4° le retour au statut d'employé en période probatoire pour une durée maximale de 3 ans, 5° la révocation.
+- a)  prononcé par le supérieur hiérarchique, en accord avec sa hiérarchie : 1°  le blâme;
+- b)  prononcées, au sein de l'administration cantonale, par le chef du département ou le chancelier d'Etat, d'entente avec l'office du personnel<sup>(38)</sup>; au sein des services centraux et des greffes du pouvoir judiciaire, par le secrétaire général du pouvoir judiciaire; au sein de l'établissement, par le directeur général : 2°  la suspension d'augmentation du traitement pendant une durée déterminée, 3°  la réduction de traitement à l'intérieur de la classe;
+- c)  prononcées, à l'encontre d'un fonctionnaire, au sein de l'administration cantonale, par le Conseil d'Etat; au sein des services centraux et des greffes du pouvoir judiciaire, par la commission de gestion du pouvoir judiciaire; au sein de l'établissement par le conseil d'administration : 4°  le retour au statut d'employé en période probatoire pour une durée maximale de 3 ans, 5°  la révocation.
 
 <sup>2</sup> En cas de révocation, le Conseil d'Etat, respectivement la commission de gestion du pouvoir judiciaire ou le conseil d'administration de l'établissement, peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public le commande.
 
@@ -235,13 +235,13 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 
 <sup>1</sup> Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration est l'autorité compétente pour prononcer la fin des rapports de service.<sup>(12)</sup>
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence aux chefs de département et au chancelier d’Etat agissant d’entente avec l’office du personnel de l’Etat.<sup>(9)</sup>
+<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence aux chefs de département et au chancelier d’Etat agissant d’entente avec l’office du personnel<sup>(38)</sup>.
 
 <sup>3</sup> La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du pouvoir judiciaire.<sup>(12)</sup>
 
 <sup>4</sup> Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement.<sup>(12)</sup>
 
-<sup>5</sup> Le Conseil d’Etat peut autoriser la sous-délégation de cette compétence en faveur des services des départements et de la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de fonctionnaire.<sup>(12)</sup>
+<sup>5</sup> Le Conseil d’Etat peut autoriser la sous-délégation de cette compétence en faveur des services des départements et de la chancellerie d’Etat agissant d’entente avec l’office du personnel<sup>(38)</sup> pour les membres du personnel n’ayant pas la qualité de fonctionnaire.<sup>(12)</sup>
 
 <sup>6</sup> Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de fonctionnaire.<sup>(12)</sup>
 
@@ -287,7 +287,7 @@ Nul ne peut être licencié pour activité syndicale.
 
 <sup>4</sup> Les parties peuvent renoncer au délai de résiliation.
 
-<sup>5</sup> L’accord écrit doit être validé par l’office du personnel de l’Etat.
+<sup>5</sup> L’accord écrit doit être validé par l’office du personnel<sup>(38)</sup>.
 
 ##### Art. 22<sup>(9)</sup> Motif fondé <a id="art-22"></a>
 
@@ -458,4 +458,4 @@ Modifications :
 - 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2)
 - 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6)
 
-22\. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022 34. n.t. : 2A/1a 23.03.2023 01.07.2023 35. n.t. : 25/2 23.11.2023 01.09.2024 36. n. : 21A; n.t. : 31/3; a. : 31/2 26.01.2024 11.05.2024 37. n. : 9B 10.04.2025 21.06.2025
+22\. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022 34. n.t. : 2A/1a 23.03.2023 01.07.2023 35. n.t. : 25/2 23.11.2023 01.09.2024 36. n. : 21A; n.t. : 31/3; a. : 31/2 26.01.2024 11.05.2024 37. n. : 9B 10.04.2025 21.06.2025 38. n.t. : rectification selon 7C/1, B 2 05 05.05.2026 05.05.2026 (11/1, 11/2, 15/2, 16/1b phr. 1, 17/2, 17/5, 21A/5)
