@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2026-01-24"
+version_date: "2026-05-05"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -324,13 +324,13 @@ Lorsqu’un membre de la police a accompli un acte exceptionnel de mérite, de b
 
 <sup>1</sup> Si un policier, bien qu’inapte à un service de police, reste capable de remplir un autre emploi, pour lequel il est qualifié, le Conseil d’Etat peut ordonner son transfert, prioritairement au sein du corps de police ou dans un autre service de l’Etat, où il servira dans des conditions salariales égales ou adaptées. Dans cette éventualité, tout ce qui a trait à la prévoyance professionnelle est réglé conformément au règlement de la caisse de prévoyance.
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au chef du département agissant d’entente avec l’office du personnel de l’Etat.
+<sup>2</sup> Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au chef du département agissant d’entente avec l’office du personnel de l’Etat (ci-après : l’office du personnel)<sup>(12)</sup>.
 
 #### Art. 43 Prestations spéciales <a id="art-43"></a>
 
 <sup>1</sup> Indépendamment des dispositions de l’article 42, le Conseil d’Etat peut accorder des prestations spéciales au membre du personnel de la police atteint d’une invalidité permanente, totale ou partielle, lorsque cette invalidité est la conséquence de lésions subies dans l’accomplissement du service.
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence au chef du département agissant d’entente avec l’office du personnel de l’Etat.
+<sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence au chef du département agissant d’entente avec l’office du personnel<sup>(12)</sup>.
 
 ### Section 7 Fin des rapports de service
 
@@ -582,6 +582,6 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 | 7. n. : (d. : 1/3 >> 1/4) 1/3, 20/3, 24/8, 67/5, 67/6; n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1, 19/2, 20 (note), 24/1, 31/1, 34, 37/1, 38/2; a. : 13, 14, 15, 22 | 03.11.2022 24.12.2022 |
 | 8. n.t. : 49/3 | 23.03.2023 01.07.2023 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 29.08.2023 29.08.2023 |
-| 10. n.t. : rectification selon 7C/1, B 2 05 | 29.05.2024 29.05.2024 |
-
-(62/1, 62/3) 11. n. : 67/7; n.t. : 67/6 20.11.2025 24.01.2026
+| 10. n.t. : rectification selon 7C/1, B 2 05 (62/1, 62/3) | 29.05.2024 29.05.2024 |
+| 11. n. : 67/7; n.t. : 67/6 | 20.11.2025 24.01.2026 |
+| 12. n.t. : rectification selon 7C/1, B 2 05 (42/2, 43/2) | 05.05.2026 05.05.2026 |
