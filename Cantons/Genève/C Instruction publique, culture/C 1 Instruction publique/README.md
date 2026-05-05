@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
+![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [C 1 10.34](C%201%2010.34%20R%C3%A8glement%20relatif%20au%20service%20de%20l%27accueil%20du%20degr%C3%A9%20secondaire%20II%20%28RSADS-II%29.md) | Règlement relatif au service de l'accueil du degré secondaire II | RSADS-II | 2016-08-29 | 2025-08-18 |
 | [C 1 10.35](C%201%2010.35%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20compl%C3%A9mentaire%20%C3%A0%20un%20titre%20du%20degr%C3%A9%20secondaire%20II%20dans%E2%80%A6%20%28RFCSS%29.md) | Règlement relatif à la formation complémentaire à un titre du degré secondaire II dans le domaine de la santé | RFCSS | 2017-12-20 | 2025-08-18 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2024-08-27 |
+| [C 1 10.48](C%201%2010.48%20R%C3%A8glement%20de%20la%20formation%20pr%C3%A9qualifiante%20%28RFPQ%29.md) | Règlement de la formation préqualifiante | RFPQ | 2026-05-06 | 2026-05-06 |
 | [C 1 10.49](C%201%2010.49%20R%C3%A8glement%20du%20centre%20de%20formation%20pr%C3%A9-professionnelle%20%28RCFPP%29.md) | Règlement du centre de formation pré-professionnelle | RCFPP | 2016-08-29 | 2025-05-06 |
 | [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9%20%28RCFPSa%29.md) | Règlement du centre de formation professionnelle santé | RCFPSa | 2005-05-26 | 2025-08-18 |
 | [C 1 10.51](C%201%2010.51%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20construction%20%28RCFPC%29.md) | Règlement du centre de formation professionnelle construction | RCFPC | 2016-08-29 | 2025-08-18 |
