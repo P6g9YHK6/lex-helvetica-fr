@@ -4,7 +4,7 @@ nr: "C 1 50"
 title: "Loi sur le sport"
 short: "LSport"
 link: "https://www.lexfind.ch/fe/de/tol/31974"
-version_date: "2024-08-24"
+version_date: "2026-05-16"
 type: "Loi"
 in_force_since: "2014-10-04"
 source_format: "pdf"
@@ -38,7 +38,17 @@ La présente loi a pour but de définir le rôle et les tâches du canton en mat
 
 <sup>3</sup> Le canton intervient de façon coordonnée avec les organisations sportives et les communes.
 
-<sup>4</sup> Les activités physiques et sportives à l'école sont régies par des législations spécifiques.
+<sup>4</sup> La politique du sport du canton repose sur les axes suivants :
+
+- a)  le sport pour toute la population;
+- b)  le soutien au sport associatif;
+- c)  la relève de l’élite sportive;
+- d)  le sport d’élite individuel;
+- e)  le soutien au développement des infrastructures;
+- f)   l’accueil des manifestations sportives d’importance régionale, nationale ou internationale;
+- g)  la prévention, l’éthique et la santé.<sup>(6)</sup>
+
+<sup>5</sup> Les activités physiques et sportives à l'école sont régies par des législations spécifiques.<sup>(6)</sup>
 
 ## Chapitre II Organisation
 
@@ -56,13 +66,15 @@ La présente loi a pour but de définir le rôle et les tâches du canton en mat
 
 - a)  organiser les activités physiques et sportives à l'école publique;
 - b)  organiser, animer et développer le programme Jeunesse et Sport;
-- c)  coordonner le dispositif sport-art-études.
+- c)  coordonner le dispositif sport-art-études;
+- d)  soutenir l’élite individuelle;<sup>(6)</sup>
+- e)  coordonner et soutenir des dispositifs de promotion de la relève par discipline reconnue et contribuer à la mise en place de conditions-cadres favorables à la pratique du sport d’élite.<sup>(6)</sup>
 
 <sup>2</sup> Le canton collabore avec les communes pour accomplir les tâches suivantes :
 
 - a)  soutenir les efforts des organisations sportives en matière d'activités physiques et sportives, notamment dans le domaine de la formation;
 - b)  favoriser le développement de la pratique individuelle des activités physiques et sportives;
-- c)  encourager la promotion de la relève et contribuer à la mise en place de conditions cadres favorables à la pratique du sport d'élite;
+- c)  planifier la réalisation des infrastructures sportives dans le canton ainsi que soutenir la construction et la rénovation d’infrastructures d’importance cantonale, régionale ou nationale;<sup>(6)</sup>
 - d)  favoriser l'accueil et l'organisation de manifestations sportives régionales, nationales et internationales;
 - e)  soutenir les mesures en faveur du sport handicap;
 - f)   soutenir les mesures en faveur de l’éthique, de la santé, de l’insertion, de l’intégration, de la formation et de la sécurité dans le sport, en particulier pour les mineurs.<sup>(5)</sup>
@@ -73,13 +85,16 @@ La présente loi a pour but de définir le rôle et les tâches du canton en mat
 
 ### Art. 6 Financement <a id="art-6"></a>
 
-<sup>1</sup> Le montant de l'attribution annuelle pour les tâches décrites à l'article 5 est inscrit au budget de l'Etat.
+<sup>1</sup> Le budget de fonctionnement alloué annuellement au sport, qui ne comprend pas les charges liées au corps enseignant ou au personnel administratif de l’instruction publique et les subventions allouées par la Confédération dans le cadre du programme Jeunesse et Sport, s’élève au minimum à 33 millions de francs.<sup>(6)</sup>
 
 <sup>2</sup> Le Fonds de l’aide au sport est institué. Il est alimenté notamment par la part du bénéfice attribué par la Loterie romande au canton de Genève pour le sport.
 
-### Art. 7 Formes de soutien <a id="art-7"></a>
+### Art. 7<sup>(6)</sup> Formes de soutien <a id="art-7"></a>
 
-Pour accomplir ses tâches, le canton alloue des subventions conformément à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+Pour accomplir ses tâches, le canton alloue :
+
+- a)  des subventions conformément à la loi sur les indemnités et les aides financières, du 15 décembre 2005;
+- b)  des crédits d’investissement.
 
 ### Art. 8 Partenariat <a id="art-8"></a>
 
@@ -126,9 +141,11 @@ Dans le cadre du financement de projets dans le domaine du sport, le canton enco
 
 <sup>2</sup> Il valorise, en collaboration avec les communes, le bénévolat dans le sport.
 
-### Art. 13 Sport pour tous <a id="art-13"></a>
+<sup>3</sup> Le canton renforce la formation et la professionnalisation des associations faîtières.<sup>(6)</sup>
 
-Le canton, en collaboration avec les communes, encourage la pratique des activités physiques et sportives par l’ensemble de la population, et soutient les initiatives allant dans ce sens.
+### Art. 13<sup>(6)</sup> Sport pour toute la population <a id="art-13"></a>
+
+Le canton, en collaboration avec les communes, encourage la pratique des activités physiques et sportives par l’ensemble de la population, en tenant compte de la diversité des publics, des pratiques et des besoins, et soutient les initiatives allant dans ce sens.
 
 ### Art. 14 Programme Jeunesse et Sport <a id="art-14"></a>
 
@@ -136,39 +153,67 @@ Le canton, en collaboration avec les communes, encourage la pratique des activit
 
 <sup>2</sup> En particulier, le canton organise les cours de formation et de perfectionnement pour les cadres Jeunesse et Sport.
 
-### Art. 15<sup>(2)</sup> Promotion de la relève <a id="art-15"></a>
+### Art. 15<sup>(6)</sup> Promotion de la relève <a id="art-15"></a>
 
-Le canton contribue à la promotion des jeunes talents sportifs présentant un niveau d’aptitudes particulièrement élevé par le biais du programme sport-art-études et par le soutien à des centres nationaux et régionaux de performance.
+Le canton contribue à la promotion des jeunes talents sportifs présentant un niveau d’aptitudes particulièrement élevé par le biais du dispositif sport-art-études et par le soutien aux associations cantonales ainsi qu’aux centres de performance cantonaux et nationaux installés sur son territoire.
 
-### Art. 16 Sport d’élite <a id="art-16"></a>
+### Art. 16<sup>(6)</sup> Sport d’élite <a id="art-16"></a>
 
-Le sport d’élite relève prioritairement de la compétence des organisations sportives. Le canton peut, en collaboration avec les communes et sous certaines conditions, contribuer au développement de ces organisations et soutenir les sportifs individuels et les clubs d’élite, à l’exclusion des sociétés à but lucratif. Les soutiens prévus à l'article 17, alinéa 3, restent réservés.
+Le sport d’élite relève prioritairement de la compétence des organisations sportives. Le canton contribue au soutien des sportives et sportifs d’élite sous certaines conditions, notamment de subsidiarité, à l’exception des athlètes bénéficiant d’un contrat professionnel avec des organisations ou sociétés à but lucratif.
 
 ## Chapitre VI Infrastructures et manifestations sportives
 
 ### Art. 17 Infrastructures sportives <a id="art-17"></a>
 
-<sup>1</sup> Le canton soutient en priorité la réalisation d’infrastructures destinées au sport scolaire. Il peut également soutenir la réalisation d’infrastructures sportives de niveau cantonal, régional et national.
+<sup>1</sup> Le canton soutient en priorité la réalisation d’infrastructures destinées au sport scolaire. Il soutient également la réalisation et la rénovation d’infrastructures sportives d’importance cantonale, régionale ou nationale.<sup>(6)</sup>
 
-<sup>2</sup> Le canton et les communes veillent à une planification optimale des infrastructures sportives. A cette fin, ils identifient les besoins sur la base d'un inventaire.
+<sup>2</sup> Le canton et les communes veillent à une planification optimale des infrastructures sportives. A cette fin, le canton établit, sur la base des informations fournies par les communes, un inventaire des infrastructures nécessaires selon les besoins identifiés, en tenant notamment compte de l’évolution des pratiques sportives. Le règlement fixe les outils de collaboration nécessaires.<sup>(6)</sup>
 
-<sup>3</sup> Le canton et les communes mettent les infrastructures sportives sous leur responsabilité respective à disposition, sous certaines conditions, des organisations sportives. Les frais liés à leur utilisation peuvent être facturés.
+<sup>3</sup> Le canton met en place un dispositif visant à coordonner la planification et à financer la construction et la rénovation d’installations sportives d’importance cantonale, régionale ou nationale. Le règlement définit les modalités de ce dispositif.<sup>(6)</sup>
 
-### Art. 18 Manifestations sportives <a id="art-18"></a>
+<sup>4</sup> A cet effet, le canton adopte les projets de loi nécessaires au titre de subventions cantonales d’investissement, de crédits d’ouvrage ou de crédits de renouvellement pour encourager et soutenir la réalisation et la rénovation d’infrastructures sportives.<sup>(6)</sup>
 
-Le canton, en collaboration avec la Ville de Genève et les communes, peut soutenir l'accueil et l'organisation de manifestations sportives d’importance régionale, nationale ou internationale, dans le cadre d’une planification coordonnée.
+<sup>5</sup> Le canton et les communes mettent en place une coordination concernant la mise à disposition aux organisations sportives des salles de sport dans les bâtiments scolaires sous leur responsabilité.<sup>(6)</sup>
+
+<sup>6</sup> Le canton et les communes mettent les infrastructures sportives sous leur responsabilité respective à disposition, sous certaines conditions, des organisations sportives. Les frais liés à leur utilisation peuvent être facturés.<sup>(6)</sup>
+
+### Art. 18<sup>(6)</sup> Manifestations sportives <a id="art-18"></a>
+
+<sup>1</sup> Le canton et les communes soutiennent l’accueil et l’organisation de manifestations sportives d’importance régionale, nationale ou internationale, dans le cadre d’une planification coordonnée.
+
+<sup>2</sup> Une plateforme de coordination des manifestations sportives est instituée, laquelle vise notamment à :
+
+- a)  encourager la participation à des processus de candidature pour accueillir des manifestations sportives d’envergure nationale et internationale;
+- b)  faciliter les démarches administratives des organisateurs de manifestations auprès des autorités cantonales et communales;
+- c)  identifier les contraintes et proposer les mesures à prendre pour les pallier;
+- d)  renforcer la promotion des manifestations sportives;
+- e)  renforcer la valorisation des bénévoles.
+
+<sup>3</sup> La plateforme de coordination réunit des représentants du canton, de la Ville de Genève et des autres communes. Elle est présidée par le département cantonal chargé du sport.
+
+<sup>4</sup> Pour mener à bien ses missions, la plateforme de coordination peut consulter d’autres collectivités publiques ou organismes de droit public ou privé.
+
+<sup>5</sup> Le Conseil d’Etat fixe, par règlement, la composition et l’organisation de la plateforme de coordination.
 
 ## Chapitre VII Sport handicap
 
-### Art. 19 Sport handicap <a id="art-19"></a>
+### Art. 19<sup>(6)</sup> Sport et handicap <a id="art-19"></a>
 
-Le canton et les communes encouragent la pratique des activités physiques et sportives pour les personnes handicapées, dans les domaines du sport à l'école, du sport associatif, du sport pour tous, de la promotion de la relève, du sport d'élite et des manifestations sportives.
+<sup>1</sup> Le canton et les communes accordent une attention particulière à la promotion et au développement des activités physiques et sportives pour les personnes en situation de handicap notamment dans les domaines du sport à l’école, du sport associatif, du sport pour toute la population, de la promotion de la relève, du sport d’élite et des manifestations sportives.
+
+<sup>2</sup> Ils veillent à assurer l’accessibilité universelle aux infrastructures et aux manifestations sportives.
+
+<sup>3</sup> Les projets et structures qui visent à développer les activités physiques et sportives pour les personnes en situation de handicap et à assurer l’accessibilité universelle peuvent bénéficier de soutiens spécifiques du canton.
 
 ## Chapitre VIII Ethique, santé et sécurité dans le sport
 
-### Art. 20 Ethique, santé et sécurité dans le sport <a id="art-20"></a>
+### Art. 20<sup>(6)</sup> Ethique, santé et sécurité dans le sport <a id="art-20"></a>
 
-Le canton et les communes s’engagent en faveur du respect des valeurs éthiques, de la santé et de la sécurité dans le sport. Ils soutiennent en particulier les mesures de prévention et de promotion de la santé, de lutte contre le dopage, la violence, la corruption et toute forme de discrimination dans le sport.
+<sup>1</sup> Le canton et les communes s’engagent en faveur du respect des valeurs éthiques, inclusives et durables, de la santé et de la sécurité dans le sport. Ils soutiennent en particulier les mesures de prévention et de promotion de la santé, de lutte contre le dopage, la violence, la corruption et toute forme de discrimination dans le sport.
+
+<sup>2</sup> Dans le cadre des soutiens qu’il accorde, le canton exige des entités bénéficiaires qu’elles prennent des mesures de lutte et de prévention contre toutes les formes d’atteinte citées à l’alinéa 1.
+
+<sup>3</sup> Le canton soutient spécifiquement la prévention de toutes les formes de violences dans le sport.
 
 ## Chapitre IX Fonds de l’aide au sport
 
@@ -196,9 +241,9 @@ Le canton tient à jour, en collaboration avec les communes et les organisations
 
 ## Chapitre XI Dispositions finales et transitoires
 
-### Art. 24 Rapport d'activité <a id="art-24"></a>
+### Art. 24<sup>(6)</sup> Evaluation <a id="art-24"></a>
 
-La dernière année de chaque législature, la politique du sport fait l'objet d'un rapport d'activité adressé au Grand Conseil sur la base d'objectifs et d'indicateurs fixés en début de législature.
+La dernière année de chaque législature, le Conseil d’Etat adresse au Grand Conseil un rapport d’évaluation au sujet de la mise en œuvre des grandes orientations et des priorités fixées en début de législature en matière de politique du sport.
 
 ### Art. 25 Application <a id="art-25"></a>
 
@@ -216,12 +261,24 @@ La loi sur l’encouragement aux sports, du 13 septembre 1984, est abrogée.
 
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
+### Art. 29<sup>(6)</sup> Dispositions transitoires Modifications du 12 février 2026  <a id="art-29"></a>
+
+<sup>1</sup> Pour la première année suivant l’entrée en vigueur de la modification du 12 février 2026, le montant du budget de fonctionnement alloué au sens de l’article 6, alinéa 1, est fixé à minimum 18 millions de francs.
+
+<sup>2</sup> Pour la seconde année suivant l’entrée en vigueur de la modification du 12 février 2026, le montant du budget de fonctionnement alloué au sens de l’article 6, alinéa 1, est fixé à minimum 23 millions de francs.
+
+<sup>3</sup> Pour la troisième année suivant l’entrée en vigueur de la modification du 12 février 2026, le montant du budget de fonctionnement alloué au sens de l’article 6, alinéa 1, est fixé à minimum 28 millions de francs.
+
+<sup>4</sup> A compter de la quatrième année suivant l’entrée en vigueur de la modification du 12 février 2026, le montant du budget de fonctionnement annuel est fixé selon l’article 6, alinéa 1.
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-C 1 50     L sur le sport 14.03.2014 04.10.2014 Modifications :
-
-- 1. n.t. : 23/2 17.09.2015 01.01.2016
-- 2. n.t. : 4/2, 5/3, 15 31.08.2017 01.01.2018
-- 3. n.t. : rectification selon 7C/1, B 2 05 (25) 04.09.2018 04.09.2018
-- 4. n.t. : 10/2e 25.02.2022 30.04.2022
-- 5. n.t. : 5/2f 31.05.2024 24.08.2024
+| C 1 50      L sur le sport | 14.03.2014 04.10.2014 |
+|---|---|
+| Modifications : |  |
+| 1. n.t. : 23/2 | 17.09.2015 01.01.2016 |
+| 2. n.t. : 4/2, 5/3, 15 | 31.08.2017 01.01.2018 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (25) | 04.09.2018 04.09.2018 |
+| 4. n.t. : 10/2e | 25.02.2022 30.04.2022 |
+| 5. n.t. : 5/2f | 31.05.2024 24.08.2024 |
+| 6. n. : (d. : 3/4 >> 3/5) 3/4, 5/1d, 5/1e, 12/3, 17/3, 17/4, 17/5 (d. : 17/3 >> 17/6), 29; n.t. : 5/2c, 6/1, 7, 13, 15, 16, 17/1, 17/2, 18, 19, 20, 24 | 12.02.2026 16.05.2026 |
