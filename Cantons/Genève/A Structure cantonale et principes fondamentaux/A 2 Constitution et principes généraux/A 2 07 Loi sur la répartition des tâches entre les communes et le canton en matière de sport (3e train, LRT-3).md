@@ -4,7 +4,7 @@ nr: "A 2 07"
 title: "Loi sur la répartition des tâches entre les communes et le canton en matière de sport (3e train)"
 short: "LRT-3"
 link: "https://www.lexfind.ch/fe/de/tol/32039"
-version_date: "2024-08-24"
+version_date: "2026-05-16"
 type: "Loi"
 in_force_since: "2018-01-01"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 207 et 
 
 <sup>1</sup> Les communes sont exclusivement compétentes pour les domaines suivants :
 
-- a)  le soutien au sport d’élite collectif (équipes élites) par la mise en place de conditions cadre favorables ou par l’octroi d’aides financières aux organisations sportives, à l’exclusion des sociétés à but lucratif;
+- a)  le soutien au sport d’élite collectif (équipes élites) par la mise en place de conditions-cadres favorables ou par l’octroi d’aides financières aux organisations sportives, à l’exclusion des sociétés à but lucratif;
 - b)  le soutien aux efforts des organisations sportives en matière d’activités physiques et sportives;
 - c)  la mise à disposition du public, des associations et de l’élite sportives des infrastructures sportives, sous réserve des dispositions prévues aux articles 3, alinéa 1, lettres f et g, et 4, alinéa 1.
 
@@ -58,20 +58,24 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 207 et 
 
 ### Art. 4 Compétences conjointes <a id="art-4"></a>
 
-<sup>1</sup> Le canton soutient les communes pour planifier la réalisation des infrastructures sportives dans le canton, conformément à l’article 17 de la loi sur le sport, du 14 mars 2014.
+<sup>1</sup> Le canton soutient les communes, conformément à l’article 17 de la loi sur le sport, du 14 mars 2014, dans :
+
+- a)  la planification de la réalisation des infrastructures sportives dans le canton;
+- b)  la construction et la rénovation d’infrastructures d’importance cantonale, régionale ou nationale.<sup>(3)</sup>
 
 <sup>2</sup> Le canton et les communes se coordonnent pour la mise à disposition d’infrastructures sportives pour le public, les associations et l’élite sportives.
 
 <sup>3</sup> La Ville de Genève et le canton soutiennent les associations faîtières cantonales.<sup>(2)</sup>
 
+<sup>4</sup> Le canton, la Ville de Genève et les communes se coordonnent pour l’accueil et l’organisation de manifestations régionales, nationales ou internationales.<sup>(3)</sup>
+
 ### Art. 5 Compétences complémentaires <a id="art-5"></a>
 
 Le canton et les communes peuvent soutenir des initiatives dans les domaines suivants :
 
-- a)  l’accueil et l’organisation de manifestations régionales, nationales et internationales;
-- b)  la valorisation du bénévolat;
-- c)  les mesures en faveur de populations à besoins spécifiques;
-- d)  les mesures en faveur de l’éthique, de la santé, de l’insertion, de l’intégration, de la formation et de la sécurité dans le sport, en particulier pour les mineurs.<sup>(2)</sup>
+- a)  la valorisation du bénévolat;<sup>(3)</sup>
+- b)  les mesures en faveur de populations à besoins spécifiques;<sup>(3)</sup>
+- c)  les mesures en faveur de l’éthique, de la santé, de l’insertion, de l’intégration, de la formation et de la sécurité dans le sport, en particulier pour les mineurs.<sup>(3)</sup>
 
 ### Art. 6 Gratuités <a id="art-6"></a>
 
@@ -96,5 +100,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 Modifications :
 
-- 1. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (chap. I)
-- 2. n.t. : 4/3, 5/d 31.05.2024 24.08.2024
+| 1. n.t. : rectification selon 7C/1, B 2 05 (chap. I) | 14.05.2019 14.05.2019 |
+|---|---|
+| 2. n.t. : 4/3, 5/d | 31.05.2024 24.08.2024 |
+| 3. n. : 4/4; n.t. : 4/1; a. : 5/a (d. : 5/b-d >> 5/a-c) | 12.02.2026 16.05.2026 |
