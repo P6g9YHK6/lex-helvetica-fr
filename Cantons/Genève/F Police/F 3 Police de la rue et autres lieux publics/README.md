@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,5 +18,6 @@
 | [F 3 20](F%203%2020%20Loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28LPR%29.md) | Loi sur les procédés de réclame | LPR | 2000-10-20 | 2023-11-04 |
 | [F 3 20.01](F%203%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RPR%29.md) | Règlement d'application de la loi sur les procédés de réclame | RPR | 2000-10-20 | 2010-08-31 |
 | [F 3 20.03](F%203%2020.03%20R%C3%A8glement%20fixant%20le%20tarif%20des%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RTPR%29.md) | Règlement fixant le tarif des procédés de réclame | RTPR | 2000-10-20 | 2000-10-20 |
+| [F 3 30](F%203%2030%20Loi%20sur%20les%20piscines%20et%20bains%20publics%20%28LBains%29.md) | Loi sur les piscines et bains publics | LBains | 2026-05-30 | 2026-05-30 |
 | [F 3 30.03](F%203%2030.03%20R%C3%A8glement%20sur%20les%20bains%20publics%20%28RBains%29.md) | Règlement sur les bains publics | RBains | 1994-08-04 | 2023-08-29 |
 | [F 3 30.04](F%203%2030.04%20R%C3%A8glement%20de%20la%20plage%20publique%20des%20Eaux-Vives%20%28RPEV%29.md) | Règlement de la plage publique des Eaux-Vives | RPEV | 2019-06-22 | 2022-10-19 |
