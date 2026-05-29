@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -31,4 +31,3 @@
 | [E 4 58.03](E%204%2058.03%20R%C3%A8glement%20sur%20le%20droit%20disciplinaire%20applicable%20aux%20personnes%20d%C3%A9tenues%20p%C3%A9nalement%20ou%20plac%C3%A9es%E2%80%A6%20%28RDDPDM%29.md) | Règlement sur le droit disciplinaire applicable aux personnes détenues pénalement ou placées dans des établissements fermés pour mineurs | RDDPDM | 2014-04-16 | 2014-04-16 |
 | [E 4 58.05](E%204%2058.05%20R%C3%A8glement%20concernant%20l%E2%80%99octroi%20d%E2%80%99autorisations%20de%20sortie%20aux%20personnes%20condamn%C3%A9es%20mineures%20%28RASPCM%29.md) | Règlement concernant l’octroi d’autorisations de sortie aux personnes condamnées mineures | RASPCM | 2014-04-16 | 2014-04-16 |
 | [E 4 60](E%204%2060%20Loi%20sur%20les%20mesures%20visant%20%C3%A0%20promouvoir%20la%20s%C3%A9curit%C3%A9%20des%20minorit%C3%A9s%20ayant%20un%20besoin%20de%20protection%E2%80%A6%20%28LSMP%29.md) | Loi sur les mesures visant à promouvoir la sécurité des minorités ayant un besoin de protection particulier | LSMP | 2024-01-20 | 2024-01-20 |
-| [E 4 70](E%204%2070%20Loi%20sur%20la%20cr%C3%A9ation%20d%E2%80%99un%20fonds%20destin%C3%A9%20%C3%A0%20la%20lutte%20contre%20la%20drogue%20et%20%C3%A0%20la%20pr%C3%A9vention%E2%80%A6%20%28LFLD%29.md) | Loi sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie | LFLD | 1999-11-20 | 2020-10-17 |
