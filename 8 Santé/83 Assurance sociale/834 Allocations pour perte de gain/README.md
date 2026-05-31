@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [834.1](834.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20allocations%20pour%20perte%20de%20gain%20%28Loi%20sur%20les%20allocations%20pour%20perte%20de%20gain%E2%80%A6.md) | Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG) | LAPG | 1953-01-01 | 2026-06-01 ([RO 2026 164](https://fedlex.data.admin.ch/eli/oc/2026/164)) |
-| [834.11](834.11%20Ordonnance%20sur%20les%20allocations%20pour%20perte%20de%20gain%20%28OAPG%29.md) | Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG) | OAPG | 2005-07-01 | 2025-01-01 ([RO 2024 471](https://fedlex.data.admin.ch/eli/oc/2024/471)) |
+| [834.11](834.11%20Ordonnance%20sur%20les%20allocations%20pour%20perte%20de%20gain%20%28OAPG%29.md) | Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG) | OAPG | 2005-07-01 | 2026-06-01 ([RO 2026 174](https://fedlex.data.admin.ch/eli/oc/2026/174)) |
