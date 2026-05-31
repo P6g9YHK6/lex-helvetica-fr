@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [784.10](784.10%20Loi%20sur%20les%20t%C3%A9l%C3%A9communications%20%28LTC%29.md) | Loi du 30 avril 1997 sur les télécommunications (LTC) | LTC | 1997-10-20 | 2023-09-01 ([RO 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [784.10](784.10%20Loi%20sur%20les%20t%C3%A9l%C3%A9communications%20%28LTC%29.md) | Loi du 30 avril 1997 sur les télécommunications (LTC) | LTC | 1997-10-20 | 2026-06-01 ([RO 2026 164](https://fedlex.data.admin.ch/eli/oc/2026/164)) |
 | [784.101.1](784.101.1%20Ordonnance%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20%28OST%29%20%281997%29.md) | Ordonnance du 6 octobre 1997 sur les services de télécommunication (OST) | OST | 1998-01-01 | 2002-01-01 ([RO 2001 3111](https://fedlex.data.admin.ch/eli/oc/2001/468)) |
 | [784.101.1](784.101.1%20Ordonnance%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20%28OST%29%20%282001%29.md) | Ordonnance du 31 octobre 2001 sur les services de télécommunication (OST) | OST | 2001-11-15 | 2008-01-01 ([RO 2006 3939](https://fedlex.data.admin.ch/eli/oc/2006/592)) |
 | [784.101.1](784.101.1%20Ordonnance%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20%28OST%29.md) | Ordonnance du 9 mars 2007 sur les services de télécommunication (OST) | OST | 2007-04-01 | 2026-03-01 ([RO 2026 42](https://fedlex.data.admin.ch/eli/oc/2026/42)) |
