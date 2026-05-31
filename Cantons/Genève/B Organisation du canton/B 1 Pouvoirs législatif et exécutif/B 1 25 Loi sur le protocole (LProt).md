@@ -4,7 +4,7 @@ nr: "B 1 25"
 title: "Loi sur le protocole"
 short: "LProt"
 link: "https://www.lexfind.ch/fe/de/tol/31897"
-version_date: "2019-03-09"
+version_date: "2026-06-01"
 type: "Loi"
 in_force_since: "2011-11-08"
 source_format: "pdf"
@@ -71,7 +71,7 @@ Lorsque plusieurs personnes ont le même rang, la préséance est déterminée p
 
 - a)  président du Conseil d’Etat;
 - b)  président du Grand Conseil;
-- c)  procureur général;
+- c)  procureur général ou président de la Cour de justice, lorsqu’il préside la commission de gestion du pouvoir judiciaire;<sup>(3)</sup>
 - d)  conseillers d’Etat;
 - e)  députés genevois aux Chambres fédérales;
 - f)   juges fédéraux;
@@ -137,15 +137,14 @@ L’orateur qui a le rang le plus élevé prononce son discours le dernier. Il p
 
 - a)  Conseil d’Etat et chancelier;
 - b)  Grand Conseil;
-- c)  procureur général;
+- c)  pouvoir judiciaire;<sup>(3)</sup>
 - d)  députés genevois aux Chambres fédérales;
-- e)  pouvoir judiciaire;
-- f)   Cour des comptes;
-- g)  autorités de la Ville de Genève;
-- h)  autorités des autres communes;
-- i)   corps des officiers de l’armée;
-- j)   université;
-- k)  représentants des autorités religieuses.<sup>(2)</sup>
+- e)  Cour des comptes;<sup>(3)</sup>
+- f)   autorités de la Ville de Genève;<sup>(3)</sup>
+- g)  autorités des autres communes;<sup>(3)</sup>
+- h)  corps des officiers de l’armée;<sup>(3)</sup>
+- i)   université;<sup>(3)</sup>
+- j)   représentants des autorités religieuses.<sup>(3)</sup>
 
 <sup>2</sup> En outre, l’ordre du cortège respecte les principes généraux de préséance prévus à l’article 8.
 
@@ -169,7 +168,8 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-B 1 25     L sur le protocole 01.09.2011 08.11.2011 Modifications :
+B 1 25      L sur le protocole 01.09.2011 08.11.2011 Modifications :
 
 - 1. n.t. : rectification selon 7C/1, B 2 05 20.11.2016 20.11.2016 (10/2)
 - 2. n.t. : 7/3c, 11/1k 26.04.2018 09.03.2019
+- 3. n.t. : 7/2c, 11/1c; 22.11.2024 01.06.2026 a. : 11/1e (d. : 11/1f-k >> 11/1e-j)
