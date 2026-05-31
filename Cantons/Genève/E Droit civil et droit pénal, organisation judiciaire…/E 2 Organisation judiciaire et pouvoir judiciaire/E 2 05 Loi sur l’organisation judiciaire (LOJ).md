@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2025-08-16"
+version_date: "2026-06-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -27,15 +27,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Dans la République et canton de Genève, le pouvoir judiciaire est exercé par :
 
 - a)  le Ministère public;
-- b)  le Tribunal civil, comprenant : 1° le Tribunal de première instance, 2° le Tribunal des baux et loyers, 3° la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
-- c)  le Tribunal pénal, comprenant : 1° le Tribunal des mesures de contrainte, 2° le Tribunal de police, 3° le Tribunal correctionnel, 4° le Tribunal criminel, 5° le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
+- b)  le Tribunal civil, comprenant : 1°  le Tribunal de première instance, 2°  le Tribunal des baux et loyers, 3°  la commission de conciliation en matière de baux et loyers;<sup>(6)</sup>
+- c)  le Tribunal pénal, comprenant : 1°  le Tribunal des mesures de contrainte, 2°  le Tribunal de police, 3°  le Tribunal correctionnel, 4°  le Tribunal criminel, 5°  le Tribunal d’application des peines et des mesures;<sup>(11)</sup>
 - d)  le Tribunal de protection de l’adulte et de l’enfant;<sup>(12)</sup>
 - e)  le Tribunal des prud’hommes;
 - f)   le Tribunal des mineurs;
 - g)  le Tribunal administratif de première instance;
-- h)  la Cour de justice, comprenant : 1° la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
+- h)  la Cour de justice, comprenant : 1°  la Cour civile, soit : –   la chambre civile, –   la chambre des baux et loyers, –   la chambre des prud’hommes, –   la chambre de surveillance,
 
-2° la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3° la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
+2°  la Cour pénale, soit : –   la chambre pénale de recours, –   la chambre pénale d’appel et de révision, 3°  la Cour de droit public, soit : –   la chambre constitutionnelle, –   la chambre administrative, –   la chambre des assurances sociales;<sup>(21)</sup>
 
 - i)   la Cour d’appel du pouvoir judiciaire.
 
@@ -84,7 +84,7 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 - e)  possède 3 ans au moins de pratique professionnelle utile au poste, stage d’avocat non compris;
 - f)   jouit d’une bonne réputation et ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité ou à l’honneur;<sup>(11)</sup>
 - g)  ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite;<sup>(11)</sup>
-- h)  n’a pas été relevée de sa charge par le conseil supérieur de la magistrature durant les 10 années précédant l’élection judiciaire visée et n’a pas été destituée par le conseil.<sup>(52)</sup>
+- h)  n’a pas été relevée de sa charge par le conseil supérieur de la magistrature durant les 10 années précédant l’élection judiciaire visée et n’a pas été destituée par le conseil.<sup>(53)</sup>
 
 <sup>2</sup> Les exigences posées à l’alinéa 1, lettres b à g, ne s’appliquent pas aux procureurs extraordinaires.<sup>(40)</sup>
 
@@ -226,9 +226,9 @@ Les magistrats sont soumis à la surveillance du conseil supérieur de la magist
 
 <sup>1</sup> Le conseil veille au bon fonctionnement des juridictions.
 
-<sup>2</sup> Il s’assure que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.<sup>(52)</sup>
+<sup>2</sup> Il s’assure que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.<sup>(53)</sup>
 
-<sup>3</sup> Il s’assure en outre que les magistrats sont aptes à exercer leur charge.<sup>(52)</sup>
+<sup>3</sup> Il s’assure en outre que les magistrats sont aptes à exercer leur charge.<sup>(53)</sup>
 
 ###### Art. 17 Composition du conseil <a id="art-17"></a>
 
@@ -272,7 +272,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>3</sup> Il statue à la majorité simple. En cas d’égalité, la voix du président est prépondérante.
 
-<sup>4</sup> Le président de la juridiction à laquelle appartient le magistrat concerné participe à la délibération avec voix consultative, même lorsqu’il est par ailleurs membre du conseil.<sup>(52)</sup>
+<sup>4</sup> Le président de la juridiction à laquelle appartient le magistrat concerné participe à la délibération avec voix consultative, même lorsqu’il est par ailleurs membre du conseil.<sup>(53)</sup>
 
 <sup>5</sup> Le conseil délibère à huis clos.
 
@@ -282,7 +282,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>1</sup> Le conseil se réunit sur convocation de son président ou lorsque 3 de ses membres le demandent.
 
-<sup>2</sup> Le président convoque le conseil notamment lorsqu’il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard du magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21.<sup>(52)</sup>
+<sup>2</sup> Le président convoque le conseil notamment lorsqu’il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard du magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21.<sup>(53)</sup>
 
 ###### Art. 19<sup>(27)</sup> Procédure devant le conseil <a id="art-19"></a>
 
@@ -292,9 +292,9 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>3</sup> Le conseil peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres.
 
-<sup>4</sup> Le conseil ne peut prononcer une sanction disciplinaire ou une mesure sans avoir auparavant entendu le magistrat concerné, qui peut se faire assister d’un avocat.<sup>(52)</sup>
+<sup>4</sup> Le conseil ne peut prononcer une sanction disciplinaire ou une mesure sans avoir auparavant entendu le magistrat concerné, qui peut se faire assister d’un avocat.<sup>(53)</sup>
 
-<sup>5</sup> Les dispositifs des décisions rendues en matière disciplinaire sont communiqués aux dénonciateurs, pour information.<sup>(52)</sup>
+<sup>5</sup> Les dispositifs des décisions rendues en matière disciplinaire sont communiqués aux dénonciateurs, pour information.<sup>(53)</sup>
 
 ###### Art. 20 Sanctions disciplinaires <a id="art-20"></a>
 
@@ -311,7 +311,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>4</sup> Le conseil prononce les sanctions précitées et pourvoit à leur exécution.
 
-###### Art. 21<sup>(52)</sup> Mesures <a id="art-21"></a>
+###### Art. 21<sup>(53)</sup> Mesures <a id="art-21"></a>
 
 <sup>1</sup> Le conseil s’assure que les magistrats, en tout temps :
 
@@ -324,7 +324,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>3</sup> Lorsqu’aucune mesure n’est propre à rétablir une situation conforme ou que les mesures prises ont échoué, le conseil relève le magistrat de sa charge.
 
-###### Art. 22<sup>(52)</sup> <a id="art-22"></a>
+###### Art. 22<sup>(53)</sup> <a id="art-22"></a>
 
 ###### Art. 23 Rapport annuel <a id="art-23"></a>
 
@@ -379,10 +379,10 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 
 - a)  attribue les procédures et modifie s’il y a lieu les dispositions prises à cet égard;
 - b)  veille à ce que les magistrats du tribunal remplissent leur charge avec dignité, rigueur, assiduité, diligence et humanité;
-- c)  signale au conseil supérieur de la magistrature les situations susceptibles de relever de sa compétence;<sup>(52)</sup>
-- d)  veille au bon fonctionnement de la juridiction et à l’avancement des procédures;<sup>(52)</sup>
-- e)  convoque la séance plénière du tribunal;<sup>(52)</sup>
-- f)   exerce les autres attributions que la loi lui confère.<sup>(52)</sup>
+- c)  signale au conseil supérieur de la magistrature les situations susceptibles de relever de sa compétence;<sup>(53)</sup>
+- d)  veille au bon fonctionnement de la juridiction et à l’avancement des procédures;<sup>(53)</sup>
+- e)  convoque la séance plénière du tribunal;<sup>(53)</sup>
+- f)   exerce les autres attributions que la loi lui confère.<sup>(53)</sup>
 
 <sup>5</sup> Le vice-président exerce, dans les limites du règlement de la juridiction, les compétences qui lui sont déléguées par le président.<sup>(11)</sup>
 
@@ -480,28 +480,43 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 <sup>1</sup> La commission de gestion du pouvoir judiciaire (ci-après : la commission de gestion) se compose :
 
 - a)  du procureur général;
-- b)  d’un magistrat d’un tribunal ou d’une cour civils;<sup>(11)</sup>
-- c)  d’un magistrat d’une juridiction ou d’une cour pénales;<sup>(11)</sup>
-- d)  d’un magistrat d’un tribunal ou d’une cour de droit public;<sup>(11)</sup>
-- e)  d’un membre du personnel du pouvoir judiciaire.
+- b)  du président de la Cour de justice;<sup>(52)</sup>
+- c)  de 2 autres magistrats, dont l’un au plus peut appartenir à la Cour de justice;<sup>(52)</sup>
+- d)  d’un membre du personnel du pouvoir judiciaire.<sup>(52)</sup>
 
 <sup>2</sup> Le membre du personnel titulaire a un suppléant, qui le remplace s’il est empêché ou récusé.
 
-##### Art. 39 Election <a id="art-39"></a>
+##### Art. 39<sup>(52)</sup> Durée et nombre des mandats <a id="art-39"></a>
 
-<sup>1</sup> Seuls les magistrats exerçant une pleine charge et les membres du personnel du pouvoir judiciaire occupant un poste à un plein temps peuvent être élus et siéger au sein de la commission de gestion.
+<sup>1</sup> Les membres de la commission de gestion visés à l’article 38, alinéa 1, lettres c et d, ainsi que le suppléant du membre du personnel visé à l’article 38, alinéa 2, sont élus dans les 3 mois qui suivent l’entrée en fonction des magistrats au sens de l’article 115, alinéa 2, de la loi sur l’exercice des droits politiques, du 15 octobre 1982, pour 3 ans, de nouvelles élections ayant lieu 2 mois avant l’échéance de leur mandat, pour une nouvelle période de 3 ans.
 
-<sup>2</sup> Ils sont élus pour 3 ans et rééligibles une fois.
+<sup>2</sup> Ils sont rééligibles une fois.
 
-<sup>3</sup> Les magistrats sont élus par la conférence des présidents de juridiction. L’article 30 s’applique par analogie.
+<sup>3</sup> En cas de démission en cours de mandat, il est procédé à une élection de remplacement. En dérogation à l’alinéa 2, le membre élu est alors rééligible deux fois.
 
-<sup>4</sup> Le membre du personnel et son suppléant sont élus à bulletin secret selon le système majoritaire prévu par la législation genevoise sur les droits politiques. Peuvent participer à l’élection les membres du personnel qui, au 31 décembre de l’année précédente, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins.
+##### Art. 39A<sup>(52)</sup> Election des magistrats <a id="art-39a"></a>
 
-##### Art. 40 Présidence <a id="art-40"></a>
+<sup>1</sup> Les magistrats visés à l’article 38, alinéa 1, lettre c, sont élus par la conférence des présidents de juridiction. L’article 30 s’applique par analogie.
 
-<sup>1</sup> Le procureur général préside la commission de gestion.
+<sup>2</sup> Lors de leur élection, les magistrats ne peuvent être issus de la même filière (civile, pénale ou de droit public), ni de la filière à laquelle appartient le président de la Cour de justice.
 
-<sup>2</sup> S’il est empêché ou récusé, la présidence est assurée par l’un des magistrats. Le rang est déterminant.
+<sup>3</sup> Seuls les magistrats exerçant une pleine charge peuvent être élus et siéger au sein de la commission de gestion.
+
+##### Art. 39B<sup>(52)</sup> Election du membre du personnel et de son suppléant <a id="art-39b"></a>
+
+<sup>1</sup> Le membre du personnel et son suppléant sont élus à bulletin secret selon le système majoritaire prévu par la législation genevoise sur les droits politiques.
+
+<sup>2</sup> Seuls les membres du personnel exerçant leur activité à mi-temps au moins peuvent être élus et siéger au sein de la commission de gestion.
+
+<sup>3</sup> Peuvent participer à l’élection les membres du personnel qui, au 31 décembre de l’année précédente, sont au service du pouvoir judiciaire depuis 2 ans et exercent leur activité à mi-temps au moins.
+
+##### Art. 40<sup>(52)</sup> Présidence <a id="art-40"></a>
+
+<sup>1</sup> Le procureur général et le président de la Cour de justice sont, en alternance, président et vice-président de la commission de gestion pendant 1 an.
+
+<sup>2</sup> Si le président est empêché ou récusé, il est remplacé par le vice-président.
+
+<sup>3</sup> Si le vice-président est également empêché ou récusé, il est remplacé par l’un des magistrats. Le rang est déterminant, l’article 31, alinéa 1, étant applicable par analogie.
 
 ##### Art. 41 Compétences <a id="art-41"></a>
 
@@ -620,7 +635,7 @@ Le pouvoir judiciaire dispose des services centraux nécessaires à son fonction
 
 <sup>2</sup> Il est soumis au statut de la fonction publique selon :
 
-- a)  la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements public médicaux, du 4 décembre 1997;
+- a)  la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997;
 - b)  la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.
 
 ##### Art. 53 Gestion administrative <a id="art-53"></a>
@@ -722,7 +737,7 @@ Le Tribunal de protection de l’adulte et de l’enfant est compétent pour sta
 
 La Cour d’appel du pouvoir judiciaire est compétente pour statuer sur la levée du secret de fonction auquel sont tenus :
 
-- a)  les membres du Conseil supérieur de la magistrature;
+- a)  les membres du conseil supérieur de la magistrature;
 - b)  les magistrats qui la composent.
 
 #### Art. 59 Compétence de la commission de gestion du pouvoir judiciaire <a id="art-59"></a>
@@ -844,13 +859,13 @@ Le Ministère public est doté :
 - a)  définit la politique présidant à la poursuite des infractions;
 - b)  attribue les procédures et modifie s’il y a lieu les dispositions prises à cet égard;
 - c)  veille à ce que les magistrats du Ministère public remplissent leur charge avec dignité, rigueur, assiduité, diligence et humanité;
-- d)  signale au conseil supérieur de la magistrature les situations susceptibles de relever de sa compétence;<sup>(52)</sup>
-- e)  veille au bon fonctionnement du Ministère public et à l’avancement des procédures;<sup>(52)</sup>
-- f)   édicte le règlement de la juridiction;<sup>(52)</sup>
-- g)  arrête entre 3 et 5 le nombre des premiers procureurs et la composition des sections;<sup>(52)</sup>
-- h)  désigne parmi les procureurs ou premiers procureurs ceux qui sont chargés d’exercer les fonctions de procureur des mineurs;<sup>(52)</sup>
-- i)   convoque la séance plénière du Ministère public;<sup>(52)</sup>
-- j)   exerce les autres attributions que la loi lui confère.<sup>(52)</sup>
+- d)  signale au conseil supérieur de la magistrature les situations susceptibles de relever de sa compétence;<sup>(53)</sup>
+- e)  veille au bon fonctionnement du Ministère public et à l’avancement des procédures;<sup>(53)</sup>
+- f)   édicte le règlement de la juridiction;<sup>(53)</sup>
+- g)  arrête entre 3 et 5 le nombre des premiers procureurs et la composition des sections;<sup>(53)</sup>
+- h)  désigne parmi les procureurs ou premiers procureurs ceux qui sont chargés d’exercer les fonctions de procureur des mineurs;<sup>(53)</sup>
+- i)   convoque la séance plénière du Ministère public;<sup>(53)</sup>
+- j)   exerce les autres attributions que la loi lui confère.<sup>(53)</sup>
 
 <sup>3</sup> Il exerce les compétences prévues à l’alinéa 2, lettres e, f et g, après avoir consulté la séance plénière du Ministère public.
 
@@ -867,9 +882,9 @@ Le Ministère public est doté :
 
 #### Art. 81 Compétences des premiers procureurs <a id="art-81"></a>
 
-<sup>1</sup> Le règlement de la juridiction arrête l’étendue de la délégation des compétences du procureur général aux premiers procureurs. Les compétences visées de l’article 79, alinéa 2, lettres a, f, g et h, ne peuvent pas être déléguées.<sup>(52)</sup>
+<sup>1</sup> Le règlement de la juridiction arrête l’étendue de la délégation des compétences du procureur général aux premiers procureurs. Les compétences visées de l’article 79, alinéa 2, lettres a, f, g et h, ne peuvent pas être déléguées.<sup>(53)</sup>
 
-<sup>2</sup> Les premiers procureurs traitent en outre les procédures qui leurs sont attribuées.
+<sup>2</sup> Les premiers procureurs traitent en outre les procédures qui leur sont attribuées.
 
 #### Art. 82 Remplacement <a id="art-82"></a>
 
@@ -907,7 +922,7 @@ Le Ministère public est doté :
 
 <sup>1</sup> Siégeant en séance plénière, le Tribunal civil alloue aux différents tribunaux qui le composent les postes de juge titulaire nécessaires à leur fonctionnement.
 
-<sup>2</sup> Les juges alloués au Tribunal des baux et loyers et à la commission de conciliation en matière de baux et loyers se consacrent à cette tâche à tout le moins à hauteur d’une demi-charge.<sup>(53)</sup>
+<sup>2</sup> Les juges alloués au Tribunal des baux et loyers et à la commission de conciliation en matière de baux et loyers se consacrent à cette tâche à tout le moins à hauteur d’une demi-charge.<sup>(54)</sup>
 
 #### Chapitre II Sections
 
@@ -1430,9 +1445,9 @@ La chambre des prud’hommes connaît :
 
 <sup>1</sup> La chambre des assurances sociales connaît en instance cantonale unique :
 
-- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
+- a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1°  la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2°  la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3°  la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
+4°  la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5°  la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6°  la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7°  la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,<sup>(41)</sup> 8°  la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9°  la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1489,7 +1504,7 @@ La Cour d’appel du pouvoir judiciaire connaît des recours dirigés contre les
 
 <sup>1</sup> La procédure devant la Cour d’appel du pouvoir judiciaire est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
-<sup>2</sup> Dans le cas visé à l’article 138, lettre a, les dispositifs des arrêts rendus en matière disciplinaire sont communiqués aux dénonciateurs, pour information.<sup>(52)</sup>
+<sup>2</sup> Dans le cas visé à l’article 138, lettre a, les dispositifs des arrêts rendus en matière disciplinaire sont communiqués aux dénonciateurs, pour information.<sup>(53)</sup>
 
 <sup>3</sup> La chancellerie d’Etat tient le greffe de la Cour d’appel du pouvoir judiciaire.
 
@@ -1632,6 +1647,12 @@ L’exercice effectif d’une activité en tant qu’employeur ou salarié, de m
 
 <sup>7</sup> Les procureurs extraordinaires à élire lors de l’entrée en vigueur de la présente modification de loi le sont par le Grand Conseil.<sup>(38)</sup>
 
+### Modification du 22 novembre 2024
+
+<sup>8</sup> Le mandat des membres de la commission de gestion dans sa composition prévue à l’article 38, alinéa 1, lettres b à e, dans sa teneur en vigueur jusqu’au 31 mai 2026, prend fin à cette même date.<sup>(52)</sup>
+
+<sup>9</sup> Les mandats des membres de la commission de gestion accomplis jusqu’au 31 mai 2026 ne sont pas pris en compte dans l’application de l’article 39, alinéa 2, dans sa teneur en vigueur dès le 1<sup>er</sup> juin 2026.<sup>(52)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur E 2 05 L sur l’organisation judiciaire 26.09.2010 01.01.2011 
 
 Modifications et commentaire :
@@ -1649,12 +1670,8 @@ Modifications et commentaire :
 | 9. a. : 134/3d | 11.02.2011 01.02.2012 |
 | 10. n.t. : 134/3a | 11.02.2011 01.11.2012 |
 | 11. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3; a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5 | 27.05.2011 27.09.2011 |
-| 12. n. : 7/1g, 41/1k, 143/10, 144/9; n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du | 29.06.2012 01.01.2013 |
-
-titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
-
+| 12. n. : 7/1g, 41/1k, 143/10, 144/9; n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3 | 29.06.2012 01.01.2013 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) | 03.09.2012 03.09.2012 |
-|---|---|
 | 14. n.t. : 4/a, 41/1k | 11.10.2012 01.01.2013 |
 | 15. n.t. : 76/b | 21.03.2013 18.05.2013 |
 | 16. n.t. : 83/3 | 22.09.2013 02.11.2013 |
@@ -1694,5 +1711,6 @@ titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
 | 49. n.t. : 103/1 | 21.06.2024 21.06.2024 |
 | 50. n.t. : 28/1a, 28/3, 28/4, 76/b, 91/1, 117/1 | 21.06.2024 21.06.2024 |
 | 51. n.t. : rectification selon 7C/1, B 2 05 (120/3) | 27.08.2024 27.08.2024 |
-| 52. n. : 5/1h, (d. : 29/4c-e >> 29/4d-f) 29/4c, (d. : 79/2d-i >> 79/2e-j) 79/2d; n.t. : 16/2, 16/3, 18/4, 18A/2, 19/4, 19/5, 21, 81/1, 139/2; a. : 22 | 23.01.2025 01.07.2025 |
-| 53. n. : 84/2 | 22.05.2025 16.08.2025 |
+| 52. n. : 39A, 39B, 145/8, 145/9; n.t. : 38/1b, 38/1c, 39, 40; a. : 38/1d (d. : 38/1e >> 38/1d) | 22.11.2024 01.06.2026 |
+| 53. n. : 5/1h, (d. : 29/4c-e >> 29/4d-f) 29/4c, (d. : 79/2d-i >> 79/2e-j) 79/2d; n.t. : 16/2, 16/3, 18/4, 18A/2, 19/4, 19/5, 21, 81/1, 139/2; a. : 22 | 23.01.2025 01.07.2025 |
+| 54. n. : 84/2 | 22.05.2025 16.08.2025 |
