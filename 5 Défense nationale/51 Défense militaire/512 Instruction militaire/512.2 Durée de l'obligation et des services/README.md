@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [512.21](512.21%20Ordonnance%20sur%20les%20obligations%20militaires%20%28OMi%29.md) | Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi) | OMi | 2018-01-01 | 2026-06-01 ([RO 2026 174](https://fedlex.data.admin.ch/eli/oc/2026/174)) |
+| [512.210](512.210%20Ordonnance%20sur%20les%20essais%20pilotes%20dans%20le%20domaine%20du%20syst%C3%A8me%20d%E2%80%99instruction%20et%20de%20service%20pour%E2%80%A6%20%28OEPil%29.md) | Ordonnance du 1<sup>er</sup> avril 2026 sur les essais pilotes dans le domaine du système d’instruction et de service pour les troupes de milice (OEPil) | OEPil | 2026-06-01 | 2026-06-01 ([RO 2026 175](https://fedlex.data.admin.ch/eli/oc/2026/175)) |
 | [512.26](512.26%20Ordonnance%20concernant%20l%E2%80%99instruction%20de%20la%20troupe%20en%20cas%20d%E2%80%99engagements%20de%20police%20%28OITEP%29.md) | Ordonnance du 14 avril 1999 concernant l’instruction de la troupe en cas d’engagements de police (OITEP) | OITEP | 1999-05-01 | 2023-01-01 ([RO 2022 791](https://fedlex.data.admin.ch/eli/oc/2022/791)) |
 | [512.271](512.271%20Ordonnance%20sur%20le%20service%20de%20vol%20militaire%20%28OSV%29.md) | Ordonnance du 18 mars 2022 sur le service de vol militaire (OSV) | OSV | 2022-07-01 | 2026-06-01 ([RO 2026 174](https://fedlex.data.admin.ch/eli/oc/2026/174)) |
 | [512.271.1](512.271.1%20Ordonnance%20du%20DDPS%20sur%20les%20membres%20du%20service%20de%20vol%20militaire%20%28OMSVM%29.md) | Ordonnance du DDPS du 21 mars 2022 sur les membres du service de vol militaire (OMSVM) | OMSVM | 2022-07-01 | 2022-07-01 ([RO 2022 214](https://fedlex.data.admin.ch/eli/oc/2022/214)) |
