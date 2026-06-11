@@ -3,8 +3,8 @@ sr: "361"
 title: "Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20250615/fr"
-version_date: "2025-06-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20260612/fr"
+version_date: "2026-06-12"
 type: "Loi fédérale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LSIP)
 
-du 13 juin 2008 (État le 15 juin 2025)
+du 13 juin 2008 (État le 12 juin 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,7 +23,7 @@ vu les art. 57, al. 2, et 173, al. 2, de la Constitution (Cst.)[^preamble-1], vu
 
 arrête:
 
-[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 [^preamble-2]: [FF **2006** 4819](https://fedlex.data.admin.ch/eli/fga/2006/611)
 
 ## Section 1 Dispositions générales
@@ -111,13 +111,13 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 
 <sup>4</sup> Pour les données traitées dans le système d’information selon l’art. 10, le Ministère public de la Confédération répond aux demandes de renseignements. Les restrictions du droit d’accès sont régies par l’art. 108 du code de procédure pénale du 5 octobre 2007 (CPP)[^art_7-7].[^art_7-8]
 
-[^art_7-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_7-1]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_7-2]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_7-3]: Nouvelle teneur selon le ch. II 8 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1<sup>er</sup> mars 2019 ([RO **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_7-4]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)). Il a été tenu compte de cette mod. dans tout le texte.
-[^art_7-5]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758).Le titre a été adapté au 1<sup>er</sup> janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles ([RS **170.512**](https://fedlex.data.admin.ch/eli/cc/2004/745)). Il a été tenu compte de cette mod. dans tout le texte.
+[^art_7-5]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851).Le titre a été adapté au 1<sup>er</sup> janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles ([RS **170.512**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4975)). Il a été tenu compte de cette mod. dans tout le texte.
 [^art_7-6]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1<sup>er</sup> oct. 2015 ([RO **2015** 3023](https://fedlex.data.admin.ch/eli/oc/2015/570); [FF **2013** 2277](https://fedlex.data.admin.ch/eli/fga/2013/451)).
-[^art_7-7]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_7-7]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 [^art_7-8]: Voir l’annexe 2 ch. I 2, ci-après.
 
 ### Art. 8[^art_8-1] Restriction du droit d’accès applicable au Système de traitement des données relatives aux infractions fédérales <a id="art-8"></a>
@@ -141,7 +141,7 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 
 [^art_8-1]: Nouvelle teneur selon le ch. II 8 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1<sup>er</sup> mars 2019 ([RO **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_8-2]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_8-3]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_8-3]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_8-4]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_8-5]: Nouvelle expression selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
 
@@ -158,7 +158,7 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 <sup>5</sup> La communication visée à l’al. 2 n’est pas sujette à recours.
 
 [^art_8a-1]: Introduit par le ch. II 8 de la LF du 28 sept. 2018 mettant en œuvre la directive (UE) 2016/680 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, en vigueur depuis le 1<sup>er</sup> mars 2019 ([RO **2019** 625](https://fedlex.data.admin.ch/eli/oc/2019/111); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
-[^art_8a-2]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_8a-2]: [RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)
 [^art_8a-3]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 
 ### Art. 8*b*[^art_8b-1] Surveillance du traitement des données dans le cadre de la coopération Schengen <a id="art-8b"></a>
@@ -204,13 +204,13 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 
 <sup>5</sup> L’accès aux données relatives à une procédure pénale déterminée peut être restreint sur décision du Ministère public de la Confédération.
 
-[^art_10-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_10-1]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
 [^art_10-2]: Voir l’annexe 2 ch. I 2, ci-après.
 [^art_10-3]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1<sup>er</sup> janv. 2009 ([RO **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
 [^art_10-4]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1<sup>er</sup> janv. 2009 ([RO **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
 [^art_10-5]: Nouvelle expression selon le ch. I 5 de l’O du 4 déc. 2009 concernant l’adaptation de disp. légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 6921](https://fedlex.data.admin.ch/eli/oc/2009/846)). Il a été tenu compte de cette mod. dans tout le texte.
 [^art_10-6]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_10-7]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_10-7]: [RS **941.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11231)
 [^art_10-8]: Anciennement let. e. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 11 Système de traitement des données relatives aux infractions fédérales <a id="art-11"></a>
@@ -243,12 +243,12 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 - b. l’information pourrait mettre des tiers sérieusement en danger;
 - c. la personne concernée ne peut être jointe.
 
-[^art_11-1]: [RS **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
+[^art_11-1]: [RS **360**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6300)
 [^art_11-2]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1<sup>er</sup> janv. 2009 ([RO **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
-[^art_11-3]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_11-3]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 [^art_11-4]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1<sup>er</sup> janv. 2009 ([RO **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
 [^art_11-5]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_11-6]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_11-6]: [RS **941.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11231)
 [^art_11-7]: Anciennement let. e. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 12 Système de traitement des données relatives à la coopération policière internationale et intercantonale <a id="art-12"></a>
@@ -286,11 +286,11 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 - d.[^art_12-4] fedpol, pour traiter les demandes d’autorisation, vérifier les autorisations et traiter les signalements d’événements suspects conformément à la LPSE[^art_12-5];
 - e.[^art_12-6] l’OFDF dans le cadre de ses tâches douanières et autres que douanières, pour effectuer des tâches de sécurité dans l’espace frontalier afin de contribuer à la sécurité intérieure du pays et à la protection de la population.
 
-[^art_12-1]: [RS **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
+[^art_12-1]: [RS **360**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6300)
 [^art_12-2]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1<sup>er</sup> janv. 2009 ([RO **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
-[^art_12-3]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_12-3]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 [^art_12-4]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_12-5]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_12-5]: [RS **941.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11231)
 [^art_12-6]: Anciennement let. d. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 
 ### Art. 13 Système d’appui aux enquêtes menées par les cantons dans leur domaine de compétence en matière de poursuite pénale <a id="art-13"></a>
@@ -315,11 +315,11 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 - b. l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_14-5];
 - c. le service chargé de l’exploitation du système de recherches informatisées de police, pour la vérification de l’identité des personnes faisant l’objet d’une recherche.
 
-[^art_14-1]: [RS **363**](https://fedlex.data.admin.ch/eli/cc/2004/811)
-[^art_14-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_14-1]: [RS **363**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6319)
+[^art_14-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_14-3]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_14-4]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1<sup>er</sup> janv. 2009 ([RO **2008** 6261](https://fedlex.data.admin.ch/eli/oc/2008/853)).
-[^art_14-5]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_14-5]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 
 ## Section 3 Système de recherches automatisées de police[^section_3_système_de_recherches_automati-1]
 
@@ -393,25 +393,25 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 
 [^art_15-1]: Nouvelle teneur selon les annexes 1 ch. 5 et 2 ch. 2 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), en vigueur depuis le 22 nov. 2022 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_15-2]: Abrogé par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, avec effet au 15 juin 2025 ([RO **2025** 347](https://fedlex.data.admin.ch/eli/oc/2025/347); [FF **2020** 7721](https://fedlex.data.admin.ch/eli/fga/2020/2064)).
-[^art_15-3]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_15-4]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_15-5]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_15-6]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
-[^art_15-7]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_15-8]: [RS **360**](https://fedlex.data.admin.ch/eli/cc/1995/875_875_875)
-[^art_15-9]: [RS **824.0**](https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445)
+[^art_15-3]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_15-4]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_15-5]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_15-6]: [RS **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
+[^art_15-7]: [RS **120**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4735)
+[^art_15-8]: [RS **360**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6300)
+[^art_15-9]: [RS **824.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9978)
 [^art_15-10]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
-[^art_15-11]: [RS **0.211.230.02**](https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694)
-[^art_15-12]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_15-11]: [RS **0.211.230.02**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/856)
+[^art_15-12]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 [^art_15-13]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
 [^art_15-14]: Anciennement let. l.
 [^art_15-15]: Abrogée par l’annexe 2 ch. 6 de la L du 18 déc. 2020 sur la sécurité de l’information, avec effet au 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2765](https://fedlex.data.admin.ch/eli/fga/2017/647)).
-[^art_15-16]: [RS **143.1**](https://fedlex.data.admin.ch/eli/cc/2002/441)
-[^art_15-17]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_15-16]: [RS **143.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4903)
+[^art_15-17]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 [^art_15-18]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_15-19]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_15-19]: [RS **941.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11231)
 [^art_15-20]: Anciennement let. k.
-[^art_15-21]: [RS **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
+[^art_15-21]: [RS **141.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4841)
 [^art_15-22]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
 [^art_15-23]: Anciennement let. k. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 [^art_15-24]: Anciennement let. l.
@@ -441,11 +441,11 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 - l. examen des conditions d’entrée et de séjour des ressortissants d’États tiers en Suisse et prise des décisions y afférentes;
 - m. identification des ressortissants d’États tiers entrés sur le territoire ou séjournant en Suisse de manière illégale;
 - n. identification des requérants d’asile;
-- o. contrôle aux frontières, conformément au règlement (UE) 2016/399 (code frontières Schengen)[^art_16-12];
-- p. examen des demandes de visas et prise des décisions y afférentes, conformément au règlement (CE) n<sup>o</sup> 810/2009 (code des visas)[^art_16-13];
-- q. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN[^art_16-14];
+- o.[^art_16-12] contrôle à la frontière, conformément au règlement (UE) 2016/399 (code frontières Schengen)[^art_16-13];
+- p. examen des demandes de visas et prise des décisions y afférentes, conformément au règlement (CE) n<sup>o</sup> 810/2009 (code des visas)[^art_16-14];
+- q. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN[^art_16-15];
 - r. contrôle douanier sur le territoire suisse;
-- s.[^art_16-15] examen des demandes d’autorisation de voyage ETIAS et traitement des données dans la liste de surveillance ETIAS en vertu de l’art. 108*a*, al. 2, LEI.
+- s.[^art_16-16] examen des demandes d’autorisation de voyage ETIAS et traitement des données dans la liste de surveillance ETIAS en vertu de l’art. 108*a*, al. 2, LEI.
 
 <sup>3</sup> Le système contient les données visées à l’art. 15, al. 2. Il peut également contenir des profils d’ADN de personnes disparues, aux fins d’identification.
 
@@ -467,7 +467,7 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 - a. les autorités mentionnées à l’al. 4, let. a à d;
 - b. le SRC, aux seules fins de la prévention et de la détection des infractions terroristes ou d’autres infractions pénales graves;
   les autorités douanières et de police des frontières aux fins suivantes:
-  - 1. contrôle aux frontières, conformément au code frontières Schengen,
+  - 1.[^art_16-17] contrôle à la frontière, conformément au code frontières Schengen,
   - 2. contrôle douanier sur le territoire suisse;
 - c.
 - d. le SEM, après la comparaison systématique des données du système d’information sur les passagers avec le N-SIS conformément à l’art. 104*a*, al. 4, LEI;
@@ -477,17 +477,17 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
   - 2. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN;
 - f.
 - g. le SEM et les autorités cantonales migratoires et policières, aux fins d’identification des requérants d’asile et des ressortissants d’États tiers entrés ou séjournant de manière illégale en Suisse;
-- g<sup>bis</sup>.[^art_16-16] le SEM, dans le cadre de ses tâches en qualité d’unité nationale ETIAS;
+- g<sup>bis</sup>.[^art_16-18] le SEM, dans le cadre de ses tâches en qualité d’unité nationale ETIAS;
 - h. les autorités qui ordonnent et exécutent les mesures d’éloignement en vertu des art. 121, al. 2, Cst., 66*a* ou 66*a*<sup>bis</sup> CP ou 49*a* ou 49*a*<sup>bis</sup> CPM, de la LEI ou de la LAsi;
 - i. fedpol, le SECO et les autorités cantonales chargées de la délivrance des autorisations relatives aux armes à feu selon la LArm et la LFMG;
 - j. l’Office fédéral de l’aviation civile;
 - k. les offices de la circulation routière et de la navigation.
 
-<sup>6</sup> Dès lors que le SRC traite des données du N-SIS, la loi du 28 septembre 2018 sur la protection des données Schengen[^art_16-17] est applicable.
+<sup>6</sup> Dès lors que le SRC traite des données du N-SIS, la loi du 28 septembre 2018 sur la protection des données Schengen[^art_16-19] est applicable.
 
 <sup>7</sup> Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les données du N-SIS par le biais d’une interface commune à d’autres systèmes d’information.
 
-<sup>8</sup> Les données contenues dans le système de recherches informatisées de police, dans le système d’identification informatisé des empreintes digitale prévu à l’art. 354 CP et dans le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^art_16-18] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
+<sup>8</sup> Les données contenues dans le système de recherches informatisées de police, dans le système d’identification informatisé des empreintes digitale prévu à l’art. 354 CP et dans le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^art_16-20] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
 
 <sup>9</sup> Le Conseil fédéral se fonde sur les accords d’association à Schengen pour régler les points suivants:
 
@@ -503,27 +503,29 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 - f.
 - g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.
 
-<sup>10</sup> S’agissant des droits visés à l’al. 9, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^art_16-19] sont réservés.
+<sup>10</sup> S’agissant des droits visés à l’al. 9, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^art_16-21] sont réservés.
 
 [^art_16-1]: Nouvelle teneur selon l’annexe 1 ch. 5 de l’AF du 18 déc. 2020 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des bases légales concernant l’établissement, le fonctionnement et l’utilisation du système d’information Schengen (SIS), les al. 6 à 10 en vigueur depuis le 1<sup>er </sup>juil. 2021, les autres dispositions, en vigueur depuis le 22 nov. 2022 ([RO **2021** 365](https://fedlex.data.admin.ch/eli/oc/2021/365); [**2022** 637](https://fedlex.data.admin.ch/eli/oc/2022/637); [FF **2020** 3361](https://fedlex.data.admin.ch/eli/fga/2020/794)).
 [^art_16-2]: Nouvelle teneur selon l’annexe 2 ch. III de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 ([RO **2025** 347](https://fedlex.data.admin.ch/eli/oc/2025/347); [FF **2020** 7721](https://fedlex.data.admin.ch/eli/fga/2020/2064)).
 [^art_16-3]: Nouvelle teneur selon l’annexe 2 ch. III de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 ([RO **2025** 347](https://fedlex.data.admin.ch/eli/oc/2025/347); [FF **2020** 7721](https://fedlex.data.admin.ch/eli/fga/2020/2064)).
-[^art_16-4]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_16-5]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
-[^art_16-6]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_16-7]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_16-4]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_16-5]: [RS **321.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6242)
+[^art_16-6]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_16-7]: [RS **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
 [^art_16-8]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
 [^art_16-9]: Anciennement let. j.
-[^art_16-10]: [RS **514.54**](https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535)
-[^art_16-11]: [RS **514.51**](https://fedlex.data.admin.ch/eli/cc/1998/794_794_794)
-[^art_16-12]: Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 établissant un code communautaire relatif au régime de franchissement des frontières par les personnes (code frontières Schengen), JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1240, JO L 236 du 19.9.2018, p. 1.
-[^art_16-13]: Règlement (CE) n<sup>o</sup> 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 77 du 12.7.2019, p. 25.
-[^art_16-14]: [RS **141.0**](https://fedlex.data.admin.ch/eli/cc/2016/404)
-[^art_16-15]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
+[^art_16-10]: [RS **514.54**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7530)
+[^art_16-11]: [RS **514.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7526)
+[^art_16-12]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE sur la reprise du règlement (UE) 2024/1717 modifiant le règlement (UE) 2016/399 concernant un code de l’Union relatif au régime de franchissement des frontières par les personnes, en vigueur depuis le 12 juin 2026 ([RO **2026** 198](https://fedlex.data.admin.ch/eli/oc/2026/198); [FF **2025** 1146](https://fedlex.data.admin.ch/eli/fga/2025/1146)).
+[^art_16-13]: Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 concernant un code de l’Union relatif au régime de franchissement des frontières par les personnes (code frontières Schengen), JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2024/1717, JO L, 2024/1717, 20.6.2024
+[^art_16-14]: Règlement (CE) n<sup>o</sup> 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 77 du 12.7.2019, p. 25.
+[^art_16-15]: [RS **141.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4841)
 [^art_16-16]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
-[^art_16-17]: [[RO **2019** 639](https://fedlex.data.admin.ch/eli/oc/2019/112). [RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491)annexe 1 ch. I 2]. Cette loi a été abrogée par la LF du 25 sept. 2020 sur la protection des données ([RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)) avec effet au 1<sup>er</sup> sept. 2023.
-[^art_16-18]: [RS **142.51**](https://fedlex.data.admin.ch/eli/cc/2006/301)
-[^art_16-19]: [RS **121**](https://fedlex.data.admin.ch/eli/cc/2017/494)
+[^art_16-17]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE sur la reprise du règlement (UE) 2024/1717 modifiant le règlement (UE) 2016/399 concernant un code de l’Union relatif au régime de franchissement des frontières par les personnes, en vigueur depuis le 12 juin 2026 ([RO **2026** 198](https://fedlex.data.admin.ch/eli/oc/2026/198); [FF **2025** 1146](https://fedlex.data.admin.ch/eli/fga/2025/1146)).
+[^art_16-18]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
+[^art_16-19]: [[RO **2019** 639](https://fedlex.data.admin.ch/eli/oc/2019/112). [RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491)annexe 1 ch. I 2]. Cette loi a été abrogée par la LF du 25 sept. 2020 sur la protection des données ([RS **235.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5993)) avec effet au 1<sup>er</sup> sept. 2023.
+[^art_16-20]: [RS **142.51**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4898)
+[^art_16-21]: [RS **121**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4758)
 
 ### Art. 16*a*[^art_16a-1] Service partagé d’établissement de correspondances biométriques <a id="art-16a"></a>
 
@@ -541,9 +543,9 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 <sup>4</sup> Si la comparaison de données biométriques des systèmes visés à l’al. 1 aboutit à une réponse positive, le service de fedpol chargé du traitement des données biométriques peut la vérifier manuellement afin d’en confirmer l’exactitude.[^art_16a-5]
 
 [^art_16a-1]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 ([RO **2025** 347](https://fedlex.data.admin.ch/eli/oc/2025/347); [FF **2020** 7721](https://fedlex.data.admin.ch/eli/fga/2020/2064)).
-[^art_16a-2]: Règlement (UE) 2019/817 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine des frontières et des visas et modifiant les règlements (CE) n<sup>o</sup> 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 et (UE) 2018/1861 du Parlement européen et du Conseil et les décisions 2004/512/CE et 2008/633/JAI du Conseil, version du JO L 135 du 22 mai 2019, p. 27; modifié en dernier lieu par le règlement (UE) 2021/1152, JO L 249 du 14.7.2021, p. 15.
-[^art_16a-3]: Règlement (UE) 2019/818 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine de la coopération policière et judiciaire, de l’asile et de l’immigration et modifiant les règlements (UE) 2018/1726, (UE) 2018/1862 et (UE) 2019/816, version du JO L 135 du 22.5.2019, p. 85; modifié en dernier lieu par le règlement (UE) 2021/1150, JO L 249 du 14.7.2021, p. 1.
-[^art_16a-4]: Nouvelle teneur selon l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
+[^art_16a-2]: Règlement (UE) 2019/817 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine des frontières et des visas et modifiant les règlements (CE) n<sup>o</sup> 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 et (UE) 2018/1861 du Parlement européen et du Conseil et les décisions 2004/512/CE et 2008/633/JAI du Conseil, JO L 135 du 22.5.2019, p. 27; modifié en dernier lieu par le règlement (UE) 2024/1356, JO L, 2024/1356, 22.5.2024.
+[^art_16a-3]: Règlement (UE) 2019/818 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine de la coopération policière et judiciaire, de l’asile et de l’immigration et modifiant les règlements (UE) 2018/1726, (UE) 2018/1862 et (UE) 2019/816, JO L 135 du 22.5.2019, p. 85; modifié en dernier lieu par le règlement (UE) 2024/1358, JO L, 2024/1358, 22.5.2024.
+[^art_16a-4]: Nouvelle teneur selon l’annexe 1 ch. 3 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE concernant la reprise du règlement (UE) 2024/1356 établissant le filtrage des ressortissants de pays tiers aux frontières extérieures et modifiant les règlements (CE) n<sup>o</sup> 767/2008, (UE) 2017/2226, (UE) 2018/1240 et (UE) 2019/817, en vigueur depuis le 12 juin 2026 ([RO **2026** 230](https://fedlex.data.admin.ch/eli/oc/2026/230); [FF **2025** 1478](https://fedlex.data.admin.ch/eli/fga/2025/1478)).
 [^art_16a-5]: Introduit par le ch. II de la LF du 16 déc. 2022 (Mesures d’assurance de la qualité pour l’identification biométrique), en vigueur depuis le 15 juin 2025 ([RO **2025** 341](https://fedlex.data.admin.ch/eli/oc/2025/341); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
 
 ### Art. 16*b*[^art_16b-1] Portail de recherche européen <a id="art-16b"></a>
@@ -559,7 +561,7 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 [^art_16b-1]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 ([RO **2025** 347](https://fedlex.data.admin.ch/eli/oc/2025/347); [FF **2020** 7721](https://fedlex.data.admin.ch/eli/fga/2020/2064)).
 [^art_16b-2]: Cf. note de bas de page relative à l’art. 16*a*, al. 1.
 [^art_16b-3]: Cf. note de bas de page relative à l’art. 16*a*, al. 1.
-[^art_16b-4]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_16b-4]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
 
 ### Art. 16*c*[^art_16c-1] Détecteur d’identités multiples <a id="art-16c"></a>
 
@@ -589,7 +591,7 @@ La poursuite et le jugement des infractions visées à l’art. 5*a* relèvent d
 <sup>4</sup> La procédure à suivre lorsque la vérification manuelle révèle l’existence d’identités multiples illicites ou la présence d’une personne dans plusieurs systèmes d’information Schengen/Dublin est prévue respectivement aux art. 32 et 33 des règlements (UE) 2019/817 et (UE) 2019/818.
 
 [^art_16d-1]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 ([RO **2025** 347](https://fedlex.data.admin.ch/eli/oc/2025/347); [FF **2020** 7721](https://fedlex.data.admin.ch/eli/fga/2020/2064)).
-[^art_16d-2]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
+[^art_16d-2]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
 [^art_16d-3]: Cf. note de bas de page relative à l’art. 16*a*, al. 1.
 [^art_16d-4]: Cf. note de bas de page relative à l’art. 16*a*, al. 1.
 
@@ -662,15 +664,15 @@ La responsabilité du traitement des données dans le sBMS, le CIR et le MID est
 - b. les normes informatiques arrêtées par la Confédération pour faciliter l’échange de données.
 
 [^art_17-1]: Nouvelle teneur selon l’annexe 1 ch. 11 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2765](https://fedlex.data.admin.ch/eli/fga/2017/647)).
-[^art_17-2]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_17-2]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 [^art_17-3]: Nouvelle teneur selon l’annexe 1 ch. 11 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1<sup>er</sup> janv. 2024 ([RO **2022** 232](https://fedlex.data.admin.ch/eli/oc/2022/232); [**2023** 650](https://fedlex.data.admin.ch/eli/oc/2023/650); [FF **2017** 2765](https://fedlex.data.admin.ch/eli/fga/2017/647)).
-[^art_17-4]: [RS **128**](https://fedlex.data.admin.ch/eli/cc/2022/232)
-[^art_17-5]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
+[^art_17-4]: [RS **128**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40013)
+[^art_17-5]: [RS **120**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4735)
 [^art_17-6]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1<sup>er</sup> janv. 2023 ([RO **2022** 352](https://fedlex.data.admin.ch/eli/oc/2022/352); [FF **2020** 153](https://fedlex.data.admin.ch/eli/fga/2020/14)).
-[^art_17-7]: [RS **941.42**](https://fedlex.data.admin.ch/eli/cc/2022/352)
+[^art_17-7]: [RS **941.42**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11231)
 [^art_17-8]: Anciennement let. m. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_17-9]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_17-10]: [RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)
+[^art_17-9]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_17-10]: [RS **142.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4878)
 [^art_17-11]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 ([RO **2025** 349](https://fedlex.data.admin.ch/eli/oc/2025/349); [FF **2022** 1449](https://fedlex.data.admin.ch/eli/fga/2022/1449)).
 
 ### Art. 17*a*[^art_17a-1] Index des données sur le terrorisme <a id="art-17a"></a>
@@ -690,10 +692,10 @@ La responsabilité du traitement des données dans le sBMS, le CIR et le MID est
 <sup>3</sup> Il traite les informations recueillies sur la base d’une réponse positive dans l’index des données sur le terrorisme dans les systèmes d’information prévus à cet effet.
 
 [^art_17a-1]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_17a-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
-[^art_17a-3]: [RS **0.351.933.6**](https://fedlex.data.admin.ch/eli/cc/1977/42_42_42)
-[^art_17a-4]: [RS **351.93**](https://fedlex.data.admin.ch/eli/cc/1977/17_17_17)
-[^art_17a-5]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_17a-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
+[^art_17a-3]: [RS **0.351.933.6**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1379)
+[^art_17a-4]: [RS **351.93**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6292)
+[^art_17a-5]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 
 ### Art. 17*b*[^art_17b-1] Communication de données <a id="art-17b"></a>
 
@@ -707,9 +709,9 @@ La responsabilité du traitement des données dans le sBMS, le CIR et le MID est
 <sup>3</sup> La communication de données est saisie dans le système de traitement des données relatives à la coopération policière internationale et intercantonale (art. 12).
 
 [^art_17b-1]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_17b-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_17b-3]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles ([RS **170.512.1**](https://fedlex.data.admin.ch/eli/cc/2015/670)). Il a été tenu compte de cette mod. dans tout le texte.
-[^art_17b-4]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
+[^art_17b-2]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+[^art_17b-3]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles ([RS **170.512.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4976)). Il a été tenu compte de cette mod. dans tout le texte.
+[^art_17b-4]: [RS **120**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4735)
 
 ### Art. 18[^art_18-1] Systèmes de gestion des affaires et des dossiers de fedpol <a id="art-18"></a>
 
@@ -734,9 +736,9 @@ La responsabilité du traitement des données dans le sBMS, le CIR et le MID est
 [^art_18-1]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> juin 2022 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 300](https://fedlex.data.admin.ch/eli/oc/2022/300); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
 [^art_18-2]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2017** 6565](https://fedlex.data.admin.ch/eli/fga/2017/2057)).
 [^art_18-3]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1<sup>er</sup> sept. 2023 ([RO **2021** 565](https://fedlex.data.admin.ch/eli/oc/2021/565); [**2022** 491](https://fedlex.data.admin.ch/eli/oc/2022/491); [FF **2019** 4541](https://fedlex.data.admin.ch/eli/fga/2019/1718)).
-[^art_18-4]: [RS **120**](https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546)
-[^art_18-5]: [RS **142.20**](https://fedlex.data.admin.ch/eli/cc/2007/758)
-[^art_18-6]: [RS **351.1**](https://fedlex.data.admin.ch/eli/cc/1982/846_846_846)
+[^art_18-4]: [RS **120**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4735)
+[^art_18-5]: [RS **142.20**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4851)
+[^art_18-6]: [RS **351.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6277)
 
 ## Section 4 Dispositions finales
 
@@ -807,9 +809,9 @@ Les accords d’association à Schengen comprennent les accords suivants:
 - e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^accords_d_association_à_schengen-5];
 - f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^accords_d_association_à_schengen-6].
 
-[^accords_d_association_à_schengen-1]: [RS **0.362.31**](https://fedlex.data.admin.ch/eli/cc/2008/113)
-[^accords_d_association_à_schengen-2]: [RS **0.362.1**](https://fedlex.data.admin.ch/eli/cc/2008/117)
-[^accords_d_association_à_schengen-3]: [RS **0.362.11**](https://fedlex.data.admin.ch/eli/cc/2012/283)
-[^accords_d_association_à_schengen-4]: [RS **0.362.32**](https://fedlex.data.admin.ch/eli/cc/2008/116)
-[^accords_d_association_à_schengen-5]: [RS **0.362.33**](https://fedlex.data.admin.ch/eli/cc/2008/114)
-[^accords_d_association_à_schengen-6]: [RS **0.362.311**](https://fedlex.data.admin.ch/eli/cc/2011/205)
+[^accords_d_association_à_schengen-1]: [RS **0.362.31**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1513)
+[^accords_d_association_à_schengen-2]: [RS **0.362.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1508)
+[^accords_d_association_à_schengen-3]: [RS **0.362.11**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1509)
+[^accords_d_association_à_schengen-4]: [RS **0.362.32**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1519)
+[^accords_d_association_à_schengen-5]: [RS **0.362.33**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1520)
+[^accords_d_association_à_schengen-6]: [RS **0.362.311**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/1514)
