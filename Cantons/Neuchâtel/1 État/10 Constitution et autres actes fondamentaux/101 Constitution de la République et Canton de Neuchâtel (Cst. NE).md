@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2024-11-24"
+version_date: "2026-06-14"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -369,9 +369,7 @@ CHAPITRE 2
 
 ## Buts et mandats sociaux
 
-### Formation, travail, logement, protection sociale, famille
-
-#### Art. 34 <a id="art-34"></a>
+### Art. 34[^art_34-1] <a id="art-34"></a>
 
 <sup>1</sup> Dans les limites de leurs compétences et en complément de l'initiative et de la responsabilité des autres collectivités et des particuliers, l'Etat et les communes prennent des mesures permettant à toute personne:
 
@@ -381,6 +379,10 @@ CHAPITRE 2
 - d) de bénéficier de l’aide nécessaire lorsqu’elle se trouve dans le besoin notamment pour raison d’âge, de maladie ou de déficience physique, mentale ou psychique.
 
 <sup>2</sup> L’Etat et les communes tiennent compte des intérêts de la famille. Ils veillent en particulier à la création de conditions qui favorisent la maternité et la paternité et qui permettent notamment de concilier la vie familiale et la vie professionnelle.
+
+<sup>3</sup> L’Etat et les communes veillent à favoriser la participation, l’autonomie, la qualité de vie et le respect de la personnalité des aînées et des aînés.
+
+[^art_34-1]: Teneur selon D accepté en votation populaire du 14 juin 2026; promulgué le 19 août 2026 (FO 2026 N° 8) avec effet au jour de son acceptation par le peuple  
 
 ### Salaire minimum
 
@@ -418,11 +420,13 @@ TITRE III
 
 <sup>2</sup> La loi peut prévoir une procédure qui permette à la personne interdite d’obtenir, en prouvant qu’elle est capable de discernement, sa réintégration dans le corps électoral.
 
-### Election du Grand Conseil et du
+### Election du Grand Conseil et du Conseil d’Etat
 
 #### Art. 38 <a id="art-38"></a>
 
 Les électrices et les électeurs élisent les membres du Grand Conseil et les membres du Conseil d’Etat.
+
+### Election de la députation au Conseil des Etats suisse
 
 #### Art. 39[^art_39-1] <a id="art-39"></a>
 
@@ -566,15 +570,13 @@ La loi peut prévoir la destitution des membres du Conseil d'Etat et des autorit
 
 #### Art. 51 <a id="art-51"></a>
 
-Les autorités cantonales sont tenues de donner au public des informations suffisantes sur leurs activités.
-
-CHAPITRE 2
+Les autorités cantonales sont tenues de donner au public des informations suffisantes sur leurs activités. CHAPITRE 2
 
 ## Le Grand Conseil
 
 ## A. Composition
 
-### Nombre de membres et mode
+### Nombre de membres et mode d’élection
 
 #### Art. 52[^art_52-1] <a id="art-52"></a>
 
@@ -636,6 +638,8 @@ Le Grand Conseil adopte les lois.
 
 Le Grand Conseil exerce les compétences de planification que la loi lui attribue.
 
+### Haute surveillance
+
 #### Art. 59[^art_59-1] <a id="art-59"></a>
 
 <sup>1</sup> Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil d’Etat et de l’administration.
@@ -678,8 +682,6 @@ Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptio
 <sup>2</sup> Le Grand Conseil se réunit également à la demande de trente de ses membres ou à l’invitation du Conseil d’Etat.
 
 [^art_62-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois dès l’ouverture de la législature 2021-2025 
-
-### Organes
 
 #### Art. 63[^art_63-1] <a id="art-63"></a>
 
@@ -772,6 +774,8 @@ Le Conseil d’Etat conduit la politique du canton, sous la réserve des compét
 
 Le Conseil d’Etat veille à la bonne application du droit cantonal ainsi qu’à celle du droit fédéral dans la mesure où elle incombe au canton.
 
+### Surveillance sur les communes
+
 #### Art. 73 <a id="art-73"></a>
 
 Le Conseil d’Etat exerce la surveillance sur les communes.
@@ -822,9 +826,7 @@ Le Conseil d’Etat:
 
 #### Art. 78 <a id="art-78"></a>
 
-La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses compétences. Elle est dirigée par une chancelière ou un chancelier d’Etat, nommé par le Conseil d’Etat.
-
-CHAPITRE 4
+La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses compétences. Elle est dirigée par une chancelière ou un chancelier d’Etat, nommé par le Conseil d’Etat. CHAPITRE 4
 
 ## Rapports entre le Grand Conseil et le Conseil d’Etat
 
@@ -898,7 +900,9 @@ Les audiences des tribunaux sont publiques. Les jugements doivent être motivés
 
 #### Art. 86 <a id="art-86"></a>
 
-Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils n’appliquent pas les dispositions législatives ou réglementaires qui sont contraires à un droit supérieur. Sont réservées les règles du droit fédéral relatives à l’application des lois fédérales. TITRE V[^art_86-1]
+Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils n’appliquent pas les dispositions législatives ou réglementaires qui sont contraires à un droit supérieur. Sont réservées les règles du droit fédéral relatives à l’application des lois fédérales.
+
+TITRE V[^art_86-1]
 
 [^art_86-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
@@ -958,6 +962,8 @@ CHAPITRE 2[^art_88-2]
 <sup>2</sup> La collaboration peut être imposée dans certains domaines, lorsqu’elle est nécessaire à l'accomplissement des tâches des communes.
 
 <sup>3</sup> Dans son fonctionnement, la collaboration intercommunale doit ménager les procédures démocratiques.
+
+### Pouvoir fiscal et péréquation financière intercommunale
 
 #### Art. 93 <a id="art-93"></a>
 
@@ -1080,7 +1086,9 @@ Toute révision, totale ou partielle, de la Constitution fait l’objet de deux 
 
 #### Art. 104 <a id="art-104"></a>
 
-Dans tous les cas, la nouvelle Constitution ou la partie révisée de la Constitution ne peut entrer en vigueur que si elle a été acceptée, en vote populaire, par la majorité des électrices et des électeurs qui se sont prononcés. TITRE VIII
+Dans tous les cas, la nouvelle Constitution ou la partie révisée de la Constitution ne peut entrer en vigueur que si elle a été acceptée, en vote populaire, par la majorité des électrices et des électeurs qui se sont prononcés.
+
+TITRE VIII
 
 ## Dispositions finales
 
