@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.161](916.161%20Ordonnance%20sur%20les%20produits%20phytosanitaires%20%28OPPh%29.md) | Ordonnance du 20 août 2025 sur les produits phytosanitaires (OPPh) | OPPh | 2025-12-01 | 2025-12-01 ([RO 2025 565](https://fedlex.data.admin.ch/eli/oc/2025/565)) |
+| [916.161](916.161%20Ordonnance%20sur%20les%20produits%20phytosanitaires%20%28OPPh%29.md) | Ordonnance du 20 août 2025 sur les produits phytosanitaires (OPPh) | OPPh | 2025-12-01 | 2026-06-15 ([RO 2026 205](https://fedlex.data.admin.ch/eli/oc/2026/205)) |
