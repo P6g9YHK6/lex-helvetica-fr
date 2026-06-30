@@ -4,15 +4,13 @@ nr: "B 1 20"
 title: "Loi concernant le traitement et la retraite des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat"
 short: "LTRCE"
 link: "https://www.lexfind.ch/fe/de/tol/30910"
-version_date: "2022-12-10"
+version_date: "2026-07-01"
 type: "Loi"
 in_force_since: "1989-11-11"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi concernant le traitement et la retraite des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat (LTRCE) 
+# Loi concernant le traitement et la retraite des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat (LTRCE) 
 
 du 13 octobre 2022
 
@@ -48,43 +46,15 @@ Les indemnités touchées par les membres du Conseil d’Etat à raison de leur 
 
 ## Chapitre II Prévoyance professionnelle
 
-### Art. 6 Institution de prévoyance <a id="art-6"></a>
+### Art. 6<sup>(1)</sup> Institution de prévoyance <a id="art-6"></a>
 
-<sup>1</sup> Les membres du Conseil d’Etat et la chancelière ou le chancelier d’Etat sont assurés pendant la durée de l’exercice de leur fonction auprès d’une institution de prévoyance qui participe à l’application du régime de l’assurance obligatoire prévue par la loi fédérale.
-
-<sup>2</sup> Les membres du Conseil d’Etat et la chancelière ou le chancelier d’Etat sont assurés selon un plan en primauté des cotisations.
-
-<sup>3</sup> Le Conseil d’Etat choisit l’institution de prévoyance auprès de laquelle les membres du Conseil d’Etat et la chancelière ou le chancelier d’Etat sont assurés dans le respect des exigences de la loi fédérale, à l’exclusion de la Caisse de prévoyance de l’Etat de Genève (CPEG).
+Les membres du Conseil d’Etat et la chancelière ou le chancelier d’Etat sont assurés auprès de la Caisse de prévoyance de l’Etat de Genève pendant la durée de l’exercice de leur fonction dans un plan spécial en primauté des cotisations.
 
 ### Art. 7 Traitement déterminant <a id="art-7"></a>
 
 Le traitement déterminant est égal au traitement défini à l’article 2, alinéa 1, respectivement à l’article 5, alinéa 1.
 
-### Art. 8 Traitement assuré <a id="art-8"></a>
-
-<sup>1</sup> Le traitement assuré sert de base pour le calcul des cotisations et des prestations des membres salariés et de l’employeur.
-
-<sup>2</sup> Le traitement assuré correspond au traitement déterminant, moins une déduction de coordination avec l’assurance fédérale vieillesse et survivants (ci-après : AVS).
-
-<sup>3</sup> La détermination du traitement assuré se fait sur une base annuelle ou par période de paie.
-
-### Art. 9 Déduction de coordination <a id="art-9"></a>
-
-<sup>1</sup> La déduction de coordination est égale à la moitié de la rente AVS maximale complète à laquelle s’ajoutent les 8,5% du traitement déterminant ramené à un taux d’activité de 100%. Toutefois, la déduction de coordination ne dépasse pas les 87,5% de la rente AVS maximale complète.
-
-<sup>2</sup> La déduction de coordination est multipliée par le taux d’activité effectif.
-
-### Art. 10 Cotisations annuelles <a id="art-10"></a>
-
-<sup>1</sup> Le montant des bonifications de vieillesse est fixé à 25% du traitement assuré.
-
-<sup>2</sup> Les bonifications de vieillesse sont à la charge des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
-
-<sup>3</sup> Les cotisations de risque et de frais sont à la charge des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
-
-### Art. 11 Règlement de prévoyance <a id="art-11"></a>
-
-Pour le surplus, les dispositions réglementaires de l’institution de prévoyance auprès de laquelle les membres du Conseil d’Etat et la chancelière ou le chancelier d’Etat sont assurés s’appliquent.
+### [Art. 8, 9, 10, 11]<sup>(1)</sup> <a id="art-8"></a> <a id="art-9"></a> <a id="art-10"></a> <a id="art-11"></a>
 
 ## Chapitre III Prestations de fin de l’exercice de la fonction
 
@@ -193,4 +163,6 @@ Les pensions dont s’acquitte la Caisse de prévoyance ou l’Etat de Genève e
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur B 1 20 L concernant le traitement et la 13.10.2022 10.12.2022 retraite des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat 
 
-Modification :  néant
+Modifications :
+
+- 1. n.t. : 6; a. : 8, 9, 10, 11 13.02.2026 01.07.2026
