@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [921.11](921.11%20Loi%20sur%20les%20for%C3%AAts.md) | Loi sur les forêts |  | 2004-02-01 | 2016-01-01 |
-| [921.111](921.111%20D%C3%A9cret%20sur%20les%20for%C3%AAts.md) | Décret sur les forêts |  | 1999-01-01 | 2015-08-01 |
+| [921.11](921.11%20Loi%20sur%20les%20for%C3%AAts.md) | Loi sur les forêts |  | 2004-02-01 | 2026-07-01 |
+| [921.111](921.111%20D%C3%A9cret%20sur%20les%20for%C3%AAts.md) | Décret sur les forêts |  | 1999-01-01 | 2026-07-01 |
 | [921.111.1](921.111.1%20Ordonnance%20sur%20les%20for%C3%AAts.md) | Ordonnance sur les forêts |  | 2000-08-01 | 2022-05-03 |
 | [921.145](921.145%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20des%20mesures%20sp%C3%A9ciales%20en%20faveur%20de%20la%20protection%20des%20for%C3%AAts.md) | Arrêté définissant des mesures spéciales en faveur de la protection des forêts |  | 1984-02-14 | 1984-02-14 |
 | [921.473.1](921.473.1%20Prescriptions%20de%20service%20pour%20les%20ing%C3%A9nieurs%20forestiers%20d%E2%80%99arrondissement.md) | Prescriptions de service pour les ingénieurs forestiers d’arrondissement |  | 1983-02-01 | 1983-02-01 |
