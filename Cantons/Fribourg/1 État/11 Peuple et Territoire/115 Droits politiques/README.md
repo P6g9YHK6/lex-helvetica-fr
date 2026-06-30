@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [115.1](115.1%20Loi%20sur%20l%27exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l'exercice des droits politiques | LEDP | 2001-08-01 | 2024-01-01 ([FR 2023_083](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9193/pdf_file)) |
+| [115.1](115.1%20Loi%20sur%20l%27exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l'exercice des droits politiques | LEDP | 2001-08-01 | 2026-07-01 ([FR 2025_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10939/pdf_file)) |
 | [115.11](115.11%20R%C3%A8glement%20sur%20l%27exercice%20des%20droits%20politiques%20%28REDP%29.md) | Règlement sur l'exercice des droits politiques | REDP | 2001-08-01 | 2024-12-01 ([FR 2024_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10791/pdf_file)) |
 | [115.5](115.5%20Loi%20sur%20le%20financement%20de%20la%20politique%20%28LFiPol%29.md) | Loi sur le financement de la politique | LFiPol | 2021-01-01 | 2023-06-01 ([FR 2023_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9027/pdf_file)) |
 | [115.51](115.51%20Ordonnance%20sur%20le%20financement%20de%20la%20politique%20%28OFiPol%29.md) | Ordonnance sur le financement de la politique | OFiPol | 2025-03-01 | 2025-03-01 ([FR 2025_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10901/pdf_file)) |
