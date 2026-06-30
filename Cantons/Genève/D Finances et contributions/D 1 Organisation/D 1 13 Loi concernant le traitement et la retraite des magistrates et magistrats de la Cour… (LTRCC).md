@@ -4,15 +4,13 @@ nr: "D 1 13"
 title: "Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes"
 short: "LTRCC"
 link: "https://www.lexfind.ch/fe/de/tol/31789"
-version_date: "2023-04-29"
+version_date: "2026-07-01"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes (LTRCC) 
+# Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes (LTRCC) 
 
 du 3 mars 2023
 
@@ -38,43 +36,15 @@ La Cour des comptes fixe le montant des indemnités dues aux magistrates et magi
 
 ## Chapitre II Prévoyance professionnelle
 
-### Art. 4 Institution de prévoyance <a id="art-4"></a>
+### Art. 4<sup>(1)</sup> Institution de prévoyance <a id="art-4"></a>
 
-<sup>1</sup> Les magistrates et magistrats titulaires de la Cour des comptes sont assurés pendant la durée de l’exercice de leur fonction auprès d’une institution de prévoyance qui participe à l’application du régime de l’assurance obligatoire prévue par la loi fédérale.
-
-<sup>2</sup> Les magistrates et magistrats titulaires de la Cour des comptes sont assurés selon un plan en primauté des cotisations.
-
-<sup>3</sup> Après concertation avec le Conseil d’Etat, la Cour des comptes choisit l’institution de prévoyance auprès de laquelle les magistrates et magistrats titulaires de la Cour des comptes sont assurés, dans le respect des exigences de la loi fédérale, à l’exclusion de la Caisse de prévoyance de l’Etat de Genève (CPEG).
+Les magistrates et magistrats titulaires de la Cour des comptes sont assurés auprès de la Caisse de prévoyance de l’Etat de Genève pendant la durée de l’exercice de leur fonction dans un plan spécial en primauté des cotisations.
 
 ### Art. 5 Traitement déterminant <a id="art-5"></a>
 
 Le traitement déterminant est égal au traitement défini à l’article 2, alinéa 1.
 
-### Art. 6 Traitement assuré <a id="art-6"></a>
-
-<sup>1</sup> Le traitement assuré sert de base pour le calcul des cotisations et des prestations des membres salariés et de l’employeur.
-
-<sup>2</sup> Le traitement assuré correspond au traitement déterminant, moins une déduction de coordination avec l’assurance fédérale vieillesse et survivants (ci-après : AVS).
-
-<sup>3</sup> La détermination du traitement assuré se fait sur une base annuelle ou par période de paie.
-
-### Art. 7 Déduction de coordination <a id="art-7"></a>
-
-<sup>1</sup> La déduction de coordination est égale à la moitié de la rente AVS maximale complète à laquelle s’ajoutent les 8,5% du traitement déterminant ramené à un taux d’activité de 100%. Toutefois, la déduction de coordination ne dépasse pas les 87,5% de la rente AVS maximale complète.
-
-<sup>2</sup> La déduction de coordination est multipliée par le taux d’activité effectif.
-
-### Art. 8 Cotisations annuelles <a id="art-8"></a>
-
-<sup>1</sup> Le montant des bonifications de vieillesse est fixé à 25% du traitement assuré.
-
-<sup>2</sup> Les bonifications de vieillesse sont à la charge des magistrates et magistrats titulaires de la Cour des comptes à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
-
-<sup>3</sup> Les cotisations de risque et de frais sont à la charge des magistrates et magistrats titulaires de la Cour des comptes à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
-
-### Art. 9 Règlement de prévoyance <a id="art-9"></a>
-
-Pour le surplus, les dispositions réglementaires de l’institution de prévoyance auprès de laquelle les magistrates et magistrats titulaires de la Cour des comptes sont assurés s’appliquent.
+### [Art. 6, 7, 8, 9]<sup>(1)</sup> <a id="art-6"></a> <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a>
 
 ## Chapitre III Prestations de fin de l’exercice de la fonction
 
@@ -164,4 +134,4 @@ Les pensions dont s’acquitte la Caisse de prévoyance ou l’Etat de Genève e
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur D 1 13 L concernant le traitement et la 03.03.2023 29.04.2023 retraite des magistrates et magistrats de la Cour des comptes 
 
-Modification :  néant
+Modifications : 1. n.t. : 4; a. : 6, 7, 8, 9 13.02.2026 01.07.2026
