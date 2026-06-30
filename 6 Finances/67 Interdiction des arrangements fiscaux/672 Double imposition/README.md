@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
+![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
 
 ## Actes
 
@@ -15,7 +15,6 @@
 | [672.201.3](672.201.3%20Ordonnance%202%20relative%20%C3%A0%20l%27imputation%20forfaitaire%20d%27imp%C3%B4t.md) | Ordonnance 2 du 12 février 1973 relative à l'imputation forfaitaire d'impôt |  | 1973-03-01 | 1982-01-01 ([RO 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
 | [672.203](672.203%20Ordonnance%20sur%20le%20d%C3%A9gr%C3%A8vement%20des%20dividendes%20suisses%20pay%C3%A9s%20dans%20les%20cas%20de%20participations%E2%80%A6.md) | Ordonnance du 22 décembre 2004 sur le dégrèvement des dividendes suisses payés dans les cas de participations importantes détenues par des sociétés étrangères |  | 2005-01-01 | 2023-01-01 ([RO 2022 307](https://fedlex.data.admin.ch/eli/oc/2022/307)) |
 | [672.3](672.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20reconnaissance%20d%27accords%20entre%20institutions%20priv%C3%A9es%20destin%C3%A9s%20%C3%A0%20%C3%A9viter%E2%80%A6.md) | Loi fédérale du 17 juin 2011 sur la reconnaissance d'accords entre institutions privées destinés à éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune |  | 2011-11-15 | 2011-11-15 ([RO 2011 4797](https://fedlex.data.admin.ch/eli/oc/2011/685)) |
-| [672.4](672.4%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20internationale%20%C3%A0%20la%20source%20%28LISint%29.md) | Loi fédérale du 15 juin 2012 sur l'imposition internationale à la source (LISint) | LISint | 2012-12-20 | 2016-01-01 ([RO 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
 | [672.45](672.45%20Ordonnance%20du%20DFF%20sur%20l%27int%C3%A9r%C3%AAt%20moratoire%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20%C3%A0%20la%20source.md) | Ordonnance du DFF du 10 décembre 2012 sur l'intérêt moratoire en matière d'impôt à la source |  | 2012-12-20 | 2012-12-20 ([RO 2013 45](https://fedlex.data.admin.ch/eli/oc/2013/7)) |
 | [672.911.81](672.911.81%20Ordonnance%20relative%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20conclue%20avec%20l%27Afrique%20du%20Sud.md) | Ordonnance du 14 novembre 2007 relative à la convention contre les doubles impositions conclue entre la Suisse et l'Afrique du Sud |  | 2009-01-27 | 2022-01-01 ([RO 2021 704](https://fedlex.data.admin.ch/eli/oc/2021/704)) |
 | [672.913.6](672.913.6%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20l%27Allemagne%20contre%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la Convention entre la Suisse et l'Allemagne contre les doubles impositions en matière d'impôts sur le revenu et sur la fortune |  | 2011-12-21 | 2011-12-21 ([RO 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
