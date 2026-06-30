@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20250101/fr"
-version_date: "2025-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20260701/fr"
+version_date: "2026-07-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (CPC)
 
-du 19 décembre 2008 (État le 1<sup>er</sup> janvier 2025)
+du 19 décembre 2008 (État le 1<sup>er</sup> juillet 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -2404,9 +2404,11 @@ La procédure sommaire s’applique:
 
 - a. aux cas prévus par la loi;
 - b. aux cas clairs;
-- c. à la mise à ban;
+- c.[^art_248-1] à la mise à ban générale et à l’injonction;
 - d. aux mesures provisionnelles;
 - e. à la juridiction gracieuse.
+
+[^art_248-1]: Nouvelle teneur selon le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1<sup>er</sup> juil. 2026 ([RO **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
 
 ##### Art. 249 Code civil <a id="art-249"></a>
 
@@ -2590,9 +2592,15 @@ Le tribunal établit les faits d’office:
 
 <sup>3</sup> Le tribunal n’entre pas en matière sur la requête lorsque cette procédure ne peut pas être appliquée.
 
-#### Chapitre 4 Mise à ban générale
+#### Chapitre 4 Mise à ban générale et injonction[^chapitre_4_mise_à_ban_générale_et_injonc-1]
 
-##### Art. 258 Principe <a id="art-258"></a>
+[^chapitre_4_mise_à_ban_générale_et_injonc-1]: Nouvelle teneur selon le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1<sup>er</sup> juil. 2026 ([RO **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+##### Section 1 Mise à ban générale[^section_1_mise_à_ban_générale-1]
+
+[^section_1_mise_à_ban_générale-1]: Introduit par le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1<sup>er</sup> juil. 2026 ([RO **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 258 Principe <a id="art-258"></a>
 
 <sup>1</sup> Le titulaire d’un droit réel sur un immeuble peut exiger du tribunal qu’il interdise tout trouble de la possession et qu’une infraction soit, sur plainte, punie d’une amende de 2000 francs au plus.[^art_258-1] L’interdiction peut être temporaire ou de durée indéterminée.
 
@@ -2600,15 +2608,35 @@ Le tribunal établit les faits d’office:
 
 [^art_258-1]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2015 (Représentation professionnelle dans une procédure d’exécution forcée), en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 3643](https://fedlex.data.admin.ch/eli/oc/2016/612); [FF **2014** 8505](https://fedlex.data.admin.ch/eli/fga/2014/1878)).
 
-##### Art. 259 Avis <a id="art-259"></a>
+###### Art. 259 Avis <a id="art-259"></a>
 
 La mise à ban est publiée et placée de manière bien visible sur l’immeuble.
 
-##### Art. 260 Opposition <a id="art-260"></a>
+###### Art. 260 Opposition <a id="art-260"></a>
 
 <sup>1</sup> La mise à ban peut être contestée par le dépôt d’une opposition au tribunal dans les 30 jours à compter du jour où l’avis est publié et placé sur l’immeuble. L’opposition ne doit pas être motivée.
 
 <sup>2</sup> L’opposition rend la mise à ban caduque envers la personne qui s’est opposée. Pour faire valider la mise à ban, le requérant doit intenter une action devant le tribunal.
+
+##### Section 2[^section_2_injonction-1] Injonction
+
+[^section_2_injonction-1]: Introduite par le ch. II de la LF du 20 juin 2025 (Protection contre les atteintes à la possession d’un immeuble), en vigueur depuis le 1<sup>er</sup> juil. 2026 ([RO **2026** 16](https://fedlex.data.admin.ch/eli/oc/2026/16); [FF **2024** 116](https://fedlex.data.admin.ch/eli/fga/2024/116)).
+
+###### Art. 260*a* Principe <a id="art-260a"></a>
+
+<sup>1</sup> Lorsque la possession d’un immeuble est troublée ou usurpée illicitement, le possesseur peut exiger du tribunal qu’il ordonne, envers un cercle indéterminé de personnes, la cessation du trouble ou la restitution et les mesures qui s’imposent pour l’affichage de l’injonction sur l’immeuble et pour l’exécution par l’autorité compétente.
+
+<sup>2</sup> Le requérant doit apporter la preuve de sa possession et rendre vraisemblable le trouble ou l’usurpation illicite.
+
+<sup>3</sup> Le tribunal statue immédiatement, dans les cinq jours au plus tard.
+
+<sup>4</sup> Il peut, sur demande, ordonner l’exécution anticipée de l’injonction. Au besoin, il ordonne des mesures conservatoires ou la fourniture de sûretés.
+
+###### Art. 260*b* Avis et opposition <a id="art-260b"></a>
+
+<sup>1</sup> Pour l’avis et l’opposition, les art. 259 et 260 sont applicables par analogie. L’opposition doit toutefois être déposée dans un délai de dix jours et doit être motivée.
+
+<sup>2</sup> L’opposition ne doit pas être motivée lorsque l’exécution anticipée a été ordonnée. L’injonction continue de déployer ses effets à l’encontre de l’opposant. Le tribunal impartit à l’opposant un délai de dix jours pour agir.
 
 #### Chapitre 5 Mesures provisionnelles et mémoire préventif
 
@@ -3945,7 +3973,7 @@ Le recours est recevable pour:
 
 ##### Art. 393 Motifs de recours <a id="art-393"></a>
 
-Les motifs suivant sont recevables:
+Les motifs suivants sont recevables:
 
 - a. l’arbitre unique a été irrégulièrement désigné ou le tribunal arbitral irrégulièrement composé;
 - b. le tribunal arbitral s’est déclaré à tort compétent ou incompétent;
