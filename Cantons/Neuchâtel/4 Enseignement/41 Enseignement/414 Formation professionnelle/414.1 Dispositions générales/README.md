@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [414.10](414.10%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-08-15 | 2026-01-01 |
+| [414.10](414.10%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-08-15 | 2026-07-01 |
 | [414.11](414.11%20D%C3%A9cret%20portant%20sur%20les%20%C3%A9tablissements%20scolaires%20de%20la%20formation%20professionnelle.md) | Décret portant sur les établissements scolaires de la formation professionnelle |  | 2005-08-15 | 2023-12-01 |
 | [414.110](414.110%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle.md) | Règlement d'application de la loi sur la formation professionnelle |  | 2005-01-01 | 2026-01-01 |
 | [414.110.01](414.110.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20du%20Centre%20de%20formation%20professionnelle%20neuch%C3%A2telois%20%28RG-CPNE%29.md) | Règlement général du Centre de formation professionnelle neuchâtelois | RG-CPNE | 2007-08-20 | 2026-01-01 |
