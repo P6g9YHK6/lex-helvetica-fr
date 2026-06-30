@@ -2,16 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [215.411](215.411%20R%C3%A8glement%20sur%20le%20registre%20foncier%20%28RRF%29.md) | Règlement sur le registre foncier | RRF | 2004-06-28 | 2026-05-01 |
-| [215.411.3](215.411.3%20R%C3%A8glement%20sur%20l%27%C3%A9puration%20syst%C3%A9matique%20des%20servitudes%20au%20registre%20foncier.md) | Règlement sur l'épuration systématique des servitudes au registre foncier |  | 1993-12-22 | 2018-01-01 |
-| [215.411.4](215.411.4%20R%C3%A8glement%20concernant%20l%27introduction%20du%20registre%20foncier%20f%C3%A9d%C3%A9ral%20%28RI-RFF%29.md) | Règlement concernant l'introduction du registre foncier fédéral | RI-RFF | 1999-01-01 | 2026-01-01 |
-| [215.411.40](215.411.40%20R%C3%A8glement%20concernant%20la%20tenue%20du%20registre%20foncier%20par%20traitement%20informatique.md) | Règlement concernant la tenue du registre foncier par traitement informatique |  | 2005-02-01 | 2018-01-01 |
 | [215.411.6](215.411.6%20Loi%20concernant%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier%20%28LERF%29.md) | Loi concernant le tarif des émoluments du registre foncier | LERF | 2005-05-31 | 2026-01-01 |
 | [215.411.60](215.411.60%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20%C3%A9moluments%20fixes%20du%20registre%20foncier.md) | Arrêté concernant le tarif des émoluments fixes du registre foncier |  | 2005-02-01 | 2015-10-19 |
 | [215.411.8](215.411.8%20Arr%C3%AAt%C3%A9%20concernant%20la%20publication%20des%20acquisitions%20immobili%C3%A8res.md) | Arrêté concernant la publication des acquisitions immobilières |  | 2005-02-01 | 2015-10-19 |
