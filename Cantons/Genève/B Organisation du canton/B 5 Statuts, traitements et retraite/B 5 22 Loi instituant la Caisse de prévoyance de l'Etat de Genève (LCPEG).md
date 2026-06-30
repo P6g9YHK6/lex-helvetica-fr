@@ -4,7 +4,7 @@ nr: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 short: "LCPEG"
 link: "https://www.lexfind.ch/fe/de/tol/31923"
-version_date: "2023-08-29"
+version_date: "2026-07-01"
 type: "Loi"
 in_force_since: "2013-03-23"
 source_format: "pdf"
@@ -24,11 +24,13 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi règle la création et l'organisation de la Caisse de prévoyance de l'Etat de Genève (ci-après : la Caisse) et définit les tâches et les compétences de celle-ci.
 
-### Art. 2 Forme juridique et siège <a id="art-2"></a>
+### Art. 2 Forme juridique, structure et siège<sup>(8)</sup> <a id="art-2"></a>
 
-<sup>1</sup> La Caisse est un établissement de droit public du canton de Genève.
+<sup>1</sup> Caisse est un établissement de droit public du canton de Genève doté de la personnalité juridique.<sup>(8)</sup>
 
-<sup>2</sup> Le siège et l'administration de la Caisse sont dans le canton de Genève.
+<sup>2</sup> La Caisse est organisée sous la forme d’une institution de prévoyance collective qui comprend des œuvres de prévoyance internes, financièrement, techniquement et comptablement indépendantes.<sup>(8)</sup>
+
+<sup>3</sup> Le siège et l'administration de la Caisse sont dans le canton de Genève.<sup>(8)</sup>
 
 ### Art. 3 Surveillance et inscription <a id="art-3"></a>
 
@@ -38,7 +40,7 @@ La présente loi règle la création et l'organisation de la Caisse de prévoyan
 
 ### Art. 4 But <a id="art-4"></a>
 
-<sup>1</sup> La Caisse a pour but d'assurer le personnel de l'Etat de Genève ainsi que des autres employeurs affiliés contre les conséquences économiques de la retraite, de l'invalidité et du décès.
+<sup>1</sup> La Caisse a pour but d’assurer le personnel de l’Etat de Genève ainsi que des autres employeurs affiliés, les membres du Conseil d’Etat, la chancelière ou le chancelier d’Etat, les magistrates et magistrats titulaires de la Cour des comptes, contre les conséquences économiques de la retraite, de l’invalidité et du décès.<sup>(8)</sup>
 
 <sup>2</sup> La Caisse peut assumer la gestion d'institutions de prévoyance de droit public, moyennant un contrat et un tarif approuvés par le Conseil d'Etat.
 
@@ -50,9 +52,11 @@ La présente loi règle la création et l'organisation de la Caisse de prévoyan
 
 <sup>2</sup> Elle fournit des prestations conformément à la présente loi et à ses règlements, mais au moins les prestations prévues par la loi fédérale.
 
-### Art. 6 Type de plan <a id="art-6"></a>
+### Art. 6<sup>(8)</sup> Types de plans <a id="art-6"></a>
 
-La Caisse applique un plan principal en primauté des prestations.
+<sup>1</sup> La Caisse applique un plan principal en primauté des prestations (ci-après : plan principal).
+
+<sup>2</sup> Elle applique également un plan d’épargne spécial en primauté des cotisations qui est exclusivement dédié à l’assurance des membres du Conseil d’Etat, de la chancelière ou du chancelier d’Etat et des magistrates et magistrats titulaires de la Cour des comptes (ci-après : plan spécial).
 
 ## Chapitre II Employeurs et garantie
 
@@ -90,7 +94,7 @@ Les employeurs affiliés sont :
 
 ### Art. 10 Liquidation partielle <a id="art-10"></a>
 
-<sup>1</sup> La Caisse établit un règlement de liquidation partielle, approuvé par l’autorité de surveillance.
+<sup>1</sup> La Caisse établit un règlement de liquidation partielle du plan principal, approuvé par l’autorité de surveillance.<sup>(8)</sup>
 
 <sup>2</sup> Ce règlement fixe les obligations de financement du découvert actuariel en capitalisation intégrale par l'employeur, lors de la liquidation partielle, notamment en cas de fin d'affiliation d'une institution externe.
 
@@ -98,11 +102,13 @@ Les employeurs affiliés sont :
 
 <sup>4</sup> Les réserves de cotisations de chaque employeur sont individualisées, de sorte que seule la réserve de cotisation de l'employeur concerné est prise en compte en cas de liquidation partielle.
 
+<sup>5</sup> La Caisse établit également un règlement de liquidation partielle du plan spécial, approuvé par l’autorité de surveillance.<sup>(8)</sup>
+
 ## Chapitre III Assurés et ayants droit
 
 ### Art. 11 Assurance des membres salariés <a id="art-11"></a>
 
-<sup>1</sup> L'assurance par la Caisse est obligatoire pour tous les membres salariés du personnel des employeurs affiliés.
+<sup>1</sup> L’assurance par la Caisse est obligatoire pour tous les membres salariés du personnel des employeurs affiliés, les membres du Conseil d’Etat, la chancelière ou le chancelier d’Etat, ainsi que les magistrates et magistrats titulaires de la Cour des comptes.<sup>(8)</sup>
 
 <sup>2</sup> La loi ou le règlement de la Caisse définit les catégories de personnes qui, pour des motifs particuliers, sont admises ou exclues de l'assurance, notamment en raison d'un engagement pour une durée limitée dans le temps.
 
@@ -139,7 +145,7 @@ Les retraités et les invalides ont la qualité de membres pensionnés.
 
 ### Art. 15 Traitement déterminant <a id="art-15"></a>
 
-<sup>1</sup> Le traitement déterminant est égal au traitement légal annuel défini dans l'échelle des traitements des membres du personnel de l'Etat, compte tenu du taux d'activité.
+<sup>1</sup> Le traitement déterminant du plan principal est égal au traitement légal annuel défini dans l’échelle des traitements des membres du personnel de l’Etat, compte tenu du taux d’activité.<sup>(8)</sup>
 
 <sup>2</sup> En cas de multiactivité du membre salarié, le traitement déterminant correspond à la somme des traitements déterminants annoncés pour chaque activité.
 
@@ -323,6 +329,10 @@ La Caisse est tenue d’atteindre un taux de couverture d'au minimum :
 
 <sup>7</sup> Tant que le taux de couverture de 80% n’est pas atteint, toute baisse des cotisations est effectuée au seul bénéfice de la cotisation employeur. Dans ce cas, l’alinéa 5 ne s’applique pas.<sup>(3)</sup>
 
+#### Art. 30A<sup>(8)</sup> Frais additionnels <a id="art-30a"></a>
+
+La Caisse peut percevoir des frais additionnels pour couvrir des frais extraordinaires. Les modalités sont fixées par voie de règlement interne.
+
 #### Art. 31 Perception des cotisations et autres prélèvements <a id="art-31"></a>
 
 <sup>1</sup> La cotisation annuelle est perçue tant que le membre salarié est en fonction. Elle cesse de l'être en cas d'invalidité, de retraite ou de décès, mais au plus tard au premier jour du mois qui suit le 65<sup>e</sup> anniversaire. Les années rachetées sont considérées comme des années de cotisation.
@@ -391,9 +401,77 @@ La fortune de la Caisse est placée de manière à garantir la sécurité des pl
 
 <sup>1</sup> La Caisse établit un rapport annuel de gestion, avec les comptes annuels qui se composent du bilan, du compte d'exploitation et de l'annexe, ainsi qu'avec le rapport de l'organe de révision. Ils contiennent les chiffres de l'exercice précédent.
 
-<sup>2</sup> L'exercice financier annuel s'ouvre le 1<sup>er</sup> janvier et se clôt le 31 décembre.
+<sup>2</sup> La Caisse tient des comptabilités séparées pour le plan principal et pour le plan spécial, ainsi qu’une comptabilité consolidée.<sup>(8)</sup>
 
-<sup>3</sup> Les comptes sont établis et structurés conformément aux exigences du droit fédéral de la prévoyance professionnelle, y compris concernant le calcul du degré de couverture.
+<sup>3</sup> Les actifs et les passifs du plan principal et du plan spécial sont comptabilisés séparément. Chacun des plans répond uniquement de ses propres passifs et utilise ses actifs exclusivement à l’accomplissement de la prévoyance de ses assurés et ayants droit respectifs.<sup>(8)</sup>
+
+<sup>4</sup> La Caisse peut toutefois instituer un mécanisme visant à mutualiser les risques de décès, d’invalidité et de longévité, financé par le biais d’une cotisation actuarielle.<sup>(8)</sup>
+
+<sup>5</sup> L'exercice financier annuel s'ouvre le 1<sup>er</sup> janvier et se clôt le 31 décembre.<sup>(8)</sup>
+
+<sup>6</sup> Les comptes sont établis et structurés conformément aux exigences du droit fédéral de la prévoyance professionnelle, y compris concernant le calcul du degré de couverture.<sup>(8)</sup>
+
+#### Chapitre VIA<sup>(8)</sup> Plan spécial
+
+##### Art. 37A<sup>(8)</sup> Règles applicables <a id="art-37a"></a>
+
+Sauf renvoi exprès, les chapitres III à VI, applicables au plan principal, ne sont pas applicables au plan spécial.
+
+##### Art. 37B<sup>(8)</sup> Assurés et ayants droit <a id="art-37b"></a>
+
+Les membres du Conseil d’Etat, la chancelière ou le chancelier d’Etat et les magistrates et magistrats titulaires de la Cour des comptes sont assurés de manière obligatoire auprès de la Caisse. L’article 11, alinéa 3, et les articles 12, 13 et 14 sont applicables par analogie.
+
+##### Art. 37C<sup>(8)</sup> Traitements <a id="art-37c"></a>
+
+<sup>1</sup> Le traitement déterminant est égal au traitement légal annuel défini par la loi concernant le traitement et la retraite des membres du Conseil d’Etat et de la chancelière ou du chancelier d’Etat, du 13 octobre 2022, respectivement la loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes, du 3 mars 2023, compte tenu du taux d’activité.
+
+<sup>2</sup> Le taux d’activité est annoncé par l’Etat de Genève.
+
+<sup>3</sup> Les articles 16, 17, 18 et 20 sont applicables.
+
+##### Art. 37D<sup>(8)</sup> Prestations <a id="art-37d"></a>
+
+La Caisse fixe les dispositions générales, communes et particulières s’appliquant aux prestations dans le cadre du financement fixé par l’Etat.
+
+##### Art. 37E<sup>(8)</sup> Système financier et ressources <a id="art-37e"></a>
+
+<sup>1</sup> La Caisse applique un système de capitalisation complète pour le plan spécial, conformément aux exigences de l’article 65 de la loi fédérale. L’article 24, lettres a, e, f, g et h, est applicable. Pour le surplus, le plan spécial est également alimenté par les rachats de ses assurés.
+
+<sup>2</sup> L’article 27 est applicable, le taux d’intérêt technique pouvant être différent de celui du plan principal.
+
+<sup>3</sup> Le plan spécial présente un découvert temporaire lorsque la Caisse ne peut offrir la garantie qu’elle peut remplir les engagements qui en découlent. L’article 29, alinéas 2 à 5, s’applique par analogie.
+
+##### Art. 37F<sup>(8)</sup> Cotisations annuelles <a id="art-37f"></a>
+
+<sup>1</sup> Le taux de la cotisation annuelle d’épargne est de 25% du traitement cotisant, à la charge des membres du Conseil d’Etat, de la chancelière ou du chancelier d’Etat ou des magistrates et magistrats titulaires de la Cour des comptes à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
+
+<sup>2</sup> Le taux de cotisation des frais est fixé par la Caisse de manière à couvrir ses frais de fonctionnement.
+
+<sup>3</sup> Le taux de cotisation pour couvrir les risques de décès et d’invalidité est fixé par la Caisse.
+
+<sup>4</sup> Les cotisations de risques et de frais sont à la charge des membres du Conseil d’Etat, de la chancelière ou du chancelier d’Etat ou des magistrates et magistrats titulaires de la Cour des comptes à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
+
+##### Art. 37G<sup>(8)</sup> Perception des cotisations et autres prélèvements <a id="art-37g"></a>
+
+<sup>1</sup> La cotisation annuelle est perçue tant que le membre du Conseil d’Etat, la chancelière ou le chancelier d’Etat, ou la magistrate ou le magistrat titulaire de la Cour des comptes est en fonction. Elle cesse de l’être en cas d’invalidité, de retraite ou de décès, mais au plus tard au premier jour du mois qui suit le 65<sup>e</sup> anniversaire.
+
+<sup>2</sup> La cotisation est prélevée par l’Etat de Genève et versée par ce dernier à la Caisse.
+
+<sup>3</sup> La perception des cotisations annuelles et des autres prélèvements périodiques s’effectue douze fois par an, selon les modalités définies par la Caisse.
+
+##### Art. 37H<sup>(8)</sup> Prestation d’entrée <a id="art-37h"></a>
+
+<sup>1</sup> Le membre du Conseil d’Etat, la chancelière ou le chancelier d’Etat, ou la magistrate ou le magistrat titulaire de la Cour des comptes doit informer la Caisse et lui faire verser toutes les prestations de sortie provenant de ses précédentes institutions de prévoyance, y compris les comptes et polices de libre passage.
+
+<sup>2</sup> Au surplus, l’article 33, alinéas 2 et 4, est applicable.
+
+##### Art. 37I<sup>(8)</sup> Rachat et rachat supplémentaire pour retraite anticipée <a id="art-37i"></a>
+
+L’article 34, alinéas 1 et 4, et l’article 35 sont applicables, les limitations des prestations visées à l’article 35, alinéas 2 et 4, s’exerçant par rapport à l’âge de référence réglementaire de la retraite.
+
+##### Art. 37J<sup>(8)</sup> Placements et comptabilité <a id="art-37j"></a>
+
+Les articles 36 et 37 sont applicables.
 
 ## Chapitre VII Organisation et administration
 
@@ -425,6 +503,10 @@ Les organes de la Caisse sont :
 - a)  le comité;
 - b)  l'assemblée des délégués;
 - c)  l'administration.
+
+#### Art. 40A<sup>(8)</sup> Commission de gestion du plan spécial <a id="art-40a"></a>
+
+La Caisse institue et met en œuvre une commission de gestion du plan d’épargne spécial en primauté des cotisations dédié à l’assurance des membres du Conseil d’Etat, de la chancelière ou du chancelier d’Etat et des magistrates et magistrats titulaires de la Cour des comptes.
 
 #### Art. 41 Incompatibilité <a id="art-41"></a>
 
@@ -519,7 +601,7 @@ Les représentants du groupe D à l’assemblée des délégués élisent les re
 
 <sup>1</sup> L'assemblée des délégués est élue périodiquement, au même rythme que le comité.
 
-<sup>2</sup> Elle compte 100 membres, dont au maximum 20 représentants des pensionnés.<sup>(4)</sup>
+<sup>2</sup> Elle compte 100 membres parmi les assurés actifs et les pensionnés du plan principal, dont au maximum 20 représentants des pensionnés.<sup>(8)</sup>
 
 <sup>3</sup> Les sièges sont répartis entre les groupes selon le système de la représentation proportionnelle.
 
@@ -538,9 +620,9 @@ Les représentants du groupe D à l’assemblée des délégués élisent les re
 <sup>1</sup> L'assemblée des délégués a les compétences suivantes :
 
 - a)  demander au comité de proposer au Conseil d'Etat une modification de la présente loi;
-- b)  proposer au comité un amendement au règlement général pour ce qui a trait au plan de prestations;
+- b)  proposer au comité un amendement au règlement général du plan principal;<sup>(8)</sup>
 - c)  proposer un règlement de l'assemblée des délégués ainsi que sa modification, pour ratification par le comité;
-- d)  préaviser à l'intention du comité les modifications à la présente loi et au plan de prestations fixé par le règlement général.
+- d)  préaviser à l’intention du comité les modifications à la présente loi et au plan principal fixé par le règlement général.<sup>(8)</sup>
 - e)  débattre de la politique générale des placements;
 - f)   être informée du rapport et des comptes annuels;
 - g)  élire les représentants des membres salariés au comité, chaque groupe constituant un cercle électoral;
@@ -549,6 +631,16 @@ Les représentants du groupe D à l’assemblée des délégués élisent les re
 <sup>2</sup> L'assemblée peut en tout temps nommer une commission chargée de l'étude d'un problème particulier; cette commission lui fait rapport dans un délai imparti.
 
 <sup>3</sup> La Caisse veille à assurer une formation adéquate aux délégués.
+
+#### Section 4A<sup>(8)</sup> Commission de gestion du plan spécial
+
+##### Art. 49A<sup>(8)</sup> Composition <a id="art-49a"></a>
+
+Le Conseil d’Etat fixe, par voie réglementaire, le nombre de membres de la commission de gestion du plan spécial instituée par l’article 40A, ainsi que leur mode de désignation.
+
+##### Art. 49B<sup>(8)</sup> Compétences <a id="art-49b"></a>
+
+La Caisse fixe les compétences de la commission de gestion du plan spécial par voie réglementaire.
 
 ### Section 5 Administration
 
@@ -600,9 +692,9 @@ L'expert exécute les tâches qui lui sont dévolues par la loi. Il est notammen
 
 ### Art. 55 Secret de fonction <a id="art-55"></a>
 
-<sup>1</sup> Les membres du comité, des commissions et de l'administration, ainsi que l'organe de contrôle et l'expert en prévoyance professionnelle sont soumis au secret de fonction, sous réserve de devoirs de communication et d'information imposés par la présente loi ou la législation fédérale.
+<sup>1</sup> Les membres du comité, de la commission de gestion du plan spécial, des autres commissions et de l’administration, ainsi que l’organe de contrôle et l’expert en prévoyance professionnelle sont soumis au secret de fonction, sous réserve de devoirs de communication et d’information imposés par la présente loi ou la législation fédérale.<sup>(8)</sup>
 
-<sup>2</sup> L'autorité supérieure habilitée à lever le secret de fonction est le Conseil d'Etat, soit pour lui le conseiller d'Etat chargé du département des finances, des ressources humaines et des affaires extérieures<sup>(7)</sup>.
+<sup>2</sup> L’autorité supérieure habilitée à lever le secret de fonction est le comité, dans le respect de la loi fédérale.<sup>(8)</sup>
 
 <sup>3</sup> Les membres du comité, les personnes chargées de la gestion et de l'administration, ainsi que l'organe de révision et l'expert en prévoyance professionnelle répondent du dommage qu'ils causent à la Caisse intentionnellement ou par négligence.
 
@@ -778,9 +870,33 @@ Le Conseil d’Etat peut, en cas de besoin, modifier par voie d’arrêté les d
 
 L’élection à la présidence d’un membre de l’assemblée des délégués en application de l’article 48, alinéa 6, intervient dans la mesure du possible lors de l’assemblée ordinaire des délégués qui suit l’entrée en vigueur de la loi modifiant la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 12 novembre 2021. Dans l’intervalle, l’assemblée des délégués est dirigée par le président ou le vice-président du comité représentant les membres salariés.
 
-### Section 4<sup>(6)</sup> Entrée en vigueur
+### Section 4<sup>(8)</sup> Dispositions finales et transitoires du 13 février 2026
 
-#### Art. 75<sup>(6)</sup> Entrée en vigueur <a id="art-75"></a>
+#### Art. 75<sup>(8)</sup> Financement du plan des membres du Conseil d’Etat, de la chancelière ou du chancelier d’Etat et des magistrates et magistrats de la Cour des comptes  <a id="art-75"></a>
+
+<sup>1</sup> Pendant les 20 années suivant l’entrée en vigueur de la loi 13660, du 13 février 2026, l’Etat de Genève effectue les versements nécessaires permettant de financer la réserve de fluctuation de valeur et les provisions techniques afférentes au plan spécial, à concurrence de la moitié de la valeur cible de la réserve de fluctuation de valeur, et de l’intégralité de la valeur cible des provisions techniques.
+
+<sup>2</sup> Le premier versement effectué s’élève au montant permettant de financer la moitié de la valeur cible de la réserve de fluctuation de valeur et l’intégralité de la valeur cible des provisions techniques. Ce montant est déterminé par l’expert en prévoyance professionnelle de la Caisse.
+
+<sup>3</sup> Les versements ultérieurs ont pour objectif de maintenir le financement de la moitié de la valeur cible de la réserve de fluctuation de valeur et de l’intégralité de la valeur cible des provisions techniques.
+
+<sup>4</sup> Ces versements sont affectés à une réserve de contributions de l’employeur ou à la fortune de prévoyance du plan spécial selon les règles suivantes :
+
+- a)  la part des versements nécessaires pour compenser un éventuel découvert au sens de l’article 44 de l’ordonnance fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 18 avril 1984, est affectée à une réserve de contributions de l’employeur avec renonciation à l’utilisation en cas de découvert;
+- b)  la part des versements visant à constituer une réserve de fluctuation de valeurs à concurrence de la moitié de sa valeur cible ou à couvrir les provisions techniques est affectée à une réserve de contributions de l’employeur sans renonciation à l’utilisation, dans la mesure où cette dernière n’excède pas le quintuple des cotisations annuelles de l’Etat;
+- c)  l’éventuel solde nécessaire est affecté à la fortune de prévoyance du plan spécial.
+
+<sup>5</sup> Pour déterminer les versements nécessaires, les réserves de contributions de l’employeur déjà constituées ne sont pas déduites de la fortune de prévoyance.
+
+<sup>6</sup> A l’issue de la période de 20 années prévue à l’alinéa 1, l’éventuelle part des réserves de contributions de l’employeur (avec ou sans renonciation) nécessaire à la couverture des provisions techniques et de la moitié de l’objectif de réserve de fluctuation de valeur est définitivement affectée à la fortune de prévoyance du plan spécial.
+
+<sup>7</sup> La valeur cible de la réserve de fluctuation de valeur et des provisions techniques afférentes au plan spécial est fixée annuellement par la Caisse, dans le respect des principes actuariels.
+
+<sup>8</sup> Le versement par l’Etat de Genève des sommes dues en vertu des alinéas 2 et 3 est opéré annuellement, au plus tard le 30 juin de chaque année, la première fois l’année qui suit l’entrée en vigueur de la loi 13660, du 13 février 2026
+
+### Section 5<sup>(8)</sup> Entrée en vigueur
+
+#### Art. 76<sup>(8)</sup> Entrée en vigueur <a id="art-76"></a>
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -790,25 +906,20 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Université de Genève 0
 
-### 1) Institutions de
-
 Hospice général 0
 
-### droit public
-
-Groupement intercommunal pour
-
-### subventionnées
-
-l’animation parascolaire 5 149 097
-
-### Statut CIA l'institution externe 
+Groupement intercommunal pour l’animation parascolaire 5 149 097
 
 Fondation genevoise pour l’animation socioculturelle 0
 
-Fondation officielle de la jeunesse 0
+| 1) Institutions de | Fondation officielle de la jeunesse | 0 |
+|---|---|---|
+
+### droit public
 
 Maison de Vessy 0
+
+### subventionnées
 
 Fondation des parkings 1 500 622
 
@@ -836,7 +947,7 @@ de Genève 551 914
 
 ### subventionnées
 
-Fondation pour la promotion du logement coopératif et de l’habitat bon 192 607 marché 2
+Fondation pour la promotion du logement coopératif et de l’habitat bon marché 2 192 607
 
 Caisse publique de prêts sur gages 238 512
 
@@ -848,26 +959,29 @@ Fondation pour l’étude des relations internationales et du développement 0
 
 Fondation de la cité universitaire 400 476
 
-Centre général de consultation pour les victimes d’infractions 0
-
-Fondation romande de détention LMC
-
 ### 3) Associations,
 
-299 650 (Etablissement concordataire)
+Centre général de consultation pour
 
 ### entreprises
 
-Fédération genevoise de coopération 249 645
+les victimes d’infractions 0
 
-### et autres
+### et autres institutions de 
 
-institutions de Fondation genevoise de dépistage du
+Fondation romande de détention LMC
 
-| droit privé | cancer du sein | 88 470 |
-|---|---|---|
+### droit privé
+
+(Etablissement concordataire) 299 650
 
 ### subventionnées
+
+Fédération genevoise de coopération 249 645
+
+Fondation genevoise de dépistage du cancer du sein 88 470
+
+### Apport à Institutions externes affiliées à la charge de Statut CIA l'institution externe 
 
 Association viol-secours 2 114
 
@@ -881,31 +995,29 @@ Fondation Neptune 0
 
 ### TOTAL 3 : institutions de droit privé subventionnées 1 137 720
 
-Fondation des immeubles pour les
-
-### 4) Associations,
-
-organisations internationales 1 973 878
-
-### entreprises et autres 
+Fondation des immeubles pour les organisations internationales 1 973 878
 
 Ports francs et entrepôts de Genève 1 484 192
 
-### Statut CIA l'institution externe institutions de 
+### 4) Associations,
 
 Fondation de la crèche La Cigogne 259 053
 
-### droit privé non
+### entreprises
 
 Laboratoire d’horlogerie et de
 
-### subventionnées
+### et autres
 
 microtechnique de Genève 50 391
 
+### institutions de
+
 Fondation Louis-Jeantet de médecine 263 817
 
-SPG – Société pédagogique genevoise 11 900
+### droit privé non
+
+subventionnées  SPG – Société pédagogique genevoise 11 900
 
 Union du corps enseignant secondaire genevois 13 594
 
@@ -949,9 +1061,7 @@ Secrétariat des fondations immobilières de droit public
 
 Société pédagogique genevoise
 
-Syndicat des services publics
-
-TIMELAB – Fondation du laboratoire d’horlogerie et de microtechnique de Genève
+Syndicat des services publics TIMELAB – Fondation du laboratoire d’horlogerie et de microtechnique de Genève
 
 Union du corps enseignant secondaire genevois
 
@@ -961,4 +1071,4 @@ Modifications : 1. n. : (d. : 23/2-4 >> 23/3-5) 23/2 29.11.2013 01.02.2014 2. n.
 
 - a. : 39/3 (d. : 39/4 >> 39/3)
 
-5\. n.t. : 11/3 02.07.2021 25.09.2021 6. n. : 46A, (d. : section 3 du chap. XIII >> 12.11.2021 15.01.2022 section 4 du chap. XIII) section 3 du chap. XIII, (d. : 74 >> 75) 74; n.t. : 48/6, 48/7 7. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (55/2)
+5\. n.t. : 11/3 02.07.2021 25.09.2021 6. n. : 46A, (d. : section 3 du chap. XIII >> 12.11.2021 15.01.2022 section 4 du chap. XIII) section 3 du chap. XIII, (d. : 74 >> 75) 74; n.t. : 48/6, 48/7 7. n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (55/2) 8. n. : (d. : 2/2 >> 2/3) 2/2, 10/5, 30A, 13.02.2026 01.07.2026 (d. : 37/2-3 >> 37/5-6) 37/2, 37/3, 37/4, chap. VIA, 37A, 37B, 37C, 37D, 37E, 37F, 37G, 37H, 37I, 37J, 40A, section 4A du chap. VII, 49A, 49B, (d. : section 4 du chap. XIII >> section 5 du chap. XIII) section 4 du chap. XIII, (d. : 75 >> 76) 75; n.t. : 2 (note), 2/1, 4/1, 6 , 10/1, 11/1, 15/1, 48/2, 49/1b, 49/1d, 55/1, 55/2
