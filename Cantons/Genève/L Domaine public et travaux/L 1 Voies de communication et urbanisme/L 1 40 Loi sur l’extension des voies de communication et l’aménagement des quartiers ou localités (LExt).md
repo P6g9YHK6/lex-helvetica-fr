@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2025-06-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -82,7 +82,7 @@ Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’amé
 
 <sup>10</sup> La commune dispose d’un délai d’un mois pour produire l’engagement visé à l’alinéa précédent.<sup>(44)</sup>
 
-<sup>11</sup> A défaut, les propriétaires peuvent demander au département<sup>(33)</sup> de mettre la commune défaillante en demeure de les réaliser. Si la sommation demeure sans suite, les propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.<sup>(44)</sup>
+<sup>11</sup> A défaut, les propriétaires peuvent demander au département de mettre la commune défaillante en demeure de les réaliser. Si la sommation demeure sans suite, les propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 19 mars 2026, soit de leur permettre d’équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.<sup>(54)</sup>
 
 <sup>12</sup> Dans les deux cas prévus à l’alinéa 11, les propriétaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un an à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux propriétaires la totalité de leurs avances de frais, y compris les intérêts.<sup>(44)</sup>
 
@@ -300,7 +300,7 @@ Les contributions prévues à l’article 19 sont recouvrées auprès des intér
 <sup>1</sup> Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de voie exécutée. Elles sont exigibles, en capital et intérêts, comme suit :
 
 - a)  pour les immeubles bâtis, sitôt après cette approbation de compte;
-- b)  pour les immeubles non bâtis : 1° au fur et à mesure et dans la proportion de la revente, 2° dès qu’il est élevé sur le terrain une construction ayant accès à la route, 3° en tout cas 5 ans après l’approbation du compte de construction de la voie.
+- b)  pour les immeubles non bâtis : 1°  au fur et à mesure et dans la proportion de la revente, 2°  dès qu’il est élevé sur le terrain une construction ayant accès à la route, 3°  en tout cas 5 ans après l’approbation du compte de construction de la voie.
 
 <sup>2</sup> Le Conseil d’Etat peut, suivant le cas, étendre les délais de paiement.
 
@@ -420,4 +420,4 @@ Modifications :
 
 - a. : 35/1
 
-45\. n.t. : 4/1 23.01.2015 21.03.2015 46. n.t. : rectification selon 7C/1, B 2 05 15.05.2015 15.05.2015 (35/2) 47. n.t. : rectification selon 7C/1, B 2 05 (3/6) 23.12.2015 23.12.2015 48. n. : (d. : 5/2-14 >> 5/3-15) 5/2; 23.09.2016 19.11.2016 n.t. : 5/4, 5/5, 5/6, 5/11 49. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (5/10, 10/3, 15D/a) 50. a. : 4 10.06.2018 30.06.2018 51. n.t. : rectification selon 7C/1, B 2 05 (1/2 04.09.2018 04.09.2018 (sous-note), 1/2, 5/4, 5/5, 5/6) 52. n.t. : 1/3 03.03.2023 01.06.2025 53. n.t. : rectification selon 7C/1, B 2 05 (3/6) 24.05.2023 24.05.2023
+45\. n.t. : 4/1 23.01.2015 21.03.2015 46. n.t. : rectification selon 7C/1, B 2 05 15.05.2015 15.05.2015 (35/2) 47. n.t. : rectification selon 7C/1, B 2 05 (3/6) 23.12.2015 23.12.2015 48. n. : (d. : 5/2-14 >> 5/3-15) 5/2; 23.09.2016 19.11.2016 n.t. : 5/4, 5/5, 5/6, 5/11 49. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (5/10, 10/3, 15D/a) 50. a. : 4 10.06.2018 30.06.2018 51. n.t. : rectification selon 7C/1, B 2 05 (1/2 04.09.2018 04.09.2018 (sous-note), 1/2, 5/4, 5/5, 5/6) 52. n.t. : 1/3 03.03.2023 01.06.2025 53. n.t. : rectification selon 7C/1, B 2 05 (3/6) 24.05.2023 24.05.2023 54. n.t. : 3/11 19.03.2026 04.07.2026
