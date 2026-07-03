@@ -4,7 +4,7 @@ nr: "L 1 05"
 title: "Loi sur le domaine public"
 short: "LDPu"
 link: "https://www.lexfind.ch/fe/de/tol/30891"
-version_date: "2023-03-25"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
@@ -25,7 +25,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Constituent le domaine public :
 
 - a)  les voies publiques cantonales et communales dès leur affectation par l’autorité compétente à l’usage commun et dont le régime est fixé par la loi sur les routes, du 28 avril 1967;
-- b)  le lac et les cours d’eau, dont le régime est fixé par la loi sur les eaux, du 5 juillet 1961;
+- b)  les eaux telles que définies à l’article 5 de la loi sur les eaux, du 19 mars 2026, et dont le régime est fixé par cette même loi;<sup>(14)</sup>
 - c)  les ressources du sous-sol, dont le régime est fixé par la loi sur les ressources du sous-sol, du 7 avril 2017;<sup>(11)</sup>
 - d)  les biens qui sont déclarés du domaine public en vertu d’autres lois.<sup>(11)</sup>
 
@@ -190,8 +190,6 @@ Demeurent réservées les dispositions particulières des lois et règlements f�
 
 Les articles 120 à 128 (concessions à bien plaire) de la loi générale du 15 juin 1895 sur les routes, la voirie et les cours d’eau sont abrogés.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+### Date Entrée en RSG Intitulé d'adoption vigueur L 1 05 L sur le domaine public 24.06.1961 04.08.1961 
 
-### L 1 05 L sur le domaine public 24.06.1961 04.08.1961
-
-Modifications : 1. n.t. : 10/2 07.05.1981 01.01.1982 2. n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26, 27; 17.06.1988 13.08.1988 a. : 14 3. n.t. : 11 02.05.1997 28.06.1997 4. n. : 16/2 09.06.2000 20.10.2000 5. a. : 15/2 06.04.2001 02.06.2001 6. n.t. : 7, 26 15.11.2002 11.01.2003 7. n.t. : 26/3 17.03.2006 16.05.2006 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 19.09.2008 25.11.2008 9. n.t. : 10/2 28.11.2010 01.01.2011 10. n.t. : 10/2 11.10.2012 01.01.2013 11. n. : (d. : 1/c >> 1/d) 1/c 07.04.2017 03.06.2017 12. n. : 24/3 08.10.2021 04.12.2021 13. n. : (d. : 4/2 >> 4/3) 4/2, 27/2; 27.01.2023 25.03.2023 n.t. : 4 (note), 4/1
+Modifications : 1. n.t. : 10/2 07.05.1981 01.01.1982 2. n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26, 27; 17.06.1988 13.08.1988 a. : 14 3. n.t. : 11 02.05.1997 28.06.1997 4. n. : 16/2 09.06.2000 20.10.2000 5. a. : 15/2 06.04.2001 02.06.2001 6. n.t. : 7, 26 15.11.2002 11.01.2003 7. n.t. : 26/3 17.03.2006 16.05.2006 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 19.09.2008 25.11.2008 9. n.t. : 10/2 28.11.2010 01.01.2011 10. n.t. : 10/2 11.10.2012 01.01.2013 11. n. : (d. : 1/c >> 1/d) 1/c 07.04.2017 03.06.2017 12. n. : 24/3 08.10.2021 04.12.2021 13. n. : (d. : 4/2 >> 4/3) 4/2, 27/2; 27.01.2023 25.03.2023 n.t. : 4 (note), 4/1 14. n.t. : 1/b 19.03.2026 04.07.2026
