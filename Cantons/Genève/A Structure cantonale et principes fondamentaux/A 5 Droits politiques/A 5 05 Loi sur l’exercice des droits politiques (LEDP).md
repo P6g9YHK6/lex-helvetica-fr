@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2026-01-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -1044,9 +1044,22 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 <sup>1</sup> L’initiative peut être retirée en tout temps, mais au plus tard 30 jours après la publication ou l’affichage de la décision définitive du Grand Conseil ou du Conseil municipal sur sa prise en considération et l’adoption éventuellement d’un contreprojet.<sup>(12)</sup>
 
-<sup>2</sup> La décision de retrait doit être prise à la majorité des électeurs autorisés à retirer l’initiative.
+<sup>2</sup> La décision de retrait doit être prise à la majorité des personnes autorisées à retirer l’initiative.<sup>(94)</sup>
 
 <sup>3</sup> La décision de retrait doit être communiquée au service des votations et élections.<sup>(53)</sup>
+
+###### Art. 93A<sup>(94)</sup> Retrait conditionnel <a id="art-93a"></a>
+
+<sup>1</sup> Le retrait de l’initiative est en principe inconditionnel.
+
+<sup>2</sup> Lorsque le Grand Conseil adopte un contreprojet de rang législatif en opposition à l’initiative, la majorité des personnes autorisées à retirer l’initiative peut conditionner le retrait de cette dernière à l’absence de référendum contre le contreprojet ou au non-aboutissement du référendum contre ce dernier.
+
+<sup>3</sup> Le retrait conditionnel prend effet :
+
+- a)  dès l’expiration du délai référendaire si le contreprojet n’a pas fait l’objet d’une demande de référendum;
+- b)  dès la constatation du non-aboutissement du référendum contre le contreprojet.
+
+<sup>4</sup> Le retrait conditionnel devient définitif dans les hypothèses mentionnées à l’alinéa 3.
 
 ###### Art. 94 Acceptation Référendum  <a id="art-94"></a>
 
@@ -1642,11 +1655,11 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 <sup>10</sup> Les modifications découlant de la loi n° 12215 du 14 octobre 2022 s’appliquent aux partis politiques, associations ou groupements visés à l’article 29B dès la votation dont la date a été fixée après l’entrée en vigueur de la loi précitée.<sup>(87)</sup>
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
+#### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-- a. approuvée par le Conseil fédéral le 17.03.1993
+#### A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
-Modifications :
+a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 
 | 1. n.t. : 2/d | 16.09.1983 01.01.1984 |
 |---|---|
@@ -1701,8 +1714,14 @@ Modifications :
 | 50. n.t. : 9 | 11.10.2012 01.01.2013 |
 | 51. n. : 57/3, 65A/3d | 13.12.2012 09.02.2013 |
 | 52. n. : 30A, 30B; n.t. : 30 | 25.01.2013 23.03.2013 |
-| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, paragraphe 3 de la section 2 du chap. III du titre II, 171; a. : 53/4, 98, 103/5, 103/6, 105, paragraphe 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173 | 21.03.2013 01.06.2013 |
+| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, | 21.03.2013 01.06.2013 |
+
+65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, paragraphe 3 de la section 2 du chap. III du titre II, 171;
+
+- a. : 53/4, 98, 103/5, 103/6, 105, paragraphe 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
+
 | 54. n.t. : 119/2 | 21.03.2013 18.05.2013 |
+|---|---|
 | 55. n.t. : 24/6 | 21.03.2013 01.06.2013 |
 | 56. n.t. : 66/3 | 28.06.2013 28.09.2013 |
 | 57. n. : 116A, 193 | 04.10.2013 30.11.2013 |
@@ -1721,8 +1740,12 @@ Modifications :
 | 70. n. : (d. : 53/2-3 >> 53/3-4) 53/2 | 29.01.2016 30.03.2016 |
 | 71. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3; n.t. : 85A/1, 85A/2 | 01.09.2016 05.11.2016 |
 | 72. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 193/6; n.t. : 3°cons., 4°cons., 4/2, 4/3, 13/2, 17/2, 24/4 phr. 1, 24/5 phr. 1, 52, 54, 60, 62/4, 89/4, 100A/2, 192; a. : 188/2 (d. : 188/3 >> 188/2) | 04.11.2016 14.01.2017 |
-| 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138 | 25.11.2016 28.01.2017 |
+| 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. : sous-notes du paragraphe 6 de la | 25.11.2016 28.01.2017 |
+
+section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
+
 | 74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4; n.t. : 89/1 | 01.03.2018 28.04.2018 |
+|---|---|
 | 75. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 04.09.2018 04.09.2018 |
 | 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 94/2-3 >> 94/3-4) 94/2 | 31.01.2019 09.02.2019 |
 | 77. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 14.05.2019 14.05.2019 |
@@ -1743,3 +1766,4 @@ Modifications :
 | 92. a. : 116A, 123/4 (d. : 123/5-6 >> 123/4-5) | 23.01.2025 01.07.2025 |
 | 93. n. : 115A, 116B, 116C, 116D, (d. : paragraphe 6 de la section 2 du chap. II du titre II >> paragraphe 8 de la section 2 du chap. II du titre II) paragraphe 6 de la section 2 du chap. II du titre II, 116E, 116F, (d. : paragraphe 7 de la section 2 du chap. II du titre II >> paragraphe 9 de la section 2 du chap. II du titre II) paragraphe 7 de la section 2 du chap. II du titre II, 119B, 119C, 119D, 119E; n.t. : paragraphe 5 de la section 2 du chap. II du titre II, 115, 116 (note), 116/1, 117, 119A/2; a. : 119 | 23.01.2025 16.08.2025 |
 | n.t. : 64/1h | 01.01.2026 |
+| 94. n. : 93A; n.t. : 93/2 | 20.06.2025 04.07.2026 |

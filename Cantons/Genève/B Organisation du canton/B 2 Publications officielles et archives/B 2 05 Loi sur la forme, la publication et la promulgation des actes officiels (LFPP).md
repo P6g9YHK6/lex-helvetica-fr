@@ -4,7 +4,7 @@ nr: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 short: "LFPP"
 link: "https://www.lexfind.ch/fe/de/tol/31612"
-version_date: "2024-06-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -78,6 +78,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b)  l’initiative et le contreprojet doivent être soumis au vote du corps électoral;
 - c)  pour chacun des textes, les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et ceux qui le rejettent doivent voter « non »; les titulaires des droits politiques indiquent ensuite leur préférence en répondant à une question subsidiaire.<sup>(16)</sup>
 
+<sup>3</sup> L’article 6B, alinéa 3, est applicable au contreprojet de rang législatif.<sup>(19)</sup>
+
 ## Art. 6B<sup>(7)</sup> Initiative législative <a id="art-6b"></a>
 
 <sup>1</sup> Si le Grand Conseil refuse une initiative législative sans contreprojet, le texte en est publié suivi des précisions ci-après :
@@ -92,7 +94,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b)  l’initiative et le contreprojet doivent être soumis au vote du corps électoral;
 - c)  pour chacun des textes, les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et ceux qui le rejettent doivent voter « non »; les titulaires des droits politiques indiquent ensuite leur préférence en répondant à une question subsidiaire.<sup>(16)</sup>
 
-<sup>3</sup> Si l’initiative est retirée dans le délai imparti par l’article 93, alinéa 1, de la loi sur l’exercice des droits politiques, du 15 octobre 1982, le contreprojet est à nouveau publié muni de la clause référendaire.
+<sup>3</sup> Si l’initiative est retirée dans le délai imparti par l’article 93, alinéa 1, de la loi sur l’exercice des droits politiques, du 15 octobre 1982, le cas échéant par le biais d’un retrait conditionnel au sens de l’article 93A de la loi précitée, le contreprojet de rang législatif est à nouveau publié muni de la clause référendaire.<sup>(19)</sup>
 
 ## Art. 6C<sup>(17)</sup> Résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance <a id="art-6c"></a>
 
@@ -133,7 +135,9 @@ La chancellerie d'Etat et le secrétariat général du Grand Conseil vérifient 
 
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, définit la procédure concernant la rectification matérielle apportée à des lois.
 
-## Art. 8 Publication<sup>(14)</sup> En général  <a id="art-8"></a>
+## Art. 8 Publication<sup>(14)</sup> <a id="art-8"></a>
+
+## En général
 
 <sup>1</sup> Les initiatives populaires, les contreprojets, les lois constitutionnelles et les lois sont transmis par la présidence du Grand Conseil au Conseil d’Etat pour être publiés.<sup>(16)</sup>
 
@@ -149,19 +153,19 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 <sup>7</sup> Sous réserve de l’article 9, ces actes ne peuvent être promulgués qu’après avoir été publiés.<sup>(15)</sup>
 
-## Art. 9 Clause d’urgence <a id="art-9"></a>
+### Art. 9 Clause d’urgence <a id="art-9"></a>
 
 Pour les actes munis de la clause d’urgence, la publication du texte a lieu en même temps que celle de l’arrêté de promulgation.
 
-## Art. 10 Circonstances particulières <a id="art-10"></a>
+### Art. 10 Circonstances particulières <a id="art-10"></a>
 
 Si des circonstances particulières le justifient, les actes des autorités peuvent être portés à la connaissance du public par voie d’affiches ou par tout autre moyen, nonobstant leur publication dans la Feuille d’avis officielle.
 
-## Art. 11<sup>(11)</sup> Promulgation <a id="art-11"></a>
+### Art. 11<sup>(11)</sup> Promulgation <a id="art-11"></a>
 
 Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constitutionnelles et les lois régulièrement adoptées par le corps électoral ou par le Grand Conseil.
 
-## Art. 12<sup>(11)</sup> Délais <a id="art-12"></a>
+### Art. 12<sup>(11)</sup> Délais <a id="art-12"></a>
 
 <sup>1</sup> Les lois constitutionnelles et les lois acceptées par le corps électoral sont promulguées dans le plus bref délai après la validation des opérations électorales.
 
@@ -169,7 +173,7 @@ Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constituti
 
 <sup>3</sup> Les lois munies de la clause d’urgence sont promulguées dans le plus bref délai après leur adoption par le Grand Conseil. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.
 
-## Art. 13 Publication de l’arrêté de promulgation<sup>(14)</sup> <a id="art-13"></a>
+### Art. 13 Publication de l’arrêté de promulgation<sup>(14)</sup> <a id="art-13"></a>
 
 <sup>1</sup> L’arrêté de promulgation est publié sans retard dans la Feuille d’avis officielle.<sup>(3)</sup>
 
@@ -180,25 +184,25 @@ Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constituti
 - a)  en cas de rectification formelle de la loi au sens de l’article 7B, alinéa 2, de la présente loi;
 - b)  en cas de promulgation de lois modifiant des limites de zones au sens des articles 15 et 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, ou créant des plans de réservation de sites routiers au sens de l’article 8, alinéas 2 et 3, de la loi sur les routes, du 28 avril 1967.<sup>(14)</sup>
 
-## Art. 14 Effets <a id="art-14"></a>
+### Art. 14 Effets <a id="art-14"></a>
 
 <sup>1</sup> Les lois constitutionnelles et les lois<sup>(2)</sup> sont exécutoires dans tout le canton dès le lendemain de la publication de l’arrêté de promulgation.
 
 <sup>2</sup> En cas d’extrême urgence, un acte peut, par décision du Grand Conseil, être rendu exécutoire dès l’instant même de la publication de l’arrêté de promulgation.
 
-## Art. 14A<sup>(5)</sup> Entrée en vigueur <a id="art-14a"></a>
+### Art. 14A<sup>(5)</sup> Entrée en vigueur <a id="art-14a"></a>
 
 Si la date d’entrée en vigueur de la loi constitutionnelle ou de la loi n’est pas indiquée dans l’acte lui-même ou fixée par arrêté du Conseil d’Etat, cette date est celle où l’acte devient exécutoire en vertu de l’article 14.
 
-## Art. 15 Publication des règlements <a id="art-15"></a>
+### Art. 15 Publication des règlements <a id="art-15"></a>
 
 Les règlements édictés par le Conseil d’Etat doivent être publiés dans la Feuille d’avis officielle.
 
-## Art. 16 Recueil des lois <a id="art-16"></a>
+### Art. 16 Recueil des lois <a id="art-16"></a>
 
 Il est publié annuellement un Recueil authentique des lois et des actes du gouvernement de la République et canton de Genève.
 
-## Art. 17 Contenu <a id="art-17"></a>
+### Art. 17 Contenu <a id="art-17"></a>
 
 Le recueil contient :
 
@@ -206,11 +210,11 @@ Le recueil contient :
 - b)  les règlements édictés par le Conseil d’Etat;
 - c)  les autres actes dont le Conseil d’Etat ordonne l’insertion en raison de l’intérêt qu’ils présentent.
 
-## Art. 18 Recueil systématique <a id="art-18"></a>
+### Art. 18 Recueil systématique <a id="art-18"></a>
 
 Il est publié un Recueil officiel systématique de la législation genevoise.
 
-## Art. 19 Contenu <a id="art-19"></a>
+### Art. 19 Contenu <a id="art-19"></a>
 
 <sup>1</sup> Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le corps électoral<sup>(13)</sup>, par le Grand Conseil, par le Conseil d’Etat, ou par une autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :<sup>(10)</sup> a)  une personne privée considérée isolément;
 
@@ -222,13 +226,13 @@ Il est publié un Recueil officiel systématique de la législation genevoise.
 
 <sup>2</sup> En dérogation à l’alinéa 1, le Conseil d’Etat peut ordonner l’insertion d’actes en raison de l’intérêt qu’ils présentent.
 
-## Art. 20 Tenue à jour <a id="art-20"></a>
+### Art. 20 Tenue à jour <a id="art-20"></a>
 
 <sup>1</sup> Le Conseil d’Etat tient le recueil systématique de la législation genevoise constamment à jour.
 
 <sup>2</sup> Les modifications apportées aux dispositions publiées dans le recueil systématique de la législation genevoise sont incorporées au texte originel.
 
-## Art. 20A<sup>(16)</sup> Rédaction inclusive <a id="art-20a"></a>
+### Art. 20A<sup>(16)</sup> Rédaction inclusive <a id="art-20a"></a>
 
 <sup>1</sup> La rédaction des actes publiés au recueil officiel systématique de la législation genevoise et adoptés par les autorités compétentes genevoises seules prend en compte la diversité des réalités, notamment en termes de genre, d’état civil et de modèles familiaux (rédaction inclusive).
 
@@ -236,24 +240,24 @@ Il est publié un Recueil officiel systématique de la législation genevoise.
 
 <sup>3</sup> Lorsque la rédaction épicène n’est pas possible, les formulations utilisées ne portent pas atteinte à la lisibilité des actes visés à l’alinéa 1. En particulier, le recours à des pratiques rédactionnelles ou typographiques au moyen notamment de barres obliques, de parenthèses, de points médians ou de tirets est proscrit.
 
-## Art. 20B<sup>(16)</sup> Compétence de la chancellerie d’Etat <a id="art-20b"></a>
+### Art. 20B<sup>(16)</sup> Compétence de la chancellerie d’Etat <a id="art-20b"></a>
 
 <sup>1</sup> La chancellerie d’Etat peut procéder aux rectifications nécessaires à la poursuite des objectifs visés à l’article 20A, alinéa 1, de la présente loi.
 
 <sup>2</sup> Les rectifications suivent les procédures prévues à l’article 7B de la présente loi.
 
-## Art. 21 Exécution <a id="art-21"></a>
+### Art. 21 Exécution <a id="art-21"></a>
 
 Le Conseil d’Etat est chargé de prendre les dispositions nécessaires à l’exécution de la présente loi.
 
-## Art. 22 Clause abrogatoire <a id="art-22"></a>
+### Art. 22 Clause abrogatoire <a id="art-22"></a>
 
 Sont abrogés :
 
 - a)  la loi, du 17 août 1815, sur la promulgation des lois et autres actes du Conseil représentatif;
 - b)  l’article 115 de la loi sur les votations et élections, du 29 avril 1950.
 
-## Art. 23<sup>(16)</sup> Dispositions transitoires Modifications du 26 mars 2021  <a id="art-23"></a>
+### Art. 23<sup>(16)</sup> Dispositions transitoires Modifications du 26 mars 2021  <a id="art-23"></a>
 
 Les règles de l’article 20A s’appliquent aux textes adoptés après l’entrée en vigueur de la modification du 26 mars 2021, sous réserve des compétences de rectification de la chancellerie d’Etat.
 
@@ -280,3 +284,4 @@ Modifications :
 | 16. n. : 20B, 23; n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1, 6/1c, 6/2c, 6A/1c, 6A/2c, 6B/1c, 6B/2c, 8/1, 20A | 26.03.2021 22.05.2021 |
 | 17. n. : 6C | 28.01.2022 01.06.2023 |
 | 18. n.t. : 8/2, 12/2 | 21.03.2024 01.06.2024 |
+| 19. n. : 6A/3; n.t. : 6B/3 | 20.06.2025 04.07.2026 |
