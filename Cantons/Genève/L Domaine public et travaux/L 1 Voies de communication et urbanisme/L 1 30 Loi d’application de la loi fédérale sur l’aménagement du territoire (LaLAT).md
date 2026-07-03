@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2025-06-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -178,7 +178,7 @@ L’office fédéral compétent est tenu au courant de l’avancement des étude
 
 <sup>2</sup> Les autorités cantonales et communales veillent à une utilisation judicieuse des zones à bâtir existantes. Au vu des réserves limitées de terrain à bâtir aux fins de construction de logements collectifs répondant aux besoins prépondérants d'intérêt général, elles prennent les mesures nécessaires afin de promouvoir une utilisation rationnelle des réserves de terrains en 5<sup>e</sup> zone de construction (zone résidentielle destinée aux villas).
 
-<sup>3</sup> Hors du périmètre d’une zone à protéger ou d’un plan de site, en application de l’alinéa précédent, le département<sup>(43)</sup> peut suspendre l’instruction de toute demande d’autorisation préalable ou définitive de construire portant sur une ou plusieurs parcelles situées en 5<sup>e</sup> zone dans un périmètre peu ou pas bâti de plus de 5 000 m<sup>2</sup>, afin d’examiner, en collaboration avec la commune, si une mesure de densification est envisageable. Dans l'hypothèse où les terrains concernés par l'autorisation sollicitée sont régis par une 5<sup>e</sup> zone résidentielle adoptée depuis moins de 10 ans au moment du dépôt de la demande d'autorisation, la présente disposition n'est applicable que si la majorité des propriétaires, en nombre et en surface, a donné son accord préalable à l’éventualité d’une modification du régime des zones.
+<sup>3</sup> Hors du périmètre d’une zone à protéger ou d’un plan de site, en application de l’alinéa précédent, le département<sup>(43)</sup> peut suspendre l’instruction de toute demande d’autorisation préalable ou définitive de construire portant sur une ou plusieurs parcelles situées en 5<sup>e</sup> zone dans un périmètre peu ou pas bâti de plus de 5 000 m[^5e_zone-1], afin d’examiner, en collaboration avec la commune, si une mesure de densification est envisageable. Dans l'hypothèse où les terrains concernés par l'autorisation sollicitée sont régis par une 5<sup>e</sup> zone résidentielle adoptée depuis moins de 10 ans au moment du dépôt de la demande d'autorisation, la présente disposition n'est applicable que si la majorité des propriétaires, en nombre et en surface, a donné son accord préalable à l’éventualité d’une modification du régime des zones.
 
 <sup>4</sup> Lorsqu’une mesure de densification n’est manifestement pas envisageable, notamment pour des motifs d’isolement du périmètre, d’arborisation ou de protection du patrimoine, le département<sup>(43)</sup> peut toutefois renoncer à suspendre l’instruction de la demande d’autorisation de construire. Il en informe alors le requérant dans un délai de 30 jours à compter du dépôt de celle-ci.
 
@@ -187,6 +187,8 @@ L’office fédéral compétent est tenu au courant de l’avancement des étude
 <sup>6</sup> Le délai de la suspension visée à l’alinéa 3 est limité à 6 mois au maximum, à compter du dépôt de la demande d’autorisation de construire. Dans l’hypothèse d’une mesure conservatoire subséquente prise en vertu de l’article 13B<sup>(63)</sup>, la durée effective de cette suspension vient en déduction du délai prévu pour l’approbation du projet de modification du régime des zones par le Grand Conseil, suite à la décision du département<sup>(43)</sup> de refuser provisoirement la délivrance de l’autorisation de construire sollicitée. Le délai prévu par cette disposition pour la mise à l’enquête publique du projet de plan d’affectation reste inchangé.
 
 <sup>7</sup> Est réputé peu ou pas bâti au sens de l’alinéa 3 un périmètre dont l’indice d’utilisation du sol n'excède pas 0,07.
+
+[^5e_zone-1]: (33)
 
 ##### Art. 12<sup>(1)</sup> Plans de zones <a id="art-12"></a>
 
@@ -222,18 +224,17 @@ En période de pénurie de logements, soit lorsque le taux de logements vacants 
 - b)  les plans et règlements directeurs des zones de développement industriel ou d’activités mixtes et les plans localisés de quartier visés par la loi générale sur les zones de développement industriel ou d’activités mixtes, du 13 décembre 1984;<sup>(59)</sup>
 - c)  les plans de site visés par la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 - d)  les règlements spéciaux visés par la loi sur les constructions et les installations diverses, du 14 avril 1988;
-- e)  les plans d’alignement visés par la loi sur les eaux, du 5 juillet 1961, la loi sur les forêts, du 20 mai 1999, et la loi sur les routes, du 28 avril 1967;<sup>(42)</sup>
+- e)  l’espace réservé aux eaux, l’espace minimal et les surfaces inconstructibles visées par la loi sur les eaux, du 19 mars 2026, et les plans d’alignements visés par la loi sur les forêts, du 20 mai 1999, et la loi sur les routes, du 28 avril 1967;<sup>(81)</sup>
 - f)   les plans d’affectation spéciaux attribuant les degrés de sensibilité au bruit, visés par la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
 - g)  les plans d’utilisation du sol et leur règlement d’application visés par la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929;
 - h)  les plans localisés de chemin pédestre visés par la loi d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 1998;<sup>(25)</sup>
 - i)   les plans d’extraction visés par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999;<sup>(28)</sup>
 - j)   les plans de réservation de site routier visés par la loi sur les routes, du 28 avril 1967;<sup>(32)</sup>
-- k)  les zones de danger lié aux crues visées dans la loi sur les eaux, du 5 juillet 1961;<sup>(34)</sup>
+- k)  les zones de danger lié aux crues visées dans la loi sur les eaux, du 19 mars 2026;<sup>(81)</sup>
 - l)   les plans localisés agricoles visés par l’article 20, alinéa 5, de la présente loi;<sup>(37)</sup>
 - m) les plans localisés de quartier « Praille-Acacias-Vernets » visés par la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci; <sup>(54)</sup>
-- n)  les plans de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués visés par la loi sur la gestion des déchets, du 20 mai 1999.<sup>(57)</sup>
-
-<sup>2</sup> <sup>(33)</sup>
+- n)  les plans de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués visés par la loi sur la gestion des déchets, du 20 mai 1999;<sup>(57)</sup>
+- o)  les plans détaillés de gestion et d’évacuation des eaux visés par la loi sur les eaux, du 19 mars 2026.<sup>(81)</sup>
 
 <sup>3</sup> Les plans localisés de quartier visés à l’alinéa 1, lettre a, comprennent les programmes d’équipement au sens de l’article 19 de la loi fédérale, à savoir le type d’équipements à réaliser, soit les voies d’accès et les conduites auxquelles il est possible de se raccorder sans frais disproportionnés pour l’alimentation en eau et en énergie ainsi que pour l’évacuation des eaux usées. Ils prévoient également le délai de réalisation de ces équipements.<sup>(31)</sup>
 
@@ -545,7 +546,7 @@ Les zones de la Vieille-Ville et du secteur sud des anciennes fortifications, du
 
 <sup>1</sup> Sont désignées comme zones à protéger au sens de l’article 17 de la loi fédérale :
 
-- a)  les eaux publiques et privées ainsi que les rives telles que définies par la loi sur les eaux, du 5 juillet 1961, et la loi sur le domaine public, du 24 juin 1961;
+- a)  les eaux et leurs rives telles que définies par la loi sur les eaux, du 19 mars 2026, et la loi sur le domaine public, du 24 juin 1961;<sup>(81)</sup>
 - b)  les sites et paysages au sens de l’article 35 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les réserves naturelles;
 - c)  la zone de la Vieille-Ville et du secteur sud des anciennes fortifications, selon les dispositions des articles 83 à 88 de la loi sur les constructions et les installations diverses;<sup>(3)</sup>
 - d)  les ensembles du XIX<sup>e</sup> siècle et du début du XX<sup>e</sup> siècle, selon les articles 89 à 93 de la loi sur les constructions et les installations diverses;<sup>(3)</sup>
@@ -557,7 +558,7 @@ Les zones de la Vieille-Ville et du secteur sud des anciennes fortifications, du
 - j)   les rives de l’Arve, selon la loi sur la protection générale et l’aménagement des rives de l’Arve, du 4 mai 1995;<sup>(22)</sup>
 - k)  les rives de la Versoix, selon la loi sur la protection générale et l'aménagement des rives de la Versoix, du 5 décembre 2003.<sup>(39)</sup>
 
-<sup>2</sup> Les normes constructives qu’impliquent la protection des cours d’eau et de leurs rives et la protection des biens et des personnes contre les dangers dus aux crues sont définies dans la loi sur les eaux. Les zones de danger dû aux crues sont comprises dans les plans d'affectation du sol prévus aux articles 12 et 13 de la présente loi.<sup>(34)</sup>
+<sup>2</sup> Les normes constructives qu’impliquent la protection du lac, des cours d’eau et de leurs rives et la protection des personnes et des biens contre les dangers dus aux crues sont définies dans la loi sur les eaux, du 19 mars 2026. Les zones de danger dû aux crues sont comprises dans les plans d’affectation du sol prévus aux articles 12 et 13 de la présente loi.<sup>(81)</sup>
 
 <sup>3</sup> Les zones de danger dû aux crues fixées par un plan de zone peuvent être adoptées dans le cadre d'un autre plan d'affectation du sol au sens de l'article 13 de la présente loi, portant sur tout ou partie du même périmètre, en fonction notamment de l'état d'avancement de projets de protection contre les crues.<sup>(34)</sup>
 
@@ -744,7 +745,7 @@ Les restrictions au droit de propriété instituées par l’article 19, alinéa
 
 ##### Art. 33<sup>(1)</sup> Plans communaux <a id="art-33"></a>
 
-Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grand échelle, les limites exactes des zones figurant aux plans de zones pour l’ensemble du territoire cantonal.
+Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir et d’adopter des plans de détail montrant, à plus grande échelle, les limites exactes des zones figurant aux plans de zones pour l’ensemble du territoire cantonal.
 
 ##### Art. 34<sup>(40)</sup> Recours contre les décisions du département <a id="art-34"></a>
 
@@ -754,7 +755,7 @@ Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir e
 
 ##### Art. 35<sup>(24)</sup> Recours contre les plans d’affectation du sol <a id="art-35"></a>
 
-<sup>1</sup> Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice<sup>(53)</sup>.
+<sup>1</sup> Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat, adopte les plans d’affectation du sol visés aux articles 12 et 13 de la présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice.<sup>(81)</sup>
 
 <sup>2</sup> Le délai de recours est de 30 jours dès la publication de la décision dans la Feuille d’avis officielle pour les plans visés à l’article 13 ou dès la publication de l’arrêté de promulgation de la loi pour les plans visés à l’article 12.
 
@@ -800,8 +801,11 @@ Modifications et commentaire :
 |---|---|
 | 2. n.t. : 19/3 | 22.01.1988 19.03.1988 |
 | 3. n. : 34; n.t. : 13/1, 14, 17/1, 19/2b, 29/c, 29/d, 29/e, 29/f, 32, titre V | 14.04.1988 11.06.1988 |
-| a. ad 32/1 : plans à disposition au service des plans de zones et de l’information du département de l’aménagement, de l’équipement et du logement |  |
+
+a. ad 32/1 : plans à disposition au service des plans de zones et de l’information du département de l’aménagement, de l’équipement et du logement
+
 | 4. n. : 29/h | 27.01.1989 01.04.1989 |
+|---|---|
 | 5. n. : 22/2, 22/3 | 05.10.1989 02.12.1989 |
 | 6. n. : 26A; n.t. : 22/1; a. : 26/3 | 05.10.1989 02.12.1989 |
 | 7. n.t. : dénomination du département (20/3) | 25.01.1990 24.03.1990 |
@@ -873,8 +877,15 @@ Modifications et commentaire :
 | 73. n.t. : rectification selon 7C/1, B 2 05 (2/4) | 04.09.2018 04.09.2018 |
 | 74. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5) | 18.02.2019 18.02.2019 |
 | 75. n.t. : rectification selon 7C/1, B 2 05 (30B/1, 30B/4 phr. 1, 30B/4d, 30B/6) | 03.09.2019 03.09.2019 |
-| 76. n. : (d. : 30G/3 >> 30G/4) 30G/3, 30H/6, 30P, 36/6; n.t. : 30C, 30D/1 phr. 1, 30D/1 phr. 2, 30E/1, 30H/2, 30H/3, 30H/4, 30H/5, 30J, 30L, 30N/1, 34/2; a. : 30D/3 (d. : 30D/4 >> 30D/3) | 22.11.2019 25.01.2020 |
+| 76. n. : (d. : 30G/3 >> 30G/4) 30G/3, 30H/6, 30P, 36/6; n.t. : 30C, 30D/1 phr. 1, 30D/1 phr. 2, 30E/1, 30H/2, 30H/3, 30H/4, 30H/5, 30J, | 22.11.2019 25.01.2020 |
+
+30L, 30N/1, 34/2;
+
+- a. : 30D/3 (d. : 30D/4 >> 30D/3)
+
 | 77. n. : 12A | 24.11.2019 21.12.2019 |
+|---|---|
 | 78. n.t. : 10/3 | 01.10.2020 28.11.2020 |
 | 79. n. : (d. : 20/4-7 >> 20/5-8) 20/4; n.t. : 15/2, 20/3, 30H/2 | 01.07.2021 25.09.2021 |
 | 80. n.t. : 10/5, 15A/4, 16/5, 20/8 | 03.03.2023 01.06.2025 |
+| 81. n. : 13/1o; n.t. : 13/1e, 13/1k, 29/1a, 29/2, 35/1 | 19.03.2026 04.07.2026 |

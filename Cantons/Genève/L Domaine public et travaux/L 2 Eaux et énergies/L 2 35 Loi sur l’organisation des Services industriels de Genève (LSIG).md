@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2025-06-21"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 167 et 
 
 <sup>4</sup> Les Services industriels de Genève assurent l’exploitation de l’usine d’incinération des ordures ménagères et centre de traitement des déchets spéciaux des Cheneviers, ainsi que des installations accessoires de cette usine conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999.<sup>(7)</sup>
 
-<sup>5</sup> Les Services industriels assurent l’exploitation du réseau primaire au sens de la loi sur les eaux, du 5 juillet 1961, conformément à ladite loi. Cette activité qui leur est déléguée ne peut être supprimée sans l’accord du Grand Conseil.<sup>(9)</sup>
+<sup>5</sup> Les Services industriels assurent l’exploitation du réseau primaire au sens de la loi sur les eaux, du 19 mars 2026, conformément à ladite loi. Cette activité qui leur est déléguée ne peut être supprimée sans l’accord du Grand Conseil.<sup>(27)</sup>
 
 <sup>6</sup> Les Services industriels peuvent créer, acquérir, louer, exploiter tout moyen de production, de transport, de distribution et de vente, assurer tout service se rapportant à la réalisation de leur but. Ils peuvent de même participer à toute entreprise suisse ou étrangère de fourniture d’eau, de gaz, d’électricité, d’énergie thermique, de télécommunications, et passer toute convention destinée à faciliter et garantir l’approvisionnement en eau et en énergie et proposer au Conseil d’Etat tout contrat concernant le traitement des déchets ou des eaux polluées provenant de l’extérieur du canton de Genève ou devant être traitées à l’extérieur de celui-ci.<sup>(9)</sup>
 
@@ -115,9 +115,9 @@ L’administration des Services industriels est confiée à un conseil d’admin
 
 En plus des attributions confiées par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, le conseil d’administration a les compétences suivantes :
 
-- a)  il adopte les prescriptions autonomes y compris les tarifs, dans la limite du but défini à l'article 1, notamment dans les domaines suivants : 1° l'utilisation du réseau, les droits de raccordement et la fourniture de l'électricité, du gaz naturel et de l'eau potable,
+- a)  il adopte les prescriptions autonomes y compris les tarifs, dans la limite du but défini à l'article 1, notamment dans les domaines suivants : 1°  l'utilisation du réseau, les droits de raccordement et la fourniture de l'électricité, du gaz naturel et de l'eau potable,
 
-2° le traitement des déchets conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999, 3° le traitement et l'évacuation des eaux polluées conformément à la loi sur les eaux, du 5 juillet 1961;
+2°  le traitement des déchets conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999, 3°  le traitement et l’évacuation des eaux polluées conformément à la loi sur les eaux, du 19 mars 2026;<sup>(27)</sup>
 
 - b)  il établit le statut du personnel et fixe les traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe supérieure de l’échelle des traitements appliquée au personnel de l’Etat de Genève;
 - c)  il nomme et révoque les directeurs;
@@ -291,7 +291,7 @@ Sont soumis à l’approbation du Grand Conseil :
 
 Sont soumis à l’approbation du Conseil d’Etat :
 
-- a)  les tarifs pour l’utilisation du réseau, les droits de raccordement et la fourniture de l’électricité, du gaz naturel, de l’énergie thermique sur les réseaux thermiques structurants et de l’eau potable, les tarifs des taxes d’élimination des déchets, selon la loi sur la gestion des déchets, du 20 mai 1999, ainsi que les tarifs de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 5 juillet 1961;<sup>(25)</sup>
+- a)  les tarifs pour l’utilisation du réseau, les droits de raccordement et la fourniture de l’électricité, du gaz naturel, de l’énergie thermique sur les réseaux thermiques structurants et de l’eau potable, les tarifs des taxes d’élimination des déchets, selon la loi sur la gestion des déchets, du 20 mai 1999, ainsi que les tarifs de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 19 mars 2026;<sup>(27)</sup>
 - b)  <sup>(5)</sup>
 - c)  les dépenses d’investissement hors budget ou les engagements ayant de tels effets prévus à l’article 27;
 - d)  les emprunts excédant en montant ou en durée les normes fixées à l’article 29, alinéa 2;
@@ -368,3 +368,4 @@ Modifications et commentaire :
 | 24. n. : 26/2, 26/3, (d. : 37/a-b >> 37/b-c) 37/a | 23.11.2018 26.01.2019 |
 | 25. n.t. : 38/a | 03.09.2021 01.01.2025 |
 | 26. n.t. : 6/d, 6/e | 10.04.2025 21.06.2025 |
+| 27. n.t. : 1/5, 16/a 3°, 38/a | 19.03.2026 04.07.2026 |

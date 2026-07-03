@@ -4,7 +4,7 @@ nr: "L 2 10"
 title: "Loi sur l'occupation des eaux publiques"
 short: "LOEP"
 link: "https://www.lexfind.ch/fe/de/tol/31801"
-version_date: "2026-01-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2008-11-25"
 source_format: "pdf"
@@ -24,11 +24,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> La présente loi régit l’occupation des eaux publiques cantonales et communales, de leur lit et de leurs rives publiques.
 
-<sup>2</sup> Les eaux publiques figurent sur la carte des cours d'eau du canton de Genève, annexée à la loi sur les eaux, du 5 juillet 1961.
+<sup>2</sup> Les eaux publiques figurent sur la carte de référence des eaux superficielles, au sens de l’article 5, alinéa 6, de la loi sur les eaux, du 19 mars 2026.<sup>(4)</sup>
 
 <sup>3</sup> Les amarrages, dépôts, stationnements et activités professionnelles sur les eaux publiques ou à terre sont régis par la loi sur la navigation dans les eaux genevoises, du 14 février 2025.<sup>(3)</sup>
 
-<sup>4</sup> L'utilisation de l'eau et de son lit, notamment par pompage, captage ou dérivation à des fins hydrauliques, hydrothermiques, industrielles ou agricoles, est régie par les dispositions de la loi sur les eaux, du 5 juillet 1961.
+<sup>4</sup> L’utilisation de l’eau et de son lit, notamment par pompage, captage ou dérivation à des fins hydrauliques, hydrothermiques, industrielles ou agricoles, est régie par les dispositions de la loi sur les eaux, du 19 mars 2026.<sup>(4)</sup>
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
@@ -281,3 +281,4 @@ Modifications :
 |---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (33 (note), 33) | 21.02.2012 21.02.2012 |
 | 3. n.t. : 1/3 | 14.02.2025 01.01.2026 |
+| 4. n.t. : 1/2, 1/4 | 19.03.2026 04.07.2026 |

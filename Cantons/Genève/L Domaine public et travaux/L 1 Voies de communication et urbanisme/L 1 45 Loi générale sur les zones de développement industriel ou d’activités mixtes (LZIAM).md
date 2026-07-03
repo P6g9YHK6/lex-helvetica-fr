@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2025-06-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -76,9 +76,9 @@ Le règlement directeur des zones de développement industriel ou d’activités
 
 <sup>1</sup> Dans les zones de développement industriel et les zones de développement d’activités mixtes, le Conseil d’Etat peut, en vue de la délivrance de l’autorisation de construire, autoriser l’application des normes de la zone industrielle ou de la zone de développement d’activités mixtes au sens de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Cette décision est subordonnée à l’approbation préalable :<sup>(12)</sup> a)  des plans et règlements directeurs au sens des articles 2 et 3 ou, le cas échéant, d’un plan localisé de quartier fixant tout ou partie des éléments énoncés dans l’article 3 de la loi générale sur les zones de développement, du 29 juin 1957;
 
-- b)  des conditions particulières applicables au projet présenté, notamment : 1°<sup>(16)</sup> 2° les loyers et les prix des locaux industriels ou artisanaux répondant à un besoin d’intérêt général, qui doivent respecter les montants maximums fixés pour chaque zone de développement d’activités mixtes par le Conseil d’Etat,
+- b)  des conditions particulières applicables au projet présenté, notamment : 1°<sup>(16)</sup> 2°  les loyers et les prix des locaux industriels ou artisanaux répondant à un besoin d’intérêt général, qui doivent respecter les montants maximums fixés pour chaque zone de développement d’activités mixtes par le Conseil d’Etat,
 
-3° les loyers et les prix des locaux destinés à des activités tertiaires dans les zones de développement d’activités mixtes, dont les montants doivent être comparables aux prix du marché.<sup>(12)</sup>
+3°  les loyers et les prix des locaux destinés à des activités tertiaires dans les zones de développement d’activités mixtes, dont les montants doivent être comparables aux prix du marché.<sup>(12)</sup>
 
 ### Constructions et installations de peu d’importance
 
@@ -123,7 +123,7 @@ Le règlement directeur des zones de développement industriel ou d’activités
 
 <sup>5</sup> Par convention particulière, la fondation peut libérer de la taxe un propriétaire ou superficiaire tenu à contribuer, en contrepartie de la prise en charge de la réalisation d’équipements publics ou d’autres modalités de contributions.
 
-<sup>6</sup> Les contributions prévues par la loi sur les eaux, du 5 juillet 1961, sont réservées.
+<sup>6</sup> Les contributions prévues par la loi sur les eaux, du 19 mars 2026, sont réservées.<sup>(20)</sup>
 
 #### Art. 7<sup>(16)</sup> Compétences de la fondation <a id="art-7"></a>
 
@@ -306,3 +306,4 @@ Modifications :
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 4/3c, 5A/2) | 04.09.2018 04.09.2018 |
 | 18. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/4 phr. 1, 12/4d, 12/5) | 03.09.2019 03.09.2019 |
 | 19. n.t. : 4/3 phr. 1 | 03.03.2023 01.06.2025 |
+| 20. n.t. : 6/6 | 19.03.2026 04.07.2026 |

@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2023-11-04"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -92,9 +92,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus particulièrement à l’intérieur des secteurs figurant à cet effet sur les plans visés à l’article 2, des plans de site au sens de l’article 38 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
 
-### Art. 5<sup>(13)</sup> Alignements <a id="art-5"></a>
+### Art. 5<sup>(21)</sup> Alignements <a id="art-5"></a>
 
-Les dispositions de l’article 15 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
+Les dispositions de l’article 16 de la loi sur les eaux, du 19 mars 2026, sont notamment applicables.
 
 ### Art. 6 Constructions lacustres <a id="art-6"></a>
 
@@ -185,3 +185,4 @@ Modifications :
 | 18. n. : 2/6, 2B; n.t. : 2/1, 2/2, 2/3 | 25.02.2022 30.04.2022 |
 | 19. n. : 1A | 25.11.2022 28.01.2023 |
 | 20. n.t. : 13/2, 13/3 | 01.09.2023 04.11.2023 |
+| 21. n.t. : 5 | 19.03.2026 04.07.2026 |
