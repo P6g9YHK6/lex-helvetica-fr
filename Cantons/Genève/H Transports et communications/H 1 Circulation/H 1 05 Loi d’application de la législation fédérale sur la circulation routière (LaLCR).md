@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2026-01-10"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -188,6 +188,16 @@ Les véhicules convoyant ou transportant des détenus sont autorisés à utilise
 
 Les véhicules de service des Transports publics genevois (TPG) et de leurs sous-traitants sont autorisés à utiliser les voies réservées aux bus pour toutes interventions en vue de la maintenance et de la bonne exploitation du réseau de transports publics.
 
+##### Art. 8J<sup>(49)</sup> Transport professionnel <a id="art-8j"></a>
+
+<sup>1</sup> Les véhicules affectés au transport professionnel sont des véhicules automobiles immatriculés au nom et à l’adresse d’une personne morale ou d’une raison individuelle, transportant régulièrement des marchandises ou du matériel à des fins commerciales, à l’exclusion de documents de travail, et d’un volume ou d’un poids tel que l’usage d’un tel véhicule s’impose.
+
+<sup>2</sup> Les véhicules visés à l’alinéa 1 font l’objet d’une identification au moyen d’une vignette, à l’exception des voitures automobiles lourdes, lesquelles peuvent être identifiées par leur gabarit. Ils bénéficient de conditions de circulation et de stationnement facilitées, lesquelles les autorisent, lorsqu’ils effectuent des trajets à destination ou en provenance d’un lieu d’intervention, de livraison ou de chargement, à emprunter les voies de circulation qui leur sont réservées, à circuler dans les zones à circulation restreinte et à stationner sur des emplacements réservés, définis par réglementation du trafic ou marquages. Les conditions de circulation octroyées ne doivent pas porter atteinte à la vitesse commerciale des lignes de transports publics.
+
+<sup>3</sup> L’usage accru du domaine public dont disposent les taxis en service, au sens de l’article 20 de la loi sur les taxis et les voitures de transport avec chauffeur, du 28 janvier 2022, leur permet de bénéficier, dans l’exercice de leur activité, de conditions de circulation au moins identiques à celles octroyées au transport professionnel au sens de l’alinéa 1, lorsque la réglementation du trafic le prévoit.
+
+<sup>4</sup> Le Conseil d’Etat définit par voie réglementaire les conditions d’octroi de la vignette d’identification visée à l’alinéa 2, le montant de l’émolument pouvant être perçu pour l’examen des demandes d’identification, ainsi que les conditions de facilité de circulation et de stationnement accordées.
+
 ## Chapitre III Conducteurs et véhicules
 
 ### Art. 9<sup>(29)</sup> Compétence <a id="art-9"></a>
@@ -305,6 +315,14 @@ Le Conseil d’Etat est compétent pour édicter toute autre disposition d’app
 
 Le Conseil d’Etat est chargé de l’exécution de la présente loi.
 
+### Art. 20A<sup>(49)</sup> Evaluation <a id="art-20a"></a>
+
+<sup>1</sup> Les effets du mécanisme mis en place par l’article 8J, alinéas 2 à 4, de la présente loi sont évalués par le Conseil d’Etat au 1<sup>er</sup> trimestre 2030. L’évaluation porte sur l’amélioration effective des conditions de déplacement et de stationnement des bénéficiaires, l’impact sur la vitesse commerciale des transports publics et la fluidité du trafic.
+
+<sup>2</sup> Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
+
+<sup>3</sup> En fonction des résultats de cette évaluation et afin de limiter les émissions de CO<sup>2</sup>, le Conseil d’Etat peut restreindre par voie réglementaire l’octroi de la vignette prévue par l’article 8J, alinéa 2, aux véhicules n’émettant pas de CO<sup>2</sup>. Cette restriction prend effet dans les 2 ans qui suivent le traitement du rapport par le Grand Conseil.
+
 ### Art. 21<sup>(41)</sup> Entrée en vigueur <a id="art-21"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
@@ -373,3 +391,4 @@ Modifications et commentaire :
 | 46. n. : 8I; n.t. : 8B | 03.03.2023 29.04.2023 |
 | 47. a. : 10 (d. : 9A >> 10) | 26.01.2024 26.01.2024 |
 | 48. n. : (d. : 7C/2 >> 7C/3) 7C/2 | 30.10.2025 10.01.2026 |
+| 49. n. : 8J, 20A | 07.05.2026 04.07.2026 |
