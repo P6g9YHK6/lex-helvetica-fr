@@ -4,15 +4,13 @@ nr: "L 3 05"
 title: "Loi sur les ressources du sous-sol"
 short: "LRSS"
 link: "https://www.lexfind.ch/fe/de/tol/30889"
-version_date: "2017-06-03"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "1959-04-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur les ressources du sous-sol (LRSS) 
+# Loi sur les ressources du sous-sol (LRSS) 
 
 du 7 avril 2017
 
@@ -38,8 +36,8 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 170 de l
 <sup>4</sup> Sont exclues du champ d’application de la présente loi, notamment :
 
 - a)  les exploitations à ciel ouvert de gravier, sable et argile, qui sont régies par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999;
-- b)  la protection des eaux souterraines qui est régie par la loi fédérale sur la protection des eaux, du 24 janvier 1991, et la loi sur les eaux, du 5 juillet 1961, ainsi que par ses règlements d’application;
-- c)  l’utilisation des eaux souterraines à d’autres fins que géothermiques, qui est régie par la loi fédérale sur la protection des eaux, du 24 janvier 1991, et la loi sur les eaux, du 5 juillet 1961, ainsi que par ses règlements d’application.
+- b)  la protection des eaux souterraines, qui est régie par la loi fédérale sur la protection des eaux, du 24 janvier 1991, et la loi sur les eaux, du 19 mars 2026, ainsi que par ses règlements d’application;<sup>(1)</sup>
+- c)  l’utilisation des eaux souterraines à d’autres fins que géothermiques, qui est régie par la loi fédérale sur la protection des eaux, du 24 janvier 1991, et la loi sur les eaux, du 19 mars 2026, ainsi que par ses règlements d’application.<sup>(1)</sup>
 
 <sup>5</sup> Dans les limites de l’article 667 du code civil suisse, le sous-sol fait partie du domaine public conformément à l’article 1, lettre c, de la loi sur le domaine public, du 24 juin 1961.
 
@@ -115,7 +113,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 170 de l
 
 #### Art. 7 Forages Principe  <a id="art-7"></a>
 
-<sup>1</sup> Les sondes géothermiques en circuit fermé, les forages géotechniques ainsi que les forages dans une nappe principale ou de faible capacité (telle que définie dans la loi sur les eaux, du 5 juillet 1961), ne sont pas soumis aux différentes étapes énumérées à l’article 4.
+<sup>1</sup> Les sondes géothermiques en circuit fermé, les forages géotechniques ainsi que les forages dans une nappe principale ou de faible capacité (telle que définie dans la loi sur les eaux, du 19 mars 2026), ne sont pas soumis aux différentes étapes énumérées à l’article 4.<sup>(1)</sup>
 
 #### Annonce
 
@@ -127,7 +125,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 170 de l
 
 #### Captage d’eau souterraine
 
-<sup>4</sup> La loi sur les eaux, du 5 juillet 1961, ainsi que ses règlements d’application sont applicables au captage d’eau souterraine et à la protection d’une nappe d’eau du domaine public.
+<sup>4</sup> La loi sur les eaux, du 19 mars 2026, ainsi que ses règlements d’application, sont applicables au captage d’eau souterraine et à la protection d’une nappe d’eau du domaine public.<sup>(1)</sup>
 
 #### Autres forages
 
@@ -351,4 +349,8 @@ La loi sur les mines, du 8 mai 1940, est abrogée.
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-L 3 05 L sur les ressources du sous-sol
+### Date Entrée en RSG Intitulé d'adoption vigueur L 3 05 L sur les ressources du sous- 07.04.2017 03.06.2017 sol 
+
+Modifications :
+
+- 1. n.t. : 1/4b, 1/4c, 7/1, 7/4 19.03.2026 04.07.2026

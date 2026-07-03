@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2026-02-27"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -121,6 +121,16 @@ La culture et l’utilisation locale de matières premières renouvelables issue
 ### Art. 8C<sup>(10)</sup> Accès à l’outil de production <a id="art-8c"></a>
 
 Le canton facilite l’installation et la reprise d’exploitations en renforçant l’accès à l’information et au conseil, ainsi que dans le cadre de l’attribution des bâtiments et parcelles agricoles propriété de l’Etat. Il encourage les communes à faire de même.
+
+### Art. 8D<sup>(13)</sup> Accès à l’eau potable à un prix soutenable <a id="art-8d"></a>
+
+<sup>1</sup> Le canton peut aider financièrement les exploitants afin de garantir l’accès à l’eau potable à un prix soutenable et concurrentiel pour la production agricole. Cette aide prend la forme d’une participation au tarif du fournisseur d’eau potable.
+
+<sup>2</sup> Cette participation permet d’octroyer un rabais aux exploitations agricoles pour la consommation d’eau potable affectée exclusivement à l’arrosage des cultures ainsi qu’aux activités d’élevage, et qui est exonérée de la taxe annuelle d’épuration au sens de la loi sur les eaux, du 19 mars 2026.
+
+<sup>3</sup> Le rabais octroyé ne doit pas être de nature à nuire au développement des réseaux d’eau brute définis dans la loi sur les eaux, du 19 mars 2026.
+
+<sup>4</sup> Le Conseil d’Etat fixe les modalités de l’aide dans les limites budgétaires octroyées par le Grand Conseil.
 
 ### Chapitre III<sup>(10)</sup> Promotion, sensibilisation et commercialisation
 
@@ -381,3 +391,4 @@ Modifications :
 | 10. n. : 5A (note), 5B, 6A (note), 8A, 8B, 8C, 9/3, 21A, 28/5, 33/4; n.t. : 1/1, 1/2, 4, 5A/1, chap. III, 9 (note), 9/2, 14/2, 29, 31 (note), 31/1; a. : 26, 27, 30, 32 | 01.07.2021 25.09.2021 |
 | 11. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 31.08.2021 31.08.2021 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 27.02.2026 27.02.2026 |
+| 13. n. : 8D | 19.03.2026 04.07.2026 |

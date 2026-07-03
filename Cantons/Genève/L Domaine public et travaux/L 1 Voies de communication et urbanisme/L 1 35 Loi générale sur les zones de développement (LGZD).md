@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2025-06-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -106,7 +106,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>5</sup> Le canton, les communes, les établissements ou fondations de droit public sont exonérés des taxes d’équipement liées à la réalisation d’équipements publics du patrimoine administratif.
 
-<sup>6</sup> Sont réservées les contributions prévues par la loi sur les eaux, du 5 juillet 1961, ainsi que d’éventuelles conventions spécifiques entre le propriétaire ou le superficiaire du terrain et la commune concernée conclues avec l’accord du Fonds intercommunal d’équipement.
+<sup>6</sup> Sont réservées les contributions prévues par la loi sur les eaux, du 19 mars 2026, ainsi que d’éventuelles conventions spécifiques entre la ou le propriétaire ou la ou le superficiaire du terrain et la commune concernée, conclues avec l’accord du Fonds intercommunal d’équipement.<sup>(57)</sup>
 
 ### Art. 3B<sup>(43)</sup> Fonds intercommunal d’équipement <a id="art-3b"></a>
 
@@ -126,7 +126,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>1</sup> La commune intéressée est tenue d’effectuer les travaux de réalisation, de modification ou d’adaptation des voies de communication publiques et des systèmes publics d’assainissement des eaux usées et pluviales nécessaires à l’équipement des parcelles concernées par l’autorisation de construire délivrée, cas échéant prévus par le plan localisé de quartier, au plus tard à l’ouverture du chantier. Ceux-ci doivent être terminés au plus tard à l’achèvement de l’ouvrage. La commune veille à adopter les crédits nécessaires à cette fin en temps utiles.
 
-<sup>2</sup> Si la commune n’a pas entrepris les travaux précités à l’ouverture du chantier, les propriétaires ou superficiaires informent le département<sup>(49)</sup> afin qu’il enjoigne la commune de les entamer dans un délai de 6 mois. Si, à l’échéance de ce délai, les travaux n’ont pas débuté, les propriétaires peuvent demander au département<sup>(49)</sup>, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre d’équiper eux-mêmes leurs terrains, cas échéant selon les plans approuvés par ledit département.
+<sup>2</sup> Si la commune n’a pas entrepris les travaux précités à l’ouverture du chantier, les propriétaires ou superficiaires informent le département, afin qu’il enjoigne la commune de les entamer dans un délai de 6 mois. Si, à l’échéance de ce délai, les travaux n’ont pas débuté, les propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 19 mars 2026, soit de leur permettre d’équiper eux-mêmes leurs terrains, cas échéant selon les plans approuvés par ledit département.<sup>(57)</sup>
 
 <sup>3</sup> Dans les deux cas prévus à l’alinéa 2, les propriétaires ou superficiaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher constructibles dont chaque parcelle dispose, cas échéant selon le plan. Dans un délai de 3 mois à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux propriétaires ou superficiaires la totalité de leurs avances de frais, y compris les intérêts.
 
@@ -192,9 +192,9 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 ## Logements destinés à la vente
 
-- b)  les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements destinés à la vente doivent être occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :<sup>(b)</sup> 1° des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu de travail ou un état de santé ne permettant plus le maintien dans le logement,
+- b)  les bâtiments d’habitation destinés à la vente, quel que soit le mode d’aliénation (notamment cession de droits de copropriété d’étages ou de parties d’étages, d’actions ou de parts sociales) répondent, par le nombre, le type et le prix des logements prévus, à un besoin prépondérant d’intérêt général; les logements destinés à la vente doivent être occupés par leur propriétaire, sauf justes motifs agréés par le département. Sont notamment considérés comme des justes motifs :<sup>(b)</sup> 1°  des circonstances imprévisibles au moment de l’acquisition du logement, soit, notamment, le divorce des acquéreurs, le décès, la mutation temporaire dans un autre lieu de travail ou un état de santé ne permettant plus le maintien dans le logement,
 
-2° le fait que le propriétaire du bien-fonds ait reçu le ou les appartements concernés en paiement du prix du terrain pour permettre la construction de logements prévus sur son bien-fonds ou une circonstance d’échange analogue, 3° une situation sur le marché du logement ne permettant pas de trouver un acquéreur au prix contrôlé et admis par l’Etat;<sup>(44)</sup>
+2°  le fait que le propriétaire du bien-fonds ait reçu le ou les appartements concernés en paiement du prix du terrain pour permettre la construction de logements prévus sur son bien-fonds ou une circonstance d’échange analogue, 3°  une situation sur le marché du logement ne permettant pas de trouver un acquéreur au prix contrôlé et admis par l’Etat;<sup>(44)</sup>
 
 ## Bâtiments commerciaux et artisanaux
 
@@ -411,3 +411,4 @@ Modifications et commentaires :
 | 55. n.t. : 6A | 21.03.2024 01.06.2024 |
 | 56. n.t. : 5/1b phr. 1 | 30.08.2024 02.11.2024 |
 | b.   annulation de la loi 13036 (ad 5/1b phr. 1) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/16/2025) | 24.03.2025 24.03.2025 |
+| 57. n.t. : 3A/6, 3C/2 | 19.03.2026 04.07.2026 |
