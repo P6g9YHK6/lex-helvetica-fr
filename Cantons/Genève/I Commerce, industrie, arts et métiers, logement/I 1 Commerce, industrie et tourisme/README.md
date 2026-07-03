@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28LHOM%29.md) | Loi sur les heures d’ouverture des magasins | LHOM | 2002-12-01 | 2024-05-07 |
+| [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28LHOM%29.md) | Loi sur les heures d’ouverture des magasins | LHOM | 2002-12-01 | 2026-07-04 |
 | [I 1 05.01](I%201%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28RHOM%29.md) | Règlement d’exécution de la loi sur les heures d’ouverture des magasins | RHOM | 2002-12-01 | 2024-05-07 |
 | [I 1 10](I%201%2010%20Loi%20sur%20la%20concurrence%20d%C3%A9loyale%2C%20l%E2%80%99indication%20et%20la%20surveillance%20des%20prix%E2%80%A6%20%28LCDIPJ%29.md) | Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires | LCDIPJ | 2000-01-01 | 2023-08-29 |
 | [I 1 10.03](I%201%2010.03%20R%C3%A8glement%20d%27application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20l%27indication%20des%20prix%20%28RaPrix%29.md) | Règlement d'application des dispositions fédérales sur l'indication des prix | RaPrix | 2015-04-22 | 2024-05-07 |
@@ -20,6 +20,8 @@
 | [I 1 37](I%201%2037%20Loi%20sur%20l%27aide%20aux%20entreprises%20%28LAE%29.md) | Loi sur l'aide aux entreprises | LAE | 2003-05-08 | 2026-02-27 |
 | [I 1 37.01](I%201%2037.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27aide%20aux%20entreprises%20%28RAE%29.md) | Règlement d'application de la loi sur l'aide aux entreprises | RAE | 2023-06-28 | 2024-12-18 |
 | [I 1 40](I%201%2040%20Loi%20accordant%20le%20statut%20de%20%C2%AB%20JEDI%20%C2%BB%20aux%20jeunes%20entreprises%20d%C3%A9veloppant%20des%20innovations%20%28LJEDI%29.md) | Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations | LJEDI | 2011-02-08 | 2026-02-27 |
+| [I 1 45](I%201%2045%20Loi%20sur%20le%20renforcement%20de%20l%E2%80%99attractivit%C3%A9%20de%20l%E2%80%99audiovisuel%20%28LRAA%29.md) | Loi sur le renforcement de l’attractivité de l’audiovisuel | LRAA | 2026-07-04 | 2026-07-04 |
+| [I 1 45.01](I%201%2045.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20le%20renforcement%20de%20l%27attractivit%C3%A9%20de%20l%27audiovisuel%20%28RRAA%29.md) | Règlement d’application de la loi sur le renforcement de l'attractivité de l'audiovisuel | RRAA | 2026-07-04 | 2026-07-04 |
 | [I 1 50](I%201%2050%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28CISel%29.md) | Convention intercantonale sur la vente du sel en Suisse | CISel | 1975-10-01 | 1975-10-01 |
 | [I 1 50.0](I%201%2050.0%20Loi%20concernant%20la%20convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28L-CISel%29.md) | Loi concernant la convention intercantonale sur la vente du sel en Suisse | L-CISel | 1975-02-01 | 1975-02-01 |
 | [I 1 51](I%201%2051%20Loi%20sur%20la%20vente%20du%20sel%20%28LVS%29.md) | Loi sur la vente du sel | LVS | 1978-12-23 | 2011-01-01 |
