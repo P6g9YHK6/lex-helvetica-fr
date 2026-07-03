@@ -4,7 +4,7 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2023-11-04"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -34,9 +34,9 @@ La présente loi a pour but de protéger le site de l’Arve, de ses rives et de
 
 Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus particulièrement à l’intérieur des secteurs figurant à cet effet sur le plan visé à l’article 2, alinéa 1, des plans de site au sens de l’article 38 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
 
-## Art. 4 Alignements <a id="art-4"></a>
+## Art. 4<sup>(12)</sup> Alignements <a id="art-4"></a>
 
-Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
+Les dispositions de l’article 16 de la loi sur les eaux, du 19 mars 2026, sont notamment applicables.
 
 ## Art. 5<sup>(11)</sup> Requêtes en autorisation de construire <a id="art-5"></a>
 
@@ -88,4 +88,4 @@ Modifications :
 - 4. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (10/1, 10/2)
 - 5. n.t. : rectification selon 7C/1, B 2 05 (12) 04.03.2013 04.03.2013 6. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (10/1, 10/2)
 
-7\. n.t. : 5, 7 18.03.2016 17.05.2016 8. n.t. : 5 22.09.2017 18.11.2017 9. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (10/1, 10/2) 10. n.t. : rectification selon 7C/1, B 2 05 (5/1, 18.02.2019 18.02.2019 5/2, 7) 11. n.t. : 5 01.09.2023 04.11.2023
+7\. n.t. : 5, 7 18.03.2016 17.05.2016 8. n.t. : 5 22.09.2017 18.11.2017 9. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (10/1, 10/2) 10. n.t. : rectification selon 7C/1, B 2 05 (5/1, 18.02.2019 18.02.2019 5/2, 7) 11. n.t. : 5 01.09.2023 04.11.2023 12. n.t. : 4 19.03.2026 04.07.2026

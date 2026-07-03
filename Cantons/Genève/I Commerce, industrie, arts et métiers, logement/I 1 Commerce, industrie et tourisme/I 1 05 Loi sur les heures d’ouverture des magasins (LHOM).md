@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2024-05-07"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -161,15 +161,11 @@ Sous réserve de l’article 18 et à moins que la présente loi n’en dispose 
 
 Sont jours fériés légaux, au sens de la présente loi, les jours désignés à l’article 1 de la loi sur les jours fériés, du 3 novembre 1951.
 
-#### Art. 18<sup>(21)</sup> Exceptions : 31 décembre <a id="art-18"></a>
+#### Art. 18<sup>(26)</sup> Exceptions <a id="art-18"></a>
 
-Le 31 décembre, les commerces sont autorisés à ouvrir au public jusqu’à 17 h et à employer du personnel sans autorisation en lui accordant les compensations prévues par les usages de leur secteur d’activité en application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964.
+<sup>1</sup> Les commerces sont autorisés à ouvrir au public jusqu’à 17 h le 31 décembre et 2 dimanches par an. A cette occasion, ils peuvent occuper du personnel sans autorisation en application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964. Ils sont tenus de lui accorder les compensations prévues par les usages de leur secteur d’activité.
 
-#### Art. 18A<sup>(21)</sup> Exceptions : 3 dimanches <a id="art-18a"></a>
-
-<sup>1</sup> En application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le personnel peut être employé sans autorisation et les commerces peuvent ouvrir au public 3 dimanches par an jusqu’à 17 h lorsqu’il existe une convention collective de travail étendue au sens des articles 1, 1a et 2 de la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, dans la branche du commerce de détail du canton de Genève.
-
-<sup>2</sup> Après consultation des partenaires sociaux, la direction<sup>(25)</sup> fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
+<sup>2</sup> Après consultation des partenaires sociaux, la direction fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
 
 ### Section 2 Régimes particuliers
 
@@ -279,11 +275,16 @@ La présente loi entre en vigueur le 1<sup>er</sup> février 1969.
 
 <sup>5</sup> Au plus tard 3 mois avant l’expiration de la période mentionnée à l’alinéa 2, le Conseil d’Etat remettra son rapport au bureau du Grand Conseil.<sup>(23)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+### Date Entrée en RSG Intitulé d'adoption vigueur I 1 05 L sur les heures d’ouverture des 15.11.1968 01.02.1969 magasins 
 
-### I 1 05 L sur les heures d’ouverture des 15.11.1968 01.02.1969 magasins 
+Modifications :
 
-Modifications : 1. n.t. : 33 06.12.1968 01.02.1969 2. n.t. : 33 29.05.1970 21.06.1971 3. n.t. : dénomination du département (2) 21.03.1974 04.05.1974 4. n. : 14/2, 18/2 04.12.1980 13.12.1980 5. n. : (d. : 4/f-g >> 4/g-h) 4/f, 31A; 26.06.1981 01.09.1981 n.t. : 4/e, 8/1, 12, 14, 16, 18, 19, 22/2, 24 6. n.t. : 4/e 24.06.1983 01.01.1984 7. n. : section 1 du chap. I, 3A, 3B, 07.11.1991 11.01.1992 section 2 du chap. I, 25A, 38; n.t. : chap. I, 3, 4/b, 4/c, 4/e, 4/f, 4/g, 4/h, 5, 7, 8, 18, 20, 25, 27, 29, 32/1, 34/3;
+- 1. n.t. : 33 06.12.1968 01.02.1969
+- 2. n.t. : 33 29.05.1970 21.06.1971
+- 3. n.t. : dénomination du département (2) 21.03.1974 04.05.1974
+- 4. n. : 14/2, 18/2 04.12.1980 13.12.1980 5. n. : (d. : 4/f-g >> 4/g-h) 4/f, 31A; 26.06.1981 01.09.1981 n.t. : 4/e, 8/1, 12, 14, 16, 18, 19, 22/2, 24
+
+6\. n.t. : 4/e 24.06.1983 01.01.1984 7. n. : section 1 du chap. I, 3A, 3B, 07.11.1991 11.01.1992 section 2 du chap. I, 25A, 38; n.t. : chap. I, 3, 4/b, 4/c, 4/e, 4/f, 4/g, 4/h, 5, 7, 8, 18, 20, 25, 27, 29, 32/1, 34/3;
 
 - a. : 6, 15/2, 16/2, 26
 
@@ -291,4 +292,4 @@ Modifications : 1. n.t. : 33 06.12.1968 01.02.1969 2. n.t. : 33 29.05.1970 21.06
 
 - a. : 13
 
-13\. n.t. : rectification selon 7C/1, B 2 05 (2, 14.11.2006 14.11.2006 12, 19) 14. n. : 34A; n.t. : 34 17.11.2006 27.01.2007 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1 13.03.2009 01.07.2009 16. n.t. : 34/4 27.08.2009 01.01.2011 17. n.t. : rectification selon 7C/1, B 2 05 (2, 18.05.2010 18.05.2010 12, 19) 18. n.t. : 11, 22 27.03.2014 26.07.2014 19. n.t. : rectification selon 7C/1, B 2 05 (2, 15.05.2014 15.05.2014 12, 19) 20. n.t. : 4/c phr. 1 19.03.2015 01.01.2016 21. n. : 18A, 33; n.t. : 18, 32; a. : 34 27.11.2016 01.01.2017 22. n.t. : rectification selon 7C/1, B 2 05 (2, 04.09.2018 04.09.2018 12, 19) 23. n. : 38/2, 38/3, 38/4, 38/5; 21.09.2018 15.06.2019 n.t. : 2, 32/2; n.t. : Remplacement de « département » par « service » : 3A, 4/b, 7/1, 7/2, 8, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33 24. n.t. : rectification selon 7C/1, B 2 05 (12, 03.09.2019 03.09.2019 19) 25. n.t. : rectification selon 7C/1, B 2 05 (2, 07.05.2024 07.05.2024 3A, 4/b, 7/1, 7/2, 8 phr. 1, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33)
+13\. n.t. : rectification selon 7C/1, B 2 05 (2, 14.11.2006 14.11.2006 12, 19) 14. n. : 34A; n.t. : 34 17.11.2006 27.01.2007 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1 13.03.2009 01.07.2009 16. n.t. : 34/4 27.08.2009 01.01.2011 17. n.t. : rectification selon 7C/1, B 2 05 (2, 18.05.2010 18.05.2010 12, 19) 18. n.t. : 11, 22 27.03.2014 26.07.2014 19. n.t. : rectification selon 7C/1, B 2 05 (2, 15.05.2014 15.05.2014 12, 19) 20. n.t. : 4/c phr. 1 19.03.2015 01.01.2016 21. n. : 18A, 33; n.t. : 18, 32; a. : 34 27.11.2016 01.01.2017 22. n.t. : rectification selon 7C/1, B 2 05 (2, 04.09.2018 04.09.2018 12, 19) 23. n. : 38/2, 38/3, 38/4, 38/5; 21.09.2018 15.06.2019 n.t. : 2, 32/2; n.t. : Remplacement de « département » par « service » : 3A, 4/b, 7/1, 7/2, 8, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33 24. n.t. : rectification selon 7C/1, B 2 05 (12, 03.09.2019 03.09.2019 19) 25. n.t. : rectification selon 7C/1, B 2 05 (2, 07.05.2024 07.05.2024 3A, 4/b, 7/1, 7/2, 8 phr. 1, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33) 26. n.t. : 18; a. : 18A 22.05.2025 04.07.2026

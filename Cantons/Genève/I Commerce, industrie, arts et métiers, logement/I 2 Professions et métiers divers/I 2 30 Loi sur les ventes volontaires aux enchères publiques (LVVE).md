@@ -4,7 +4,7 @@ nr: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 short: "LVVE"
 link: "https://www.lexfind.ch/fe/de/tol/30909"
-version_date: "2026-02-27"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -177,11 +177,7 @@ L’huissier répond à titre personnel de toute faute commise dans l’exercice
 
 Le Conseil d’Etat édicte les dispositions d’application nécessaires.
 
-### Art. 22 Clause abrogatoire <a id="art-22"></a>
-
-Le chapitre V de la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires et les ventes aux enchères publiques, du 27 octobre 1923, est abrogé.
-
-### Art. 23 Entrée en vigueur <a id="art-23"></a>
+### Art. 22<sup>(11)</sup> Entrée en vigueur <a id="art-22"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
@@ -199,3 +195,4 @@ Modifications :
 - 8. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019
 - 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) 31.08.2021 31.08.2021
 - 10. n.t. : rectification selon 7C/1, B 2 05 (1/2) 27.02.2026 27.02.2026
+- 11. a. : 22 (d. : 23 >> 22) 08.05.2026 04.07.2026
