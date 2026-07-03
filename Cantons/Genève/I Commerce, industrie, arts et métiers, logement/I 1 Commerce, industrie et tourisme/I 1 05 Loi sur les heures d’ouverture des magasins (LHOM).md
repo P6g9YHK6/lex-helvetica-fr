@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2024-05-07"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -161,15 +161,11 @@ Sous réserve de l’article 18 et à moins que la présente loi n’en dispose 
 
 Sont jours fériés légaux, au sens de la présente loi, les jours désignés à l’article 1 de la loi sur les jours fériés, du 3 novembre 1951.
 
-#### Art. 18<sup>(21)</sup> Exceptions : 31 décembre <a id="art-18"></a>
+#### Art. 18<sup>(26)</sup> Exceptions <a id="art-18"></a>
 
-Le 31 décembre, les commerces sont autorisés à ouvrir au public jusqu’à 17 h et à employer du personnel sans autorisation en lui accordant les compensations prévues par les usages de leur secteur d’activité en application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964.
+<sup>1</sup> Les commerces sont autorisés à ouvrir au public jusqu’à 17 h le 31 décembre et 2 dimanches par an. A cette occasion, ils peuvent occuper du personnel sans autorisation en application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964. Ils sont tenus de lui accorder les compensations prévues par les usages de leur secteur d’activité.
 
-#### Art. 18A<sup>(21)</sup> Exceptions : 3 dimanches <a id="art-18a"></a>
-
-<sup>1</sup> En application de l’article 19, alinéa 6, de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le personnel peut être employé sans autorisation et les commerces peuvent ouvrir au public 3 dimanches par an jusqu’à 17 h lorsqu’il existe une convention collective de travail étendue au sens des articles 1, 1a et 2 de la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, dans la branche du commerce de détail du canton de Genève.
-
-<sup>2</sup> Après consultation des partenaires sociaux, la direction<sup>(25)</sup> fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
+<sup>2</sup> Après consultation des partenaires sociaux, la direction fixe les dimanches concernés de l’année. Ceux-ci sont annoncés dans les meilleurs délais.
 
 ### Section 2 Régimes particuliers
 
@@ -309,3 +305,4 @@ La présente loi entre en vigueur le 1<sup>er</sup> février 1969.
 | 23. n. : 38/2, 38/3, 38/4, 38/5; n.t. : 2, 32/2; n.t. : Remplacement de « département » par « service » : 3A, 4/b, 7/1, 7/2, 8, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33 | 21.09.2018 15.06.2019 |
 | 24. n.t. : rectification selon 7C/1, B 2 05 (12, 19) | 03.09.2019 03.09.2019 |
 | 25. n.t. : rectification selon 7C/1, B 2 05 (2, 3A, 4/b, 7/1, 7/2, 8 phr. 1, 15, 18A/2, 25A/2, 29, 30/1, 30/2, 32/1, 32/2, 33) | 07.05.2024 07.05.2024 |
+| 26. n.t. : 18; a. : 18A | 22.05.2025 04.07.2026 |
