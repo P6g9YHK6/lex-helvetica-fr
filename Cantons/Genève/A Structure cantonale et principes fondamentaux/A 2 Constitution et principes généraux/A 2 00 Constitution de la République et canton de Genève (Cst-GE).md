@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2025-08-16"
+version_date: "2026-07-04"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -40,9 +40,13 @@ Le peuple de Genève, reconnaissant de son héritage humaniste, spirituel, cultu
 
 <sup>1</sup> L’Etat est laïque. Il observe une neutralité religieuse.
 
-<sup>2</sup> Il ne salarie ni ne subventionne aucune activité cultuelle.
+<sup>2</sup> Les membres du Conseil d’Etat et des exécutifs communaux ainsi que les magistrats du pouvoir judiciaire et de la Cour des comptes observent cette neutralité religieuse dans le cadre de leurs fonctions. Lorsqu’ils sont en contact avec le public, ils s’abstiennent de signaler une appartenance religieuse par des propos ou des signes extérieurs.<sup>(26)</sup>
 
-<sup>3</sup> Les autorités entretiennent des relations avec les communautés religieuses.
+<sup>3</sup> Les membres du Grand Conseil et des conseils municipaux s’abstiennent de signaler leur appartenance religieuse par des signes extérieurs lorsqu’ils siègent en séance plénière ou lors de représentations officielles.<sup>(26)</sup>
+
+<sup>4</sup> Il ne salarie ni ne subventionne aucune activité cultuelle.<sup>(26)</sup>
+
+<sup>5</sup> Les autorités entretiennent des relations avec les communautés religieuses.<sup>(26)</sup>
 
 ### Art. 4 Territoire <a id="art-4ter"></a>
 
@@ -1796,7 +1800,12 @@ L’offre de places d’accueil de jour est adaptée aux besoins dans un délai 
 
 Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur A 2 00 Constitution de la République 14.10.2012 01.06.2013 et canton de Genève 
+#### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+| A 2 00      Constitution de la | 14.10.2012 | 01.06.2013 |
+|---|---|---|
+
+#### République et canton de Genève 
 
 Bulletin officiel de l’Assemblée constituante genevoise (tomes I à XXVIII)
 
@@ -1845,3 +1854,4 @@ n.t. : 168/3
 | 23. n.t. : 71/1, 77/1 | 18.05.2025 | 14.06.2025 |
 | 24. a. : 127 | 18.05.2025 | 01.07.2025 |
 | 25. n. : 123/3; n.t. : 123 (note), 123/2 | 18.05.2025 | 16.08.2025 |
+| 26. n. : (d. : 3/2-3 >> 3/4-5) 3/2, 3/3 | 14.06.2026 | 04.07.2026 |
