@@ -4,7 +4,7 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2025-09-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -130,7 +130,7 @@ En collaboration avec les établissements et fondations de droit public, notamme
 
 <sup>19</sup> On entend par installation de rafraîchissement toute installation ou procédé permettant l’évacuation des charges thermiques internes d’une manière naturelle, y compris la valorisation des rejets thermiques froids.<sup>(19)</sup>
 
-<sup>20</sup> On entend par installation de rafraîchissement géosourcée toute installation de rafraîchissement alimentée par des sources géothermiques, telles que les réseaux de froid à distance alimentés par les eaux superficielles ou les eaux souterraines au sens de la loi sur les eaux, du 5 juillet 1961, et les installations utilisant un échange thermique terrestre, en principe sans recours à un mécanisme de compression.<sup>(19)</sup>
+<sup>20</sup> On entend par installation de rafraîchissement géosourcée toute installation de rafraîchissement alimentée par des sources géothermiques, telles que les réseaux de froid à distance alimentés par les eaux superficielles ou les eaux souterraines au sens de la loi sur les eaux, du 19 mars 2026, et les installations utilisant un échange thermique terrestre, en principe sans recours à un mécanisme de compression.<sup>(21)</sup>
 
 <sup>21</sup> On entend par installation de climatisation toute installation frigorifique à compression ou sorption permettant l’évacuation des charges thermiques internes.<sup>(19)</sup>
 
@@ -332,7 +332,7 @@ Sur la base d'études, et à titre de recommandation, l'autorité compétente d�
 
 ## Commission d'attribution
 
-<sup>3</sup> La commission instituée par la loi sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996, dans le cadre de l'attribution des subventions liées au bonus conjoncturel à la rénovation, est chargée de préaviser l'attribution des subventions liées au présent bonus conjoncturel à l'énergie. Les conditions ainsi que la procédure détaillée de la présente subvention sont fixés dans le règlement d'application de la présente loi.
+<sup>3</sup> La commission instituée par la loi sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996, dans le cadre de l'attribution des subventions liées au bonus conjoncturel à la rénovation, est chargée de préaviser l'attribution des subventions liées au présent bonus conjoncturel à l'énergie. Les conditions ainsi que la procédure détaillée de la présente subvention sont fixées dans le règlement d'application de la présente loi.
 
 ### Art. 15B<sup>(10)</sup> Installations fixes de chauffage électrique à résistance des bâtiments Chauffage  <a id="art-15b"></a>
 
@@ -371,7 +371,7 @@ Sur la base d'études, et à titre de recommandation, l'autorité compétente d�
 
 <sup>5</sup> Le règlement prévoit des dispenses à l’exécution des mesures et/ou des travaux mentionnés à l’alinéa 4, notamment pour des bâtiments présentant un intérêt sur le plan de la protection du patrimoine et pour les propriétaires qui justifient être dans l’incapacité d’établir un plan de leur financement. Cette dispense fait l’objet d’une réévaluation périodique.<sup>(18)</sup>
 
-<sup>6</sup> Une subvention est octroyée à la personne propriétaire pour financer des travaux générant des économies d’énergies, aux conditions et dans les limites des financements votées par le Grand Conseil.<sup>(18)</sup>
+<sup>6</sup> Une subvention est octroyée à la personne propriétaire pour financer des travaux générant des économies d’énergie, aux conditions et dans les limites des financements votées par le Grand Conseil.<sup>(18)</sup>
 
 <sup>7</sup> Des subventions et des aides complémentaires peuvent également être accordées, notamment :
 
@@ -764,4 +764,4 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 - 10. n. : 3/2, 15D, 22/3, 22/4, 26; 07.03.2010 05.08.2010 n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E/2, 22F/4 phr. 1, 22F/4 phr. 2, 22F/5, chap. V;
 - a. : 6A/3, 6A/4, 22I/2 11. n.t. : rectification selon 7C/1, B 2 05 (9) 31.08.2010 31.08.2010 12. n.t. : 6A/2 24.01.2014 04.02.2015 13. n.t. : 1/2, 5, 14/2, 16/4, 19 23.01.2015 21.03.2015 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2; 28.02.2020 04.07.2020 n.t. : 16 (note), 16/1, 16/6 phr. 1 15. n. : 26/4; n.t. : 22 03.09.2021 01.01.2025 16. n. : 16A, 16B 11.11.2021 05.03.2022 17. n. : 17A 25.11.2022 28.01.2023 18. n. : (d. : 6A >> 6B) 6A, (d. : 15C/7-10 >> 21.03.2024 01.06.2024 15C/11-14) 15C/7, 15C/8, 15C/9, 15C/10; n.t. : 4/1, 15C/5, 15C/6 19. n. : 6/19, 6/20, 6/21, 6/22, 6/23, 6/24, 03.05.2024 29.06.2024 6/25; n.t. : 22B, 22C;
 - a. : 6/13, 6/14 20. n. : 6/13, 14A, 14B, 26/5, 26/6; 18.05.2025 01.09.2025 n.t. : 15/3, 15/6, 20;
-- a. : 15/2, 15/5
+- a. : 15/2, 15/5 21. n.t. : 6/20 19.03.2026 04.07.2026

@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2025-02-28"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -18,7 +18,9 @@ du 11 octobre 2012
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-## Titre I Généralités Chapitre I Compétences – Abréviations 
+## Titre I Généralités
+
+## Chapitre I Compétences – Abréviations
 
 ### Art. 1 Clause générale de compétence <a id="art-1"></a>
 
@@ -84,12 +86,12 @@ Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de pr
 - o)  désigner un curateur au sens de l’article 449a CC;
 - p)  requérir d’office la déclaration d’absence (art. 550, al. 1, CC);
 - q)  requérir l’établissement d'un inventaire dans le cadre d'une succession (art. 553, al. 1, ch. 3, CC);
-- r)  modifier le lieu de placement en matière de placement à des fins d’assistance (art. 426 et ss, art. 314b CC);
+- r)   modifier le lieu de placement en matière de placement à des fins d’assistance (art. 426 et ss, art. 314b CC);
 - s)  statuer en matière de décisions d’instruction nécessaires (art. 124 CPC) et de décisions incidentes (art. 237 CPC);
 - t)   statuer en matière d’interprétation et de rectification des décisions (art. 334 CPC);
 - u)  proroger le délai de dépôt d’une expertise (art. 49, al. 2, de la présente loi);
 - v)  autoriser les sorties temporaires (art. 69, al. 2, de la présente loi);
-- w) fixer la rémunération du curateur ou du tuteur (art. 404, al. 2, CC);<sup>(7)</sup>
+- w)  fixer la rémunération du curateur ou du tuteur (art. 404, al. 2, CC);<sup>(7)</sup>
 - x)  établir sur demande les certificats prévus à l’article 40, alinéa 3, de la convention de La Haye concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants, du 19 octobre 1996, et à l’article 38, alinéa 3, de la convention de La Haye sur la protection internationale des adultes, du 13 janvier 2000.<sup>(11)</sup>
 
 <sup>2</sup> Dans les cas concernant des adultes, le juge est compétent pour :
@@ -126,7 +128,7 @@ Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de pr
 - o)  désigner un curateur ou un surveillant, en exécution des décisions du juge civil (art. 315a, al. 1, CC);<sup>(11)</sup>
 - p)  intervenir pour assurer la sauvegarde des biens de l'enfant (art. 318, 320, 322, 324 et 325 CC);<sup>(11)</sup>
 - q)  donner ou refuser le consentement aux actes du tuteur (art. 416 et 417 CC);<sup>(11)</sup>
-- r)  désigner un curateur à l’enfant conçu, si la sauvegarde de ses intérêts l’exige (art. 544, al. 1bis, CC);<sup>(11)</sup>
+- r)   désigner un curateur à l’enfant conçu, si la sauvegarde de ses intérêts l’exige (art. 544, al. 1bis, CC);<sup>(11)</sup>
 - s)  déclarer à l'office de l'état civil un enfant trouvé (art. 34, lettre d, et 38 de l’ordonnance fédérale sur l’état civil, du 28 avril 2004);<sup>(11)</sup>
 - t)   désigner un curateur ou un tuteur aux enfants déplacés vers la Suisse en vue d’une adoption internationale (art. 17 et 18 de la loi fédérale relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, du 22 juin 2001);<sup>(11)</sup>
 - u)  requérir la désignation d'un curateur à l'enfant dans le cadre d’une procédure matrimoniale (art. 299, al. 2, lettre b, CPC).<sup>(11)</sup>
@@ -958,8 +960,8 @@ Les personnes mentionnées à l'article 103, ainsi que, à sa demande, un repré
 <sup>1</sup> L'inventaire comprend :
 
 - a)  le procès-verbal d'ouverture constatant l'indication des lieux où l'inventaire est fait;
-- b)  un procès-verbal renfermant : 1° la description et l'estimation des objets de valeur, 2° l'état des dettes connues, 3° la déclaration solennelle des comparants et des personnes qui, au moment du décès, faisaient ménage commun avec le défunt qu'ils n'ont détourné, vu détourner, ni su qu'il ait été détourné aucun bien dépendant de la succession, 4° la mention des personnes en mains desquelles se trouvent les biens inventoriés, 5° les dires, réquisitions, observations et protestations des parties;
-- c)  le procès-verbal comprend en outre : 1° la date de l'ouverture et de la clôture de l'inventaire, 2° la signature des comparants et déclarants ou, à défaut, un constat de carence.
+- b)  un procès-verbal renfermant : 1°  la description et l'estimation des objets de valeur, 2°  l'état des dettes connues, 3°  la déclaration solennelle des comparants et des personnes qui, au moment du décès, faisaient ménage commun avec le défunt qu'ils n'ont détourné, vu détourner, ni su qu'il ait été détourné aucun bien dépendant de la succession, 4°  la mention des personnes en mains desquelles se trouvent les biens inventoriés, 5°  les dires, réquisitions, observations et protestations des parties;
+- c)  le procès-verbal comprend en outre : 1°  la date de l'ouverture et de la clôture de l'inventaire, 2°  la signature des comparants et déclarants ou, à défaut, un constat de carence.
 
 <sup>2</sup> Sur la base de l'inventaire, le juge de paix rend une ordonnance de clôture de la procédure d'inventaire.
 
@@ -1217,7 +1219,7 @@ Il en est de même des relais que forme l'eau courante qui se retire insensiblem
 
 ### Art. 143 Iles et îlots <a id="art-143"></a>
 
-<sup>1</sup> Les îles, îlots et atterrissements qui se forment dans les eaux du domaine public, au sens de la loi sur les eaux, du 5 juillet 1961, font partie du domaine public cantonal.
+<sup>1</sup> Les îles, îlots et atterrissements qui se forment dans les eaux du domaine public, au sens de la loi sur les eaux, du 19 mars 2026, font partie du domaine public cantonal ou communal applicable au cours d’eau.<sup>(22)</sup>
 
 <sup>2</sup> Les îles et atterrissements qui se forment dans les autres cours d'eau appartiennent aux propriétaires riverains du côté où l'île s'est formée; si l'île n'est pas formée d'un seul côté, elle appartient aux propriétaires riverains des deux côtés à partir de la ligne que l'on suppose tracée au milieu du cours d'eau.
 
@@ -1258,7 +1260,7 @@ Il en est de même des relais que forme l'eau courante qui se retire insensiblem
 - a)  les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;
 - b)  les droits d’enregistrement;<sup>(13)</sup>
 - c)  les droits de succession;
-- d)  les créances résultant, au profit de l'Etat, des communes et des particuliers : 1° de la loi sur les routes, du 28 avril 1967 (art. 91), 2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126), 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21), 4° de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8), 5° de la loi sur les eaux, du 5 juillet 1961 (art. 129), 6° de la loi sur les constructions et les installations diverses, du 14 avril 1988 (art. 142), 7° de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933 (art. 22A), 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61), 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82), 10°  de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),<sup>(20)</sup> 11°  de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),<sup>(20)</sup> 12°  de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25),<sup>(20)</sup> 13°  de la loi sur la gestion des déchets, du 20 mai 1999,<sup>(20)</sup> 14°  de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,<sup>(20)</sup> 15°  de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24),<sup>(20)</sup> 16°  de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (art. 30M);<sup>(20)</sup>
+- d)  les créances résultant, au profit de l'Etat, des communes et des particuliers : 1°  de la loi sur les routes, du 28 avril 1967 (art. 91), 2°  de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126), 3°  de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21), 4°  de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8), 5°  de la loi sur les eaux, du 19 mars 2026 (art. 101),<sup>(22)</sup> 6°  de la loi sur les constructions et les installations diverses, du 14 avril 1988 (art. 142), 7°  de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933 (art. 22A), 8°  de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61), 9°  de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82), 10°  de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),<sup>(20)</sup> 11°  de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),<sup>(20)</sup> 12°  de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25),<sup>(20)</sup> 13°  de la loi sur la gestion des déchets, du 20 mai 1999,<sup>(20)</sup> 14°  de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,<sup>(20)</sup> 15°  de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24),<sup>(20)</sup> 16°  de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987 (art. 30M);<sup>(20)</sup>
 - e)  les émoluments et débours de l'office du registre foncier<sup>(14)</sup> et de la direction de l'information du territoire<sup>(14)</sup>;
 - f)   les frais résultant des travaux d'office ordonnés par le géomètre cantonal.
 
@@ -1466,9 +1468,7 @@ Le Conseil d'Etat détermine les modalités d'accès, en ligne, aux données du 
 
 ## [Art. 203, 204]<sup>(3)</sup>
 
-## Titre VI Autres dispositions de droit civil
-
-## Chapitre I Dispositions générales
+## Titre VI Autres dispositions de droit civil Chapitre I Dispositions générales 
 
 ### Art. 205 Actes et titres authentiques <a id="art-205"></a>
 
@@ -1686,7 +1686,9 @@ Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'
 
 Seuls les notaires agréés au sens de la loi sur le notariat, du 25 novembre 1988, sont autorisés à exercer les tâches qui leur sont dévolues par la présente loi.
 
-## Titre VIII Mesures administratives et anciens droits Chapitre I Mesures administratives 
+## Titre VIII Mesures administratives et anciens droits
+
+## Chapitre I Mesures administratives
 
 ### Art. 237 Mesures <a id="art-237"></a>
 
@@ -1798,4 +1800,4 @@ Modifications :
 - 3. n. : 251/c, 251/d; 29.11.2013 01.02.2014 n.t. : 170, 171, 172, 173, sous-section 2 de la section 2 du chap. II du titre V, 174, 175, 176, 177, 178, 179, 180, sous-section 3 de la section 2 du chap. II du titre V, 181, sous-section 4 de la section 2 du chap. II du titre V, 182, 183, 184, sous-section 5 de la section 2 du chap. II du titre V, 185;
 - a. : 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, sous-section 6 de la section 2 du chap. II du titre V, sous-section 7 de la section 2 du chap. II du titre V, sous-section 8 de la section 2 du chap. II du titre V 4. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (56/1, 229 (note), 229/1, 229/3) 5. n.t. : rectification selon 7C/1, B 2 05 01.09.2014 01.09.2014 (145/2, 147/1e, 147/4, chap. II du titre V, 151/1, 151/2, 157/1, 159/1, 166/1, section II du chap. II du titre V, 170 (note), 170/1, 170/3, 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/4, 178, 180, 181/1, 185/3, 237 phr. 1, 237/a, 239) 6. n.t. : 252 23.01.2015 21.03.2015 7. n. : (d. : 3/2 >> 3/3) 3/2, 5/1w, 35A, 59A, 26.02.2016 23.04.2016 78A; n.t. : 3/3, 5/1b, 5/1g, 5/1h, 5/3e, 5/3f, 5/3h, 5/3m, 37/2, 40/1, 52/1, 59, chap. III du titre III, 81/1, 84;
 - a. : 5/1e, 5/2i, 5/3i, 55 8. n. : 22/5 24.11.2016 28.01.2017 9. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (34/3, 94/2) 10. n. : chap. III du titre I, 12A, 252/2; 03.11.2017 01.02.2018 n.t. : 185/3, 252 (note);
-- a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap. II du titre I (d. : section 3 du chap. II du titre I >> section 2 du chap. II du titre I), 8, 10/2 (d. : 10/3-4 >> 10/2-3), 96/2 11. n. : 5/1x, (d. : 5/3c-s >> 5/3f-u) 5/3c, 01.03.2018 19.05.2018 5/3d, 5/3e; n.t. : 38/c, 231 12. n.t. : 34/3 26.04.2018 09.03.2019 13. n.t. : 147/1b 27.04.2018 01.01.2019 14. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (56/1, 119, 145/2, 147/1e, 147/4, 149/2, chap. II du titre V, 151 (note), 151/2, 157/1, 157/4, 159/1, 163/1, 166/1, section 2 du chap. II du titre V, 170 (note), 170/1, 170/3, 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/2, 175/3, 175/4, 178, 180, 181/1, 185/3, 229 (note), 229/1, 229/3, 233 (note), 233/1, 233/2, 233/3, 237 phr. 1, 237/a, 239) 15. n.t. : 22/5 13.09.2019 09.11.2019 16. n. : 147/1d 17° 22.11.2019 25.01.2020 17. n. : 78B 27.01.2023 25.03.2023 18. n. : 12A/2d; n.t. : 6 27.01.2023 01.09.2023 19. a. : 17/2 27.01.2023 01.01.2024 20. n.t. : chap. II du titre V, 205/3c; 21.06.2024 01.02.2025 a. : 147/1d 10° (d. : 147/1d 11°-17° >> 147/1d 10°-16°), section 1 du chap. II du titre V, section 2 du chap. II du titre V (d. : sous-sections 1-3 de la section 1 du chap. II du titre V >> sections 1-3 du chap. II du titre V), 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185 21. n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (36/3)
+- a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap. II du titre I (d. : section 3 du chap. II du titre I >> section 2 du chap. II du titre I), 8, 10/2 (d. : 10/3-4 >> 10/2-3), 96/2 11. n. : 5/1x, (d. : 5/3c-s >> 5/3f-u) 5/3c, 01.03.2018 19.05.2018 5/3d, 5/3e; n.t. : 38/c, 231 12. n.t. : 34/3 26.04.2018 09.03.2019 13. n.t. : 147/1b 27.04.2018 01.01.2019 14. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (56/1, 119, 145/2, 147/1e, 147/4, 149/2, chap. II du titre V, 151 (note), 151/2, 157/1, 157/4, 159/1, 163/1, 166/1, section 2 du chap. II du titre V, 170 (note), 170/1, 170/3, 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/2, 175/3, 175/4, 178, 180, 181/1, 185/3, 229 (note), 229/1, 229/3, 233 (note), 233/1, 233/2, 233/3, 237 phr. 1, 237/a, 239) 15. n.t. : 22/5 13.09.2019 09.11.2019 16. n. : 147/1d 17° 22.11.2019 25.01.2020 17. n. : 78B 27.01.2023 25.03.2023 18. n. : 12A/2d; n.t. : 6 27.01.2023 01.09.2023 19. a. : 17/2 27.01.2023 01.01.2024 20. n.t. : chap. II du titre V, 205/3c; 21.06.2024 01.02.2025 a. : 147/1d 10° (d. : 147/1d 11°-17° >> 147/1d 10°-16°), section 1 du chap. II du titre V, section 2 du chap. II du titre V (d. : sous-sections 1-3 de la section 1 du chap. II du titre V >> sections 1-3 du chap. II du titre V), 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185 21. n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (36/3) 22. n.t. : 143/1, 147/1d 5° 19.03.2026 04.07.2026
