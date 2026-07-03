@@ -4,7 +4,7 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2023-11-04"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -50,9 +50,9 @@ La présente loi a pour but la protection du cours d’eau de la Versoix, de ses
 
 Le Conseil d'Etat peut établir, au fur et à mesure des besoins, des plans de site au sens de l'article 38 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976.
 
-## Art. 5 Alignements <a id="art-5"></a>
+## Art. 5<sup>(14)</sup> Alignements <a id="art-5"></a>
 
-Sauf dispositions contraires contenues dans les plans de secteurs, aucune construction ou installation, tant en sous-sol qu'en élévation, ne peut être édifiée à une distance inférieure à celle prévue par l'article 15 de la loi sur les eaux, du 15 novembre 2002 (s'il existe un projet de correction du cours d'eau, cette distance est mesurée à partir de la limite future). Les dispositions de l'article 11 de la loi sur les forêts, du 20 mai 1999 sont, au surplus, applicables.
+Sauf dispositions contraires contenues dans les plans de secteurs, aucune construction ou installation, tant en sous-sol qu’en élévation, ne peut être édifiée à une distance inférieure à celle prévue par l’article 16 de la loi sur les eaux, du 19 mars 2026 (s’il existe un projet de correction du cours d’eau, cette distance est mesurée à partir de la limite future). Les dispositions de l’article 11 de la loi sur les forêts, du 20 mai 1999, sont, au surplus, applicables.
 
 ## Art. 6 Routes, chemins et autres aménagements <a id="art-6"></a>
 
@@ -88,7 +88,7 @@ Le cadre végétal doit être sauvegardé. Au besoin, l’office cantonal de l'a
 
 ## Art. 11 Zones dangereuses <a id="art-11"></a>
 
-<sup>1</sup> La zone de danger dû aux crues est régie par les dispositions de l'ordonnance fédérale sur l’aménagement des cours d’eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet 1961.
+<sup>1</sup> La zone de danger dû aux crues est régie par les dispositions de l’ordonnance fédérale sur l’aménagement des cours d’eau, du 25 juin 2025, et la loi sur les eaux, du 19 mars 2026.<sup>(14)</sup>
 
 <sup>2</sup> La zone de glissement est régie par l'article 139 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.<sup>(6)</sup>
 
@@ -127,3 +127,4 @@ Modifications :
 - 11. n.t. : rectification selon 7C/1, B 2 05 (8, 04.09.2018 04.09.2018 13/1, 13/2)
 - 12. n.t. : rectification selon 7C/1, B 2 05 (7/2, 18.02.2019 18.02.2019 9)
 - 13. n.t. : 7 01.09.2023 04.11.2023
+- 14. n.t. : 5, 11/1 19.03.2026 04.07.2026
