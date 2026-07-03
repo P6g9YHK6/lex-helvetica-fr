@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2026-01-01"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -1044,9 +1044,22 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 <sup>1</sup> L’initiative peut être retirée en tout temps, mais au plus tard 30 jours après la publication ou l’affichage de la décision définitive du Grand Conseil ou du Conseil municipal sur sa prise en considération et l’adoption éventuellement d’un contreprojet.<sup>(12)</sup>
 
-<sup>2</sup> La décision de retrait doit être prise à la majorité des électeurs autorisés à retirer l’initiative.
+<sup>2</sup> La décision de retrait doit être prise à la majorité des personnes autorisées à retirer l’initiative.<sup>(94)</sup>
 
 <sup>3</sup> La décision de retrait doit être communiquée au service des votations et élections.<sup>(53)</sup>
+
+###### Art. 93A<sup>(94)</sup> Retrait conditionnel <a id="art-93a"></a>
+
+<sup>1</sup> Le retrait de l’initiative est en principe inconditionnel.
+
+<sup>2</sup> Lorsque le Grand Conseil adopte un contreprojet de rang législatif en opposition à l’initiative, la majorité des personnes autorisées à retirer l’initiative peut conditionner le retrait de cette dernière à l’absence de référendum contre le contreprojet ou au non-aboutissement du référendum contre ce dernier.
+
+<sup>3</sup> Le retrait conditionnel prend effet :
+
+- a)  dès l’expiration du délai référendaire si le contreprojet n’a pas fait l’objet d’une demande de référendum;
+- b)  dès la constatation du non-aboutissement du référendum contre le contreprojet.
+
+<sup>4</sup> Le retrait conditionnel devient définitif dans les hypothèses mentionnées à l’alinéa 3.
 
 ###### Art. 94 Acceptation Référendum  <a id="art-94"></a>
 
@@ -1642,22 +1655,11 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 <sup>10</sup> Les modifications découlant de la loi n° 12215 du 14 octobre 2022 s’appliquent aux partis politiques, associations ou groupements visés à l’article 29B dès la votation dont la date a été fixée après l’entrée en vigueur de la loi précitée.<sup>(87)</sup>
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
+#### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-- a. approuvée par le Conseil fédéral le 17.03.1993
+#### A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
-Modifications :
-
-- 1. n.t. : 2/d 16.09.1983 01.01.1984
-- 2. a. : 169 17.01.1985 16.03.1985
-- 3. n.t. : 180/2 12.09.1985 01.01.1986
-- 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146
-- 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992
-- 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993
-- 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993
-- 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3)
-
-9\. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
+a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03.1985 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1, 124/2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2, 148/3) 9. n. : 31/3, 66/3, 66/4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1, 5/2, 6, 8, 9, 10, 11, 12, 13, 14, 17, 18, 20, 21, 22/1, 23, 24/1, 24/3, 24/4, 25, 27, 28, 29, 30/1, 30/3, 32, 33, 34, 40, 41, 42, 43, 45/3, 48, 50/b, 51/3, 51/4, 51/5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f, 64/g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3, 81/4, 82, 83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111, 112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
 
 - a. : 2, 4, 7, 16, 35, 44, 46, 47, 49/2, 59/3, 60, 61/2, 61/3, 68, 69, 70, 71/3, 97, 157, 174, 183/a 4°, 183/a 7°, 183/b
 
@@ -1709,4 +1711,4 @@ Modifications :
 
 - a. : 119
 
-n.t. : 64/1h 01.01.2026
+n.t. : 64/1h 01.01.2026 94. n. : 93A; n.t. : 93/2 20.06.2025 04.07.2026

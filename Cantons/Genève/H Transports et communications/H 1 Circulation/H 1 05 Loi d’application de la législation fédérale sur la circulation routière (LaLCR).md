@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2026-01-10"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -188,6 +188,16 @@ Les véhicules convoyant ou transportant des détenus sont autorisés à utilise
 
 Les véhicules de service des Transports publics genevois (TPG) et de leurs sous-traitants sont autorisés à utiliser les voies réservées aux bus pour toutes interventions en vue de la maintenance et de la bonne exploitation du réseau de transports publics.
 
+##### Art. 8J<sup>(49)</sup> Transport professionnel <a id="art-8j"></a>
+
+<sup>1</sup> Les véhicules affectés au transport professionnel sont des véhicules automobiles immatriculés au nom et à l’adresse d’une personne morale ou d’une raison individuelle, transportant régulièrement des marchandises ou du matériel à des fins commerciales, à l’exclusion de documents de travail, et d’un volume ou d’un poids tel que l’usage d’un tel véhicule s’impose.
+
+<sup>2</sup> Les véhicules visés à l’alinéa 1 font l’objet d’une identification au moyen d’une vignette, à l’exception des voitures automobiles lourdes, lesquelles peuvent être identifiées par leur gabarit. Ils bénéficient de conditions de circulation et de stationnement facilitées, lesquelles les autorisent, lorsqu’ils effectuent des trajets à destination ou en provenance d’un lieu d’intervention, de livraison ou de chargement, à emprunter les voies de circulation qui leur sont réservées, à circuler dans les zones à circulation restreinte et à stationner sur des emplacements réservés, définis par réglementation du trafic ou marquages. Les conditions de circulation octroyées ne doivent pas porter atteinte à la vitesse commerciale des lignes de transports publics.
+
+<sup>3</sup> L’usage accru du domaine public dont disposent les taxis en service, au sens de l’article 20 de la loi sur les taxis et les voitures de transport avec chauffeur, du 28 janvier 2022, leur permet de bénéficier, dans l’exercice de leur activité, de conditions de circulation au moins identiques à celles octroyées au transport professionnel au sens de l’alinéa 1, lorsque la réglementation du trafic le prévoit.
+
+<sup>4</sup> Le Conseil d’Etat définit par voie réglementaire les conditions d’octroi de la vignette d’identification visée à l’alinéa 2, le montant de l’émolument pouvant être perçu pour l’examen des demandes d’identification, ainsi que les conditions de facilité de circulation et de stationnement accordées.
+
 ## Chapitre III Conducteurs et véhicules
 
 ### Art. 9<sup>(29)</sup> Compétence <a id="art-9"></a>
@@ -305,6 +315,14 @@ Le Conseil d’Etat est compétent pour édicter toute autre disposition d’app
 
 Le Conseil d’Etat est chargé de l’exécution de la présente loi.
 
+### Art. 20A<sup>(49)</sup> Evaluation <a id="art-20a"></a>
+
+<sup>1</sup> Les effets du mécanisme mis en place par l’article 8J, alinéas 2 à 4, de la présente loi sont évalués par le Conseil d’Etat au 1<sup>er</sup> trimestre 2030. L’évaluation porte sur l’amélioration effective des conditions de déplacement et de stationnement des bénéficiaires, l’impact sur la vitesse commerciale des transports publics et la fluidité du trafic.
+
+<sup>2</sup> Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
+
+<sup>3</sup> En fonction des résultats de cette évaluation et afin de limiter les émissions de CO<sup>2</sup>, le Conseil d’Etat peut restreindre par voie réglementaire l’octroi de la vignette prévue par l’article 8J, alinéa 2, aux véhicules n’émettant pas de CO<sup>2</sup>. Cette restriction prend effet dans les 2 ans qui suivent le traitement du rapport par le Grand Conseil.
+
 ### Art. 21<sup>(41)</sup> Entrée en vigueur <a id="art-21"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
@@ -339,28 +357,9 @@ Modifications et commentaire :
 - 13. n.t. : rectification selon 7C/1, B 2 05 (2, 28.02.2006 28.02.2006 5, 9, 10, 12, 13)
 - 14. n.t. : 20/1 17.11.2006 27.01.2007
 - 15. n.t. : 4 30.11.2007 01.01.2008
-- 16. n. : chap. VI, 17; n.t. : 6A 18.09.2008 01.01.2009
-- 17. n.t. : 9, 12/3 20.02.2009 01.01.2010
-- 18. n.t. : 10 27.08.2009 01.01.2011
-- 19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 18.05.2010 18.05.2010 5/2, 9, 10/c, 12/5, 13)
-- 20. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (6A/1, chap. VI, 17)
-- 21. n. : (d. : section 3 du chap. II >> section 4 22.03.2012 23.05.2012 du chap. II) section 3 du chap. II, (d. : 7 >> 7C) 7, (d. : 7A >> 7D) 7A, 7B
-- 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 03.09.2012 03.09.2012 9, 12/5, 13)
-- 23. n.t. : rectification selon 7C/1, B 2 05 (17) 04.03.2013 04.03.2013
-- 24. n. : 8A 04.10.2013 30.11.2013
-- 25. n. : 3/2 24.01.2014 22.03.2014
-- 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.02.2014 15.02.2014 5/2, 9, 12/5, 13, 17)
-- 27. n. : section 3 du chap. V, 16A, 16B 05.12.2014 07.02.2015
-- 28. n. : 8B, 8C, 8D 16.04.2015 01.08.2015
-- 29. n.t. : 9 27.08.2015 31.10.2015
-- 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 28.01.2016 30.03.2016
-- 31. n. : 2/3 18.03.2016 01.01.2017
-- 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2016 15.05.2016 (cons., 1)
-- 33. n.t. : 7B/2, 7C/1 05.06.2016 02.07.2016
-- 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016
-- 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3)
+- 16. n. : chap. VI, 17; n.t. : 6A 18.09.2008 01.01.2009 17. n.t. : 9, 12/3 20.02.2009 01.01.2010 18. n.t. : 10 27.08.2009 01.01.2011 19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 18.05.2010 18.05.2010 5/2, 9, 10/c, 12/5, 13)
 
-36\. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
+20\. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (6A/1, chap. VI, 17) 21. n. : (d. : section 3 du chap. II >> section 4 22.03.2012 23.05.2012 du chap. II) section 3 du chap. II, (d. : 7 >> 7C) 7, (d. : 7A >> 7D) 7A, 7B 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 03.09.2012 03.09.2012 9, 12/5, 13) 23. n.t. : rectification selon 7C/1, B 2 05 (17) 04.03.2013 04.03.2013 24. n. : 8A 04.10.2013 30.11.2013 25. n. : 3/2 24.01.2014 22.03.2014 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.02.2014 15.02.2014 5/2, 9, 12/5, 13, 17) 27. n. : section 3 du chap. V, 16A, 16B 05.12.2014 07.02.2015 28. n. : 8B, 8C, 8D 16.04.2015 01.08.2015 29. n.t. : 9 27.08.2015 31.10.2015 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 28.01.2016 30.03.2016 31. n. : 2/3 18.03.2016 01.01.2017 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2016 15.05.2016 (cons., 1) 33. n.t. : 7B/2, 7C/1 05.06.2016 02.07.2016 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3) 36. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
 
 - a. : 2/3
 
@@ -368,4 +367,4 @@ Modifications et commentaire :
 
 - a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22)
 
-42\. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022 44. n.t. : rectification selon 7C/1, B 2 05 (6B) 15.11.2022 15.11.2022 45. n.t. : rectification selon 7C/1, B 2 05 (8B) 28.02.2023 28.02.2023 46. n. : 8I; n.t. : 8B 03.03.2023 29.04.2023 47. a. : 10 (d. : 9A >> 10) 26.01.2024 26.01.2024 48. n. : (d. : 7C/2 >> 7C/3) 7C/2 30.10.2025 10.01.2026
+42\. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022 44. n.t. : rectification selon 7C/1, B 2 05 (6B) 15.11.2022 15.11.2022 45. n.t. : rectification selon 7C/1, B 2 05 (8B) 28.02.2023 28.02.2023 46. n. : 8I; n.t. : 8B 03.03.2023 29.04.2023 47. a. : 10 (d. : 9A >> 10) 26.01.2024 26.01.2024 48. n. : (d. : 7C/2 >> 7C/3) 7C/2 30.10.2025 10.01.2026 49. n. : 8J, 20A 07.05.2026 04.07.2026

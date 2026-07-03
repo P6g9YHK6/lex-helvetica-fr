@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2025-11-29"
+version_date: "2026-07-04"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -79,7 +79,7 @@ Au sens de la présente loi, on entend par :
 
 ### Autres définitions
 
-- r)  terrasse : espace en plein air, couvert ou fermé, permettant la consommation de boissons ou d'aliments, qui est accessoire à une entreprise et qui se situe sur domaine public ou privé; la terrasse peut être saisonnière ou permanente;
+- r)   terrasse : espace en plein air, couvert ou fermé, permettant la consommation de boissons ou d'aliments, qui est accessoire à une entreprise et qui se situe sur domaine public ou privé; la terrasse peut être saisonnière ou permanente;
 - s)  prête-nom : comportement, prohibé par la loi, d'une personne physique titulaire du diplôme prévu par la loi, qui est autorisée formellement en tant qu'exploitant d'une entreprise, mais qui n'exerce pas effectivement et à titre personnel les tâches essentielles liées à la bonne marche de l'entreprise, qui sont de fait assurées par un tiers.
 
 #### Art. 4 Compétences Compétences communales  <a id="art-4"></a>
@@ -443,7 +443,7 @@ Dans son autorisation, le département peut fixer des conditions relatives à l�
 
 ##### Art. 39 Installation et nombre <a id="art-39"></a>
 
-<sup>1</sup> L’installation de tout appareil de jeux est régie par la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923.
+<sup>1</sup> L’installation de tout appareil de jeux est soumise à l’obtention préalable d’une autorisation du département, dans le respect de la procédure prévue aux articles 20 et 21.<sup>(14)</sup>
 
 <sup>2</sup> Leur nombre est fixé par le département en fonction de la surface de l’établissement.
 
@@ -451,7 +451,7 @@ Dans son autorisation, le département peut fixer des conditions relatives à l�
 
 L’usage des appareils de jeux est réservé aux personnes de plus de 16 ans.
 
-## Titre III Entreprises vouées au divertissement public et buvettes d'événements
+## Titre III Entreprises vouées au divertissement public et buvettes d'événements 
 
 ### Chapitre I Dispositions générales
 
@@ -611,14 +611,10 @@ Le présent titre a pour but de régler le principe et le montant de la taxe ann
 <sup>1</sup> Le montant de la taxe annuelle est fixé par le règlement d’exécution dans les limites suivantes :
 
 - en fonction de la surface utile des entreprises :
-
-| a) | cafés-restaurants et bars | 250 à 6 000 fr. |
-|---|---|---|
-| b) | dancings et cabarets-dancings | 1 500 à 8 000 fr. |
-| c) | buvettes permanentes | 250 à 3 000 fr. |
-| d) | buvettes permanentes de service |
-| restreint | 125 à 1 500 fr. |
-
+- a) cafés-restaurants et bars 250 à 6 000 fr.
+- b) dancings et cabarets-dancings 1 500 à 8 000 fr.
+- c) buvettes permanentes 250 à 3 000 fr.
+- d) buvettes permanentes de service restreint 125 à 1 500 fr.
 - en fonction de la capacité d'hébergement :
 - e) hôtels et autres établissements voués à l’hébergement 300 à 5 000 fr.
 
@@ -705,7 +701,9 @@ Sont abrogées :
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-### Art. 70 Dispositions transitoires Etablissements non assujettis à la présente loi  <a id="art-70"></a>
+### Art. 70 Dispositions transitoires <a id="art-70"></a>
+
+### Etablissements non assujettis à la présente loi
 
 <sup>1</sup> Les établissements visés à l’article 2 de la présente loi doivent, dans un délai de 6 mois dès l’entrée en vigueur de cette dernière, solliciter du département une décision constatant leur non-assujettissement. Ils demeurent soumis au régime qui leur était applicable sous l’ancienne législation jusqu’à ce que le département ait statué. A défaut d’avoir sollicité une décision de non-assujettissement dans le délai de 6 mois, ces établissements sont pleinement soumis à la présente loi.
 
@@ -753,4 +751,19 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
 
-Modifications : 1. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14 2. n.t. : 2/1b 01.03.2018 19.05.2018 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1) 4. n.t. : 2/1b 12.09.2019 01.01.2020 5. n.t. : 2°cons. 13.09.2019 13.02.2020 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021 10. n.t. : 71/3 28.01.2022 26.03.2022 11. n. : 4A 23.03.2023 01.07.2023 12. n. : 29A 28.08.2025 28.08.2025 13. n. : (d. : 29/2 >> 29/3) 29/2 03.10.2025 29.11.2025
+Modifications :
+
+- 1. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14
+- 2. n.t. : 2/1b 01.03.2018 19.05.2018
+- 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1)
+- 4. n.t. : 2/1b 12.09.2019 01.01.2020
+- 5. n.t. : 2°cons. 13.09.2019 13.02.2020
+- 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020
+- 7. n. : 71 05.06.2020 05.06.2020
+- 8. n. : 71/3 04.03.2021 04.03.2021
+- 9. n.t. : 2/2 26.03.2021 22.05.2021
+- 10. n.t. : 71/3 28.01.2022 26.03.2022
+- 11. n. : 4A 23.03.2023 01.07.2023
+- 12. n. : 29A 28.08.2025 28.08.2025
+- 13. n. : (d. : 29/2 >> 29/3) 29/2 03.10.2025 29.11.2025
+- 14. n.t. : 39/1 08.05.2026 04.07.2026
