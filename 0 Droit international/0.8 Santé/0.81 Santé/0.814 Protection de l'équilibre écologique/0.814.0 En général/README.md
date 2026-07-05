@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [0.814.012.131.9](0.814.012.131.9%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20le%20Commonwealth%20de%20la%20Dominique%20%282021%29.md) | Accord de mise en œuvre du 11 novembre 2021 de l’Accord de Paris entre la Confédération suisse et le Commonwealth de la Dominique |  | 2022-01-10 | 2022-01-10 ([RO 2022 3](https://fedlex.data.admin.ch/eli/oc/2022/3)) |
 | [0.814.012.136.0](0.814.012.136.0%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20la%20G%C3%A9orgie%20%282021%29.md) | Accord de mise en œuvre du 18 octobre 2021 de mise en œuvre de l’Accord de Paris entre la Confédération suisse et la Géorgie |  | 2021-12-17 | 2022-08-16 ([RO 2022 449](https://fedlex.data.admin.ch/eli/oc/2022/449)) |
 | [0.814.012.136.3](0.814.012.136.3%20Accord%20de%20coop%C3%A9ration%20relatif%20%C3%A0%20la%20mise%20en%20%C2%9Cuvre%20de%20l%27Accord%20de%20Paris%20avec%20la%20R%C3%A9publique%E2%80%A6%20%282020%29.md) | Accord de coopération du 23 novembre 2020 relatif à la mise en uvre de l'Accord de Paris entre la Confédération suisse et la République du Ghana |  | 2021-01-22 | 2021-01-22 ([RO 2020 6589](https://fedlex.data.admin.ch/eli/oc/2020/1068)) |
+| [0.814.012.147.2](0.814.012.147.2%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20la%20R%C3%A9publique%20du%20Kenya%20%282025%29.md) | Accord de mise en œuvre du 2 mai 2025 de l’Accord de Paris entre la Confédération suisse et la République du Kenya |  | 2026-07-06 | 2026-07-06 ([RO 2026 405](https://fedlex.data.admin.ch/eli/oc/2026/405)) |
 | [0.814.012.153.2](0.814.012.153.2%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20le%20Gouvernement%20la%20R%C3%A9publique%20du%20Malawi%20%282022%29.md) | Accord de mise en œuvre du 16 novembre 2022 de l’Accord de Paris entre le Conseil fédéral suisse et le Gouvernement la République du Malawi |  | 2023-01-15 | 2023-01-15 ([RO 2022 860](https://fedlex.data.admin.ch/eli/oc/2022/860)) |
 | [0.814.012.154.9](0.814.012.154.9%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20le%20Royaume%20du%20Maroc%20%282022%29.md) | Accord de mise en œuvre du 7 novembre 2022 de l’Accord de Paris entre la Confédération suisse et le Royaume du Maroc |  | 2023-01-06 | 2023-01-06 ([RO 2022 850](https://fedlex.data.admin.ch/eli/oc/2022/850)) |
 | [0.814.012.157.2](0.814.012.157.2%20Accord%20de%20mise%20en%20%C5%93uvre%20de%20l%E2%80%99Accord%20de%20Paris%20avec%20le%20Gouvernement%20de%20la%20Mongolie%20%282025%29.md) | Accord du 21 novembre 2025 de mise en œuvre de l’Accord de Paris entre le Conseil fédéral suisse et le Gouvernement  de la Mongolie |  | 2026-01-20 | 2026-01-20 ([RO 2026 58](https://fedlex.data.admin.ch/eli/oc/2026/58)) |
