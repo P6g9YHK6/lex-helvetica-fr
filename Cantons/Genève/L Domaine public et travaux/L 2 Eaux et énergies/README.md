@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -30,4 +30,5 @@
 | [L 2 40](L%202%2040%20Loi%20instituant%202%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%20renouvelables%20et%20les%20%C3%A9conomies%E2%80%A6%20%28LFDER%29.md) | Loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie | LFDER | 2000-01-01 | 2015-03-21 |
 | [L 2 40.01](L%202%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%202%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%E2%80%A6%20%28RFDER%29.md) | Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie | RFDER | 2001-07-01 | 2018-11-15 |
 | [L 2 45](L%202%2045%20Loi%20sur%20le%20financement%20de%20projets%20d%E2%80%99assainissement%20%C3%A9nerg%C3%A9tique%20des%20b%C3%A2timents%20et%20sur%20l%E2%80%99ouverture%E2%80%A6%20%28LFAEB%29.md) | Loi sur le financement de projets d’assainissement énergétique des bâtiments et sur l’ouverture de crédits d’investissement | LFAEB | 2024-06-01 | 2024-06-01 |
+| [L 2 45.01](L%202%2045.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20projets%20d%27assainissement%20%C3%A9nerg%C3%A9tique%E2%80%A6%20%28RFAEB%29.md) | Règlement d'application de la loi sur le financement de projets d'assainissement énergétique des bâtiments et sur l'ouverture de crédits d'investissement | RFAEB | 2026-07-08 | 2026-07-08 |
 | [L 2 50.01](L%202%2050.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%2012936%20ouvrant%20un%20cr%C3%A9dit%20d%27investissement%20de%2010%20000%20000%E2%80%A6%20%28RDPH%29.md) | Règlement d'application de la loi 12936 ouvrant un crédit d'investissement de 10 000 000 de francs en faveur du développement d'un plan hydrogène cantonal | RDPH | 2024-11-13 | 2024-11-13 |
