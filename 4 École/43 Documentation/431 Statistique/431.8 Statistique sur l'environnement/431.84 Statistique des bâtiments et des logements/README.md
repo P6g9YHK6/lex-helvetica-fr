@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [431.841](431.841%20Ordonnance%20sur%20le%20Registre%20f%C3%A9d%C3%A9ral%20des%20b%C3%A2timents%20et%20des%20logements%20%28ORegBL%29.md) | Ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL) | ORegBL | 2017-07-01 | 2025-06-01 ([RO 2025 318](https://fedlex.data.admin.ch/eli/oc/2025/318)) |
+| [431.841](431.841%20Ordonnance%20sur%20le%20Registre%20f%C3%A9d%C3%A9ral%20des%20b%C3%A2timents%20et%20des%20logements%20%28ORegBL%29.md) | Ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL) | ORegBL | 2017-07-01 | 2026-07-15 ([RO 2026 326](https://fedlex.data.admin.ch/eli/oc/2026/326)) |
