@@ -4,7 +4,7 @@ nr: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 short: "LTGVEAT"
 link: "https://www.lexfind.ch/fe/de/tol/32713"
-version_date: "2026-04-28"
+version_date: "2026-07-16"
 type: "Loi"
 in_force_since: "2020-07-04"
 source_format: "pdf"
@@ -80,7 +80,7 @@ Sont expressément réservées :
 
 <sup>4</sup> La remise à titre gratuit et la vente de produits du tabac et de produits assimilés au tabac aux mineurs est interdite.
 
-<sup>5</sup> <sup>(4)</sup>
+<sup>5</sup> Les cigarettes électroniques à usage unique, communément appelées « puffs », sont interdites à la vente et ne peuvent obtenir d’autorisation de la part du service.<sup>(a)</sup>
 
 #### Art. 7 Autorisation Principes  <a id="art-7"></a>
 
@@ -278,9 +278,10 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 2 25 L sur la remise à titre gratuit et 17.01.2020 04.07.2020 la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac 
 
-Modifications :
+Modifications et commentaire :
 
 - 1. n.t. : 7/7 26.03.2021 22.05.2021
 - 2. n. : 6/5; n.t. : 4/3b 29.08.2025 29.08.2025
 - 3. n. : 22/4; n.t. : 7/5; a. : 22/1 03.10.2025 29.11.2025
 - 4. a. : 6/5 (Arrêts de la chambre 28.04.2026 28.04.2026 constitutionnelle de la Cour de justice ACST/19-22/2026)
+- a. Ordonnances du TF du 16 juillet 2026 16.07.2026 16.07.2026 admettant les requêtes d’effet suspensif (ad 6/5) 2C_328/2026, 2C_329/2026, 2C_330/2026, 2C_331/2026
