@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -24,3 +24,4 @@
 | [435.112.1](435.112.1%20Ordonnance%20de%20Direction%20concernant%20le%20plan%20d%E2%80%99%C3%A9tudes%20pour%20l%E2%80%99enseignement%20de%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de Direction concernant le plan d’études pour l’enseignement de culture générale dans la formation professionnelle initiale |  | 2026-08-01 | 2026-08-01 ([BE 26-030](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5051/pdf_file)) |
 | [435.112.5](435.112.5%20Ordonnance%20de%20Direction%20sur%20le%20plan%20d%E2%80%99%C3%A9tudes%20pour%20la%20maturit%C3%A9%20professionnelle%20Arts%20visuels%20et%20arts%E2%80%A6.md) | Ordonnance de Direction sur le plan d’études pour la maturité professionnelle Arts visuels et arts appliqués |  | 2026-08-01 | 2026-08-01 ([BE 26-032](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5055/pdf_file)) |
 | [435.112.6](435.112.6%20Ordonnance%20de%20Direction%20sur%20le%20plan%20d%27%C3%A9tudes%20pour%20la%20maturit%C3%A9%20professionnelle%20Sant%C3%A9%20et%20social%2C%20type%E2%80%A6.md) | Ordonnance de Direction sur le plan d'études pour la maturité professionnelle Santé et social, type santé |  | 2026-08-01 | 2026-08-01 ([BE 26-034](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5059/pdf_file)) |
+| [435.112.7](435.112.7%20Ordonnance%20de%20Direction%20sur%20le%20plan%20d%27%C3%A9tudes%20pour%20la%20maturit%C3%A9%20professionnelle%20Sant%C3%A9%20et%20social%2C%20type%E2%80%A6.md) | Ordonnance de Direction sur le plan d'études pour la maturité professionnelle Santé et social, type travail social |  | 2026-08-01 | 2026-08-01 ([BE 26-036](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5063/pdf_file)) |
