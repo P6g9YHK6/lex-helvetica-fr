@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [430.41](430.41%20Ordonnance%20sur%20le%20service%20m%C3%A9dical%20scolaire%20%28OSMS%29.md) | Ordonnance sur le service médical scolaire | OSMS | 2006-01-01 | 2021-08-01 ([BE 21-057](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3923/pdf_file)) |
+| [430.41](430.41%20Ordonnance%20sur%20le%20service%20m%C3%A9dical%20scolaire%20%28OSMS%29.md) | Ordonnance sur le service médical scolaire | OSMS | 2006-01-01 | 2026-08-01 ([BE 26-011](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5019/pdf_file)) |
