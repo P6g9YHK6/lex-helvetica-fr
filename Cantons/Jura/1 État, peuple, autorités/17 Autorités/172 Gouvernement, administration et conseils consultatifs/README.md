@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [172.11](172.11%20Loi%20d%E2%80%99organisation%20du%20Gouvernement%20et%20de%20l%E2%80%99administration%20cantonale%20%28LOGA%29.md) | Loi d’organisation du Gouvernement et de l’administration cantonale | LOGA | 1991-07-01 | 2026-01-01 |
-| [172.111](172.111%20D%C3%A9cret%20d%27organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale%20%28DOGA%29.md) | Décret d'organisation du Gouvernement et de l'administration cantonale | DOGA | 2005-01-01 | 2026-02-01 |
+| [172.111](172.111%20D%C3%A9cret%20d%27organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale%20%28DOGA%29.md) | Décret d'organisation du Gouvernement et de l'administration cantonale | DOGA | 2005-01-01 | 2026-08-01 |
 | [172.111.0](172.111.0%20R%C3%A8glement%20protocolaire.md) | Règlement protocolaire |  | 2022-08-16 | 2022-08-16 |
 | [172.111.1](172.111.1%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20les%20d%C3%A9partements%20et%20l%27attribution%20des%20unit%C3%A9s%20administratives%20pour%20la%20l%C3%A9gislature%E2%80%A6.md) | Arrêté déterminant les départements et l'attribution des unités administratives pour la législature 2026-2030 |  | 2006-12-29 | 2025-12-19 |
 | [172.111.12](172.111.12%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99organisation%20des%20d%C3%A9partements.md) | Ordonnance relative à l’organisation des départements |  | 2025-12-19 | 2025-12-19 |
