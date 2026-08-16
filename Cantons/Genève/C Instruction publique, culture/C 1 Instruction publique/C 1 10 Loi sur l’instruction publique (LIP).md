@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2026-05-05"
+version_date: "2026-08-17"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -801,7 +801,7 @@ Au terme de la scolarité obligatoire, une cérémonie est organisée dans chaqu
 <sup>1</sup> Le degré secondaire II est composé :
 
 - a)  des établissements scolaires du collège de Genève, du collège pour adultes, de l’école de culture générale et de l’école de culture générale pour adultes;
-- b)  du centre de formation pré-professionnelle<sup>(13)</sup> et du service de l’accueil du degré secondaire II;
+- b)  du service de la formation préqualifiante<sup>(22)</sup> et du service de l’accueil du degré secondaire II;
 - c)  des centres de formation professionnelle;
 - d)  des passerelles conduisant aux filières supérieures ou tertiaires.
 
@@ -809,9 +809,9 @@ Au terme de la scolarité obligatoire, une cérémonie est organisée dans chaqu
 
 <sup>3</sup> Le collège pour adultes et l’école de culture générale pour adultes dispensent l’enseignement permettant aux personnes ayant interrompu leurs études de les reprendre et d’acquérir une certification reconnue, ou de compléter leur formation initiale en vue d’accéder à une formation tertiaire.
 
-<sup>4</sup> Le centre de formation pré-professionnelle<sup>(13)</sup> et le service de l’accueil du degré secondaire II dispensent les compléments d’enseignement nécessaires à l’admission des jeunes gens soumis à l’obligation d’instruction et de formation, selon l’article 37, dans une filière ou une voie de formation menant à une première certification reconnue. Ces compléments d’enseignement peuvent également être dispensés dans des centres de formation professionnelle et des établissements scolaires de l’enseignement général.
+<sup>4</sup> Le service de la formation préqualifiante<sup>(22)</sup> et le service de l’accueil du degré secondaire II dispensent les compléments d’enseignement nécessaires à l’admission des jeunes gens soumis à l’obligation d’instruction et de formation, selon l’article 37, dans une filière ou une voie de formation menant à une première certification reconnue. Ces compléments d’enseignement peuvent également être dispensés dans des centres de formation professionnelle et des établissements scolaires de l’enseignement général.
 
-<sup>5</sup> Les centres de formation professionnelle, les établissements scolaires, le service de l’accueil du degré secondaire II et le centre de formation pré-professionnelle<sup>(13)</sup> peuvent accueillir les jeunes gens non soumis à l’obligation de formation et ayant entre 18 et 20 ans.
+<sup>5</sup> Les centres de formation professionnelle, les établissements scolaires, le service de l’accueil du degré secondaire II et le service de la formation préqualifiante<sup>(22)</sup> peuvent accueillir les jeunes gens non soumis à l’obligation de formation et ayant entre 18 et 20 ans.
 
 <sup>6</sup> La formation professionnelle duale ne connaît pas de limite d’âge.
 
@@ -882,7 +882,7 @@ La coordination de l’école de culture générale est confiée à la conféren
 
 #### Art. 95 Promotion de la formation professionnelle <a id="art-95"></a>
 
-<sup>1</sup> L’Etat fait la promotion de la formation professionnelle, en collaboration avec les partenaires et les associations professionnels concernés. Il veille à la création des places de formation correspondant aux besoins, en encourageant la prospection et la création de places d’apprentissage en entreprise; si l’offre est insuffisante ou si la préparation à l’accès à des formations professionnelles supérieures et à des formations relevant de la Haute école spécialisée de Suisse occidentale – Genève (HES-SO Genève) le rendent nécessaire, il peut créer des places de formation en école à plein-temps.
+<sup>1</sup> L’Etat fait la promotion de la formation professionnelle, en collaboration avec les partenaires et les associations professionnels concernés. Il veille à la création des places de formation correspondant aux besoins, en encourageant la prospection et la création de places d’apprentissage en entreprise; si l’offre est insuffisante ou si la préparation à l’accès à des formations professionnelles supérieures et à des formations relevant de la Haute école spécialisée de Suisse occidentale – Genève (HES-SO Genève) le rendent nécessaire, il peut créer des places de formation en école à plein temps.
 
 <sup>2</sup> Le nombre de places dans les formations professionnelles initiales à plein temps des centres de formation professionnelle et dans les filières de formation supérieure à plein temps est limité.
 
@@ -1412,3 +1412,4 @@ Modifications :
 - 19. n. : 141A; n.t. : 147/2; a. : 147/1 26.01.2024 11.05.2024
 - 20. n.t. : rectification selon 7C/1, B 2 05 27.02.2026 27.02.2026 (104/2)
 - 21. n.t. : rectification selon 7C/1, B 2 05 05.05.2026 05.05.2026 (126/2, 129/1, 136/2, 141/1, 141/5, 141A/5)
+- 22. n.t. : rectification selon 7C/1, B 2 05 17.08.2026 17.08.2026 (84/1b, 84/4, 84/5)
