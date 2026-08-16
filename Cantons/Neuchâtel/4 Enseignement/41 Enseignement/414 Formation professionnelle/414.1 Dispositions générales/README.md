@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -24,9 +24,7 @@
 | [414.110.160](414.110.160%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20EPD%20ES%20Direction%20d%E2%80%99institution%20de%20l%E2%80%99enfance%20%28DIE%29.md) | Règlement concernant la filière EPD ES Direction d’institution de l’enfance (DIE) |  | 2011-01-01 | 2026-01-01 |
 | [414.110.171](414.110.171%20R%C3%A8glement%20portant%20sur%20le%20cours%20pr%C3%A9paratoire%20et%20l%E2%80%99examen%20compl%C3%A9mentaire%20permettant%20aux%20titulaires%E2%80%A6.md) | Règlement portant sur le cours préparatoire et l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires |  | 2019-01-31 | 2026-01-01 |
 | [414.110.2](414.110.2%20R%C3%A8glement%20concernant%20le%20projet%20pilote%20pour%20la%20maturit%C3%A9%20professionnelle%20flexible%20anticip%C3%A9e.md) | Règlement concernant le projet pilote pour la maturité professionnelle flexible anticipée |  | 2023-08-01 | 2024-08-15 |
-| [414.110.21](414.110.21%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20cr%C3%A9ateur%2C%20cr%C3%A9atrice%20de%20v%C3%AAtements%20CFC%20%C3%A0%20plein%20temps%20en%20trois%20ans.md) | Règlement concernant la filière créateur, créatrice de vêtements CFC à plein temps en trois ans |  | 2006-08-01 | 2026-01-01 |
-| [414.110.22](414.110.22%20R%C3%A8glement%20concernant%20les%20fili%C3%A8res%20CFC%20%C3%A0%20plein%20temps%20en%20quatre%20ans%20du%20p%C3%B4le%20Arts%20Appliqu%C3%A9s.md) | Règlement concernant les filières CFC à plein temps en quatre ans du pôle Arts Appliqués |  | 2006-08-01 | 2026-01-01 |
-| [414.110.23](414.110.23%20R%C3%A8glement%20concernant%20les%20fili%C3%A8res%20de%20formation%20initiale%20du%20p%C3%B4le%20Technologies%20et%20Industrie.md) | Règlement concernant les filières de formation initiale du pôle Technologies et Industrie |  | 2009-08-01 | 2026-01-01 |
+| [414.110.21](414.110.21%20R%C3%A8glement%20concernant%20les%20formations%20CFC%20%C3%A0%20plein%20temps%20du%20p%C3%B4le%20Arts%20Appliqu%C3%A9s%20%28CPNE-AA%29%20%E2%80%93%20%C3%89cole%E2%80%A6.md) | Règlement concernant les formations CFC à plein temps du pôle Arts Appliqués (CPNE-AA) – École d’arts appliqués et du pôle Technologies et Industrie (CPNE-TI) du Centre de formation professionnelle neuchâtelois |  | 2006-08-01 | 2026-08-17 |
 | [414.111](414.111%20Loi%20instituant%20un%20fonds%20pour%20l%27apprentissage%20et%20le%20perfectionnement%20professionnel%20%28LFAPP%29.md) | Loi instituant un fonds pour l'apprentissage et le perfectionnement professionnel | LFAPP | 2005-08-15 | 2026-01-01 |
 | [414.111.0](414.111.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20un%20fonds%20pour%20l%E2%80%99apprentissage%E2%80%A6%20%28RFAPP%29.md) | Règlement d’application de la loi instituant un fonds pour l’apprentissage et le perfectionnement professionnel | RFAPP | 2005-01-01 | 2025-05-27 |
 | [414.111.10](414.111.10%20Arr%C3%AAt%C3%A9%20instituant%20une%20aide%20financi%C3%A8re%20pour%20l%E2%80%99engagement%20d%E2%80%99apprenti-e-s%20en%20premi%C3%A8re%20ann%C3%A9e%E2%80%A6.md) | Arrêté instituant une aide financière pour l’engagement d’apprenti-e-s en première année de formation professionnelle initiale pour l’année scolaire 2021-2022 |  | 2021-09-01 | 2025-05-27 |
