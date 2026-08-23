@@ -2,14 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [451.20](451.20%20Loi%20sur%20la%20formation%20musicale%20%28LFMC%29.md) | Loi sur la formation musicale | LFMC | 1996-01-01 | 2026-07-01 |
-| [451.200.1](451.200.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20Conservatoire%20de%20musique%20neuch%C3%A2telois.md) | Règlement d'application de la loi sur le Conservatoire de musique neuchâtelois |  | 2007-08-27 | 2025-05-27 |
-| [451.200.2](451.200.2%20R%C3%A8glement%20des%20%C3%A9tudes%20et%20des%20examens%20du%20Conservatoire%20de%20musique%20neuch%C3%A2telois.md) | Règlement des études et des examens du Conservatoire de musique neuchâtelois |  | 2007-08-27 | 2026-01-01 |
-| [451.200.3](451.200.3%20R%C3%A8glement%20d%C3%A9finissant%20les%20%C3%A9colages%20et%20les%20%C3%A9moluments%20du%20Conservatoire%20de%20musique%20neuch%C3%A2telois.md) | Règlement définissant les écolages et les émoluments du Conservatoire de musique neuchâtelois |  | 2007-08-27 | 2022-08-15 |
-| [451.201.00](451.201.00%20R%C3%A8glement%20concernant%20le%20syst%C3%A8me%20de%20th%C3%A9saurisation%20personnelle%20propos%C3%A9%20au%20personnel%20enseignant%E2%80%A6.md) | Règlement concernant le système de thésaurisation personnelle proposé au personnel enseignant du Conservatoire neuchâtelois |  | 2003-08-15 | 2025-05-27 |
+| [451.21](451.21%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20formation%20musicale%20cantonale%20%28RFMC%29.md) | Règlement d’application de la loi sur la formation musicale cantonale | RFMC | 2026-08-24 | 2026-08-24 |
