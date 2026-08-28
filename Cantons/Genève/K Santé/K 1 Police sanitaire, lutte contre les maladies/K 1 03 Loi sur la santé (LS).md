@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2025-11-05"
+version_date: "2026-08-29"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -149,26 +149,6 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à
 <sup>6</sup> Cette commission du secret professionnel est rattachée administrativement au département.
 
 <sup>7</sup> Elle exerce en toute indépendance les compétences que la présente loi lui confère.
-
-### Art. 12A<sup>(19)</sup> Commission de surveillance en matière d’assistance au suicide <a id="art-12a"></a>
-
-<sup>1</sup> Il est institué une commission chargée de surveiller la pratique de l’assistance au suicide (ci-après : la commission).
-
-<sup>2</sup> En sa qualité de commission officielle, la commission est placée sous la surveillance du Conseil d’Etat. Elle est rattachée administrativement au département chargé de la santé.
-
-<sup>3</sup> Le Conseil d’Etat nomme les membres de la commission ainsi que des suppléants, lui attribue les ressources nécessaires à l’accomplissement de sa tâche et fixe ses règles de fonctionnement par voie réglementaire.
-
-<sup>4</sup> La commission exerce en toute indépendance les compétences que le présent article lui confère.
-
-<sup>5</sup> Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse, du 21 décembre 1937.
-
-<sup>6</sup> La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de l’office cantonal de la santé<sup>(38)</sup>, un spécialiste de bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients.
-
-<sup>7</sup> La commission peut être saisie par toute personne qui, connaissant l’existence d’un projet d’assistance au suicide, aurait des raisons sérieuses de penser que la personne suicidante est sous influence ou incapable de discernement et n’est donc pas libre d’exprimer ses doutes, cas échéant de changer son projet de suicide.
-
-<sup>8</sup> L’identité de la personne qui signale le cas reste confidentielle. Toute personne qui renseigne la commission en passant outre un secret de fonction ou un secret professionnel n’est pas punissable.
-
-<sup>9</sup> Dans les cas qui le justifient, la commission alerte immédiatement le Ministère public.
 
 ### Art. 13 Communes <a id="art-13"></a>
 
@@ -463,9 +443,9 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
+- a)  le patient ou le résidant : 1°  est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
 
-2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+2°  souffre d’une maladie ou de séquelles d’accident, graves et incurables;
 
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
 
@@ -626,7 +606,7 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 
 #### Art. 58 Sort du dossier en cas de cessation d'activité <a id="art-58"></a>
 
-<sup>1</sup> Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe l’office cantonal de la santé<sup>(38)</sup> sur le sort des dossiers.<sup>(13)</sup>
+<sup>1</sup> Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe l’office cantonal de la santé <sup>(38)</sup> sur le sort des dossiers.<sup>(13)</sup>
 
 <sup>2</sup> Les dossiers des professionnels de la santé exerçant en institution privée sont archivés par cette dernière sous la responsabilité du médecin responsable de l’institution.<sup>(13)</sup>
 
@@ -1122,9 +1102,9 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 <sup>2</sup> Il a notamment les attributions suivantes :
 
-- a)  ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
+- a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
 
-3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
+3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 
 - b)  participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
 
@@ -1404,7 +1384,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-| K 1 03     L sur la santé | 07.04.2006 01.09.2006 |
+| K 1 03      L sur la santé | 07.04.2006 01.09.2006 |
 |---|---|
 | Modifications et commentaire : |  |
 | a. ad 59, 136/c : (autre date d’entrée en vigueur) | 07.04.2006 01.07.2007 |
@@ -1422,14 +1402,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 12. n.t. : 12/2, 68/1, 69 | 26.04.2013 01.10.2013 |
 | 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 138/3; n.t. : 58/1, 58/3 | 29.11.2013 01.02.2014 |
 | 14. n. : 55A | 29.11.2013 01.02.2014 |
-| 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. | 14.03.2014 10.05.2014 |
-
-134/1 phr. 1, 135/1;
-
-- a. : 41
-
+| 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1; a. : 41 | 14.03.2014 10.05.2014 |
 | 16. n.t. : 61, 62, 63, 64 | 29.01.2016 30.03.2016 |
-|---|---|
 | 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 | 18.03.2016 14.05.2016 |
 | 18. n. : 37/5; n.t. : 37/4 | 26.04.2018 09.03.2019 |
 | 19. n. : 12A, 39A | 24.05.2018 28.07.2018 |
@@ -1453,3 +1427,4 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 37. n. : 113/4, 113A | 01.09.2023 04.11.2023 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (6/4, 8 (note), 8/1, 12/2, 12A/6, 31/3, 58/1, 58/3, 85/4, 85/6, 121/1, 122B/1) | 27.02.2024 27.02.2024 |
 | 39. n. : chap. IVB, 33B, 33C | 20.06.2025 05.11.2025 |
+| 40. a. : 12A | 05.06.2026 29.08.2026 |
