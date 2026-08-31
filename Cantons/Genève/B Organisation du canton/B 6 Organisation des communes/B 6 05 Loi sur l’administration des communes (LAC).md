@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2025-08-19"
+version_date: "2026-09-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -319,13 +319,13 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - d)  les crédits budgétaires supplémentaires et les moyens de les couvrir;
 - e)  les crédits d’engagement et complémentaires relatifs aux dépenses d’investissement du patrimoine administratif et les moyens de les couvrir, ainsi que les crédits relatifs aux placements du patrimoine financier sous réserve de l’article 48, lettre j;<sup>(9)</sup>
 - f)   les comptes annuels de la commune dans leur intégralité;<sup>(49)</sup>
-- g)  les emprunts et les cautionnements communaux, les mises en gage de biens communaux ainsi que les prêts en espèces qui n’ont pas un but social sous réserve de l’article 48, lettre j;
+- g)  les emprunts et les cautionnements communaux, les mises en gage de biens communaux ainsi que les prêts en espèces qui n1)’ont pas un but social sous réserve de l’article 48, lettre j;
 - h)  la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
-- i)   les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
+- i)   les comptes annuels des institutions assujetties à la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025, à l’exception de ceux des institutions regroupant la majorité des communes genevoises;<sup>(70)</sup>
 - j)   l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
-- k)  les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels, la cession de parcelles au domaine public communal ou leur désaffectation; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif de passer tous les actes authentiques concernant : 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci,
+- k)  les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels, la cession de parcelles au domaine public communal ou leur désaffectation; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif de passer tous les actes authentiques concernant : 1°  les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2°  les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3°  les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci,
 
-4° les constitutions de servitudes et autres droits réels à la charge de la commune et au profit de l’Etat de Genève, d’une autre commune et des régies publiques cantonales, 5° les changements d’assiettes de voies publiques communales, à condition que les opérations visées sous chiffres 1, 2, 3, 4 et 5 résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;<sup>(65)</sup>
+4°  les constitutions de servitudes et autres droits réels à la charge de la commune et au profit de l’Etat de Genève, d’une autre commune et des régies publiques cantonales, 5°  les changements d’assiettes de voies publiques communales, à condition que les opérations visées sous chiffres 1, 2, 3, 4 et 5 résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;<sup>(65)</sup>
 
 - l)   les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 - m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics, à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus;<sup>(9)</sup>
@@ -333,16 +333,14 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - o)  la modification des limites du territoire de la commune;
 - p)  les plans d’utilisation du sol et leurs règlements d’application;<sup>(3)</sup>
 - q)  le préavis à donner sur la modification des limites de zones de constructions de la commune;
-- r)  le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction;<sup>(16)</sup>
+- r)   le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction;<sup>(16)</sup>
 - s)  l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu ou sous forme d’habitat groupé en cinquième zone dont la surface de plancher habitable excède 48% de la surface du terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations diverses, du 14 avril 1988;<sup>(39)</sup>
-- t)   la création et la dissolution de fondations communales de droit public, de fondations de droit privé ou de sociétés au capital desquelles la commune participe;<sup>(65)</sup>
-- u)  la création et la dissolution de groupements intercommunaux, l'adhésion de la commune et son retrait, ainsi que l'adoption et la modification de leurs statuts;<sup>(65)</sup>
+- t)   la création et la dissolution de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;<sup>(70)</sup>
+- u)  la création et la dissolution d’institutions autonomes communales ou intercommunales de droit public, l’adhésion de la commune et son retrait d’un groupement intercommunal, ainsi que l’adoption et la modification des statuts de telles institutions; demeurent réservées les dispositions particulières de la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025;<sup>(70)</sup>
 - v)  les traitements, les indemnités et les indemnités de fin de fonction alloués aux membres du conseil administratif, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de présence et indemnités alloués aux membres du conseil municipal;<sup>(65)</sup>
-- w) le statut du personnel communal et l’échelle des traitements et des salaires;
-- x) <sup>(65)</sup>
-- y)  le préavis à donner sur les plans localisés de chemin pédestre;<sup>(46)</sup>
-- z)  la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait, ainsi que ses statuts et leur modification;<sup>(46)</sup>
-- aa)     l’approbation du principe de fusion et de la convention de fusion.<sup>(51)</sup>
+- w)  le statut du personnel communal et l’échelle des traitements et des salaires;
+- x)  le préavis à donner sur les plans localisés de chemin pédestre;<sup>(70)</sup>
+- y)  l’approbation du principe de fusion et de la convention de fusion.<sup>(70)</sup>
 
 <sup>2</sup> Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des communes.<sup>(18)</sup>
 
@@ -414,7 +412,7 @@ Le conseil municipal peut munir une délibération de la clause d’urgence, si 
 - b)  l’ouverture ou la suppression de rues ou de chemins communaux;
 - c)  les travaux d’utilité publique communaux;
 - d)  les études d’aménagement du territoire communal;
-- e)  la constitution de fondations d’intérêt communal de droit public ou privé;
+- e)  la constitution d’institutions de droit public ou de fondations de droit privé;<sup>(70)</sup>
 - f)   les activités sociales, culturelles, sportives et récréatives, ainsi que leurs aménagements et installations.
 
 #### Procédure
@@ -553,12 +551,12 @@ Le conseil administratif est chargé, dans les limites de la constitution et des
 - o)  d’exécuter les lois, les règlements et les arrêtés si cette compétence est conférée à la commune;
 - p)  d’accomplir toutes les autres fonctions qui lui sont attribuées par la législation;
 - q)  d’afficher dans la commune les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé et la date de leur publication dans la Feuille d’avis officielle, ainsi que l’expiration du délai référendaire;
-- r)  d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler et de le révoquer conformément au statut du personnel;
+- r)   d’engager et de nommer le personnel de l’administration municipale, de fixer son salaire, de le contrôler et de le révoquer conformément au statut du personnel;
 - s)  d’assermenter les agents municipaux ainsi que les autres personnes qui sont tenus au secret par une disposition légale expresse;
 - t)   de présenter à la nomination du Conseil d’Etat les officiers d’état civil et leurs suppléants;
 - u)  de fournir au Conseil d’Etat ou à ses départements les renseignements qui peuvent lui être demandés;
 - v)  d’édicter les règlements municipaux dans les domaines où le Conseil municipal n’a pas fait usage de la prérogative que lui accorde l’article 30, alinéa 2, à l’exclusion des domaines où les lois donnent cette compétence au Conseil municipal;<sup>(18)</sup>
-- w) d’édicter les dispositions d’application des règlements municipaux adoptés par le Conseil municipal;<sup>(18)</sup>
+- w)  d’édicter les dispositions d’application des règlements municipaux adoptés par le Conseil municipal;<sup>(18)</sup>
 - x)  de former opposition dans le cadre de la procédure d’adoption des plans de zones, des plans localisés de quartier, des plans de site et leurs règlements, des plans d’extraction, des règlements spéciaux, en particulier lorsque le conseil municipal a formulé un préavis négatif;<sup>(18)</sup>
 - y)  de se prononcer sur les demandes de levée du secret de fonction des membres du conseil administratif, ainsi que des membres du personnel de l’administration municipale.<sup>(65)</sup>
 
@@ -578,229 +576,31 @@ Le conseil administratif est chargé, sous la surveillance du Conseil d’Etat, 
 
 #### Titre IV<sup>(35)</sup> Intercommunalité
 
-#### Chapitre I<sup>(35)</sup> Groupements intercommunaux
+#### Chapitre I<sup>(70)</sup> Formes d’intercommunalité
 
-##### Art. 51 Définition <a id="art-51"></a>
+##### Art. 51<sup>(70)</sup> Institutions autonomes communales et intercommunales de droit public <a id="art-51"></a>
 
-Sous la dénomination de groupement intercommunal (ci-après : groupement), deux ou plusieurs communes peuvent unir leurs efforts en vue d’assurer en commun des tâches déterminées relevant de leurs compétences.
+Les possibilités de collaboration entre les communes, par une institution autonome communale ou intercommunale de droit public, sont régies par la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025.
 
-##### Art. 52 Constitution <a id="art-52"></a>
+##### Art. 52<sup>(70)</sup> Personnes morales de droit privé <a id="art-52"></a>
 
-<sup>1</sup> Le groupement est régi par les statuts élaborés par les communes intéressées.
+Les communes peuvent créer des personnes morales de droit privé ou participer à leur création, aux conditions déterminées par le code civil suisse, du 10 décembre 1907, et par le code des obligations pour la poursuite d’intérêts autres que la réalisation de tâches publiques définies par la loi, notamment pour des partenariats avec des acteurs privés.
 
-<sup>2</sup> Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux. Lorsque le groupement compte 30 communes ou plus, les modifications des statuts doivent être approuvées par au moins deux tiers des communes membres.<sup>(56)</sup>
+##### Art. 53<sup>(70)</sup> Contrats de droit administratif <a id="art-53"></a>
 
-<sup>3</sup> Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
+<sup>1</sup> Pour déléguer à l’une d’elles l’exécution de tâches administratives ou pour collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif. Elles peuvent également conclure de tels contrats avec le canton et d’autres entités publiques.
 
-##### Art. 53 Personnalité juridique <a id="art-53"></a>
+<sup>2</sup> Ces contrats ne peuvent en aucun cas instituer des structures dotées de la personnalité juridique.
 
-L’arrêté du Conseil d’Etat, qui approuve la délibération créant le groupement, confère à ce dernier le caractère de corporation de droit public.
+<sup>3</sup> Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences délibératives des conseils municipaux.
 
-##### Art. 54 Responsabilité civile <a id="art-54"></a>
+<sup>4</sup> Un exemplaire de ces contrats est remis au département chargé des affaires communales (ci-après : département) pour information.
 
-<sup>1</sup> La loi sur la responsabilité de l’Etat et des communes, du 24 février 1989,<sup>(2)</sup> est applicable par analogie.
+<sup>5</sup> Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches administratives concernées.
 
-<sup>2</sup> Les communes membres sont toutefois solidairement responsables des dettes découlant de la responsabilité civile du groupement.
+#### [Art. 54, 55, 56, 57, 58, 59, 60, 60A, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76]<sup>(70)</sup> <a id="art-54"></a> <a id="art-55"></a> <a id="art-56"></a> <a id="art-57"></a> <a id="art-58"></a> <a id="art-59"></a> <a id="art-60"></a>
 
-##### Art. 55 Contenu des statuts <a id="art-55"></a>
-
-Les statuts doivent contenir les règles suivantes :
-
-- a)  l’énumération des communes membres;
-- b)  le nom, le but, la durée et le siège;
-- c)  le mode d’établissement du budget et des comptes;
-- d)  les organes, leur composition, leurs compétences respectives et leur procédure de décisions;
-- e)  la participation de chaque membre à la constitution du capital, aux bénéfices ou aux déficits;
-- f)   les conditions d’admission et de retrait des membres;
-- g)  la procédure de liquidation en cas de dissolution.
-
-##### Art. 56 Organes <a id="art-56"></a>
-
-Les organes du groupement sont :
-
-- a)  le conseil intercommunal;
-- b)  les autres organes prévus par les statuts.
-
-##### Art. 57 Financement <a id="art-57"></a>
-
-<sup>1</sup> Les dépenses du groupement, y compris celles qui se rapportent au service des emprunts, doivent être couvertes par des contributions financières correspondantes des communes membres.
-
-<sup>2</sup> Le recours à l’emprunt doit faire l’objet d’une délibération prise par chacune des communes membres. Lorsque le groupement compte 30 communes ou plus, le recours à l’emprunt doit être approuvé par au moins deux tiers des communes membres.<sup>(56)</sup>
-
-<sup>3</sup> Le groupement peut percevoir des taxes pour ses prestations.
-
-<sup>4</sup> Les communes membres sont solidairement responsables des dettes que le groupement ne serait pas en mesure de payer.
-
-##### Art. 58 Adhésion <a id="art-58"></a>
-
-La commune qui entend devenir membre du groupement doit faire approuver sa décision par le conseil municipal.
-
-##### Art. 59 Retrait <a id="art-59"></a>
-
-La commune qui entend se retirer du groupement doit faire approuver sa décision par le conseil municipal.
-
-##### Art. 60 Dissolution <a id="art-60"></a>
-
-<sup>1</sup> La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat.
-
-<sup>2</sup> La liquidation est faite par les organes du groupement.
-
-##### Art. 60A<sup>(61)</sup> Groupements imposés par une loi <a id="art-60a"></a>
-
-<sup>1</sup> Lorsque l’exécution de tâches communales s’impose à une échelle régionale, l’adhésion à un groupement peut être déclarée obligatoire par une loi spéciale.
-
-<sup>2</sup> Les projets de loi prévoyant une telle adhésion obligatoire doivent être présentés par le Conseil d’Etat, sur proposition de l’assemblée générale de l’Association des communes genevoises.
-
-<sup>3</sup> Si un tel groupement regroupe plus de 30 communes, l’adoption initiale de ses statuts est du ressort de l’assemblée générale de l’Association des communes genevoises. Seules les communes concernées par l’adhésion audit groupement prennent part au vote. L’adoption requiert au moins deux tiers de leurs voix, exprimées conformément aux règles statutaires de l’Association précitée.
-
-<sup>4</sup> Les statuts initiaux ainsi adoptés sont soumis à l’approbation constitutive du Conseil d’Etat.
-
-<sup>5</sup> La révision des statuts se fait conformément aux règles propres du groupement.
-
-<sup>6</sup> Le conseil intercommunal délibère sur les objets qui lui sont attribués par les statuts, par analogie avec les compétences délibératives confiées aux conseils municipaux par l’article 30, alinéa 1, de la présente loi.
-
-<sup>7</sup> Les délibérations du conseil intercommunal sont soumises au corps électoral de l’ensemble des communes membres, réuni en une circonscription unique, si le référendum est demandé par 4% des titulaires des droits politiques communaux de ce corps électoral.
-
-<sup>8</sup> Le référendum dirigé contre le budget du groupement, qui doit détailler la contribution financière mise à la charge de chaque commune membre, est ouvert aux conditions fixées par l’article 78, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, appliqué par analogie.
-
-<sup>9</sup> La procédure référendaire est régie par application analogique de l’article 68 de la constitution de la République et canton de Genève, du 14 octobre 2012, et des articles 85 à 94 de la loi sur l’exercice des droits politiques, du 15 octobre 1982. Les prérogatives des conseils municipaux sont assumées par l’organe délibératif du groupement, celles des exécutifs municipaux par son organe exécutif et celles qui relèvent des maires par sa présidente ou son président.<sup>(65)</sup>
-
-<sup>10</sup> Les coûts liés à l’exercice des droits politiques qui sont mis à la charge des communes dans la législation sur les droits politiques relèvent de celles-ci.
-
-#### Chapitre II<sup>(46)</sup> Communautés de communes
-
-##### Art. 61<sup>(46)</sup> Définition <a id="art-61"></a>
-
-<sup>1</sup> Sous la dénomination de communauté de communes (ci-après : communauté), deux ou plusieurs communes peuvent unir leurs efforts en vue d'assumer en commun une ou plusieurs politiques publiques déterminées ou de mettre en commun des moyens relevant de leurs compétences.
-
-<sup>2</sup> Le nombre de communes pouvant former une communauté est illimité.
-
-<sup>3</sup> Ne peuvent être membres d'une même communauté que des communes formant une région géographique bien délimitée et limitrophes.
-
-<sup>4</sup> Vu sa situation exceptionnelle, la commune de Céligny peut demander à faire partie de la communauté de communes la plus proche.
-
-<sup>5</sup> Une commune ne peut être membre que d'une seule communauté de communes, sa participation à d'autres formes de collaboration restant possible.
-
-##### Art. 62<sup>(46)</sup> Constitution et adhésion <a id="art-62"></a>
-
-<sup>1</sup> La communauté est constituée de communes qui adhèrent volontairement à cet organisme.
-
-<sup>2</sup> L'adhésion d'une commune doit faire préalablement l'objet d'une délibération du conseil municipal, soumise à référendum, qui doit être approuvée par le Conseil d'Etat.
-
-<sup>3</sup> L'arrêté qui approuve la délibération créant la communauté ne peut être adopté par le Conseil d'Etat qu'après l'approbation de chacune des délibérations des communes qui adhèrent et à l'échéance du délai référendaire de chacune de celles-ci.
-
-<sup>4</sup> La communauté est régie par la présente loi et par les statuts élaborés par les communes intéressées, conformément à l'article 64.
-
-<sup>5</sup> Les statuts et leurs modifications ultérieures sont soumis à l'approbation des conseils municipaux des communes constituant la communauté et doivent être approuvés par le Conseil d'Etat.
-
-##### Art. 63<sup>(46)</sup> Personnalité juridique <a id="art-63"></a>
-
-L'arrêté du Conseil d'Etat qui approuve les délibérations créant la communauté et ses statuts confère à cette dernière le caractère de corporation de droit public, dotée de la personnalité morale.
-
-##### Art. 64<sup>(46)</sup> Statuts <a id="art-64"></a>
-
-<sup>1</sup> Les statuts doivent notamment contenir les règles suivantes :
-
-- a)  l'énumération des communes membres;
-- b)  le nom de la communauté et son siège;
-- c)  les buts précis de la communauté;
-- d)  les organes, leur composition, leurs compétences respectives, la périodicité des séances et les règles de majorité applicables aux prises de décisions des organes;
-- e)  le mode d'établissement du budget et des comptes de fonctionnement et d'investissement;
-- f)   les principes de répartition des charges déterminant le calcul de la contribution annuelle de chaque commune;
-- g)  les conditions d'admission et de retrait des membres;
-- h)  la procédure de liquidation en cas de dissolution.
-
-<sup>2</sup> Sous réserve d'une disposition contraire prévue par les statuts, la communauté est créée pour une durée indéterminée; les statuts peuvent toutefois prévoir une durée minimum de participation des communes membres.
-
-##### Art. 65<sup>(46)</sup> Organes <a id="art-65"></a>
-
-Les organes de la communauté sont :
-
-- a)  le conseil de communauté;
-- b)  le bureau;
-- c)  l'organe de révision.
-
-##### Art. 66<sup>(46)</sup> Conseil de communauté <a id="art-66"></a>
-
-<sup>1</sup> Le conseil de communauté (ci-après : conseil) constitue l'assemblée délibérante de la communauté.
-
-<sup>2</sup> Il est composé de membres des conseils municipaux élus, au début de chaque législature municipale, par les conseils municipaux de chacune des communes membres, en veillant, dans la mesure du possible, à une représentation complète et proportionnelle des divers groupes qui le composent.<sup>(65)</sup>
-
-<sup>3</sup> Chaque commune est représentée par une déléguée ou un délégué au moins, disposant chacun d’une voix. Le nombre total des membres du conseil ne peut dépasser 39. Aucune commune ne peut être majoritaire au sein du conseil, sauf dans le cas où la communauté est composée de seulement deux communes.<sup>(65)</sup>
-
-<sup>4</sup> Le nombre initial des déléguées et des délégués par commune est fixé, en principe, en proportion du nombre d’habitants au 31 décembre de l’année précédant la création de la communauté; il est revu à chaque début de législature municipale. D’autres clés de répartition peuvent être prévues par les statuts.<sup>(65)</sup>
-
-<sup>5</sup> Les compétences, la périodicité des séances et la procédure de décision du conseil sont fixées par les statuts ou par le règlement du conseil.
-
-<sup>6</sup> Le conseil édicte un règlement fixant les modalités de son fonctionnement.
-
-<sup>7</sup> L'article 29, alinéa 2, de la présente loi concernant les délibérations soumises à référendum est applicable aux délibérations du conseil. Pour le surplus et sauf dispositions contraires des statuts en matière de quorum, les dispositions des chapitres III et IV du titre II sont applicables par analogie aux délibérations du conseil.
-
-##### Art. 67<sup>(46)</sup> Fonctions délibérative et consultative <a id="art-67"></a>
-
-Le conseil dispose des fonctions délibératives et consultatives prévues au chapitre IV du titre II dans les domaines qui sont de la compétence de la communauté.
-
-##### Art. 68<sup>(46)</sup> Bureau <a id="art-68"></a>
-
-<sup>1</sup> Le bureau constitue l'exécutif de la communauté.
-
-<sup>2</sup> Il est composé d’une représentante ou d’un représentant au moins de chacune des communes membres, en la personne d’un membre de l’exécutif communal.<sup>(65)</sup>
-
-<sup>3</sup> Le bureau nomme chaque année, parmi ses membres, sa présidence et sa vice-présidence. La présidente ou le président n’est rééligible qu’après un an d’intervalle.<sup>(65)</sup>
-
-<sup>4</sup> Le bureau édicte un règlement fixant notamment le mode de délibération, les compétences des membres et la périodicité des séances.
-
-##### Art. 69<sup>(46)</sup> Organe de révision <a id="art-69"></a>
-
-L'organe de révision est chargé du contrôle des comptes de la communauté et doit faire rapport au conseil. Il est désigné par le bureau.
-
-##### Art. 70<sup>(46)</sup> Financement et ressources <a id="art-70"></a>
-
-<sup>1</sup> Les ressources de la communauté proviennent des contributions communales, des ressources propres de la communauté, de subventions cantonales et fédérales, de redevances affectées à des prestations déterminées, ainsi que de dons et legs.
-
-<sup>2</sup> Les dépenses de la communauté, y compris celles relatives au service des emprunts, doivent être couvertes par les ressources de la communauté. Les contributions financières des communes membres sont calculées annuellement selon le budget de la communauté et conformément aux principes de répartition entre communes membres prévus par les statuts. Les communes membres sont tenues d’inscrire à leur propre budget les contributions ainsi définies.
-
-<sup>3</sup> Au surplus, la communauté a la compétence de prélever des taxes en contrepartie des prestations qu’elle dispense. Le conseil adopte les règlements y relatifs.
-
-<sup>4</sup> Les communes membres sont solidairement responsables des dettes que la communauté ne serait pas en mesure de payer.
-
-##### Art. 71<sup>(46)</sup> Référendum <a id="art-71"></a>
-
-<sup>1</sup> Les délibérations du conseil sont soumises à l’approbation du corps électoral réuni des communes membres, si la demande en est faite, dans l’une ou l’autre commune, par le nombre d’électrices et d’électeurs requis dans cette commune pour demander un référendum municipal.<sup>(65)</sup>
-
-<sup>2</sup> La délibération soumise au référendum est acceptée lorsqu’elle réunit la majorité des suffrages exprimés par le corps électoral réuni.
-
-<sup>3</sup> Les dispositions générales et les articles 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982, sont applicables par analogie.
-
-##### Art. 72<sup>(46)</sup> Dispositions comptables et sur le contrôle <a id="art-72"></a>
-
-Les dispositions comptables et sur le contrôle de la présente loi et de son règlement d'application s’appliquent aux communautés de communes.
-
-##### Art. 73<sup>(46)</sup> Incompatibilités <a id="art-73"></a>
-
-Les dispositions de l’article 47 sont applicables par analogie aux membres du conseil et du bureau.
-
-##### Art. 74<sup>(46)</sup> Retrait d'une commune <a id="art-74"></a>
-
-<sup>1</sup> La commune qui entend se retirer de la communauté doit faire approuver sa décision par une délibération du conseil municipal, prise à la majorité absolue des membres présents.
-
-<sup>2</sup> Elle doit respecter les modalités prévues sur ce point dans les statuts.
-
-<sup>3</sup> Elle reste responsable de sa part aux engagements pris par la communauté, dans la mesure prévue par les statuts.
-
-##### Art. 75<sup>(46)</sup> Dissolution de la communauté <a id="art-75"></a>
-
-<sup>1</sup> La dissolution de la communauté s’opère par délibérations des conseils municipaux des communes membres, prises à la majorité absolue des membres présents des conseils municipaux. Ces délibérations, soumises au référendum, doivent également être approuvées par le Conseil d’Etat.<sup>(65)</sup>
-
-<sup>2</sup> La dissolution peut être prononcée d'autorité par le Conseil d'Etat, notamment si la communauté ne remplit plus les buts ou les conditions prévus par la loi et les statuts.
-
-<sup>3</sup> La liquidation est réalisée par les organes de la communauté; ceux-ci doivent se conformer aux modalités prévues à cet effet dans les statuts.
-
-##### Art. 76<sup>(46)</sup> Responsabilité civile <a id="art-76"></a>
-
-La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable à la communauté.
-
-#### Chapitre III<sup>(46)</sup> Association des communes genevoises
+#### Chapitre II<sup>(70)</sup> Association des communes genevoises
 
 ##### Art. 77<sup>(46)</sup> Nature juridique, composition et but <a id="art-77"></a>
 
@@ -846,19 +646,7 @@ La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, es
 
 <sup>2</sup> Le Conseil d'Etat doit statuer dans le plus bref délai.
 
-#### Chapitre IV<sup>(46)</sup> Autres formes d'intercommunalité
-
-##### Art. 81 Contrat de droit administratif <a id="art-81"></a>
-
-<sup>1</sup> Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif.
-
-<sup>2</sup> En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique.
-
-<sup>3</sup> Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils.
-
-<sup>4</sup> Un exemplaire de ces contrats est remis au département chargé des affaires communales<sup>(58)</sup> (ci-après : département) pour information.<sup>(49)</sup>
-
-<sup>5</sup> Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches administratives concernées.
+##### Art. 81<sup>(70)</sup> <a id="art-81"></a>
 
 ## Titre V Surveillance de l’Etat
 
@@ -917,7 +705,7 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 - f)   les projets de construction, de transformation ou de démolition d’immeubles communaux et de travaux publics;
 - g)  l’ouverture, la suppression ainsi que les changements d’assiettes de voies publiques communales;
 - h)  la garantie financière accordée à des entreprises privées;
-- i)   les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : 1° 50 000 francs dans les communes jusqu’à 3 000 habitants, 2° 300 000 francs dans les communes de plus de 3 000 habitants, 3° 1 000 000 de francs en Ville de Genève;
+- i)   les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : 1°  50 000 francs dans les communes jusqu’à 3 000 habitants, 2°  300 000 francs dans les communes de plus de 3 000 habitants, 3°  1 000 000 de francs en Ville de Genève;
 - j)   la création de fonds;
 - k)  les baux d’une durée qui excède 12 ans;
 - l)   les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
@@ -938,8 +726,8 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 - d)  l'exercice d'un droit de préemption;
 - e)  la clause d’urgence;
 - f)   le règlement du conseil municipal fixant la procédure des délibérations;
-- g)  la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune;<sup>(46)</sup>
-- h)  la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune;<sup>(46)</sup>
+- g)  la création ou la dissolution d’une institution autonome communale ou intercommunale de droit public visée à l’article 2, alinéa 2, de la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025;<sup>(70)</sup>
+- h)  l’adhésion et le retrait d’une commune d’un groupement intercommunal ainsi que l’adoption et la modification des statuts des institutions mentionnées dans la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025;<sup>(70)</sup>
 - i)   l’approbation du principe de fusion et de la convention de fusion.<sup>(51)</sup>
 
 <sup>2</sup> Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations.
@@ -954,9 +742,7 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 
 #### Art. 92<sup>(65)</sup> <a id="art-92"></a>
 
-#### Art. 93<sup>(46)</sup> Approbation en vertu d’une loi <a id="art-93"></a>
-
-La création de fondations d’intérêt public communal ne peut être autorisée qu’en vertu d’une loi.
+#### Art. 93<sup>(70)</sup> <a id="art-93"></a>
 
 #### Chapitre III<sup>(49)</sup> Sommation – Suspension – Administration provisoire
 
@@ -1040,7 +826,7 @@ Le présent chapitre doit permettre aux entités relevant de son champ d'applica
 
 #### Art. 103<sup>(49)</sup> Champ d'application <a id="art-103"></a>
 
-<sup>1</sup> Les principes généraux énoncés par le présent chapitre sont applicables aux communes, ainsi qu’aux entités autonomes de droit public rattachées aux communes. Sont toutefois réservés les mécanismes décisionnels propres à ces entités.
+<sup>1</sup> Les principes généraux énoncés dans le présent chapitre sont applicables aux communes.<sup>(70)</sup>
 
 <sup>2</sup> Les comptes des entités autonomes de droit public rattachées aux communes ne sont pas consolidés dans les comptes des communes.
 
@@ -1310,6 +1096,10 @@ La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à 
 
 <sup>6</sup> Les biens du patrimoine administratif ne sont pas retraités.<sup>(49)</sup>
 
+### Modification du 11 décembre 2025
+
+<sup>7</sup> L’article 52 ne s’applique qu’aux personnes morales de droit privé créées par les communes après l’entrée en vigueur de la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025.<sup>(70)</sup>
+
 #### Art. 131<sup>(57)</sup> Dispositions transitoires relatives à la mise en œuvre de la troisième réforme de l’imposition des entreprises (RFFA)  <a id="art-131"></a>
 
 <sup>1</sup> En dérogation aux articles 104, alinéa 3, 115 et 122, les communes peuvent présenter un budget comportant un excédent de charges à compter du budget 2020, pour une durée maximale de 8 exercices budgétaires.<sup>(62)</sup>
@@ -1327,9 +1117,10 @@ La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à 
 
 Modifications :
 
-| 1. n.t. : 86/2 | 12.09.1985 01.01.1986 |
-|---|---|
+- 1. n.t. : 86/2 12.09.1985 01.01.1986
+
 | 2. n.t. : 54/1 | 24.02.1989 22.04.1989 |
+|---|---|
 | 3. n.t. : 30/1p, 30/1r | 07.06.1990 11.08.1990 |
 | 4. n.t. : 71 | 13.03.1992 21.07.1992 |
 | 5. n. : 30/1y, 36A, 36B, 36C, 36D, 36E, 36F, 36G; n.t. : 29/2 | 01.04.1993 22.05.1993 |
@@ -1350,14 +1141,8 @@ Modifications :
 | 20. n.t. : 10/2 | 05.04.2001 02.06.2003 |
 | 21. n.t. : 30/1k 3° | 06.04.2001 02.06.2001 |
 | 22. n. : 30/3, chap. VA, 37A | 28.06.2001 15.11.2001 |
-| 23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 48/y; | 05.10.2001 01.03.2002 |
-
-n.t. : 8/2, 18, 29/2;
-
-- a. : 27
-
+| 23. n. : 10/4, 25/5, (d. : 30/3 >> 30/4) 30/3, 48/y; n.t. : 8/2, 18, 29/2; a. : 27 | 05.10.2001 01.03.2002 |
 | 24. n. : 10/5; n.t. : 25 (note), 25/5 | 26.04.2002 01.03.2002 |
-|---|---|
 | 25. n. : (d. : 30A/2 >> 30A/3) 30A/2 | 29.11.2002 25.01.2003 |
 | 26. a. : 30/4, chap. VA du titre II, 37A | 02.05.2003 20.09.2003 |
 | 27. n.t. : rectification selon 7C/1, B 2 05 (49) | 28.02.2006 28.02.2006 |
@@ -1383,14 +1168,8 @@ n.t. : 8/2, 18, 29/2;
 | 46. n. : (d. : 30/1z >> 30/1y) 30/1z, (d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, (d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h; n.t. : 30/1u, 91/1g; a. : 7 | 24.09.2015 21.11.2015 |
 | 47. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2) | 27.11.2015 27.11.2015 |
 | 48. n. : 2/3; n.t. : 2/2 | 22.04.2016 18.06.2016 |
-| 49. n.t. : 79/1b; n. : (d. : titre VII >> titre VIII) titre VII, chap. I du titre VII, 102, 103, 104, 105, 106, chap. II du titre VII, 107, (d. : 108- 110 >> 128-130) 108, 109, 110, 111, chap. III du titre VII, 112, 113, 114, 115, 116, 117, 118, 119, chap. IV du titre VII, 120, chap. V du titre VII, 121, 122, chap. VI du titre VII, 123, 124, chap. VII | 03.06.2016 01.10.2016 01.01.2018 |
-
-du titre VII, 125, 126, 127, 130/4, 130/5, 130/6; n.t. : 30/1f, 48/d, 81/4, 90/1a, 91/1a, 98/1d;
-
-- a. : chap. III du titre V (d. : chap. IV-V du titre V >> chap. III-IV du titre V), 94, 95, 96, 97, 98, 99 (d. : 100-107 >> 94-101)
-
+| 49. n.t. : 79/1b; n. : (d. : titre VII >> titre VIII) titre VII, chap. I du titre VII, 102, 103, 104, 105, 106, chap. II du titre VII, 107, (d. : 108- 110 >> 128-130) 108, 109, 110, 111, chap. III du titre VII, 112, 113, 114, 115, 116, 117, 118, 119, chap. IV du titre VII, 120, chap. V du titre VII, 121, 122, chap. VI du titre VII, 123, 124, chap. VII du titre VII, 125, 126, 127, 130/4, 130/5, 130/6; n.t. : 30/1f, 48/d, 81/4, 90/1a, 91/1a, 98/1d; a. : chap. III du titre V (d. : chap. IV-V du titre V >> chap. III-IV du titre V), 94, 95, 96, 97, 98, 99 (d. : 100-107 >> 94-101) | 03.06.2016 01.10.2016 01.01.2018 |
 | 50. n. : (d. : 10/4-5 >> 10/5-6) 10/4 | 01.09.2016 05.11.2016 |
-|---|---|
 | 51. n. : 30/1aa, 91/1i | 23.09.2016 19.11.2016 |
 | 52. n. : 30/4, 30/5, 33/3, 110/3 | 17.03.2017 13.05.2017 |
 | 53. n. : 47A; n.t. : 30/1v | 25.01.2018 01.01.2019 |
@@ -1405,8 +1184,15 @@ du titre VII, 125, 126, 127, 130/4, 130/5, 130/6; n.t. : 30/1f, 48/d, 81/4, 90/1
 | 62. n.t. : 131/1 | 29.01.2021 27.03.2021 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (49) | 31.08.2021 31.08.2021 |
 | 64. n. : 7; n.t. : 8/1 | 03.09.2021 06.11.2021 |
-| 65. n. : 30A/1g; n.t. : 3/b, 6, 7, 8/1, 9, 13/2, 14/1b, 14/1c, 14/2, 15/1, 16/3, 18/2, 21, 22/1, 23, 24, 25/3, 25/4, 26, 28/1, 28/2, 29/2, 30/1k, 30/1t, 30/1u, 30/1v, 30/3, 34 (note), 34/1, 36C/1, 36D/1, 36F/1, 36G, 37/2, titre III, 39/2, 40, 41, 42/1, 42/2, 46, 47/2, 47/3, 47A, 48 (note), 48 phr. 1, 48/y, 49, 50, 60A/9, 66/2, 66/3, 66/4, 68/2, 68/3, 71/1, 75/1, 90/4, 91/5, 91/6, 95/5, 96, 97/1, 99, 112/1, 116/2, 117/1, 118/2, 121/1; a. : 30/1x, 30A/3, 44, 45, 92, 112/2 | 03.03.2023 01.06.2025 |
+| 65. n. : 30A/1g; n.t. : 3/b, 6, 7, 8/1, 9, 13/2, 14/1b, 14/1c, | 03.03.2023 01.06.2025 |
+
+14/2, 15/1, 16/3, 18/2, 21, 22/1, 23, 24, 25/3, 25/4, 26, 28/1, 28/2, 29/2, 30/1k, 30/1t, 30/1u, 30/1v, 30/3, 34 (note), 34/1, 36C/1, 36D/1, 36F/1, 36G, 37/2, titre III, 39/2, 40, 41, 42/1, 42/2, 46, 47/2, 47/3, 47A, 48 (note), 48 phr. 1, 48/y, 49, 50, 60A/9, 66/2, 66/3, 66/4, 68/2, 68/3, 71/1, 75/1, 90/4, 91/5, 91/6, 95/5, 96, 97/1, 99, 112/1, 116/2, 117/1, 118/2, 121/1;
+
+- a. : 30/1x, 30A/3, 44, 45, 92, 112/2
+
 | 66. a. : 30/1c | 11.05.2023 01.01.2024 |
+|---|---|
 | 67. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) | 29.08.2023 29.08.2023 |
 | 68. n. : 47A/2c; n.t. : 30/1v | 17.11.2023 20.01.2024 |
 | 69. n.t. : rectification selon 7C/1, B 2 05 (105/1) | 19.08.2025 19.08.2025 |
+| 70. n. : 130/7; n.t. : 30/1i, 30/1t, 30/1u, 36/1e, chap. I du titre IV, 51, 52, 53, 91/1g, 91/1h, 103/1; a. : 30/1z (d. : 30/1y-aa >> 30/1x-y), 54, 55, 56, 57, 58, 59, 60, 60A, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. II du titre IV (d. : chap. III du titre IV >> chap. II du titre IV), chap. IV du titre IV, 81, 93 | 11.12.2025 01.09.2026 |

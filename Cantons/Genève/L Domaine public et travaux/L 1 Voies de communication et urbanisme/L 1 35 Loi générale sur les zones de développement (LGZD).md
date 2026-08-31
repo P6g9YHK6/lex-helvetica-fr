@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2026-07-04"
+version_date: "2026-09-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -106,7 +106,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>5</sup> Le canton, les communes, les établissements ou fondations de droit public sont exonérés des taxes d’équipement liées à la réalisation d’équipements publics du patrimoine administratif.
 
-<sup>6</sup> Sont réservées les contributions prévues par la loi sur les eaux, du 19 mars 2026, ainsi que d’éventuelles conventions spécifiques entre la ou le propriétaire ou la ou le superficiaire du terrain et la commune concernée, conclues avec l’accord du Fonds intercommunal d’équipement.<sup>(57)</sup>
+<sup>6</sup> Sont réservées les contributions prévues par la loi sur les eaux, du 19 mars 2026, ainsi que d’éventuelles conventions spécifiques entre la ou le propriétaire ou la ou le superficiaire du terrain et la commune concernée, conclues avec l’accord du Fonds intercommunal d’équipement.<sup>(58)</sup>
 
 ### Art. 3B<sup>(43)</sup> Fonds intercommunal d’équipement <a id="art-3b"></a>
 
@@ -114,7 +114,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>2</sup> Le Fonds est déclaré d’utilité publique et exonéré de tous impôts directs cantonaux ou communaux.
 
-<sup>3</sup> L’organisation, les modalités de fonctionnement et la surveillance du Fonds sont définies par les statuts annexés à la présente loi.
+<sup>3</sup> L’organisation, les modalités de fonctionnement et la surveillance du Fonds sont définies par ses statuts. Pour le surplus, la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025, est applicable.<sup>(57)</sup>
 
 <sup>4</sup> Le Fonds rend les décisions de taxation, conformément à l’article 3A, les notifie aux débiteurs, et en gère le suivi.
 
@@ -126,7 +126,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>1</sup> La commune intéressée est tenue d’effectuer les travaux de réalisation, de modification ou d’adaptation des voies de communication publiques et des systèmes publics d’assainissement des eaux usées et pluviales nécessaires à l’équipement des parcelles concernées par l’autorisation de construire délivrée, cas échéant prévus par le plan localisé de quartier, au plus tard à l’ouverture du chantier. Ceux-ci doivent être terminés au plus tard à l’achèvement de l’ouvrage. La commune veille à adopter les crédits nécessaires à cette fin en temps utiles.
 
-<sup>2</sup> Si la commune n’a pas entrepris les travaux précités à l’ouverture du chantier, les propriétaires ou superficiaires informent le département, afin qu’il enjoigne la commune de les entamer dans un délai de 6 mois. Si, à l’échéance de ce délai, les travaux n’ont pas débuté, les propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 19 mars 2026, soit de leur permettre d’équiper eux-mêmes leurs terrains, cas échéant selon les plans approuvés par ledit département.<sup>(57)</sup>
+<sup>2</sup> Si la commune n’a pas entrepris les travaux précités à l’ouverture du chantier, les propriétaires ou superficiaires informent le département, afin qu’il enjoigne la commune de les entamer dans un délai de 6 mois. Si, à l’échéance de ce délai, les travaux n’ont pas débuté, les propriétaires peuvent demander au département, soit de procéder d’office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 19 mars 2026, soit de leur permettre d’équiper eux-mêmes leurs terrains, cas échéant selon les plans approuvés par ledit département.<sup>(58)</sup>
 
 <sup>3</sup> Dans les deux cas prévus à l’alinéa 2, les propriétaires ou superficiaires peuvent faire l’avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher constructibles dont chaque parcelle dispose, cas échéant selon le plan. Dans un délai de 3 mois à compter de l’achèvement des travaux d’équipement à charge de la commune, celle-ci rembourse aux propriétaires ou superficiaires la totalité de leurs avances de frais, y compris les intérêts.
 
@@ -411,4 +411,5 @@ Modifications et commentaires :
 | 55. n.t. : 6A | 21.03.2024 01.06.2024 |
 | 56. n.t. : 5/1b phr. 1 | 30.08.2024 02.11.2024 |
 | b.   annulation de la loi 13036 (ad 5/1b phr. 1) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/16/2025) | 24.03.2025 24.03.2025 |
-| 57. n.t. : 3A/6, 3C/2 | 19.03.2026 04.07.2026 |
+| 57. n.t. : 3B/3 | 11.12.2025 01.09.2026 |
+| 58. n.t. : 3A/6, 3C/2 | 19.03.2026 04.07.2026 |
