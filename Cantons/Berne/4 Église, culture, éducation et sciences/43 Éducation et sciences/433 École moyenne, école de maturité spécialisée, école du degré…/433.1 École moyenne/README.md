@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [433.12](433.12%20Loi%20sur%20les%20%C3%A9coles%20moyennes%20%28LEM%29.md) | Loi sur les écoles moyennes | LEM | 2008-08-01 | 2023-01-01 ([BE 22-078](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4247/pdf_file)) |
+| [433.12](433.12%20Loi%20sur%20les%20%C3%A9coles%20moyennes%20%28LEM%29.md) | Loi sur les écoles moyennes | LEM | 2008-08-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [433.121](433.121%20Ordonnance%20sur%20les%20%C3%A9coles%20moyennes%20%28OEM%29.md) | Ordonnance sur les écoles moyennes | OEM | 2008-08-01 | 2024-08-01 ([BE 23-088](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4537/pdf_file)) |
 | [433.121.1](433.121.1%20Ordonnance%20de%20Direction%20sur%20les%20%C3%A9coles%20moyennes%20%28ODEM%29.md) | Ordonnance de Direction sur les écoles moyennes | ODEM | 2008-08-01 | 2024-08-01 ([BE 24-028](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4627/pdf_file)) |
 | [433.121.2](433.121.2%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%2017%20f%C3%BCr%20den%20gymnasialen%20Bildungsgang.md) | Direktionsverordnung über den Lehrplan 17 für den gymnasialen Bildungsgang |  | 2017-08-01 | 2019-08-01 ([BE 19-042](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3415/pdf_file)) |
