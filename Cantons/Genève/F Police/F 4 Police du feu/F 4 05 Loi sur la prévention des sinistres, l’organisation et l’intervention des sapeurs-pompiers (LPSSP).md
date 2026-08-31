@@ -4,15 +4,13 @@ nr: "F 4 05"
 title: "Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 short: "LPSSP"
 link: "https://www.lexfind.ch/fe/de/tol/31224"
-version_date: "2021-01-01"
+version_date: "2026-09-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurspompiers (LPSSP) 
+# Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurspompiers (LPSSP) 
 
 du 30 octobre 2020
 
@@ -166,7 +164,7 @@ Tous les services et établissements publics, soit notamment la protection civil
 
 <sup>1</sup> Le groupement SIS est doté de la personnalité juridique et est autonome dans la mesure définie par la présente loi.
 
-<sup>2</sup> Il est régi par les dispositions de la présente loi et par ses statuts ainsi que par les dispositions de la loi sur l’administration des communes, du 13 avril 1984.
+<sup>2</sup> Il est régi par les dispositions de la présente loi et par ses statuts ainsi que par les dispositions de la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025.<sup>(1)</sup>
 
 ### Art. 15 Sapeurs-pompiers du groupement SIS <a id="art-15"></a>
 
@@ -302,7 +300,7 @@ Toute promotion est subordonnée à la vacance du poste et à la réussite du se
 
 <sup>1</sup> L’eau nécessaire à la lutte contre l’incendie est fournie gratuitement par les Services industriels de Genève.
 
-<sup>2</sup> Le réseau de distribution d’eau doit répondre aux besoins des services de défense; les Services industriels de Genève appliquent les normes fixées par la réglementation en la matière et sont habilités à percevoir une redevance annuelle pour la mise à disposition de la capacité d’eau nécessaire aux installations privées de lutte contre l’incendie auprès des propriétaires de bâtiments ou de leurs ayants droits. Les Services industriels de Genève établissent un tarif à ces fins, selon les dispositions de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973.
+<sup>2</sup> Le réseau de distribution d’eau doit répondre aux besoins des services de défense; les Services industriels de Genève appliquent les normes fixées par la réglementation en la matière et sont habilités à percevoir une redevance annuelle pour la mise à disposition de la capacité d’eau nécessaire aux installations privées de lutte contre l’incendie auprès des propriétaires de bâtiments ou de leurs ayants droit. Les Services industriels de Genève établissent un tarif à ces fins, selon les dispositions de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973.
 
 <sup>3</sup> Les frais d’équipement du réseau hydraulique sont à la charge des Services industriels de Genève.
 
@@ -407,4 +405,6 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur F 4 05 L sur la prévention des 30.10.2020 01.01.2021 sinistres, l’organisation et l’intervention des sapeurspompiers 
 
-Modification :  néant
+Modification :
+
+- 1. n.t. : 14/2 11.12.2025 01.09.2026
