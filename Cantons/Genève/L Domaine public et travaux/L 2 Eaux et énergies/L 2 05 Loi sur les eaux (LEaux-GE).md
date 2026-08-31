@@ -4,15 +4,13 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2026-07-04"
+version_date: "2026-09-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi sur les eaux (LEaux-GE) 
+# Loi sur les eaux (LEaux-GE) 
 
 du 19 mars 2026
 
@@ -962,9 +960,11 @@ Le Fonds intercommunal d’assainissement (ci-après : fonds) est une fondation 
 
 Le fonds est déclaré d’utilité publique et exonéré de tous les impôts directs, cantonaux ou communaux.
 
-##### Art. 93 Organisation et régime juridique <a id="art-93"></a>
+##### Art. 93<sup>(1)</sup> Organisation et régime juridique <a id="art-93"></a>
 
-L’organisation, les modalités de fonctionnement et la surveillance du fonds sont réglées par le Conseil d’Etat.
+<sup>1</sup> L’organisation, les modalités de fonctionnement et la surveillance du fonds sont définies par ses statuts.
+
+<sup>2</sup> Pour le surplus, la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025, est applicable.
 
 ## Titre V Devoirs, mesures administratives, sanctions et voies de droit
 
@@ -1134,4 +1134,6 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-L 2 05      L sur les eaux 19.03.2026 04.07.2026 Modification :  néant
+L 2 05      L sur les eaux 19.03.2026 04.07.2026 Modification :
+
+- 1. n.t. : 93 11.12.2025 01.09.2026
