@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [432.210](432.210%20Loi%20sur%20l%27%C3%A9cole%20obligatoire%20%28LEO%29.md) | Loi sur l'école obligatoire | LEO | 2005-09-01 | 2022-01-01 ([BE 21-102](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4021/pdf_file)) |
+| [432.210](432.210%20Loi%20sur%20l%27%C3%A9cole%20obligatoire%20%28LEO%29.md) | Loi sur l'école obligatoire | LEO | 2005-09-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [432.211.1](432.211.1%20Ordonnance%20sur%20l%27%C3%A9cole%20obligatoire%20%28OEO%29.md) | Ordonnance sur l'école obligatoire | OEO | 2005-08-01 | 2026-08-01 ([BE 26-045](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5049/pdf_file)) |
 | [432.211.10](432.211.10%20Ordonnance%20de%20Direction%20sur%20l%27%C3%A9cole%20obligatoire%20%28ODEO%29.md) | Ordonnance de Direction sur l'école obligatoire | ODEO | 2022-08-01 | 2024-08-01 ([BE 24-022](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4611/pdf_file)) |
 | [432.211.2](432.211.2%20Ordonnance%20sur%20les%20%C3%A9coles%20%C3%A0%20journ%C3%A9e%20continue%20%28OEC%29.md) | Ordonnance sur les écoles à journée continue | OEC | 2008-08-01 | 2026-08-01 ([BE 25-075](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4857/pdf_file)) |
