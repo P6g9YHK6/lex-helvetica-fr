@@ -14,7 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [620.0](620.0%20Loi%20sur%20les%20finances%20%28LFin%29.md) | Loi sur les finances | LFin | 2005-01-01 | 2023-12-01 ([BE 23-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4463/pdf_file)) |
+| [620.0](620.0%20Loi%20sur%20les%20finances%20%28LFin%29.md) | Loi sur les finances | LFin | 2005-01-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [620.03](620.03%20D%C3%A9cret%20sur%20le%20compte%20sp%C3%A9cial%20du%20Bureau%20cantonal%20pour%20la%20surveillance%20de%20la%20protection%E2%80%A6%20%28DCSPD%29.md) | Décret sur le compte spécial du Bureau cantonal pour la surveillance de la protection des données | DCSPD | 2011-04-01 | 2020-11-01 ([BE 20-089](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3687/pdf_file)) |
 | [621.1](621.1%20Ordonnance%20sur%20les%20finances%20%28OFin%29.md) | Ordonnance sur les finances | OFin | 2006-01-01 | 2023-01-01 ([BE 22-099](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4291/pdf_file)) |
 | [621.11](621.11%20Ordonnance%20sur%20le%20compte%20sp%C3%A9cial%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le compte spécial du Conseil-exécutif |  | 2005-01-01 | 2023-01-01 ([BE 22-099](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4291/pdf_file)) |
