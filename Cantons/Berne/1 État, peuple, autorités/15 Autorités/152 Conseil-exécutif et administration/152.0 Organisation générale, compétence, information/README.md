@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -17,7 +17,6 @@
 | [152.040.1](152.040.1%20Ordonnance%20cantonale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28OCPD%29.md) | Ordonnance cantonale sur la protection des données | OCPD | 2009-01-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
 | [152.040.2](152.040.2%20Ordonnance%20de%20Direction%20concernant%20la%20s%C3%BBret%C3%A9%20de%20l%E2%80%99information%20et%20la%20protection%20des%20donn%C3%A9es%20%28OD%20SIPD%29.md) | Ordonnance de Direction concernant la sûreté de l’information et la protection des données | OD SIPD | 2011-04-01 | 2011-04-01 |
 | [152.041.1](152.041.1%20Ordonnance%20sur%20la%20communication%20de%20donn%C3%A9es%20personnelles%20%28OCDP%29.md) | Ordonnance sur la communication de données personnelles | OCDP | 2006-02-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
-| [152.043](152.043%20Ordonnance%20portant%20introduction%20de%20la%20directive%20%28UE%29%202016-680%20relative%20%C3%A0%20la%20protection%E2%80%A6%20%28OiDPD%29.md) | Ordonnance portant introduction de la directive (UE) 2016/680 relative à la protection des données à caractère personnel | OiDPD | 2018-09-01 | 2023-09-01 |
 | [152.05](152.05%20Loi%20sur%20les%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%20personnelles%20%28LFDP%29.md) | Loi sur les fichiers centralisés de données personnelles | LFDP | 2007-07-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
 | [152.051](152.051%20Ordonnance%20sur%20la%20plate-forme%20des%20syst%C3%A8mes%20des%20registres%20communaux%20%28O%20GERES%29.md) | Ordonnance sur la plate-forme des systèmes des registres communaux | O GERES | 2008-06-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
 | [152.052](152.052%20Ordonnance%20sur%20le%20syst%C3%A8me%20de%20gestion%20centrale%20des%20personnes%20%28O%20GCP%29.md) | Ordonnance sur le système de gestion centrale des personnes | O GCP | 2021-03-01 | 2026-09-01 ([BE 26-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5083/pdf_file)) |
