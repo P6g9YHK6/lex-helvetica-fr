@@ -4,7 +4,7 @@ nr: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 short: "LRPFI"
 link: "https://www.lexfind.ch/fe/de/tol/31830"
-version_date: "2024-01-01"
+version_date: "2026-09-01"
 type: "Loi"
 in_force_since: "2009-11-26"
 source_format: "pdf"
@@ -27,17 +27,19 @@ La présente loi a pour buts :
 - a)  de renforcer les ressources des communes à faible capacité financière;
 - b)  d’encourager le développement de l’intercommunalité;
 - c)  d’encourager le développement des politiques publiques dans le domaine de la petite enfance;
-- d)  de participer au financement de l’accueil d’urgence des personnes sans abri.<sup>(6)</sup>
+- d)  de participer au financement de l’accueil d’urgence des personnes sans abri;<sup>(6)</sup>
+- e)  de soutenir financièrement les communes en vue de la construction d’infrastructures publiques rendues nécessaires pour l’accueil de nouveaux logements.<sup>(8)</sup>
 
 ### Art. 2 Moyens <a id="art-2"></a>
 
 Pour atteindre les buts définis à l’article 1, la présente loi a pour objets :
 
-- a)  d’élargir la péréquation financière intercommunale par l’instauration : 1° d’une contribution générale des communes à fort potentiel de ressources en faveur des communes à faible potentiel de ressources,
+- a)  d’élargir la péréquation financière intercommunale par l’instauration : 1°  d’une contribution générale des communes à fort potentiel de ressources en faveur des communes à faible potentiel de ressources,
 
-2° d’une contribution de « ville-centre » en faveur de la Ville de Genève et à charge des autres communes, 3° d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes à faible indice de capacité financière pour leurs équipements publics, 4° d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour<sup>(2)</sup>, 5° d’une contribution destinée au financement de l’accueil d’urgence des personnes sans abri;<sup>(6)</sup>
+2°  d’une contribution de « ville-centre » en faveur de la Ville de Genève et à charge des autres communes, 3°  d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes à faible indice de capacité financière pour leurs équipements publics, 4°  d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour<sup>(2)</sup>, 5°  d’une contribution destinée au financement de l’accueil d’urgence des personnes sans abri;<sup>(6)</sup>
 
-- b)  d’instaurer un Fonds intercommunal participant, au moyen de contribution des communes, au financement de certains investissements et dépenses de fonctionnement relatifs à des prestations de caractère intercommunal assumées par une entité intercommunale, des prestations assumées par une seule commune mais bénéficiant aux habitants d’autres communes ou des prestations incombant à l’ensemble des communes.
+- b)  d’instaurer un Fonds intercommunal participant, au moyen de contribution des communes, au financement de certains investissements et dépenses de fonctionnement relatifs à des prestations de caractère intercommunal assumées par une entité intercommunale, des prestations assumées par une seule commune mais bénéficiant aux habitants d’autres communes ou des prestations incombant à l’ensemble des communes;
+- c)  d’instaurer un Fonds intercommunal pour le développement urbain dispensant aux communes des montants forfaitaires en cas de création de nouveaux logements sur leur territoire et des allocations destinées au financement d’infrastructures publiques liées à ces logements.<sup>(8)</sup>
 
 ### Art. 3 Relation avec la loi générale sur les contributions publiques <a id="art-3"></a>
 
@@ -280,11 +282,11 @@ Le Fonds intercommunal est déclaré d’utilité publique et exonéré de tous 
 
 ### Chapitre II Organisation et administration
 
-#### Art. 29 Statuts <a id="art-29"></a>
+#### Art. 29<sup>(8)</sup> Statuts et régime juridique <a id="art-29"></a>
 
-<sup>1</sup> L’organisation et les modalités d’administration du Fonds intercommunal sont définies par les statuts annexés à la présente loi.
+<sup>1</sup> L’organisation, les modalités de fonctionnement et la surveillance du Fonds intercommunal sont définies par ses statuts.
 
-<sup>2</sup> Les statuts règlent également la surveillance exercée par le canton.
+<sup>2</sup> Pour le surplus, la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025, est applicable.
 
 ### Chapitre III Contributions des communes
 
@@ -364,12 +366,12 @@ N ∑                   [(IRHc.contr – 100)<sup>1 + Pcontr</sup> x Habc.contr]
 
 étant entendu que :
 
-- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRHc.contr =          Indice de ressources par habitant d’une commune dont ledit indice est supérieur à 100 Habc.contr =          Nombre d’habitants d’une commune dont l’indice de ressources est supérieur à 100 Ncontr =               Nombre de communes dont l’indice de ressources par habitant est supérieur à 100 Pcontr =                Paramètre déterminant la progressivité exponentielle du barème
+- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRHc.contr =           Indice de ressources par habitant d’une commune dont ledit indice est supérieur à 100 Habc.contr =          Nombre d’habitants d’une commune dont l’indice de ressources est supérieur à 100 Ncontr =                Nombre de communes dont l’indice de ressources par habitant est supérieur à 100 Pcontr =                Paramètre déterminant la progressivité exponentielle du barème
 - b)  valeur Pcontr :
 
 Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRHc.contr sera égale à la division de :
 
-N ∑              [(IRHc.contr – 100)<sup>1 + Pcontr</sup> x Habc.contr] Ncontr = 1
+N ∑               [(IRHc.contr – 100)<sup>1 + Pcontr</sup> x Habc.contr] Ncontr = 1
 
 par :
 
@@ -391,16 +393,16 @@ L’allocation à une commune dont l’indice de ressource par habitant est inf�
 
 divisé par :
 
-M ∑              [(100 – IRHc.bénéf)<sup>1 + Pbénéf</sup> x Habc.bénéf] Mbénéf = 1
+M ∑               [(100 – IRHc.bénéf)<sup>1 + Pbénéf</sup> x Habc.bénéf] Mbénéf = 1
 
 étant entendu que :
 
-- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRHc.bénéf =          Indice de ressources par habitant d’une commune dont ledit indice est inférieur à 100 Habc.bénéf =          Nombre d’habitants d’une commune dont l’indice de ressources est inférieur à 100 Mbénéf =               Nombre de communes dont l’indice de ressources par habitant est inférieur à 100 Pbénéf =               Paramètre déterminant la progressivité exponentielle du barème
+- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRHc.bénéf =          Indice de ressources par habitant d’une commune dont ledit indice est inférieur à 100 Habc.bénéf =         Nombre d’habitants d’une commune dont l’indice de ressources est inférieur à 100 Mbénéf =               Nombre de communes dont l’indice de ressources par habitant est inférieur à 100 Pbénéf =               Paramètre déterminant la progressivité exponentielle du barème
 - b)  valeur Pbénéf :
 
 Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRHc.bénéf sera égale à la division de :
 
-M ∑              [(100 – IRHc.bénéf)<sup>1 + Pbénéf</sup> x Habc.bénéf] Mbénéf = 1
+M ∑               [(100 – IRHc.bénéf)<sup>1 + Pbénéf</sup> x Habc.bénéf] Mbénéf = 1
 
 par :
 
@@ -426,3 +428,4 @@ Modifications :
 | 5. n.t. : 20/2 | 12.09.2019 01.01.2020 |
 | 6. n. : 1/d, 2/a 5°, (d. : 18/2 >> 18/3) 18/2, chap. IVA du titre II, 20A, 20B, 20C, 22/3, (d. : 26/2 >> 26/3) 26/2, 36/3, 36/4, 36/5, 36/6, 36/7, 36/8; n.t. : 5/1, 13, 30/2, 30/3, annexe 1, annexe 2 | 27.01.2023 25.03.2023 |
 | 7. n.t. : 7/1c, 7/3 | 11.05.2023 01.01.2024 |
+| 8. n. : 1/e, 2/c; n.t. : 29 | 11.12.2025 01.09.2026 |
