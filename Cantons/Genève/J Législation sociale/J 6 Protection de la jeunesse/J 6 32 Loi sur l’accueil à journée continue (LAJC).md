@@ -4,7 +4,7 @@ nr: "J 6 32"
 title: "Loi sur l’accueil à journée continue"
 short: "LAJC"
 link: "https://www.lexfind.ch/fe/de/tol/32066"
-version_date: "2025-08-16"
+version_date: "2026-09-01"
 type: "Loi"
 in_force_since: "2019-07-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ du 22 mars 2019
 
 (Entrée en vigueur : 1<sup>er</sup> juillet 2019)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’encouragement des activités extrascolaires des enfants et des jeunes, du 30 septembre 2011; vu la constitution de la République et canton de Genève, du 14 octobre 2012, en particulier son article 204 relatif à l’accueil parascolaire; vu la loi sur l’administration des communes, du 13 avril 1984; vu la loi sur l’instruction publique, du 17 septembre 2015; vu la loi sur la répartition des tâches entre les communes et le canton (1<sup>er</sup> train), du 18 mars 2016, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’encouragement des activités extrascolaires des enfants et des jeunes, du 30 septembre 2011; vu la constitution de la République et canton de Genève, du 14 octobre 2012, en particulier son article 204 relatif à l’accueil parascolaire; vu la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025;<sup>(2)</sup> vu la loi sur l’instruction publique, du 17 septembre 2015; vu la loi sur la répartition des tâches entre les communes et le canton (1<sup>er</sup> train), du 18 mars 2016, décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -91,9 +91,9 @@ L’accueil à journée continue comprend, au degré primaire :
 
 #### Art. 7 Groupement intercommunal pour l’animation parascolaire <a id="art-7"></a>
 
-<sup>1</sup> Le Groupement intercommunal pour l’animation parascolaire (GIAP) est un groupement intercommunal doté de la personnalité juridique, au sens de la loi sur l’administration des communes, du 13 avril 1984, dont sont membres les communes intéressées du canton.
+<sup>1</sup> Le Groupement intercommunal pour l’animation parascolaire (GIAP) est un groupement intercommunal doté de la personnalité juridique, au sens de la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025, dont sont membres les communes intéressées du canton.<sup>(2)</sup>
 
-<sup>2</sup> En cas de retrait d’une commune du groupement, en application de l’article 59 de la loi sur l’administration des communes, du 13 avril 1984, la commune qui se retire ne peut prétendre à aucun remboursement de sa contribution. Le groupement fixe les modalités financières du retrait, notamment pour ce qui a trait à la quotepart du sortant pour les engagements, emprunts et garanties relatifs à la prévoyance professionnelle de son personnel.
+<sup>2</sup> En cas de retrait d’une commune du groupement, en application de l’article 18, alinéa 1, de la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025, la commune qui se retire ne peut prétendre à aucun remboursement de sa contribution. Le groupement fixe les modalités financières du retrait, notamment pour ce qui a trait à la quote-part du sortant, pour les engagements, emprunts et garanties relatifs à la prévoyance professionnelle de son personnel.<sup>(2)</sup>
 
 <sup>3</sup> Les organes du groupement sont :
 
@@ -105,7 +105,7 @@ L’accueil à journée continue comprend, au degré primaire :
 
 #### Art. 8 Financement des communes <a id="art-8"></a>
 
-<sup>1</sup> Les communes membres et non-membres du groupement participent financièrement aux prestations au sens de l’article 4, lettres a à d, offertes sur leur territoire.
+<sup>1</sup> Les communes membres et non membres du groupement participent financièrement aux prestations au sens de l’article 4, lettres a à d, offertes sur leur territoire.
 
 <sup>2</sup> Les ressources du groupement sont constituées par :
 
@@ -113,27 +113,27 @@ L’accueil à journée continue comprend, au degré primaire :
 - b)  les contributions annuelles des communes membres, réparties entre elles selon un principe de solidarité défini par le groupement;
 - c)  les autres recettes, telles que les legs, dons et subventions.
 
-<sup>3</sup> Le groupement peut recourir à l’emprunt dans les limites de l’article 57, alinéa 2, de la loi sur l’administration des communes, du 13 avril 1984.
+<sup>3</sup> Le groupement peut recourir à l’emprunt dans les limites de l’article 21, alinéa 2, de la loi sur les institutions autonomes communales et intercommunales de droit public, du 11 décembre 2025.<sup>(2)</sup>
 
 #### Art. 9 Participation financière des familles <a id="art-9"></a>
 
 <sup>1</sup> Les familles participent financièrement à l’accueil à journée continue.
 
-<sup>2</sup> Pour l’accueil parascolaire, elles peuvent bénéficier d’exonérations partielles ou totales, en fonction de leurs revenus, ainsi que d’un rabais en fonction du nombre d’enfants confiés. Les barèmes d’exonération et les rabais sont fixés par le groupement, respectivement par les communes non-membres pour les prestations qu’elles délivrent.
+<sup>2</sup> Pour l’accueil parascolaire, elles peuvent bénéficier d’exonérations partielles ou totales, en fonction de leurs revenus, ainsi que d’un rabais en fonction du nombre d’enfants confiés. Les barèmes d’exonération et les rabais sont fixés par le groupement, respectivement par les communes non membres pour les prestations qu’elles délivrent.
 
 <sup>3</sup> Dans le cadre de la prestation du repas de midi prévue à l’article 4, lettre b, les familles peuvent bénéficier de rabais selon les conditions fixées par les communes.
 
-<sup>4</sup> Pour déterminer si les familles peuvent bénéficier d’exonérations partielles ou totales, le groupement ou les communes non-membres de celui-ci sont habilités à utiliser systématiquement le numéro AVS, au sens de l’article 50e, alinéa 3, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946.
+<sup>4</sup> Pour déterminer si les familles peuvent bénéficier d’exonérations partielles ou totales, le groupement ou les communes non membres de celui-ci sont habilités à utiliser systématiquement le numéro AVS, au sens de l’article 50e, alinéa 3, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946.
 
 #### Art. 10 Principes d’admission et sanctions disciplinaires Principes d’admission  <a id="art-10"></a>
 
-<sup>1</sup> Les parents qui désirent que leurs enfants participent aux activités parascolaires définies à l’article 4 doivent les inscrire dans les délais prescrits par le groupement, respectivement dans ceux prescrits par les communes non-membres.
+<sup>1</sup> Les parents qui désirent que leurs enfants participent aux activités parascolaires définies à l’article 4 doivent les inscrire dans les délais prescrits par le groupement, respectivement dans ceux prescrits par les communes non membres.
 
 #### Sanctions disciplinaires
 
 <sup>2</sup> Tout enfant qui, dans le cadre de l’accueil parascolaire, ne se conforme pas aux instructions du personnel d’encadrement, qui perturbe les activités ou qui, par son comportement inadapté, enfreint les règles qui sont à la base de la vie sociale, fait l’objet de sanctions disciplinaires proportionnées à la faute commise. Les sanctions disciplinaires pouvant être prononcées à l’égard d’un enfant sont :
 
-- a)  l’exclusion provisoire jusqu’à 3 mois, par la direction du groupement, respectivement par les communes non-membres du groupement;
+- a)  l’exclusion provisoire jusqu’à 3 mois, par la direction du groupement, respectivement par les communes non membres du groupement;
 - b)  l’exclusion provisoire de l’accueil pour une durée supérieure à 3 mois, mais au maximum jusqu’à la fin de l’année scolaire, par le comité du groupement, respectivement par l’exécutif communal pour les communes non membres.
 
 ##### Art. 11 Dispositions relatives au statut du personnel du groupement <a id="art-11"></a>
@@ -198,7 +198,7 @@ L’accueil à journée continue au degré secondaire I comprend durant la pause
 
 <sup>3</sup> A cette fin, le département :
 
-- a)  reçoit un rapport annuel des activités de l’accueil à journée continue du groupement et des communes non-membres de celui-ci;
+- a)  reçoit un rapport annuel des activités de l’accueil à journée continue du groupement et des communes non membres de celui-ci;
 - b)  agrée les entités chargées de l’encadrement des enfants au sens de l’article 6, alinéa 2, lettre a.
 
 ## Chapitre IV Dispositions finales et transitoires
@@ -234,3 +234,4 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Modifications :
 
 - 1. n. : 21/3; n.t. : 13/a 23.05.2025 16.08.2025
+- 2. n.t. : 3°cons., 7/1, 7/2, 8/3 11.12.2025 01.09.2026
