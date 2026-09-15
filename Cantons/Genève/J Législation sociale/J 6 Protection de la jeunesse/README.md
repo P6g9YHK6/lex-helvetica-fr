@@ -17,4 +17,4 @@
 | [J 6 28](J%206%2028%20Loi%20sur%20l%E2%80%99accueil%20pr%C3%A9scolaire%20%28LAPr%29.md) | Loi sur l’accueil préscolaire | LAPr | 2020-01-01 | 2020-01-01 |
 | [J 6 28.01](J%206%2028.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27accueil%20pr%C3%A9scolaire%20%28RAPr%29.md) | Règlement d'application de la loi sur l'accueil préscolaire | RAPr | 2022-07-06 | 2025-09-17 |
 | [J 6 32](J%206%2032%20Loi%20sur%20l%E2%80%99accueil%20%C3%A0%20journ%C3%A9e%20continue%20%28LAJC%29.md) | Loi sur l’accueil à journée continue | LAJC | 2019-07-01 | 2026-09-01 |
-| [J 6 32.01](J%206%2032.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%27accueil%20%C3%A0%20journ%C3%A9e%20continue%20%28RAJC%29.md) | Règlement d’application de la loi sur l'accueil à journée continue | RAJC | 2020-11-24 | 2025-01-01 |
+| [J 6 32.01](J%206%2032.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%27accueil%20%C3%A0%20journ%C3%A9e%20continue%20%28RAJC%29.md) | Règlement d’application de la loi sur l'accueil à journée continue | RAJC | 2020-11-24 | 2026-09-16 |
