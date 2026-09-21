@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2026-07-04"
+version_date: "2026-09-22"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -1573,7 +1573,7 @@ L’offre de places d’accueil de jour pour les enfants en âge préscolaire es
 
 <sup>3</sup> Il garantit, en complément de la législation fédérale, une assurance financée à part égale par les employeurs et employés de 16 semaines au moins en cas de maternité et de 8 semaines au moins pour l'autre parent. Sur demande commune des 2 bénéficiaires de l'assurance, l'Etat garantit la possibilité pour l'un des bénéficiaires de reporter deux semaines de l'assurance en faveur de l'autre bénéficiaire.
 
-<sup>4</sup> L'alinéa 3 s'applique par analogie en cas d'adoption ou d'accueil avec hébergement à caractère permanent. Le conjoint ou partenaire enregistré du parent adoptant ou accueillant bénéficie alors de l'assurance de l'autre parent.
+<sup>4</sup> L'alinéa 3 s'applique par analogie en cas d'adoption<sup>(b)</sup>. Le conjoint ou partenaire enregistré du parent adoptant<sup>(b)</sup> bénéficie alors de l'assurance de l'autre parent.
 
 ##### Art. 206 Solidarité intergénérationnelle <a id="art-206"></a>
 
@@ -1809,7 +1809,7 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 Bulletin officiel de l’Assemblée constituante genevoise (tomes I à XXVIII)
 
-Modifications et commentaire :
+Modifications et commentaires :
 
 | a. ad 229/2, 231 : (autre date d’entrée en vigueur) | 14.10.2012 | 14.10.2012 |
 |---|---|---|
@@ -1839,6 +1839,7 @@ Modifications et commentaire :
 | 24. a. : 127 | 18.05.2025 | 01.07.2025 |
 | 25. n. : 123/3; n.t. : 123 (note), 123/2 | 18.05.2025 | 16.08.2025 |
 | 26. n. : (d. : 3/2-3 >> 3/4-5) 3/2, 3/3 | 14.06.2026 | 04.07.2026 |
+| b. ad 205/4 : suppression des éléments « ou d’accueil avec hébergement à caractère permanent » et « ou accueillant » en raison du refus de la garantie par l’Assemblée fédérale, selon arrêté du 22.09.2026 (FF 2026 3035) | — | — |
 
 [^m1]: 1. n.t. : 222/2 (28.02.2016, 30.03.2016)
 [^m2]: 2. n. : 192A (05.06.2016, 02.07.2016)
