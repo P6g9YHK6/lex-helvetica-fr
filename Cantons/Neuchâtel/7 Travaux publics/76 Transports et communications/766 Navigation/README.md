@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Domaines
 
@@ -16,3 +16,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [766.401](766.401%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20devant%20la%20plage%20de%20Chez-le-Bart%20sur%20le%20territoire%20de%20la%20Commune%E2%80%A6.md) | Arrêté interdisant la navigation devant la plage de Chez-le-Bart sur le territoire de la Commune de La Grande Béroche |  | 2026-05-27 | 2026-05-27 |
+| [766.402](766.402%20Arr%C3%AAt%C3%A9%20interdisant%20l%E2%80%99amarrage%20et%20le%20stationnement%20des%20bateaux%20au%20quai.md) | Arrêté interdisant l’amarrage et le stationnement des bateaux au quai |  | 2026-09-23 | 2026-09-23 |
