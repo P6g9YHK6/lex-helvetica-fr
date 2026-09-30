@@ -3,8 +3,8 @@ sr: "330"
 title: "Loi fédérale du 17 juin 2016 sur le casier judiciaire informatique VOSTRA (Loi sur le casier judiciaire, LCJ)"
 short: "LCJ"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20250615/fr"
-version_date: "2025-06-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2022/600/20261001/fr"
+version_date: "2026-10-01"
 type: "Loi fédérale"
 adopted: "2016-06-17"
 in_force_since: "2023-01-23"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Loi sur le casier judiciaire, LCJ)
 
-du 17 juin 2016 (État le 15 juin 2025)
+du 17 juin 2016 (État le 1<sup>er</sup> octobre 2026)
 
 [^preface-1]: <sup>*</sup> Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 
@@ -773,7 +773,8 @@ Les autorités raccordées suivantes peuvent consulter en ligne toutes les donn�
 | - l. l’autorité fédérale chargée de l’exécution de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger (LPSP)[^art_46-26]: |  | pour contrôler les personnes responsables d’une entreprise au sens de l’art. 2 LPSP ou les personnes qui fournissent des prestations de sécurité privées à l’étranger; |
 | - m. l’Office fédéral de la statistique: |  | pour traiter des données conformément à la loi du 9 octobre 1992 sur la statistique fédérale (LSF)[^art_46-27], en particulier pour: <br> - – compléter les données concernant une personne <br> - – assurer la qualité en cas de communication à double de jugements; |
 | - n. les services centraux des cantons chargés des communications en vue de l’effacement des profils d’ADN et autres données signalétiques: |  | pour examiner si les conditions sont réunies pour l’effacement des profils d’ADN au sens des art. 16 à 19 de la loi du 20 juin 2003 sur les profils d’ADN et des données signalétiques au sens de l’art. 354 CP; |
-| - o. l’Organe d’exécution du service civil[^art_46-28]: |  | 1\. pour prononcer l’exclusion du service civil ou l’interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)[^art_46-29], <br> 2\. pour examiner la réputation pour certaines affectations en vertu de la LSC. |
+| - o. l’Organe d’exécution du service civil[^art_46-28]: |  | 1\. pour prononcer l’exclusion du service civil ou l’interdiction d’accomplir des périodes de service en vertu de la loi fédérale du 6 octobre 1995 sur le service civil (LSC)[^art_46-29], <br> 2\. pour examiner la réputation pour certaines affectations en vertu de la LSC; |
+| - p.[^art_46-30] l’autorité de contrôle rattachée au Département fédéral des finances au sens de l’art. 39 al. 1, de la loi du 26 septembre 2025 sur la transparence des personnes morales (LTPM)[^art_46-31]: |  | pour identifier les violations des obligations d’annonce et conduire des procédures de contrôle en application de l’art. 36, al. 1, let. c, LTPM. |
 
 [^art_46-1]: [RS **360**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6300)
 [^art_46-2]: [RS **955.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11599)
@@ -804,6 +805,8 @@ Les autorités raccordées suivantes peuvent consulter en ligne toutes les donn�
 [^art_46-27]: [RS **431.01**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6946)
 [^art_46-28]: Depuis le 1<sup>er</sup> janv. 2019: Office fédéral du service civil.
 [^art_46-29]: [RS **824.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/9978)
+[^art_46-30]: Introduite par l’annexe ch. 4 de la LF du 26 sept. 2025 sur la transparence des personnes morales, en vigueur depuis le 1<sup>er</sup> oct. 2026 ([RO **2026** 323](https://fedlex.data.admin.ch/eli/oc/2026/323); [FF **2024** 1607](https://fedlex.data.admin.ch/eli/fga/2024/1607)).
+[^art_46-31]: [RS **955.3**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40441)
 
 #### Art. 47 Autorités ayant un droit de consultation en ligne de l’extrait 3 destiné aux autorités <a id="art-47"></a>
 
