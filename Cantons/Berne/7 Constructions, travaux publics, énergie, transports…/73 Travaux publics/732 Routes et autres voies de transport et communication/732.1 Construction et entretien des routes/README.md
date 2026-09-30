@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [732.11](732.11%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2005-08-01 | 2024-02-01 ([BE 24-001](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4567/pdf_file)) |
-| [732.111.1](732.111.1%20Ordonnance%20sur%20les%20routes.md) | Ordonnance sur les routes | OR | 2009-01-01 | 2026-01-01 ([BE 25-077](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4867/pdf_file)) |
+| [732.111.1](732.111.1%20Ordonnance%20sur%20les%20routes.md) | Ordonnance sur les routes | OR | 2009-01-01 | 2026-10-01 ([BE 26-049](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5085/pdf_file)) |
 | [732.123.44](732.123.44%20D%C3%A9cret%20sur%20les%20contributions%E2%80%A6%20%28D%C3%A9cret%20sur%20les%20contributions%20des%20propri%C3%A9taires%20fonciers-DCPF%29.md) | Décret sur les contributions des propriétaires fonciers pour les installations d'équipement et pour les ouvrages et mesures d'intérêt public | Décret sur les contributions des propriétaires fonciers/DCPF | 1992-12-15 | 2017-04-01 ([BE 17-009](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2985/pdf_file)) |
