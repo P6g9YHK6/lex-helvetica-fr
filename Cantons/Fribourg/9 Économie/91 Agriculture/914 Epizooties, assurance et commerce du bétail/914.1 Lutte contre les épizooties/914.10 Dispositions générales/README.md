@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [914.10.11](914.10.11%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OEpiz%29.md) | Ordonnance du 8 avril 2014 sur les épizooties | OEpiz | 1971-01-01 | 2022-12-01 ([FR 2022_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8831/pdf_file)) |
+| [914.10.11](914.10.11%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OEpiz%29.md) | Ordonnance du 8 avril 2014 sur les épizooties | OEpiz | 1971-01-01 | 2026-10-01 ([FR 2026_071](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/12105/pdf_file)) |
 | [914.10.112](914.10.112%20Ordonnance%20DIAF%20fixant%20le%20statut%20des%20membres%20de%20l%27%C3%A9quipe%20d%27intervention%20en%20cas%20d%27%C3%A9pizootie.md) | Ordonnance DIAF fixant le statut des membres de l'équipe d'intervention en cas d'épizootie |  | 2015-03-01 | 2023-10-01 ([FR 2023_077](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9175/pdf_file)) |
 | [914.10.17](914.10.17%20Ordonnance%20fixant%20le%20tarif%20des%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20v%C3%A9t%C3%A9rinaires%20pour%20la%20lutte%20contre%E2%80%A6.md) | Ordonnance fixant le tarif des indemnités versées aux vétérinaires pour la lutte contre les épizooties et les vacations officielles pour Sanima |  | 2003-01-01 | 2014-05-01 ([FR 2014_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3967/pdf_file)) |
 | [914.10.411](914.10.411%20Ordonnance%20DIAF%20sur%20les%20conditions%20d%27estivage.md) | Ordonnance DIAF sur les conditions d'estivage |  | 2016-04-01 | 2019-07-01 ([FR 2019_051](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5515/pdf_file)) |
