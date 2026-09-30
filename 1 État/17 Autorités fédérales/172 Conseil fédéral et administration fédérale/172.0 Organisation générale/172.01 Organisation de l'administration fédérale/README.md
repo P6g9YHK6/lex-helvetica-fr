@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -26,4 +26,3 @@
 | [172.019](172.019%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99utilisation%20des%20moyens%20%C3%A9lectroniques%20pour%20l%E2%80%99ex%C3%A9cution%20des%20t%C3%A2ches%E2%80%A6%20%28LMETA%29.md) | Loi fédérale du 17 mars 2023 sur l’utilisation des moyens électroniques pour l’exécution des tâches des autorités (LMETA) | LMETA | 2024-01-01 | 2025-05-01 ([RO 2023 682](https://fedlex.data.admin.ch/eli/oc/2023/682)) |
 | [172.019.1](172.019.1%20Ordonnance%20sur%20les%20services%20num%C3%A9riques%20et%20la%20transformation%E2%80%A6%20%28Ordonnance%20sur%20la%20num%C3%A9risation%2C%20ONum%29.md) | Ordonnance du 2 avril 2025 sur les services numériques et la transformation numérique dans l’administration fédérale (Ordonnance sur la numérisation, ONum) | ONum | 2025-05-01 | 2026-02-01 ([RO 2025 869](https://fedlex.data.admin.ch/eli/oc/2025/869)) |
 | [172.019.2](172.019.2%20Convention%20entre%20les%20cantons%20et%20la%20Conf%C3%A9d%C3%A9ration%20sur%20l%E2%80%99harmonisation%20de%20l%E2%80%99informatique%20dans%E2%80%A6%20%28CHIJP%29.md) | Convention du 13 décembre 2024 entre les cantons et la Confédération sur l’harmonisation de l’informatique dans la justice pénale (CHIJP) | CHIJP | 2025-07-01 | 2025-07-01 ([RO 2025 511](https://fedlex.data.admin.ch/eli/oc/2025/511)) |
-| [172.019.3](172.019.3%20Ordonnance%20du%20DFJP%20concernant%20le%20projet%20pilote%20du%20registre%20de%20transparence.md) | Ordonnance du DFJP du 10 avril 2026 concernant le projet pilote du registre de transparence |  | 2026-05-18 | 2026-05-18 ([RO 2026 182](https://fedlex.data.admin.ch/eli/oc/2026/182)) |
