@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [955.023](955.023%20Ordonnance%20de%20l%27OFDF%20sur%20la%20lutte%20contre%20le%20blanchiment%20d%E2%80%99argent%20et%20le%20financement%20du%20terrorisme%E2%80%A6.md) | Ordonnance de l'OFDF du 11 octobre 2022 sur la lutte contre le blanchiment d’argent et le financement du terrorisme dans le négoce des métaux précieux bancaires (Ordonnance de l’OFDF sur le blanchiment d’argent, OBA-OFDF) | OBA-OFDF | 2023-01-01 | 2023-01-01 ([RO 2022 597](https://fedlex.data.admin.ch/eli/oc/2022/597)) |
 | [955.033.0](955.033.0%20Ordonnance%20de%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%20financiers%20sur%20la%20lutte%20contre%E2%80%A6.md) | Ordonnance du 3 juin 2015 de l'Autorité fédérale de surveillance des marchés financiers sur la lutte contre le blanchiment d'argent et le financement du terrorisme dans le secteur financier (Ordonnance de la FINMA sur le blanchiment d'argent, OBA-FINMA) | OBA-FINMA | 2016-01-01 | 2023-01-01 ([RO 2022 703](https://fedlex.data.admin.ch/eli/oc/2022/703)) |
 | [955.23](955.23%20Ordonnance%20sur%20le%20Bureau%20de%20communication%20en%20mati%C3%A8re%20de%20blanchiment%20d%27argent%20%28OBCBA%29.md) | Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA) | OBCBA | 2004-10-01 | 2024-01-01 ([RO 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
+| [955.3](955.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20transparence%20des%20personnes%20morales%20et%20l%E2%80%99identification%20des%20ayants%20droit%E2%80%A6.md) | Loi fédérale du 26 septembre 2025 sur la transparence des personnes morales et l’identification des ayants droit économiques (Loi sur la transparence des personnes morales, LTPM) | LTPM | 2026-10-01 | 2026-10-01 ([RO 2026 322](https://fedlex.data.admin.ch/eli/oc/2026/322)) |
