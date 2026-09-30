@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [950.1](950.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20services%20financiers%20%28LSFin%29.md) | Loi fédérale du 15 juin 2018 sur les services financiers (LSFin) | LSFin | 2020-01-01 | 2024-03-01 ([RO 2024 53](https://fedlex.data.admin.ch/eli/oc/2024/53)) |
+| [950.1](950.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20services%20financiers%20%28LSFin%29.md) | Loi fédérale du 15 juin 2018 sur les services financiers (LSFin) | LSFin | 2020-01-01 | 2026-10-01 ([RO 2026 323](https://fedlex.data.admin.ch/eli/oc/2026/323)) |
 | [950.11](950.11%20Ordonnance%20sur%20les%20services%20financiers%20%28OSFin%29.md) | Ordonnance du 6 novembre 2019 sur les services financiers (OSFin) | OSFin | 2020-01-01 | 2022-01-01 ([RO 2021 835](https://fedlex.data.admin.ch/eli/oc/2021/835)) |
