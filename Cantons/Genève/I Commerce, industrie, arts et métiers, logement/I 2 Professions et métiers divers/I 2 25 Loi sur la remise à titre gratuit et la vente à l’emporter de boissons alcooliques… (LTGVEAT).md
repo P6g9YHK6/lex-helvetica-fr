@@ -4,7 +4,7 @@ nr: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 short: "LTGVEAT"
 link: "https://www.lexfind.ch/fe/de/tol/32713"
-version_date: "2026-07-16"
+version_date: "2026-10-14"
 type: "Loi"
 in_force_since: "2020-07-04"
 source_format: "pdf"
@@ -16,13 +16,13 @@ du 17 janvier 2020
 
 (Entrée en vigueur : 4 juillet 2020)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’alcool, du 21 juin 1932; vu l’ordonnance fédérale sur l’alcool, du 15 septembre 2017; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014; vu l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre 2016; vu la loi fédérale sur le commerce itinérant, du 23 mars 2001; vu l’ordonnance fédérale sur le commerce itinérant, du 4 septembre 2002; vu la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’alcool, du 21 juin 1932; vu l’ordonnance fédérale sur l’alcool, du 15 septembre 2017; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014; vu l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre 2016; vu la loi fédérale sur le commerce itinérant, du 23 mars 2001; vu l’ordonnance fédérale sur le commerce itinérant, du 4 septembre 2002; vu la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951; vu la loi fédérale sur les produits du tabac et les cigarettes électroniques, du 1<sup>er</sup> octobre 2021,<sup>(5)</sup> décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
 ### Art. 1 Buts <a id="art-1"></a>
 
-<sup>1</sup> La présente loi a pour buts d’assurer qu’aucun établissement qui lui est soumis ne soit susceptible de troubler l’ordre public, en particulier la tranquillité et la santé publiques, du fait de son propriétaire ou de son exploitant, ainsi qu’en raison de sa construction, de son aménagement et de son implantation. Elle vise également à protéger la santé des mineurs, notamment contre les risques d’addiction.
+<sup>1</sup> La présente loi a pour buts d’assurer qu’aucun établissement ou aucune installation qui lui est soumis ne soit susceptible de troubler l’ordre public, en particulier la tranquillité et la santé publiques, du fait de son propriétaire ou de son exploitant, ainsi qu’en raison de sa construction, de son aménagement et de son implantation. Elle vise également à protéger la santé des mineurs, notamment contre les risques d’addiction.<sup>(5)</sup>
 
 <sup>2</sup> Toute autorisation prévue par la présente loi ne peut être délivrée que si les buts énoncés à l’alinéa 1 sont susceptibles d’être atteints.
 
@@ -66,7 +66,9 @@ Sont expressément réservées :
 
 <sup>2</sup> Les données des personnes physiques et morales, nécessaires à la mise en œuvre de la présente loi, peuvent être répertoriées et traitées par les autorités compétentes dans une base de données.
 
-<sup>3</sup> Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la présente loi par voie réglementaire.
+<sup>3</sup> Les autorités compétentes dans la mise en œuvre et celles participant à l’application de la présente loi et de ses dispositions d’exécution collaborent entre elles. Elles se transmettent mutuellement les renseignements et les documents en tant que cela est nécessaire à l’accomplissement de leurs tâches.<sup>(5)</sup>
+
+<sup>4</sup> Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la présente loi par voie réglementaire.<sup>(5)</sup>
 
 ### Art. 6 Interdiction Boissons alcooliques  <a id="art-6"></a>
 
@@ -81,6 +83,22 @@ Sont expressément réservées :
 <sup>4</sup> La remise à titre gratuit et la vente de produits du tabac et de produits assimilés au tabac aux mineurs est interdite.
 
 <sup>5</sup> Les cigarettes électroniques à usage unique, communément appelées « puffs », sont interdites à la vente et ne peuvent obtenir d’autorisation de la part du service.<sup>(a)</sup>
+
+#### Art. 6A<sup>(5)</sup> Appareils automatiques Boissons alcooliques  <a id="art-6a"></a>
+
+<sup>1</sup> La remise à titre gratuit et la vente de boissons distillées et fermentées au moyen d’un appareil automatique ou de tout autre moyen assimilé sont strictement interdites, sous réserve de l’alinéa 2.
+
+<sup>2</sup> Par dérogation à l’alinéa 1, les productrices et producteurs de boissons fermentées domiciliés dans le canton peuvent vendre leur propre production, au sens de l’article 4, alinéa 1, lettre c, chiffres 1 et 2, de la présente loi, issue de récoltes genevoises, au moyen d’un appareil automatique installé exclusivement sur leur domaine agricole. L’installation sur tout ou partie du domaine public est expressément interdite.
+
+<sup>3</sup> Les productrices et producteurs de boissons fermentées domiciliés dans le canton sont soumis aux obligations visées aux articles 6, alinéa 3, 12, alinéas 1 et 2, 13, alinéa 1, et 14 de la présente loi.
+
+<sup>4</sup> L’exploitation d’un tel appareil est soumise à une annonce préalable auprès du service de la consommation et des affaires vétérinaires, conformément à l’article 20 de l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre 2016.
+
+### Produits du tabac et produits assimilés au tabac
+
+<sup>5</sup> La remise à titre gratuit et la vente de produits du tabac ou de produits assimilés au tabac au moyen d’un appareil automatique sont strictement interdites sur le domaine public.
+
+<sup>6</sup> Les appareils automatiques installés au sein d’un établissement doivent garantir le respect des limites d’âge prescrit à l’article 6, alinéa 4, de la présente loi et permettre une surveillance et être munis de l’affichage au sens de l’article 16, alinéa 2, de la présente loi.
 
 #### Art. 7 Autorisation Principes  <a id="art-7"></a>
 
@@ -143,25 +161,9 @@ Sont expressément réservées :
 
 <sup>5</sup> Si l’ordre est sérieusement troublé ou menacé de l’être, que ce soit à l’intérieur du commerce ou dans ses environs immédiats, l’exploitant doit faire appel à la police.
 
-#### Art. 11 Achats-tests <a id="art-11"></a>
+#### Art. 11<sup>(5)</sup> Achats-tests <a id="art-11"></a>
 
-<sup>1</sup> Le service peut effectuer ou organiser des achats-tests afin de vérifier si les prescriptions de la présente loi sont respectées.
-
-<sup>2</sup> Les achats-tests portant sur la limite d’âge ne peuvent être effectués par des adolescents et leurs résultats ne peuvent être utilisés dans des procédures pénales et administratives que si :
-
-- a)  les adolescents enrôlés et les personnes qui détiennent l’autorité parentale sur ceux-ci ont donné leur accord écrit quant à leur participation aux achats-tests;
-- b)  les achats-tests ont été organisés par le service;
-- c)  il a été examiné que les adolescents enrôlés conviennent pour l’engagement prévu et qu’ils y ont été suffisamment préparés;
-- d)  les adolescents ont rempli leur tâche de manière anonyme et ont été accompagnés par un adulte;
-- e)  aucune mesure n’a été prise pour dissimuler l’âge des adolescents;
-- f)   les achats-tests ont été immédiatement protocolés et documentés.
-
-<sup>3</sup> Le Conseil d’Etat règle en particulier :
-
-- a)  les modalités concernant l’engagement, l’instruction, l’accompagnement et la protection de la personnalité des adolescents participants;
-- b)  les exigences liées au protocole et à la documentation des achats-tests effectués;
-- c)  la communication des résultats aux établissements concernés;
-- d)  les exigences de formation auxquelles sont soumis les exploitants ayant enfreint les dispositions de la présente loi sur les limites d’âge.
+Le service peut effectuer ou organiser des achats-tests afin de vérifier si les prescriptions de la présente loi sont respectées. Sont réservés les achats-tests portant sur la limite d’âge.
 
 ## Chapitre II Obligations spécifiques pour la remise à titre gratuit et la vente à l’emporter de boissons alcooliques 
 
@@ -264,6 +266,8 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Art. 22 Dispositions transitoires <a id="art-22"></a>
 
+<sup>1</sup> <sup>(3)</sup>
+
 ### Autorisations pour la vente à l’emporter de produits du tabac et de produits assimilés au tabac 
 
 <sup>2</sup> Les autorisations nécessaires à la vente de produits du tabac ou de produits assimilés au tabac au sens de l’article 7 de la présente loi doivent faire l’objet d’une requête déposée dans un délai d’un an à compter de l’entrée en vigueur de la présente loi.
@@ -284,4 +288,5 @@ Modifications et commentaire :
 - 2. n. : 6/5; n.t. : 4/3b 29.08.2025 29.08.2025
 - 3. n. : 22/4; n.t. : 7/5; a. : 22/1 03.10.2025 29.11.2025
 - 4. a. : 6/5 (Arrêts de la chambre 28.04.2026 28.04.2026 constitutionnelle de la Cour de justice ACST/19-22/2026)
+- 5. n. : 8°cons., (d. : 5/3 >> 5/4) 5/3, 6A; 19.06.2026 14.10.2026 n.t. : 1/1; 11
 - a. Ordonnances du TF du 16 juillet 2026 16.07.2026 16.07.2026 admettant les requêtes d’effet suspensif (ad 6/5) 2C_328/2026, 2C_329/2026, 2C_330/2026, 2C_331/2026
