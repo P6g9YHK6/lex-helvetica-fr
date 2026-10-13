@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2026-07-04"
+version_date: "2026-10-14"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -366,7 +366,7 @@ L’exploitant doit proposer un ou des vins produits dans le canton de Genève s
 
 <sup>9</sup> Lorsqu’elles sont vendues par des établissements au sens de la présente loi, les boissons alcooliques doivent être consommées uniquement dans l’établissement, cas échéant dans le périmètre de la terrasse de ce dernier, sous réserve d’une autorisation au sens de l’article 7 de la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020.<sup>(6)</sup>
 
-<sup>10</sup> Le département peut organiser des achats-tests afin de vérifier le respect de la législation sur la vente d’alcool et de prévenir tout comportement délictuel. Les modalités de ces achats-tests, prévues par loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020, sont applicables par analogie.<sup>(6)</sup>
+<sup>10</sup> Le département chargé de la santé est compétent pour organiser des achats-tests avec des mineurs afin de vérifier le respect de la législation sur la vente d’alcool et de prévenir tout comportement délictuel. Les modalités de ces achats-tests prévues par la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014, sont applicables.<sup>(15)</sup>
 
 <sup>11</sup> Pour le surplus, la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020, s’applique.<sup>(6)</sup>
 
@@ -569,7 +569,10 @@ Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les sa
 
 <sup>1</sup> Le montant des émoluments est fixé par le règlement d’exécution de la présente loi dans les limites suivantes :
 
-- a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
+- a) autorisation d’exploiter et traitement des demandes de changements y relatifs 50 à 1 000 fr.
+
+(articles 8, 47 et 57)
+
 - b) autorisation d’animation (article 36) 50 à 150 fr.
 - c) diplôme (article 16) 200 à 600 fr.
 - d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme 200 à 400 fr.
@@ -611,10 +614,14 @@ Le présent titre a pour but de régler le principe et le montant de la taxe ann
 <sup>1</sup> Le montant de la taxe annuelle est fixé par le règlement d’exécution dans les limites suivantes :
 
 - en fonction de la surface utile des entreprises :
-- a) cafés-restaurants et bars 250 à 6 000 fr.
-- b) dancings et cabarets-dancings 1 500 à 8 000 fr.
-- c) buvettes permanentes 250 à 3 000 fr.
-- d) buvettes permanentes de service restreint 125 à 1 500 fr.
+
+| a) | cafés-restaurants et bars | 250 à 6 000 fr. |
+|---|---|---|
+| b) | dancings et cabarets-dancings | 1 500 à 8 000 fr. |
+| c) | buvettes permanentes | 250 à 3 000 fr. |
+| d) | buvettes permanentes de service |
+| restreint | 125 à 1 500 fr. |
+
 - en fonction de la capacité d'hébergement :
 - e) hôtels et autres établissements voués à l’hébergement 300 à 5 000 fr.
 
@@ -767,3 +774,4 @@ Modifications :
 - 12. n. : 29A 28.08.2025 28.08.2025
 - 13. n. : (d. : 29/2 >> 29/3) 29/2 03.10.2025 29.11.2025
 - 14. n.t. : 39/1 08.05.2026 04.07.2026
+- 15. n.t. : 31/10 19.06.2026 14.10.2026
