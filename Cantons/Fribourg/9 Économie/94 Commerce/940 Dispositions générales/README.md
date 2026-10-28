@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [940.3](940.3%20Convention%20administrative%20sur%20les%20activit%C3%A9s%20industrielles%20et%20artisanales%E2%80%A6%20%28Espace%20Mittelland%29.md) | Convention administrative sur les activités industrielles et artisanales réglementées (Espace Mittelland) |  | 1999-07-01 | 1999-07-01 ([FR BL/AGS 1999 f 88 / d 90](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9931/pdf_file)) |
 | [940.72](940.72%20Arr%C3%AAt%C3%A9%20relatif%20aux%20collectes.md) | Arrêté relatif aux collectes |  | 1946-09-20 | 2022-02-01 ([FR 2022_046](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7479/pdf_file)) |
 | [940.8](940.8%20Accord%20intercantonal%20sur%20l%E2%80%99%C3%A9limination%20des%20entraves%20techniques%20au%20commerce%20%28AIETC%29.md) | Accord intercantonal sur l’élimination des entraves techniques au commerce | AIETC | 2003-02-04 | 2003-02-04 ([FR BL/AGS 1999 f 478 / d 489](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10007/pdf_file)) |
+| [940.80](940.80%20Actes%20d%E2%80%99ex%C3%A9cution%20de%20l%E2%80%99accord%20intercantonal%20sur%20l%E2%80%99%C3%A9limination%20des%20entraves%20techniques%E2%80%A6%20%28AIETC%29.md) | Actes d’exécution de l’accord intercantonal sur l’élimination des entraves techniques au commerce (AIETC) |  | 2026-10-29 | 2026-10-29 |
