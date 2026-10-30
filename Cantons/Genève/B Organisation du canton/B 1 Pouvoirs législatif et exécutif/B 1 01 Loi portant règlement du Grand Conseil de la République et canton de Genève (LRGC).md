@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2025-08-16"
+version_date: "2026-10-31"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -471,6 +471,8 @@ Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d�
 
 <sup>3</sup> Le budget comporte une somme destinée au versement d’une allocation forfaitaire annuelle, fixée par le bureau du Grand Conseil, à chaque groupe représenté au Grand Conseil qui justifie de l’engagement sous sa propre responsabilité d’un assistant politique non député chargé d’aider ses députés dans leur travail parlementaire.
 
+<sup>4</sup> L’assistant politique est soumis au secret de fonction pour toutes informations liées aux travaux parlementaires dont il a connaissance dans l’exercice de sa fonction, en particulier l’ensemble des débats de commissions, leurs procès-verbaux et les documents remis lors des séances de commission.<sup>(161)</sup>
+
 ### Chapitre X Secrétariat général du Grand Conseil<sup>(76)</sup>
 
 #### Art. 41<sup>(26)</sup> Secrétariat général du Grand Conseil<sup>(76)</sup> <a id="art-41"></a>
@@ -541,9 +543,13 @@ Le Mémorial contient notamment :
 
 ##### Art. 45A<sup>(26)</sup> Documentation des députés <a id="art-45a"></a>
 
-<sup>1</sup> Un centre de documentation et tout équipement utile facilitant l’accès aux documents nécessaires au travail parlementaire sont mis à la disposition des députés, des assistants politiques et des secrétaires généraux des formations politiques représentées au Grand Conseil.
+<sup>1</sup> Une base de données ou autre plateforme en ligne donnant l’accès aux documents nécessaires au travail parlementaire, dont l’ensemble des débats de commissions, les procès-verbaux et les documents remis lors des séances de commission, est mise à la disposition des députés et des assistants politiques des formations politiques représentées au Grand Conseil.<sup>(161)</sup>
 
-<sup>2</sup> A cet effet, le bureau du Grand Conseil peut conclure des conventions, y compris des conventions d’échange et de fourniture de prestations, avec des sources de documentation pour assurer aux organes du Grand Conseil et aux députés l’accès à la documentation qui leur serait utile.
+<sup>2</sup> Un centre de documentation et tout équipement utile facilitant l’accès aux documents nécessaires au travail parlementaire sont mis à la disposition des députés, des assistants politiques et des secrétaires généraux des formations politiques représentées au Grand Conseil.<sup>(161)</sup>
+
+<sup>3</sup> A cet effet, le bureau du Grand Conseil peut conclure des conventions, y compris des conventions d’échange et de fourniture de prestations, avec des sources de documentation pour assurer aux organes du Grand Conseil et aux députés l’accès à la documentation qui leur serait utile.<sup>(161)</sup>
+
+<sup>4</sup> En dérogation à l’alinéa 1, les documents des commissions de grâce, des visiteurs officiels du Grand Conseil, de contrôle de gestion et législative, lorsqu’elle siège à huis-clos, ne sont accessibles qu’à leurs membres en raison du caractère particulièrement sensible des informations traitées.<sup>(161)</sup>
 
 ##### Art. 45B<sup>(26)</sup> Politique d’information du Grand Conseil <a id="art-45b"></a>
 
@@ -1858,8 +1864,6 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 
 <sup>2</sup> Le bureau forme les commissions avec les députés désignés par les groupes.<sup>(47)</sup>
 
-<sup>3</sup> <sup>(30)</sup>
-
 <sup>4</sup> La répartition à la proportionnelle des sièges en commission est calculée conformément aux articles 159 et suivants de la loi sur l’exercice des droits politiques.<sup>(18)</sup>
 
 <sup>5</sup> Au cas où la répartition ainsi obtenue ne reflète pas celle qui prévaut au sein du Grand Conseil, ce dernier peut décider, sur proposition du bureau, de modifier cette répartition.<sup>(30)</sup>
@@ -1874,7 +1878,9 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 - d)  des jurys;
 - e)  des droits politiques et du règlement;<sup>(19)</sup>
 - f)   des visiteurs officiels;
-- g)  législative,<sup>(17)</sup> le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
+- g)  législative,<sup>(17)</sup>
+
+le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
 
 <sup>2</sup> Le nombre des membres d’une commission précédemment nommée peut être augmenté par décision du Grand Conseil.
 
@@ -1967,7 +1973,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 
 <sup>4</sup> Les corrections reconnues justifiées par la commission sont incorporées à la version définitive du procèsverbal, qui doit alors comporter une mention adéquate relative à son approbation.
 
-<sup>5</sup> Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d. Sauf décision contraire prise par la commission au moment de l'approbation du procès-verbal, celui-ci est également diffusé aux autres députés qui en font la demande.<sup>(135)</sup>
+<sup>5</sup> Le procès-verbal approuvé est diffusé aux personnes mentionnées à l’alinéa 2, lettres a à d. Celui-ci est également diffusé aux autres députés et aux assistants politiques des formations politiques représentées au Grand Conseil par l’intermédiaire de la plateforme prévue à l’article 45A, alinéa 1.<sup>(161)</sup>
 
 <sup>6</sup> Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut être assortie de charges et conditions. Elle n'est pas sujette à recours.<sup>(48)</sup>
 
@@ -2719,9 +2725,11 @@ Modifications :
 | 26. n. : chap. XI A du titre I (45A, 45B), 173A; n.t. : 29/1, chap. IX du titre I, 40, 41 | 02.05.1997 06.11.1997 |
 | 27. n.t. : 223/2 | 23.04.1998 27.06.1998 |
 | 28. n. : 190/3, 190/4, section 20 du chap. II du titre IV, 230C; n.t. : 186/1, 186/2, 198/1, 198/2, 200B/2c, section 18 du chap. II du titre IV, 230A; a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 (d. : 222/4 >> 222/3), 230B/3 | 14.05.1998 11.07.1998 |
-| 29. n.t. : 29A/2b, 29A/5 | 05.11.1998 31.12.1998 |
-| 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 | 05.11.1998 31.12.1998 |
+
+29\. n.t. : 29A/2b, 29A/5 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3
+
 | 31. n. : section 4A du chap. II du titre IV (201A, 201B, 201C); n.t. : 201 | 26.03.1999 22.05.1999 |
+|---|---|
 | 32. n. : 162E; n.t. : 162A, 162B, 162C, 162D | 25.06.1999 21.08.1999 |
 | 33. n. : 177A, 177B, 177C, 177D, 177E, 177F; n.t. : 177 | 25.06.1999 21.08.1999 |
 | 34. n. : 228A, 228B, 230/3; n.t. : 203/7, 225/1, 225/2, 227, 228, 229/1, 229/3 | 21.09.2000 18.11.2000 |
@@ -2755,14 +2763,8 @@ Modifications :
 | 62. n.t. : 200A/2 | 07.04.2006 01.09.2006 |
 | 63. n.t. : 21/1e | 19.05.2006 23.11.2006 |
 | 64. n.t. : section 7 du chap. II du titre IV, 212 | 22.09.2006 28.11.2006 |
-| 65. n. : 72A, 72B, 72C, 72D, 72E; n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, | 12.10.2006 12.12.2006 |
-
-134/3, 147, 154, 174;
-
-- a. : 68, 73, 74, 77
-
+| 65. n. : 72A, 72B, 72C, 72D, 72E; n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174; a. : 68, 73, 74, 77 | 12.10.2006 12.12.2006 |
 | 66. n.t. : 206/1 | 17.11.2006 27.01.2007 |
-|---|---|
 | 67. n.t. : 200B/2b | 22.03.2007 19.06.2007 |
 | 68. n. : (d. : 119B >> 120A) 120A; n.t. : 119; a. : 119A, 119B | 14.06.2007 28.08.2007 |
 | 69. n. : 230A/2c, 230A/4, 230A/5; n.t. : 230A/3 | 12.10.2007 11.12.2007 |
@@ -2857,3 +2859,4 @@ Modifications :
 | 158.  n.t. : 109/1; a. : 107/2 | 23.01.2025 01.07.2025 |
 | 159.  n. : (d. : 2/m-u >> 2/o-w) 2/m, 2/n, (d. : 107/4-6 >> 107/5-7) 107/4, (d. : 107A/3-5 >> 107A/4-6) 107A/3; n.t. : 2/l, 106/5 phr. 1, 107/3 phr. 1 | 23.01.2025 16.08.2025 |
 | 160.  n.t. : rectification selon 7C/1, B 2 05 (228/3, 228A/3b, 228A/8) | 28.02.2025 28.02.2025 |
+| 161.  n. : 40/4, (d. : 45A/1-2 >> 45A/2-3) 45A/1, 45A/4; n.t. : 189/5 | 03.09.2026 31.10.2026 |
