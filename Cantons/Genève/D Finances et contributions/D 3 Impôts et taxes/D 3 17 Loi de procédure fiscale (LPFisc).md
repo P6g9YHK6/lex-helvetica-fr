@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2026-01-01"
+version_date: "2026-10-31"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ La présente loi est applicable aux impôts régis par les lois suivantes et for
 
 - a)  loi sur l'imposition des personnes physiques, du 27 septembre 2009;<sup>(15)</sup>
 - b)  loi sur l’imposition des personnes morales, du 23 septembre 1994;
-- c)  loi générale sur les contributions publiques, du 9 novembre 1887, 1<sup>re</sup> partie (titres I, II et IV) et 2<sup>e</sup> partie (titres I et II);
+- c)  loi générale sur les contributions publiques, du 9 novembre 1887, 1<sup>re</sup> partie (titres I, II et IV) et 2<sup>e</sup> partie (titres I, II et III);<sup>(48)</sup>
 - d)  loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020.<sup>(38)</sup>
 
 ### Art. 2 Hiérarchie des normes <a id="art-2"></a>
@@ -263,9 +263,7 @@ Dans la présente loi, les partenaires enregistrés ont le même statut que des 
 
 ### Art. 23<sup>(10)</sup> <a id="art-23"></a>
 
-## Titre III Procédure de taxation ordinaire
-
-## Chapitre I Travaux préparatoires
+## Titre III Procédure de taxation ordinaire Chapitre I Travaux préparatoires 
 
 ### Art. 24 Rôle des contribuables <a id="art-24"></a>
 
@@ -556,7 +554,9 @@ Le contribuable ou le débiteur de la prestation imposable peut s’opposer à u
 
 <sup>3</sup> La procédure de réclamation est gratuite. Toutefois, tout ou partie des frais entraînés par des mesures d’instruction peuvent être mis à la charge du contribuable ou de toute autre personne astreinte à fournir des renseignements, lorsque ceux-ci ont rendu nécessaires ces mesures d’instruction par un manquement coupable aux obligations de procédure.
 
-## Titre V Procédure de recours Chapitre I Tribunal administratif de première instance<sup>(21)</sup> 
+## Titre V Procédure de recours
+
+## Chapitre I Tribunal administratif de première instance<sup>(21)</sup>
 
 ## Section 1 Organisation et compétence
 
@@ -774,9 +774,7 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 
 ## Partie III Dispositions pénales
 
-## Titre I Violation des obligations de procédure et soustraction d’impôt
-
-## Chapitre I Violation des obligations de procédure
+## Titre I Violation des obligations de procédure et soustraction d’impôt Chapitre I Violation des obligations de procédure 
 
 ### Art. 68 <a id="art-68"></a>
 
@@ -982,4 +980,4 @@ Modifications et commentaire :
 | a.   annulation de la loi 11803 (ad 34/1e, | — | — |
 |---|---|---|
 
-34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024 45. n. : 41/4 01.11.2024 20.01.2025 46. n.t. : 32/1c 13.12.2024 15.02.2025 47. n. : 32/3, 34/1e 31.10.2025 01.01.2026
+34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018) 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 18.02.2019 18.02.2019 12/1f) 37. n. : 29/3; n.t. : 39/1 19.05.2019 01.01.2020 38. n. : 1/d, titre IIIA de la 2<sup>e</sup> partie, 38A, 16.01.2020 01.01.2021 38B, 38C, 38D, 38E, 38F, 38G, 38H, 38I, 38J, 38K, 79A; n.t. : 69/1 39. n.t. : 12/1 phr. 1, 12/1u 28.01.2021 27.03.2021 40. n.t. : 77, 79/1, 81, 84 23.06.2023 16.09.2023 41. a.: 12/1e 11.05.2023 01.01.2024 42. n.t. : 12/1 phr. 1, 12/1i 23.06.2023 01.01.2025 43. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023 44. n.t. : 29/2, 31/3 13.10.2023 01.01.2024 45. n. : 41/4 01.11.2024 20.01.2025 46. n.t. : 32/1c 13.12.2024 15.02.2025 47. n. : 32/3, 34/1e 31.10.2025 01.01.2026 48. n.t. : 1/c 04.09.2026 31.10.2026
