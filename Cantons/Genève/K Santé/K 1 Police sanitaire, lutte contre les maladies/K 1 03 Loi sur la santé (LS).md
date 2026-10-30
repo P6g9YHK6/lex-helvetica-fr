@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2026-08-29"
+version_date: "2026-10-31"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -187,7 +187,8 @@ La prévention comprend l’ensemble des mesures ayant pour but d’éviter la s
 - g)  le recueil d’informations et la recherche épidémiologique;
 - h)  l’éducation dans le recours aux services de santé;
 - i)   la formation des professionnels de la santé et des autres personnes intervenant dans la promotion de la santé et la prévention, la loi sur l’université, du 13 juin 2008, étant réservée;<sup>(1)</sup>
-- j)   l’intégration des personnes handicapées.
+- j)   l’intégration des personnes handicapées;
+- k)  les cobénéfices santé-environnement.<sup>(41)</sup>
 
 <sup>2</sup> La conception, la réalisation et l’évaluation de ces mesures font l’objet d’actions spécifiques.
 
@@ -309,13 +310,37 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 <sup>4</sup> La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques.
 
-### Art. 29 Plan cantonal de promotion de la santé et de prévention <a id="art-29"></a>
+### Art. 29<sup>(41)</sup> Plan cantonal de promotion de la santé et de prévention et principes généraux de prévention  <a id="art-29"></a>
 
-<sup>1</sup> Le plan cantonal de promotion de la santé et de prévention détermine les besoins en fonction des domaines concernés et définit les mesures propres à les satisfaire. Il tient compte des initiatives d’organismes privés, des projets des communes et des organismes publics cantonaux ainsi que des actions menées par les autres cantons et la Confédération.
+<sup>1</sup> L’Etat élabore et met en œuvre un plan cantonal de promotion de la santé et prévention, fondé sur une approche globale, intersectorielle et sur des données probantes, visant à réduire les risques sanitaires, les inégalités de santé et les déterminants défavorables à la santé ainsi qu’à promouvoir les déterminants favorables à la santé.
 
-<sup>2</sup> Le plan cantonal accorde une attention spéciale aux populations se trouvant dans une situation sociale, sanitaire ou économique défavorable et aux différences de cultures. Il tient compte des besoins de l’individu spécifiques à chaque étape de sa vie.
+<sup>2</sup> Le plan cantonal de promotion de la santé et de prévention détermine les besoins en fonction des domaines concernés et définit les mesures propres à les satisfaire. Il tient compte des initiatives d’organismes privés, des projets des communes et des organismes publics cantonaux ainsi que des actions menées par les autres cantons et la Confédération.
 
-<sup>3</sup> Le département, en collaboration avec les autres départements concernés, met en œuvre le plan cantonal de promotion de la santé et de prévention. Il coordonne les projets de promotion de la santé et de prévention, s’assure de leur qualité et de leur évaluation. Il encourage la recherche en la matière.
+<sup>3</sup> Le plan cantonal accorde une attention spéciale aux populations se trouvant dans une situation sociale, sanitaire ou économique défavorable et aux différences de cultures. Il tient compte des besoins de l’individu spécifiques à chaque étape de sa vie.
+
+<sup>4</sup> Ce plan intègre les principes généraux de la promotion de la santé et prévention, en particulier :
+
+- a)  l’anticipation et la réduction des risques à la source;
+- b)  la promotion des environnements favorables à la santé;
+- c)  l’approche fondée sur les déterminants de la santé;
+- d)  la promotion de l’accès à la santé;
+- e)  la participation de la population et des acteurs concernés;
+- f)   la proportionnalité, l’efficacité et l’efficience des mesures;
+- g)  la coordination interinstitutionnelle et intersectorielle.
+
+<sup>5</sup> Le plan fixe notamment :
+
+- a)  les priorités cantonales en matière de promotion de la santé et de prévention;
+- b)  les objectifs mesurables et indicateurs de suivi;
+- c)  les mesures à mettre en œuvre et leur évaluation;
+- d)  les responsabilités des autorités et partenaires;
+- e)  les moyens financiers nécessaires.
+
+<sup>6</sup> Le plan est réévalué et, le cas échéant, révisé tous les 5 ans. Un rapport d’évaluation est présenté au Grand Conseil dans un délai d’un an suivant le début de la législature.
+
+<sup>7</sup> Le plan représente un instrument stratégique transversal à l’ensemble des politiques publiques cantonales dans la mesure de leurs compétences.
+
+<sup>8</sup> Le département, en collaboration avec les autres départements concernés, met en œuvre le plan cantonal de promotion de la santé et de prévention. Il coordonne les projets de promotion de la santé et de prévention, s’assure de leur qualité et de leur évaluation. Il encourage la recherche en la matière.
 
 ### Art. 30<sup>(23)</sup> Planification des soins <a id="art-30"></a>
 
@@ -606,7 +631,7 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 
 #### Art. 58 Sort du dossier en cas de cessation d'activité <a id="art-58"></a>
 
-<sup>1</sup> Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe l’office cantonal de la santé <sup>(38)</sup> sur le sort des dossiers.<sup>(13)</sup>
+<sup>1</sup> Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe l’office cantonal de la santé<sup>(38)</sup> sur le sort des dossiers.<sup>(13)</sup>
 
 <sup>2</sup> Les dossiers des professionnels de la santé exerçant en institution privée sont archivés par cette dernière sous la responsabilité du médecin responsable de l’institution.<sup>(13)</sup>
 
@@ -1102,10 +1127,7 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 <sup>2</sup> Il a notamment les attributions suivantes :
 
-- a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
-
-3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
-
+- a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé, 3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 - b)  participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
 
 <sup>3</sup> Les mesures générales et abstraites prévues par l’article 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012, sont prises par le Conseil d’Etat, qui en informe le Grand Conseil. L’article 216, alinéa 8, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est applicable.<sup>(31)</sup>
@@ -1384,12 +1406,25 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-K 1 03      L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire : a. ad 59, 136/c : (autre date d’entrée en 07.04.2006 01.07.2007 vigueur) 1. n.t. : 16/1i 13.06.2008 17.03.2009 2. n.t. : 135/2 18.09.2008 01.01.2009 3. n. : 58A; n.t. : 59 19.09.2008 25.11.2008 4. n. : 71A, 72A, (d. : 80 >> 80A) 80, 123/3, 19.09.2008 25.11.2008 124/4, 133A; n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3;
+K 1 03      L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 
+- a. ad 59, 136/c : (autre date d’entrée en 07.04.2006 01.07.2007 vigueur)
+- 1. n.t. : 16/1i 13.06.2008 17.03.2009
+- 2. n.t. : 135/2 18.09.2008 01.01.2009
+- 3. n. : 58A; n.t. : 59 19.09.2008 25.11.2008
+- 4. n. : 71A, 72A, (d. : 80 >> 80A) 80, 123/3, 19.09.2008 25.11.2008 124/4, 133A; n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3;
 - a. : 75/1d, 76, 77
-
-5\. n. : 101/5 04.12.2009 01.04.2010 6. n.t. : 135 26.09.2010 01.01.2011 7. n.t. : 78 phr. 2, 124/4, 135/2 19.11.2010 18.01.2011 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (12/5, 35/2) 9. n.t. : 134/4 27.05.2011 27.09.2011 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3 14. n. : 55A 29.11.2013 01.02.2014 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
-
+- 5. n. : 101/5 04.12.2009 01.04.2010
+- 6. n.t. : 135 26.09.2010 01.01.2011
+- 7. n.t. : 78 phr. 2, 124/4, 135/2 19.11.2010 18.01.2011
+- 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (12/5, 35/2)
+- 9. n.t. : 134/4 27.05.2011 27.09.2011
+- 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3
+- 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67
+- 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013
+- 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3
+- 14. n. : 55A 29.11.2013 01.02.2014
+- 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
 - a. : 41
 
 16\. n.t. : 61, 62, 63, 64 29.01.2016 30.03.2016 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 18.03.2016 14.05.2016 18. n. : 37/5; n.t. : 37/4 26.04.2018 09.03.2019 19. n. : 12A, 39A 24.05.2018 28.07.2018 20. n. : chap. IIIA, 27A, 27B, 27C 30.08.2018 24.11.2018 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, (d. : 74/2 21.09.2018 17.11.2018 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
@@ -1400,4 +1435,4 @@ K 1 03      L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 
 - a. : 71A, 72A, 80A, 98
 
-29\. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022 32. n.t. : 114, 116 27.01.2023 25.03.2023 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; 02.03.2023 29.04.2023 n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f 34. n. : 122B 02.03.2023 29.04.2023 35. n. : 20A, 48A 23.03.2023 01.07.2023 36. n.t. : 14/2 23.03.2023 01.07.2023 37. n. : 113/4, 113A 01.09.2023 04.11.2023 38. n.t. : rectification selon 7C/1, B 2 05 (6/4, 27.02.2024 27.02.2024 8 (note), 8/1, 12/2, 12A/6, 31/3, 58/1, 58/3, 85/4, 85/6, 121/1, 122B/1) 39. n. : chap. IVB, 33B, 33C 20.06.2025 05.11.2025 40. a. : 12A 05.06.2026 29.08.2026
+29\. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022 32. n.t. : 114, 116 27.01.2023 25.03.2023 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; 02.03.2023 29.04.2023 n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f 34. n. : 122B 02.03.2023 29.04.2023 35. n. : 20A, 48A 23.03.2023 01.07.2023 36. n.t. : 14/2 23.03.2023 01.07.2023 37. n. : 113/4, 113A 01.09.2023 04.11.2023 38. n.t. : rectification selon 7C/1, B 2 05 (6/4, 27.02.2024 27.02.2024 8 (note), 8/1, 12/2, 12A/6, 31/3, 58/1, 58/3, 85/4, 85/6, 121/1, 122B/1) 39. n. : chap. IVB, 33B, 33C 20.06.2025 05.11.2025 40. a. : 12A 05.06.2026 29.08.2026 41. n. : 16/1k; n.t. : 29 03.09.2026 31.10.2026

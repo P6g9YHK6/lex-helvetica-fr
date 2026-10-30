@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2025-01-01"
+version_date: "2026-10-31"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi est applicable à la perception des impôts, rappels d'impôt, amendes et frais régis par les lois suivantes :
 
-- a)  la loi générale sur les contributions publiques, du 9 novembre 1887, 1<sup>re</sup> partie, titres I, II et IV, 2<sup>e</sup> partie, titre II, à l'exception de l'article 293, lettre C, et 4<sup>e</sup> partie, titre I;
+- a)  la loi générale sur les contributions publiques, du 9 novembre 1887, 1<sup>re</sup> partie, titres I, II et IV, 2<sup>e</sup> partie, titres II, à l’exception de l’article 293, lettre C, et III et 4<sup>e</sup> partie, titre I;<sup>(15)</sup>
 - b)  la loi sur l’imposition des personnes physiques, du 27 septembre 2009;<sup>(1)</sup>
 - c)  la loi sur l'imposition des personnes morales, du 23 septembre 1994;<sup>(1)</sup>
 - d)  la loi sur l’imposition à la source des personnes physiques et morales, du 16 janvier 2020;<sup>(9)</sup>
@@ -345,9 +345,11 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>3</sup> En ce qui concerne les amendes et les frais résultant de la procédure pénale, en cas de réclamation et de recours, l'intérêt commence à courir à l'expiration du délai de 30 jours à compter de la notification d’un prononcé rectificatif ou de l'entrée en force de la décision ou du jugement.
 
-## Titre IV Dispositions générales relatives à la perception Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance 
+## Titre IV Dispositions générales relatives à la perception
 
-### Art. 28<sup>(7)</sup> Taux d’intérêt <a id="art-28"></a>
+### Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance
+
+#### Art. 28<sup>(7)</sup> Taux d’intérêt <a id="art-28"></a>
 
 <sup>1</sup> Pour chaque année civile, le Conseil d’Etat fixe, sur proposition du département, un taux d’intérêt différent pour les intérêts en faveur du contribuable et les intérêts en faveur de l’Etat, en tenant compte des taux habituellement pratiqués sur le marché.
 
@@ -357,7 +359,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>4</sup> En dérogation aux alinéas qui précèdent, le taux d’intérêt applicable en cas de poursuite pour dettes est de 5% l’an à compter de la réquisition de poursuite et jusqu’au terme de la procédure de recouvrement.
 
-### Art. 29 Montants de peu d'importance <a id="art-29"></a>
+#### Art. 29 Montants de peu d'importance <a id="art-29"></a>
 
 <sup>1</sup> Le Conseil d’Etat fixe une limite en francs au-dessous de laquelle les montants en faveur de l’Etat ou du contribuable ne sont ni remboursés, ni perçus.
 
@@ -443,7 +445,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>4</sup> Dans la procédure de poursuite, les décisions et prononcés des autorités fiscales, qui sont entrés en force, sont assimilés à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
-<sup>5</sup> Les frais de sommation et de poursuite sont à la charge du débiteur.
+<sup>5</sup> Les frais de rappel ordinaire de paiement, de sommation et de poursuite sont à la charge du débiteur.<sup>(15)</sup>
 
 <sup>6</sup> Le présent article s’applique au débiteur de la prestation imposable.<sup>(9)</sup>
 
@@ -600,4 +602,4 @@ Modifications :
 - 11. n.t. : 37/1 02.03.2023 01.01.2024
 - 12. n.t. : rectification selon 7C/1, B 2 05 (3) 29.08.2023 29.08.2023 13. n. : 37A, 37B, 37C, 37D, 37E, 37F, 37G, 13.10.2023 01.01.2024 37H
 
-14\. n.t. : 6/1, 7/1 21.06.2024 01.01.2025
+14\. n.t. : 6/1, 7/1 21.06.2024 01.01.2025 15. n.t. : 1/a, 36/5 04.09.2026 31.10.2026
