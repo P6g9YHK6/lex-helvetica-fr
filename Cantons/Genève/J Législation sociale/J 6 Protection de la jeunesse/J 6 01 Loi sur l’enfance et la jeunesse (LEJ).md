@@ -4,7 +4,7 @@ nr: "J 6 01"
 title: "Loi sur l’enfance et la jeunesse"
 short: "LEJ"
 link: "https://www.lexfind.ch/fe/de/tol/32055"
-version_date: "2023-03-25"
+version_date: "2026-10-31"
 type: "Loi"
 in_force_since: "2018-05-19"
 source_format: "pdf"
@@ -174,7 +174,9 @@ Sous réserve des compétences du département chargé de la santé, le départe
 
 <sup>4</sup> Le département intervient également auprès des structures d’accueil préscolaire en contribuant à la création de conditions favorables à la santé des jeunes enfants, en repérant précocement leurs difficultés éventuelles et en guidant leurs parents et les professionnels pour la prise en charge de celles˗ci.<sup>(4)</sup>
 
-<sup>5</sup> Sur la base du plan cantonal de promotion de la santé et de prévention et du plan d’études romand, le service de santé du département définit ses objectifs prioritaires et les mesures pour les atteindre.<sup>(4)</sup>
+<sup>5</sup> Le département met à disposition des personnes pratiquant l’accueil familial de jour des informations et leur prodigue des conseils afin de renforcer la sécurité et la santé des enfants accueillis.<sup>(6)</sup>
+
+<sup>6</sup> Sur la base du plan cantonal de promotion de la santé et de prévention et du plan d’études romand, le service de santé du département définit ses objectifs prioritaires et les mesures pour les atteindre.<sup>(6)</sup>
 
 #### Art. 19 Repérage et dépistage des atteintes à la santé <a id="art-19"></a>
 
@@ -399,3 +401,4 @@ Modifications :
 - 3. n. : 32/2 25.02.2022 30.04.2022
 - 4. n. : (d. : 18/3-4 >> 18/4-5) 18/3 02.09.2022 05.11.2022
 - 5. n.t. : 27 27.01.2023 25.03.2023
+- 6. n. : (d. : 18/5 >> 18/6) 18/5 04.09.2026 31.10.2026
