@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2026-07-04"
+version_date: "2026-10-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -299,11 +299,16 @@ La conservation et l'amélioration du patrimoine génétique végétal et animal
 
 - a)  le produit des taxes issues du fonds de compensation et visé à l’article 30D, alinéa 1, lettre b, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
 - b)  les compensations financières visées à l’article 22 de la présente loi;
-- c)  des contributions de l’Etat inscrites au budget.
+- c)  des contributions de l’Etat inscrites au budget;
+- d)  tout autre ressource affectée par une loi.<sup>(14)</sup>
 
-<sup>3</sup> Le département gère le fonds de compensation agricole.
+<sup>3</sup> Les ressources provenant des taxes mentionnées à l’alinéa 2, lettre a, sont affectées exclusivement au financement des mesures prévues à l’alinéa 1.<sup>(14)</sup>
 
-<sup>4</sup> Les contributions visées à l’alinéa 2, lettre b, sont fixées par voie réglementaire en fonction de la perte de surface agricole subie et s’élèvent au maximum à 15 francs/m<sup>2</sup>.<sup>(10)</sup>
+<sup>4</sup> Les ressources provenant des autres sources mentionnées à l’alinéa 2, lettres b à d, peuvent également être utilisées pour financer des mesures conjoncturelles et d’urgence destinées à soutenir les exploitations agricoles en cas de crises agricoles ou d’évènements exceptionnels.<sup>(14)</sup>
+
+<sup>5</sup> Le département gère le fonds de compensation agricole.<sup>(14)</sup>
+
+<sup>6</sup> Les contributions visées à l’alinéa 2, lettre b, sont fixées par voie réglementaire en fonction de la perte de surface agricole subie et s’élèvent au maximum à 15 francs/m<sup>2</sup>.<sup>(14)</sup>
 
 ## Chapitre VIII Procédures
 
@@ -392,3 +397,4 @@ Modifications :
 - 11. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (34/3)
 - 12. n.t. : rectification selon 7C/1, B 2 05 27.02.2026 27.02.2026 (34/3)
 - 13. n. : 8D 19.03.2026 04.07.2026
+- 14. n. : 33/2d, (d. : 33/3-4 >> 33/5-6) 33/3, 04.09.2026 31.10.2026 33/4
