@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2025-08-16"
+version_date: "2026-10-31"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -471,6 +471,8 @@ Si l’un des sièges du Bureau devient vacant, le Grand Conseil le pourvoit d�
 
 <sup>3</sup> Le budget comporte une somme destinée au versement d’une allocation forfaitaire annuelle, fixée par le bureau du Grand Conseil, à chaque groupe représenté au Grand Conseil qui justifie de l’engagement sous sa propre responsabilité d’un assistant politique non député chargé d’aider ses députés dans leur travail parlementaire.
 
+<sup>4</sup> L’assistant politique est soumis au secret de fonction pour toutes informations liées aux travaux parlementaires dont il a connaissance dans l’exercice de sa fonction, en particulier l’ensemble des débats de commissions, leurs procès-verbaux et les documents remis lors des séances de commission.<sup>(161)</sup>
+
 ### Chapitre X Secrétariat général du Grand Conseil<sup>(76)</sup>
 
 #### Art. 41<sup>(26)</sup> Secrétariat général du Grand Conseil<sup>(76)</sup> <a id="art-41"></a>
@@ -541,9 +543,13 @@ Le Mémorial contient notamment :
 
 ##### Art. 45A<sup>(26)</sup> Documentation des députés <a id="art-45a"></a>
 
-<sup>1</sup> Un centre de documentation et tout équipement utile facilitant l’accès aux documents nécessaires au travail parlementaire sont mis à la disposition des députés, des assistants politiques et des secrétaires généraux des formations politiques représentées au Grand Conseil.
+<sup>1</sup> Une base de données ou autre plateforme en ligne donnant l’accès aux documents nécessaires au travail parlementaire, dont l’ensemble des débats de commissions, les procès-verbaux et les documents remis lors des séances de commission, est mise à la disposition des députés et des assistants politiques des formations politiques représentées au Grand Conseil.<sup>(161)</sup>
 
-<sup>2</sup> A cet effet, le bureau du Grand Conseil peut conclure des conventions, y compris des conventions d’échange et de fourniture de prestations, avec des sources de documentation pour assurer aux organes du Grand Conseil et aux députés l’accès à la documentation qui leur serait utile.
+<sup>2</sup> Un centre de documentation et tout équipement utile facilitant l’accès aux documents nécessaires au travail parlementaire sont mis à la disposition des députés, des assistants politiques et des secrétaires généraux des formations politiques représentées au Grand Conseil.<sup>(161)</sup>
+
+<sup>3</sup> A cet effet, le bureau du Grand Conseil peut conclure des conventions, y compris des conventions d’échange et de fourniture de prestations, avec des sources de documentation pour assurer aux organes du Grand Conseil et aux députés l’accès à la documentation qui leur serait utile.<sup>(161)</sup>
+
+<sup>4</sup> En dérogation à l’alinéa 1, les documents des commissions de grâce, des visiteurs officiels du Grand Conseil, de contrôle de gestion et législative, lorsqu’elle siège à huis-clos, ne sont accessibles qu’à leurs membres en raison du caractère particulièrement sensible des informations traitées.<sup>(161)</sup>
 
 ##### Art. 45B<sup>(26)</sup> Politique d’information du Grand Conseil <a id="art-45b"></a>
 
@@ -1858,8 +1864,6 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 
 <sup>2</sup> Le bureau forme les commissions avec les députés désignés par les groupes.<sup>(47)</sup>
 
-<sup>3</sup> <sup>(30)</sup>
-
 <sup>4</sup> La répartition à la proportionnelle des sièges en commission est calculée conformément aux articles 159 et suivants de la loi sur l’exercice des droits politiques.<sup>(18)</sup>
 
 <sup>5</sup> Au cas où la répartition ainsi obtenue ne reflète pas celle qui prévaut au sein du Grand Conseil, ce dernier peut décider, sur proposition du bureau, de modifier cette répartition.<sup>(30)</sup>
@@ -1874,7 +1878,9 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 - d)  des jurys;
 - e)  des droits politiques et du règlement;<sup>(19)</sup>
 - f)   des visiteurs officiels;
-- g)  législative,<sup>(17)</sup> le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
+- g)  législative,<sup>(17)</sup>
+
+le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
 
 <sup>2</sup> Le nombre des membres d’une commission précédemment nommée peut être augmenté par décision du Grand Conseil.
 
@@ -1967,7 +1973,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 
 <sup>4</sup> Les corrections reconnues justifiées par la commission sont incorporées à la version définitive du procèsverbal, qui doit alors comporter une mention adéquate relative à son approbation.
 
-<sup>5</sup> Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d. Sauf décision contraire prise par la commission au moment de l'approbation du procès-verbal, celui-ci est également diffusé aux autres députés qui en font la demande.<sup>(135)</sup>
+<sup>5</sup> Le procès-verbal approuvé est diffusé aux personnes mentionnées à l’alinéa 2, lettres a à d. Celui-ci est également diffusé aux autres députés et aux assistants politiques des formations politiques représentées au Grand Conseil par l’intermédiaire de la plateforme prévue à l’article 45A, alinéa 1.<sup>(161)</sup>
 
 <sup>6</sup> Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut être assortie de charges et conditions. Elle n'est pas sujette à recours.<sup>(48)</sup>
 
@@ -2696,14 +2702,9 @@ Modifications :
 - 4. n.t. : section 13 du chap. II du titre IV, 12.05.1989 08.07.1989 221
 - 5. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A
 - 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1, 198/2
-- 7. n.t. : 214 26.01.1990 24.03.1990
-- 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222
-- 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
-- 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
-- 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991
-- 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
+- 7. n.t. : 214 26.01.1990 24.03.1990 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222
 
-14\. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+9\. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215
 
@@ -2711,7 +2712,7 @@ Modifications :
 
 - a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 (d. : 222/4 >> 222/3), 230B/3
 
-29\. n.t. : 29A/2b, 29A/5 05.11.1998 31.12.1998 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 05.11.1998 31.12.1998 31. n. : section 4A du chap. II du titre IV 26.03.1999 22.05.1999 (201A, 201B, 201C); n.t. : 201 32. n. : 162E; n.t. : 162A, 162B, 162C, 162D 25.06.1999 21.08.1999 33. n. : 177A, 177B, 177C, 177D, 177E, 25.06.1999 21.08.1999 177F; n.t. : 177 34. n. : 228A, 228B, 230/3; 21.09.2000 18.11.2000 n.t. : 203/7, 225/1, 225/2, 227, 228, 229/1, 229/3 35. n. : section 21 du chap. II du titre IV, 21.09.2000 18.11.2000 230D 36. n. : section 4B du chap. II du titre IV, 26.10.2000 23.12.2000 201D, 201E 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 26.10.2000 23.12.2000 230E, 230F, 230G, 230H, 230I, 230J 38. n.t. : 58 23.03.2001 19.05.2001 39. n.t. : 14/3b, 14/3c, 21, 26/1b, 40/1, 114/2, 06.04.2001 02.06.2001 156/1 40. n.t. : 84, 85, 86 06.04.2001 24.01.2002 41. n.t. : 200A/2 11.05.2001 01.09.2001 42. n. : 230A/3 14.06.2001 11.08.2001 43. n. : 147A; n.t. : 143 phr. 1, 147 (note) 28.06.2001 15.11.2001 44. n. : 95/1a ch. 14; n.t. : 201D/2c 21.09.2001 17.11.2001 45. n. : 201A/7, 201A/8, 201A/9, 201A/10, 04.10.2001 01.12.2001 201A/11 46. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 05.10.2001 01.03.2002 phr. 2, 216/5 phr. 2, 216/6; n.t. : 25/2 phr. 3, 56, 94/1, 189, 195/1 47. n. : préambule, 2/p, 2/q, 42/4, 78A, 29.11.2001 26.01.2002 162C/2, 162D/2, 186/2c; n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1, 8/2, 8/3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3;
+29\. n.t. : 29A/2b, 29A/5 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 31. n. : section 4A du chap. II du titre IV 26.03.1999 22.05.1999 (201A, 201B, 201C); n.t. : 201 32. n. : 162E; n.t. : 162A, 162B, 162C, 162D 25.06.1999 21.08.1999 33. n. : 177A, 177B, 177C, 177D, 177E, 25.06.1999 21.08.1999 177F; n.t. : 177 34. n. : 228A, 228B, 230/3; 21.09.2000 18.11.2000 n.t. : 203/7, 225/1, 225/2, 227, 228, 229/1, 229/3 35. n. : section 21 du chap. II du titre IV, 21.09.2000 18.11.2000 230D 36. n. : section 4B du chap. II du titre IV, 26.10.2000 23.12.2000 201D, 201E 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 26.10.2000 23.12.2000 230E, 230F, 230G, 230H, 230I, 230J 38. n.t. : 58 23.03.2001 19.05.2001 39. n.t. : 14/3b, 14/3c, 21, 26/1b, 40/1, 114/2, 06.04.2001 02.06.2001 156/1 40. n.t. : 84, 85, 86 06.04.2001 24.01.2002 41. n.t. : 200A/2 11.05.2001 01.09.2001 42. n. : 230A/3 14.06.2001 11.08.2001 43. n. : 147A; n.t. : 143 phr. 1, 147 (note) 28.06.2001 15.11.2001 44. n. : 95/1a ch. 14; n.t. : 201D/2c 21.09.2001 17.11.2001 45. n. : 201A/7, 201A/8, 201A/9, 201A/10, 04.10.2001 01.12.2001 201A/11 46. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 05.10.2001 01.03.2002 phr. 2, 216/5 phr. 2, 216/6; n.t. : 25/2 phr. 3, 56, 94/1, 189, 195/1 47. n. : préambule, 2/p, 2/q, 42/4, 78A, 29.11.2001 26.01.2002 162C/2, 162D/2, 186/2c; n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1, 8/2, 8/3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3;
 
 - a. : 76, 131
 
@@ -2752,4 +2753,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n.t. : 200B/2b 23.06.2023 01.01.2025 149.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 150.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 151.  n.t. : 2/j 25.01.2024 23.03.2024 152.  n. : 115B; n.t. : 107A/3, 107A/5 29.02.2024 11.05.2024 153.  n.t. : 140, 141 21.03.2024 01.06.2024 154.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024 155.  n.t. : 18 30.05.2024 24.08.2024 156.  n.t. : 192/3, 201A/7 21.06.2024 14.09.2024 157.  n.t. : 103/5 21.11.2024 25.01.2025 158.  n.t. : 109/1; a. : 107/2 23.01.2025 01.07.2025 159.  n. : (d. : 2/m-u >> 2/o-w) 2/m, 2/n, 23.01.2025 16.08.2025 (d. : 107/4-6 >> 107/5-7) 107/4, (d. : 107A/3-5 >> 107A/4-6) 107A/3; n.t. : 2/l, 106/5 phr. 1, 107/3 phr. 1 160.  n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (228/3, 228A/3b, 228A/8)
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023 148.  n.t. : 200B/2b 23.06.2023 01.01.2025 149.  n. : section 11 du chap. II du titre IV, 21.09.2023 18.11.2023 218 150.  n. : (d. : 127/2 >> 127/3) 127/2, 25.01.2024 23.03.2024 (d. : 146/2 >> 146/3) 146/2, (d. : 153/2 >> 153/3) 153/2, 160/2; n.t. : 160/1 151.  n.t. : 2/j 25.01.2024 23.03.2024 152.  n. : 115B; n.t. : 107A/3, 107A/5 29.02.2024 11.05.2024 153.  n.t. : 140, 141 21.03.2024 01.06.2024 154.  n. : 29/3; n.t. : 27B/2a, 31, 107A/1 22.03.2024 22.03.2024 155.  n.t. : 18 30.05.2024 24.08.2024 156.  n.t. : 192/3, 201A/7 21.06.2024 14.09.2024 157.  n.t. : 103/5 21.11.2024 25.01.2025 158.  n.t. : 109/1; a. : 107/2 23.01.2025 01.07.2025 159.  n. : (d. : 2/m-u >> 2/o-w) 2/m, 2/n, 23.01.2025 16.08.2025 (d. : 107/4-6 >> 107/5-7) 107/4, (d. : 107A/3-5 >> 107A/4-6) 107A/3; n.t. : 2/l, 106/5 phr. 1, 107/3 phr. 1 160.  n.t. : rectification selon 7C/1, B 2 05 28.02.2025 28.02.2025 (228/3, 228A/3b, 228A/8) 161.  n. : 40/4, (d. : 45A/1-2 >> 45A/2-3) 03.09.2026 31.10.2026 45A/1, 45A/4; n.t. : 189/5
