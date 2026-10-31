@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -30,3 +30,4 @@
 | [152.061](152.061%20Ordonnance%20sur%20le%20cr%C3%A9dit%20de%20repr%C3%A9sentation%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le crédit de représentation du Conseil-exécutif |  | 1998-01-01 | 2021-01-01 ([BE 20-133](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3777/pdf_file)) |
 | [152.072](152.072%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28LiLEg%29.md) | Loi portant introduction de la loi fédérale sur l'égalité entre femmes et hommes | LiLEg | 2005-07-01 | 2013-06-01 |
 | [152.09](152.09%20Loi%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%27information%20et%20la%20cybers%C3%A9curit%C3%A9%20%28LSIC%29.md) | Loi sur la sécurité de l'information et la cybersécurité | LSIC | 2026-11-01 | 2026-11-01 ([BE 26-050](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5091/pdf_file)) |
+| [152.091](152.091%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20et%20des%20donn%C3%A9es%20%28OSID%29.md) | Ordonnance sur la sécurité de l’information et des données | OSID | 2026-11-01 | 2026-11-01 ([BE 26-051](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5093/pdf_file)) |
