@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2026-01-01 ([RO 2020 1493](https://fedlex.data.admin.ch/eli/oc/2020/295)) |
+| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2026-11-01 ([RO 2025 739](https://fedlex.data.admin.ch/eli/oc/2025/739)) |
 | [748.01](748.01%20Ordonnance%20sur%20l%27aviation%20%28OSAv%29.md) | Ordonnance du 14 novembre 1973 sur l'aviation (OSAv) | OSAv | 1974-01-01 | 2023-01-01 ([RO 2022 622](https://fedlex.data.admin.ch/eli/oc/2022/622)) |
 | [748.02](748.02%20Ordonnance%20sur%20l%E2%80%99aviation%20militaire%20%28OAMil%29.md) | Ordonnance du 22 septembre 2023 sur l’aviation militaire (OAMil) | OAMil | 2023-11-01 | 2025-01-01 ([RO 2024 511](https://fedlex.data.admin.ch/eli/oc/2024/511)) |
 | [748.03](748.03%20Ordonnance%20sur%20les%20aides%20financi%C3%A8res%20%C3%A0%20la%20formation%20a%C3%A9ronautique%20%28OAFA%29.md) | Ordonnance du 31 octobre 2018 sur les aides financières à la formation aéronautique (OAFA) | OAFA | 2019-01-01 | 2019-01-01 ([RO 2018 4057](https://fedlex.data.admin.ch/eli/oc/2018/656)) |
