@@ -3,8 +3,8 @@ sr: "121"
 title: "Loi fédérale du 25 septembre 2015 sur le renseignement (LRens)"
 short: "LRens"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20240101/fr"
-version_date: "2024-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20261101/fr"
+version_date: "2026-11-01"
 type: "Loi fédérale"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LRens)
 
-du 25 septembre 2015 (État le 1<sup>er</sup> janvier 2024)
+du 25 septembre 2015 (État le 1<sup>er</sup> novembre 2026)
 
 [^preface-1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 
@@ -238,6 +238,17 @@ Par sources d’informations publiques, on entend notamment:
 
 [^art_16-1]: [RS **361**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6307)
 [^art_16-2]: [RS **312.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6214)
+
+#### Art. 16*a*[^art_16a-1] Données relatives aux passagers aériens <a id="art-16a"></a>
+
+<sup>1</sup> Le SRC traite les données relatives aux passagers aériens conformément à l’art. 11 de la loi du 21 mars 2025 sur les données relatives aux passagers aériens[^art_16a-2].
+
+<sup>2</sup> Le Conseil fédéral détermine les liaisons aériennes dans une liste non publique en se fondant sur l’appréciation actuelle de la menace.
+
+<sup>3</sup> Les données relatives aux passagers aériens sont effacées automatiquement au plus tard un mois après avoir été transmises au SRC à moins que la comparaison avec les systèmes d’information IASA SRC (art. 49) et IASA‑EXTR SRC (art. 50) ait abouti à une concordance.
+
+[^art_16a-1]: Introduit par l’annexe 3 ch. 1 de la LF du 21 mars 2025 sur les données relatives aux passagers aériens, en vigueur depuis le 1<sup>er</sup> nov. 2026 ([RO **2025** 739](https://fedlex.data.admin.ch/eli/oc/2025/739); [**2026** 510](https://fedlex.data.admin.ch/eli/oc/2026/510); [FF **2024** 1485](https://fedlex.data.admin.ch/eli/fga/2024/1485)).
+[^art_16a-2]: [RS **129**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/40121)
 
 ### Section 2 Couverture et identité d’emprunt
 
@@ -1165,9 +1176,9 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 L’abrogation et la modification d’autres actes sont réglées en annexe.
 
-### Art. 87[^art_87-1] Coordination avec la modification du 25 septembre 2015 de la loi fédérale sur le service civil <a id="art-87"></a>
+### Art. 87 Coordination avec la modification du 25 septembre 2015 de la loi fédérale sur le service civil <a id="art-87"></a>
 
-…
+…[^art_87-1]
 
 [^art_87-1]: La disp. de coordination peut être consultée au [RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
 
