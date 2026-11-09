@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.310](916.310%20Ordonnance%20sur%20l%E2%80%99%C3%A9levage%20%28OE%29.md) | Ordonnance du 29 octobre 2025 sur l’élevage (OE) | OE | 2026-01-01 | 2026-01-01 ([RO 2025 723](https://fedlex.data.admin.ch/eli/oc/2025/723)) |
+| [916.310](916.310%20Ordonnance%20sur%20l%E2%80%99%C3%A9levage%20%28OE%29.md) | Ordonnance du 29 octobre 2025 sur l’élevage (OE) | OE | 2026-01-01 | 2026-11-10 ([RO 2026 616](https://fedlex.data.admin.ch/eli/oc/2026/616)) |
