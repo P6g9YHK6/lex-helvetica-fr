@@ -4,7 +4,7 @@ nr: "K 5 02"
 title: "Loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels"
 short: "LaLDAl"
 link: "https://www.lexfind.ch/fe/de/tol/31532"
-version_date: "2024-05-07"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2000-02-10"
 source_format: "pdf"
@@ -28,7 +28,7 @@ La présente loi fixe les modalités d’application dans le canton de la légis
 
 ### Art. 2 Organes de contrôle <a id="art-2"></a>
 
-Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l’autorité du Conseil d’Etat, par le service de la consommation et des affaires vétérinaires (ci-après : service), soit pour lui le chimiste cantonal et le vétérinaire cantonal.
+Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l’autorité du Conseil d’Etat, par la direction de la sécurité sanitaire et de la santé environnementale (ci-après : la direction)<sup>(2)</sup>, soit pour elle le chimiste cantonal et le vétérinaire cantonal.
 
 ### Art. 3 Compétences <a id="art-3"></a>
 
@@ -42,7 +42,7 @@ Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l�
 
 ### Art. 4 Devoir d’annonce <a id="art-4"></a>
 
-<sup>1</sup> Quiconque exerce une activité relevant de la manipulation des denrées alimentaires est tenu d’annoncer cette activité auprès du service.
+<sup>1</sup> Quiconque exerce une activité relevant de la manipulation des denrées alimentaires est tenu d’annoncer cette activité auprès de la direction<sup>(2)</sup>.
 
 <sup>2</sup> Le devoir d’annonce ne s’applique pas à la remise occasionnelle de denrées alimentaires dans le cadre limité d’un bazar, d’une fête scolaire ou autre événement du même genre.
 
@@ -50,14 +50,14 @@ Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l�
 
 ### Art. 5 Devoir d’information <a id="art-5"></a>
 
-<sup>1</sup> Les communes transmettent annuellement au service la liste des commerces itinérants et professionnels des denrées alimentaires autorisés sur les voies publiques, avec plans et calendriers où et quand ces commerces exercent. Elles annoncent également toute nouvelle installation ou suppression de fontaines publiques d’eau potable et de piscines publiques.
+<sup>1</sup> Les communes transmettent annuellement à la direction<sup>(2)</sup> la liste des commerces itinérants et professionnels des denrées alimentaires autorisés sur les voies publiques, avec plans et calendriers où et quand ces commerces exercent. Elles annoncent également toute nouvelle installation ou suppression de fontaines publiques d’eau potable et de piscines publiques.
 
 <sup>2</sup> L’office cantonal de l’inspection et des relations du travail, soit pour lui :
 
-- a)  la direction de la police du commerce et de lutte contre le travail au noir<sup>(1)</sup> informe le service de toute autorisation d’exploiter délivrée ou radiée en application de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et de la loi sur la vente à l’emporter des boissons alcooliques, du 22 janvier 2004, dans un délai de 30 jours;
-- b)  le répertoire des entreprises du canton de Genève informe le service de toute création ou radiation d’entreprises relevant de la législation sur les denrées alimentaires. Il fournit également en temps utile, et sur demande du service, toute information sur un établissement spécifique.
+- a)  la direction de la police du commerce et de lutte contre le travail au noir<sup>(1)</sup> informe la direction<sup>(2)</sup> de toute autorisation d’exploiter délivrée ou radiée en application de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, et de la loi sur la vente à l’emporter des boissons alcooliques, du 22 janvier 2004, dans un délai de 30 jours;
+- b)  le répertoire des entreprises du canton de Genève informe la direction<sup>(2)</sup> de toute création ou radiation d’entreprises relevant de la législation sur les denrées alimentaires. Il fournit également en temps utile, et sur demande de la direction<sup>(2)</sup>, toute information sur un établissement spécifique.
 
-<sup>3</sup> Le service et les Services industriels de Genève s’informent mutuellement et immédiatement de tout dysfonctionnement grave en lien avec la potabilité de l’eau du réseau du canton. En outre, les Services industriels de Genève transmettent des relevés mensuels indiquant les non-conformités relevées dans le cadre de leur autocontrôle.
+<sup>3</sup> La direction<sup>(2)</sup> et les Services industriels de Genève s’informent mutuellement et immédiatement de tout dysfonctionnement grave en lien avec la potabilité de l’eau du réseau du canton. En outre, les Services industriels de Genève transmettent des relevés mensuels indiquant les non-conformités relevées dans le cadre de leur autocontrôle.
 
 ## Chapitre IV Personne responsable
 
@@ -87,21 +87,21 @@ Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l�
 
 <sup>2</sup> Les personnes détentrices d’un certificat fédéral de capacité dans un métier de bouche, d’un diplôme attestant de l’aptitude à exploiter et gérer une entreprise au sens de l’article 9, lettre c, de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015, ou d’un certificat de capacité au sens de l’article 5, alinéa 1, lettre c, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, sont considérées comme ayant la formation de base suffisante.
 
-<sup>3</sup> Toute autre formation est évaluée individuellement par le service.
+<sup>3</sup> Toute autre formation est évaluée individuellement par la direction<sup>(2)</sup>.
 
-<sup>4</sup> En cas de formation jugée insuffisante ou en l’absence de toute formation de base, le service fixe à la personne responsable un délai pour l’accomplir.
+<sup>4</sup> En cas de formation jugée insuffisante ou en l’absence de toute formation de base, la direction<sup>(2)</sup> fixe à la personne responsable un délai pour l’accomplir.
 
 ## Chapitre VI Plans
 
 ### Art. 10 Approbation de plans <a id="art-10"></a>
 
-<sup>1</sup> Les plans de construction et de transformation des industries alimentaires, des entreprises de distribution de plus de 1 000 m<sup>2</sup> et des entreprises de restauration produisant plus de 250 plats par jour sont soumis obligatoirement au préavis du service. Le service peut également être consulté dans le cadre d’autres projets de construction ou de transformation, que ces derniers soient soumis ou non à une requête en autorisation de construire.
+<sup>1</sup> Les plans de construction et de transformation des industries alimentaires, des entreprises de distribution de plus de 1 000 m<sup>2</sup> et des entreprises de restauration produisant plus de 250 plats par jour sont soumis obligatoirement au préavis de la direction<sup>(2)</sup>. La direction<sup>(2)</sup> peut également être consulté dans le cadre d’autres projets de construction ou de transformation, que ces derniers soient soumis ou non à une requête en autorisation de construire.
 
-<sup>2</sup> Dans les cas où une requête en autorisation de construire nécessite la consultation du service, les plans sont remis au service par le département chargé des autorisations de construire. Celui-ci ne peut délivrer une autorisation de construire qu’avec l’accord du service, exprimé sous forme d’un préavis, lorsque ce dernier est obligatoire.
+<sup>2</sup> Dans les cas où une requête en autorisation de construire nécessite la consultation de la direction<sup>(2)</sup>, les plans sont remis à la direction<sup>(2)</sup> par le département chargé des autorisations de construire. Celui-ci ne peut délivrer une autorisation de construire qu’avec l’accord de la direction<sup>(2)</sup>, exprimé sous forme d’un préavis, lorsque ce dernier est obligatoire.
 
-<sup>3</sup> Le préavis du service est soumis à émolument, dans la mesure où il n’est pas déjà compris dans les émoluments perçus dans le cadre du traitement de la requête en autorisation de construire.
+<sup>3</sup> Le préavis de la direction<sup>(2)</sup> est soumis à émolument, dans la mesure où il n’est pas déjà compris dans les émoluments perçus dans le cadre du traitement de la requête en autorisation de construire.
 
-<sup>4</sup> En cas de non-respect des plans approuvés, le service prend les mesures nécessaires afin de rétablir la sécurité alimentaire. Il peut en outre dénoncer les manquements constatés au département chargé des autorisations de construire.
+<sup>4</sup> En cas de non-respect des plans approuvés, la direction<sup>(2)</sup> prend les mesures nécessaires afin de rétablir la sécurité alimentaire. Elle peut en outre dénoncer les manquements constatés au département chargé des autorisations de construire.
 
 ## Chapitre VII Achats-tests
 
@@ -124,7 +124,7 @@ Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l�
 - a)  à la législation sur les denrées alimentaires, le chimiste cantonal peut en informer la direction de la police du commerce et de lutte contre le travail au noir<sup>(1)</sup>, les polices cantonales et communales ou toute autre institution délivrant l’autorisation d’exploiter;
 - b)  à la législation sur les denrées alimentaires en lien avec des produits issus de l’agriculture genevoise, le chimiste cantonal peut en informer l’office cantonal de l’agriculture et de la nature si la non-conformité peut remettre en cause la marque de garantie Genève Région – Terre Avenir (GRTA) et l’Association suisse des AOP-IGP s’agissant des labels AOP et IGP.
 
-<sup>2</sup> Le service exploite en réseau un système de gestion des données avec ses homologues romands.
+<sup>2</sup> La direction<sup>(2)</sup> exploite en réseau un système de gestion des données avec ses homologues romands.
 
 ## Chapitre IX Mesures, voies de droit et sanctions
 
@@ -172,3 +172,4 @@ Un délai transitoire d’un an à compter de l’entrée en vigueur de la prés
 Modifications :
 
 - 1. n.t. : rectification selon 7C/1, B 2 05 07.05.2024 07.05.2024 (5/2a, 12/1a)
+- 2. n.t. : rectification selon 7C/1, B 2 05 (2, 17.11.2026 17.11.2026 4/1, 5/1, 5/2a, 5/2b, 5/3, 9/3, 9/4, 10/1, 10/2, 10/3, 10/4, 12/2)
