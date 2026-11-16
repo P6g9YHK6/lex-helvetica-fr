@@ -4,7 +4,7 @@ nr: "A 2 09"
 title: "Loi instituant les numéros d’identification personnels communs"
 short: "LNIP"
 link: "https://www.lexfind.ch/fe/de/tol/31938"
-version_date: "2019-05-14"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2013-12-01"
 source_format: "pdf"
@@ -26,9 +26,9 @@ La présente loi a pour but d’instituer les numéros d’identification person
 
 L’administration fiscale cantonale et l’office du registre foncier<sup>(1)</sup> sont autorisés à utiliser, dans le cadre de leurs échanges de données destinés à la taxation des ayants droit et la mise à jour des fichiers, des numéros d’identification personnels communs relatifs aux personnes physiques et morales de droit public ou privé recensées auprès de ces institutions.
 
-## Art. 3 Numéros d’identification personnels communs utilisés conjointement par l’office cantonal de la population et des migrations<sup>(1)</sup>, le service de la consommation et des affaires vétérinaires et l’administration fiscale cantonale  <a id="art-3"></a>
+## Art. 3 Numéros d’identification personnels communs utilisés conjointement par l’office cantonal de la population et des migrations<sup>(1)</sup>, la direction de la sécurité sanitaire et de la santé environnementale<sup>(2)</sup> et l’administration fiscale cantonale  <a id="art-3"></a>
 
-L’office cantonal de la population et des migrations<sup>(1)</sup>, le service de la consommation et des affaires vétérinaires et l’administration fiscale cantonale sont autorisés à utiliser des numéros d’identification personnels communs dans le cadre de leurs échanges de données destinés à la taxation des détenteurs de chiens, conformément à la loi générale sur les contributions publiques, du 9 novembre 1887, et à la mise à jour des fichiers, conformément à la loi sur les chiens, du 18 mars 2011.
+L’office cantonal de la population et des migrations<sup>(1)</sup>, la direction de la sécurité sanitaire et de la santé environnementale<sup>(2)</sup> et l’administration fiscale cantonale sont autorisés à utiliser des numéros d’identification personnels communs dans le cadre de leurs échanges de données destinés à la taxation des détenteurs de chiens, conformément à la loi générale sur les contributions publiques, du 9 novembre 1887, et à la mise à jour des fichiers, conformément à la loi sur les chiens, du 18 mars 2011.
 
 ## Art. 4 Evaluation <a id="art-4"></a>
 
@@ -40,4 +40,4 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur A 2 09 L instituant les numéros 20.09.2013 01.12.2013 d’identification personnels communs 
 
-Modifications : 1. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (2 (note), 2, 3 (note), 3)
+Modifications : 1. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (2 (note), 2, 3 (note), 3) 2. n.t. : rectification selon 7C/1, B 2 05 17.11.2026 17.11.2026 (3 (note), 3)
