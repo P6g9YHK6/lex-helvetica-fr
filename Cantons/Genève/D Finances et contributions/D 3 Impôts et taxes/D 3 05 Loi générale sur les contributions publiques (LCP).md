@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2026-01-01"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1642,7 +1642,7 @@ En sus des centimes additionnels communaux afférents aux impôts sur les person
 
 ### Art. 304<sup>(258)</sup> Modalités de perception et de répartition <a id="art-304"></a>
 
-Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités que celle prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi.
+Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités que celles prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi.
 
 ## [Art. 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311]<sup>(258)</sup> 
 
@@ -1706,7 +1706,7 @@ Sont abrogés :
 
 - a)  la loi du 23 septembre 1885, modifiant l’article 199 de la loi générale du 18 juin 1870, sur les contributions publiques ainsi que les articles 15 et 16 de la loi du 9 juillet 1857, sur la Bourse de Genève;
 - b)  la loi du 29 décembre 1855, autorisant le Conseil d’Etat à exempter des droits de mutation les acquisitions d’immeubles faites, par les communes ou par les fondations autorisées, dans un but d’utilité publique;
-- c)  le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur les droits de timbre, du 4 octobre 1917;
+- c)  le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions publiques, du 9 novembre 1887, collationnée suivant l’arrêté législatif du 13 mai 1908, à l’exception des articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur les droits de timbre, du 4 octobre 1917;
 - d)  la loi du 15 juin 1891, modifiant la loi générale du 9 novembre 1887 sur les contributions publiques;
 - e)  la loi du 6 février 1897, favorisant la construction et la vente de maisons ouvrières;
 - f)   la loi du 28 septembre 1898, favorisant la substitution de maisons neuves à de vieux immeubles;
@@ -1806,11 +1806,11 @@ L'impôt sur les chiens s'élève à :
 
 <sup>2</sup> Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007.
 
-<sup>3</sup> Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service de la consommation et des affaires vétérinaires.
+<sup>3</sup> Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération à la direction de la sécurité sanitaire et de la santé environnementale<sup>(267)</sup>.
 
 ### Art. 395<sup>(237)</sup> Collaboration entre autorités <a id="art-395"></a>
 
-<sup>1</sup> Le département chargé du service de la consommation et des affaires vétérinaires transmet au département<sup>(251)</sup> les données nécessaires à la taxation et à la perception de l'impôt.
+<sup>1</sup> Le département chargé de la direction de la sécurité sanitaire et de la santé environnementale<sup>(267)</sup> transmet au département<sup>(251)</sup> les données nécessaires à la taxation et à la perception de l'impôt.
 
 <sup>2</sup> Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011.
 
@@ -2352,4 +2352,4 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 - a. : 312, 313/3, 313/4, 314/4 246.  n. : (d. : 295A/4 >> 295A/5) 295A/4 23.09.2016 19.11.2016 247.  n.t. : 421 13.10.2016 01.07.2017 248.  n.t. : titre III de la 1<sup>re</sup> partie, 217/5, 27.04.2018 01.01.2019 219/1, 219/3, 263/2, 263/3, 287/a, 288;
 - a. : chap. II du titre III de la 1<sup>re</sup> partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286 249.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021 255.  n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (266) 256.  n. : 426/2d 28.01.2022 01.11.2022 257.  n. : (d. : 76/5-7 >> 76/6-8) 76/5; 04.11.2022 01.01.2025 n.t. : 84/1g 258.  n. : 459/3, 459/4, 459/5; 11.05.2023 01.01.2024 n.t. : 291, 292/4, titre III de la 2<sup>e</sup> partie, 301, 302, 303, 304;
 - a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C 259.  n.t. : 377/d 23.06.2023 01.01.2025 260.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404) 261.  n.t. : 377/c 01.09.2023 01.01.2024 262.  n. : 416/4, 418/4, 459/8; 03.03.2024 01.01.2025 n.t. : 415;
-- a. : 426/2c 263.  n. : 233/3 01.11.2024 20.01.2025 264.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 265.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024 266.  n. : (d. : 422/3-6 >> 422/4-7) 422/3; 25.09.2025 01.01.2026 n.t. : 422/2
+- a. : 426/2c 263.  n. : 233/3 01.11.2024 20.01.2025 264.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 21.11.2024 21.11.2024 265.  n. : 415A, 459/6, 459/7 13.12.2024 13.12.2024 266.  n. : (d. : 422/3-6 >> 422/4-7) 422/3; 25.09.2025 01.01.2026 n.t. : 422/2 267.  n.t. : rectification selon 7C/1, B 2 05 17.11.2026 17.11.2026 (394/3, 395/1)
