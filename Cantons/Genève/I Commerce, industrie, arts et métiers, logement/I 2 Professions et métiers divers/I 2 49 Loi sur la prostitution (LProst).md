@@ -4,15 +4,13 @@ nr: "I 2 49"
 title: "Loi sur la prostitution"
 short: "LProst"
 link: "https://www.lexfind.ch/fe/de/tol/31854"
-version_date: "2018-09-04"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2010-05-01"
 source_format: "pdf"
 ---
 
-# Dernières modifications 4 septembre 2018
-
-## Loi sur la prostitution (LProst) 
+# Loi sur la prostitution (LProst) 
 
 du 17 décembre 2009
 
@@ -65,9 +63,9 @@ Sont réservées les autres dispositions de droit fédéral et cantonal dont le 
 
 <sup>2</sup> Ce fichier comprend les rubriques suivantes :
 
-- a)  données de base de l’identité : 1°   civilité, 2°   nom, 3°   nom de naissance, 4°   prénom, 5°   surnom, 6°   date de naissance, 7°   lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers), 8°   adresse complète (rue, numéro, code postal, lieu, pays), 9°   adresse de correspondance, 10° nationalité (origine pour les Suisses);
+- a)  données de base de l’identité : 1°   civilité, 2°   nom, 3°   nom de naissance, 4°   prénom, 5°   surnom, 6°   date de naissance, 7°   lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers), 8°   adresse complète (rue, numéro, code postal, lieu, pays), 9°   adresse de correspondance, 10°  nationalité (origine pour les Suisses);
 - b)  photographie non signalétique;
-- c)  autres données : 1°   date de recensement, 2°   date de suspension provisoire d’activité, 3°   date de reprise d’activité, 4°   autorisation de travail de courte durée, 5°   autorisation frontalière, 6°   autorisation de séjour, 7°   permis d’établissement, 8°   canton autorisation/permis, 9°   date de validité autorisation/permis, 10° adresse privée en Suisse, 11° coordonnées téléphoniques, 12° adresse professionnelle, 13° contrôles, 14° contraventions, 15° communications.
+- c)  autres données : 1°   date de recensement, 2°   date de suspension provisoire d’activité, 3°   date de reprise d’activité, 4°   autorisation de travail de courte durée, 5°   autorisation frontalière, 6°   autorisation de séjour, 7°   permis d’établissement, 8°   canton autorisation/permis, 9°   date de validité autorisation/permis, 10°  adresse privée en Suisse, 11°  coordonnées téléphoniques, 12°  adresse professionnelle, 13°  contrôles, 14°  contraventions, 15°  communications.
 
 ### Art. 5 Cessation d'activité <a id="art-5"></a>
 
@@ -101,7 +99,7 @@ L'exercice de la prostitution sur le domaine public, quelles qu'en soient les mo
 
 <sup>1</sup> Toute personne physique qui, en tant que locataire, sous-locataire, usufruitière, propriétaire ou copropriétaire, exploite un salon et met à disposition de tiers des locaux affectés à l'exercice de la prostitution doit s'annoncer, préalablement et par écrit, aux autorités compétentes en indiquant le nombre et l'identité des personnes qui y exercent la prostitution.
 
-<sup>2</sup> La personne qui s'annonce est dûment informée que ses coordonnées (civilité, nom, prénom, date de naissance, nationalité, adresse complète, adresse du salon et coordonnées téléphoniques) sont transmises d'office au service du médecin cantonal, afin que celui-ci puisse accomplir les tâches de promotion de la santé et de prévention.<sup>(4)</sup>
+<sup>2</sup> La personne qui s'annonce est dûment informée que ses coordonnées (civilité, nom, prénom, date de naissance, nationalité, adresse complète, adresse du salon et coordonnées téléphoniques) sont transmises d'office à la direction de la santé publique<sup>(6)</sup>, afin que celle-ci puisse accomplir les tâches de promotion de la santé et de prévention.<sup>(4)</sup>
 
 <sup>3</sup> Lorsque les locaux destinés à l'exploitation d'un salon sont mis à la disposition de tiers par une personne morale, celle-ci communiquera préalablement et par écrit aux autorités compétentes les coordonnées de la personne physique qu'elle aura désignée pour assumer les obligations découlant de la présente loi, notamment pour effectuer l'annonce prévue par l'alinéa 1.<sup>(4)</sup>
 
@@ -113,8 +111,8 @@ L'exercice de la prostitution sur le domaine public, quelles qu'en soient les mo
 
 <sup>2</sup> Ce fichier comprend les rubriques suivantes :
 
-- a)  données de base de l'identité : 1° civilité, 2° nom, 3° nom de naissance, 4° prénom, 5° date de naissance, 6° lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers), 7° adresse complète (rue, numéro, code postal, lieu, pays), 8° adresse complète du salon (rue, numéro, code postal), 9° nationalité (origine pour les Suisses);
-- b)  autres données : 1° date de la prise d'activité, 2° autorisation de séjour, 3° permis d'établissement, 4° coordonnées téléphoniques et électroniques, 5° procédures, 6° contraventions, 7° communications, 8° attestations.
+- a)  données de base de l'identité : 1°  civilité, 2°  nom, 3°  nom de naissance, 4°  prénom, 5°  date de naissance, 6°  lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers), 7°  adresse complète (rue, numéro, code postal, lieu, pays), 8°  adresse complète du salon (rue, numéro, code postal), 9°  nationalité (origine pour les Suisses);
+- b)  autres données : 1°  date de la prise d'activité, 2°  autorisation de séjour, 3°  permis d'établissement, 4°  coordonnées téléphoniques et électroniques, 5°  procédures, 6°  contraventions, 7°  communications, 8°  attestations.
 
 ### Art. 10 Conditions personnelles <a id="art-10"></a>
 
@@ -175,7 +173,7 @@ La personne responsable d'un salon a notamment pour obligations :
 
 <sup>1</sup> Toute personne physique qui exploite une agence d'escorte est tenue de s'annoncer, préalablement et par écrit, aux autorités compétentes en indiquant le nombre et l'identité des personnes qui exercent la prostitution par son intermédiaire.
 
-<sup>2</sup> La personne qui s'annonce est dûment informée que ses coordonnées (civilité, nom, prénom, date de naissance, nationalité, adresse complète, adresse de l'agence et coordonnées téléphoniques) sont transmises d'office au service du médecin cantonal afin que celui-ci puisse accomplir les tâches de promotion de la santé et de prévention.<sup>(4)</sup>
+<sup>2</sup> La personne qui s'annonce est dûment informée que ses coordonnées (civilité, nom, prénom, date de naissance, nationalité, adresse complète, adresse de l'agence et coordonnées téléphoniques) sont transmises d'office à la direction de la santé publique<sup>(6)</sup> afin que celle-ci puisse accomplir les tâches de promotion de la santé et de prévention.<sup>(4)</sup>
 
 <sup>3</sup> Lorsque l'agence est exploitée par une personne morale, celle-ci communiquera préalablement et par écrit aux autorités compétentes les coordonnées de la personne physique qu'elle aura désignée pour assumer les obligations découlant de la présente loi, notamment pour effectuer l'annonce prévue à l'alinéa 1.<sup>(4)</sup>
 
@@ -187,8 +185,8 @@ La personne responsable d'un salon a notamment pour obligations :
 
 <sup>2</sup> Ce fichier comprend les rubriques suivantes :
 
-- a)  données de base de l'identité : 1° civilité, 2° nom, 3° nom de naissance, 4° prénom, 5° date de naissance, 6° lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers), 7° adresse complète (rue, numéro, code postal, lieu, pays), 8° adresse complète de l'agence d'escorte (rue, numéro, code postal), 9° nationalité (origine pour les Suisses);
-- b)  autres données : 1° date de la prise d'activité, 2° autorisation de séjour, 3° permis d'établissement, 4° coordonnées téléphoniques et électroniques, 5° procédures, 6° contraventions, 7° communications, 8° attestations.
+- a)  données de base de l'identité : 1°  civilité, 2°  nom, 3°  nom de naissance, 4°  prénom, 5°  date de naissance, 6°  lieu de naissance (commune pour les Suisses; lieu et pays pour les étrangers), 7°  adresse complète (rue, numéro, code postal, lieu, pays), 8°  adresse complète de l'agence d'escorte (rue, numéro, code postal), 9°  nationalité (origine pour les Suisses);
+- b)  autres données : 1°  date de la prise d'activité, 2°  autorisation de séjour, 3°  permis d'établissement, 4°  coordonnées téléphoniques et électroniques, 5°  procédures, 6°  contraventions, 7°  communications, 8°  attestations.
 
 ### Art. 17 Conditions personnelles <a id="art-17"></a>
 
@@ -292,3 +290,4 @@ Modifications :
 - 4. n. : (d. : 4/2-5 >> 4/3-6) 4/2, (d. : 9/2-3 >> 12.05.2017 29.07.2017 9/3-4) 9/2, 9A, 10/d, (d. : 16/2-3 >> 16/3-
 - 4) 16/2, 16A, 17/d; n.t. : 4/1, 12/a, 12/g, 13/1, 19/a, 19/f, 20
 - 5. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (10/d, 17/d)
+- 6. n.t. : rectification selon 7C/1, B 2 05 (9/2, 17.11.2026 17.11.2026 16/2)
