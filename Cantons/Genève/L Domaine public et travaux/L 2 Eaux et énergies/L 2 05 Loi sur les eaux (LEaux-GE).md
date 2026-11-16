@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2026-09-01"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -532,7 +532,7 @@ Le canton veille notamment à ce que :
 
 #### Art. 44 Qualité de l’eau potable <a id="art-44"></a>
 
-Dans le cadre de la protection de la santé humaine et du contrôle de la qualité de l’eau potable, la compétence du service de la consommation et des affaires vétérinaires est réservée, conformément à la loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels, du 13 septembre 2019.
+Dans le cadre de la protection de la santé humaine et du contrôle de la qualité de l’eau potable, la compétence de la direction de la sécurité sanitaire et de la santé environnementale<sup>(2)</sup> est réservée, conformément à la loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels, du 13 septembre 2019.
 
 #### Art. 45 Echanges intercantonaux et internationaux <a id="art-45"></a>
 
@@ -1134,6 +1134,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-L 2 05      L sur les eaux 19.03.2026 04.07.2026 Modification :
+L 2 05      L sur les eaux 19.03.2026 04.07.2026 Modifications :
 
 - 1. n.t. : 93 11.12.2025 01.09.2026
+- 2. n.t. : rectification selon 7C/1, B 2 05 (44) 17.11.2026 17.11.2026

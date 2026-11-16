@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [I 3 11](I%203%2011%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%E2%80%99argent%20%28LaLJAr%29.md) | Loi d’application de la loi fédérale sur les jeux d’argent | LaLJAr | 2021-01-01 | 2021-01-01 |
-| [I 3 11.01](I%203%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%27argent%20%28RaLJAr%29.md) | Règlement d'application de la loi d'application de la loi fédérale sur les jeux d'argent | RaLJAr | 2025-05-21 | 2025-05-21 |
+| [I 3 11.01](I%203%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20d%27argent%20%28RaLJAr%29.md) | Règlement d'application de la loi d'application de la loi fédérale sur les jeux d'argent | RaLJAr | 2025-05-21 | 2026-11-17 |
 | [I 3 13](I%203%2013%20Loi%20sur%20les%20maisons%20de%20jeu%20%28LMJeu%29.md) | Loi sur les maisons de jeu | LMJeu | 2019-01-01 | 2021-01-01 |
 | [I 3 15.09](I%203%2015.09%20R%C3%A8glement%20sur%20l%27aide%20au%20sport%20%28RASport%29.md) | Règlement sur l'aide au sport | RASport | 1996-01-01 | 2023-08-29 |
 | [I 3 16](I%203%2016%20Concordat%20sur%20les%20jeux%20d%E2%80%99argent%20au%20niveau%20suisse%20%28CJA%29.md) | Concordat sur les jeux d’argent au niveau suisse | CJA | 2021-01-01 | 2021-01-01 |
