@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2025-02-28"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -97,7 +97,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 - i)   les communes genevoises pour les naturalisations;
 - j)   le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et l’office de protection de l’adulte<sup>(40)</sup>, en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur l’enfance et la jeunesse, du 1<sup>er</sup> mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(32)</sup>
 - k)  les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(17)</sup>
-- l)   le service de la consommation et des affaires vétérinaires.<sup>(20)</sup>
+- l)   la direction de la sécurité sanitaire et de la santé environnementale<sup>(41)</sup>.
 
 <sup>2</sup> Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi.<sup>(2)</sup>
 
@@ -240,3 +240,4 @@ Modifications :
 | 38. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 29.08.2023 29.08.2023 |
 | 39. n.t. : rectification selon 7C/1, B 2 05 (7/2) | 07.05.2024 07.05.2024 |
 | 40. n.t. : rectification selon 7C/1, B 2 05 (4/1j) | 28.02.2025 28.02.2025 |
+| 41. n.t. : rectification selon 7C/1, B 2 05 (4/1l) | 17.11.2026 17.11.2026 |

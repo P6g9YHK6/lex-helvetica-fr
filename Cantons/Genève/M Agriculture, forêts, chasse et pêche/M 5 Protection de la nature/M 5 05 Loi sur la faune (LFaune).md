@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2024-03-23"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -137,7 +137,7 @@ Le département fixe les restrictions liées à la fréquentation des emplacemen
 
 <sup>1</sup> La détention ne doit pas excéder le temps nécessaire au but visé et doit s’effectuer dans les meilleures conditions possibles pour l’animal, selon les exigences minimales concernant la détention d’animaux sauvages définies à l’article 5, alinéa 5, et à l’annexe 2, de l’ordonnance fédérale sur la protection des animaux, du 27 mai 1981.
 
-<sup>2</sup> La détention de ces animaux est soumise à l’autorisation du service de la consommation et des affaires vétérinaires, conformément aux articles 38 à 40 de l’ordonnance fédérale précitée et aux articles 7 à 9 du règlement d’application de la loi fédérale sur la protection des animaux, du 4 juillet 1982.
+<sup>2</sup> La détention de ces animaux est soumise à l’autorisation de la direction de la sécurité sanitaire et de la santé environnementale<sup>(19)</sup>, conformément aux articles 38 à 40 de l’ordonnance fédérale précitée et aux articles 7 à 9 du règlement d’application de la loi fédérale sur la protection des animaux, du 4 juillet 1982.
 
 <sup>3</sup> Demeurent réservées les dispositions relatives aux parcs animaliers.
 
@@ -145,7 +145,7 @@ Le département fixe les restrictions liées à la fréquentation des emplacemen
 
 <sup>1</sup> Les taxidermistes professionnels et amateurs doivent fournir chaque année au département la liste des animaux indigènes naturalisés, leur origine et leur destination. Ils sont soumis à un contrôle du département.
 
-<sup>2</sup> Le service de la consommation et des affaires vétérinaires assure leur surveillance en matière de police des épizooties.
+<sup>2</sup> La direction de la sécurité sanitaire et de la santé environnementale<sup>(19)</sup> assure leur surveillance en matière de police des épizooties.
 
 ### Art. 20 Prélèvements <a id="art-20"></a>
 
@@ -153,7 +153,7 @@ Le ramassage d’oeufs d’espèces de la faune indigène est prohibé. Demeuren
 
 ### Art. 21<sup>(14)</sup> Animaux blessés ou tués <a id="art-21"></a>
 
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à l’office cantonal de l'agriculture et de la nature<sup>(17)</sup> ou au service de la consommation et des affaires vétérinaires.
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à l’office cantonal de l'agriculture et de la nature<sup>(17)</sup> ou à la direction de la sécurité sanitaire et de la santé environnementale<sup>(19)</sup>.
 
 ## Chapitre V Dégâts à la propriété
 
@@ -329,3 +329,4 @@ La loi sur la faune, du 14 mars 1975, est abrogée.
 | 16. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 04.09.2018 04.09.2018 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (21, 28/1, 37/3) | 18.02.2019 18.02.2019 |
 | 18. n.t. : 25/1a, 29 | 26.01.2024 23.03.2024 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (18/2, 19/2, 21) | 17.11.2026 17.11.2026 |

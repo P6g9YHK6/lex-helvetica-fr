@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2026-01-01"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1650,7 +1650,7 @@ En sus des centimes additionnels communaux afférents aux impôts sur les person
 
 ##### Art. 304<sup>(258)</sup> Modalités de perception et de répartition <a id="art-304"></a>
 
-Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités que celle prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi.
+Le département perçoit et répartit les centimes additionnels complémentaires en suivant les mêmes modalités que celles prévues pour les centimes additionnels communaux afférents aux impôts sur les personnes morales, au sens du titre II de la 2<sup>e</sup> partie de la présente loi.
 
 #### [Art. 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311]<sup>(258)</sup>  <a id="art-305"></a> <a id="art-306"></a> <a id="art-307"></a>
 
@@ -1714,7 +1714,7 @@ Sont abrogés :
 
 - a)  la loi du 23 septembre 1885, modifiant l’article 199 de la loi générale du 18 juin 1870, sur les contributions publiques ainsi que les articles 15 et 16 de la loi du 9 juillet 1857, sur la Bourse de Genève;
 - b)  la loi du 29 décembre 1855, autorisant le Conseil d’Etat à exempter des droits de mutation les acquisitions d’immeubles faites, par les communes ou par les fondations autorisées, dans un but d’utilité publique;
-- c)  le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur les droits de timbre, du 4 octobre 1917;
+- c)  le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions publiques, du 9 novembre 1887, collationnée suivant l’arrêté législatif du 13 mai 1908, à l’exception des articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur les droits de timbre, du 4 octobre 1917;
 - d)  la loi du 15 juin 1891, modifiant la loi générale du 9 novembre 1887 sur les contributions publiques;
 - e)  la loi du 6 février 1897, favorisant la construction et la vente de maisons ouvrières;
 - f)   la loi du 28 septembre 1898, favorisant la substitution de maisons neuves à de vieux immeubles;
@@ -1816,11 +1816,11 @@ L'impôt sur les chiens s'élève à :
 
 <sup>2</sup> Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007.
 
-<sup>3</sup> Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service de la consommation et des affaires vétérinaires.
+<sup>3</sup> Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération à la direction de la sécurité sanitaire et de la santé environnementale<sup>(267)</sup>.
 
 ##### Art. 395<sup>(237)</sup> Collaboration entre autorités <a id="art-395"></a>
 
-<sup>1</sup> Le département chargé du service de la consommation et des affaires vétérinaires transmet au département<sup>(251)</sup> les données nécessaires à la taxation et à la perception de l'impôt.
+<sup>1</sup> Le département chargé de la direction de la sécurité sanitaire et de la santé environnementale<sup>(267)</sup> transmet au département<sup>(251)</sup> les données nécessaires à la taxation et à la perception de l'impôt.
 
 <sup>2</sup> Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011.
 
@@ -2564,3 +2564,4 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 264.  n. : (d. : 423/2 >> 423/4) 423/2, 423/3 | 21.11.2024 21.11.2024 |
 | 265.  n. : 415A, 459/6, 459/7 | 13.12.2024 13.12.2024 |
 | 266.  n. : (d. : 422/3-6 >> 422/4-7) 422/3; n.t. : 422/2 | 25.09.2025 01.01.2026 |
+| 267.  n.t. : rectification selon 7C/1, B 2 05 (394/3, 395/1) | 17.11.2026 17.11.2026 |

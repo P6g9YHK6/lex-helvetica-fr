@@ -4,7 +4,7 @@ nr: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 short: "LTGVEAT"
 link: "https://www.lexfind.ch/fe/de/tol/32713"
-version_date: "2026-10-14"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2020-07-04"
 source_format: "pdf"
@@ -136,7 +136,7 @@ Sont expressément réservées :
 
 - a)  ne soient pas susceptibles de troubler concrètement l’ordre public, en particulier la tranquillité publique, du fait de leur construction, de leur aménagement et de leur implantation manifestement inappropriés;
 - b)  ne permettent pas à des mineurs d’accéder sans surveillance aux produits qui leur sont interdits;
-- c)  fassent l’objet, le cas échéant, d’un préavis favorable du service de la consommation et des affaires vétérinaires.
+- c)  fassent l’objet, le cas échéant, d’un préavis favorable de la direction de la sécurité sanitaire et de la santé environnementale<sup>(6)</sup>.
 
 #### Art. 9 Caducité <a id="art-9"></a>
 
@@ -291,3 +291,4 @@ Modifications et commentaire :
 | 4. a. : 6/5 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/19-22/2026) | 28.04.2026 28.04.2026 |
 | 5. n. : 8°cons., (d. : 5/3 >> 5/4) 5/3, 6A; n.t. : 1/1; 11 | 19.06.2026 14.10.2026 |
 | a. Ordonnances du TF du 16 juillet 2026 admettant les requêtes d’effet suspensif (ad 6/5) 2C_328/2026, 2C_329/2026, 2C_330/2026, 2C_331/2026 | 16.07.2026 16.07.2026 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (8/2c) | 17.11.2026 17.11.2026 |
