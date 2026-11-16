@@ -4,7 +4,7 @@ nr: "M 3 45"
 title: "Loi sur les chiens"
 short: "LChiens"
 link: "https://www.lexfind.ch/fe/de/tol/31214"
-version_date: "2023-04-29"
+version_date: "2026-11-17"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -42,7 +42,7 @@ L’Etat, en collaboration avec les communes, veille à la meilleure information
 
 ### Art. 3 Autorités compétentes <a id="art-3"></a>
 
-<sup>1</sup> Le département chargé du service de la consommation et des affaires vétérinaires (ci-après : département) est compétent pour l'application de la présente loi et collabore avec les autres départements intéressés ainsi qu'avec les communes.
+<sup>1</sup> Le département chargé de la direction de la sécurité sanitaire et de la santé environnementale<sup>(7)</sup> (ci-après : département) est compétent pour l'application de la présente loi et collabore avec les autres départements intéressés ainsi qu'avec les communes.
 
 <sup>2</sup> Les autorités communales sont compétentes pour l’enregistrement dans la banque de données des personnes détentrices de chiens, importatrices de chiens et de celles qui prennent un chien sous leur garde pour une durée supérieure à 3 mois, conformément à la législation fédérale sur les épizooties.<sup>(6)</sup>
 
@@ -476,3 +476,4 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 4. n. : 15A, (d. : 23/3 >> 23/4) 23/3, (d. : 39/2 >> 39/3) 39/2; n.t. : Remplacement de « gardes-faune » par « gardes de l'environnement » : 35/1, 36/2, 37; n.t. : 39/1 | 24.02.2017 20.05.2017 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (12/4) | 14.05.2018 14.05.2018 |
 | 6. n. : 1A, (d. : 3/2-4 >> 3/3-5) 3/2, 7A, (d. : 16/3-6 >> 16/4-7) 16/3, 38/4, 38/5, 39/1p, 40/3, 41/3; n.t. : 1°cons., 2°cons., 2, 3/3, 5/1, 6, 7, 8, 9, chap. III, 11, 14, 15/1, 15A, 16/1, 16/2, 16/5 phr. 1, 16/5a, 17, 18/1, 18/2, 20, 21, 22/2, 22/3, 22/4, 22/5, 23/1, 23/3, 23/4, 24/1a, 24/2, 24/3, 28/1, 28/3, 29/1, 29/2, 29/3, 31, 32/3, 34, 35/2, 36, 37, 38/2, 39/1 phr. 1, 39/1b, 39/1c, 39/1f, 39/1h, 39/1l, 39/1m, 39/1n, 39/2, 39/3; a. : 12, 13, 16/5c, 16/5d, 44 | 03.03.2023 29.04.2023 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (3/1) | 17.11.2026 17.11.2026 |
