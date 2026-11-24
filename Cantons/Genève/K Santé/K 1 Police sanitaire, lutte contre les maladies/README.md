@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
@@ -22,7 +22,6 @@
 | [K 1 15.12](K%201%2015.12%20R%C3%A8glement%20relatif%20au%20remboursement%20du%20prix%20du%20vaccin%20%28RRV%29.md) | Règlement relatif au remboursement du prix du vaccin | RRV | 1984-01-01 | 1984-01-01 |
 | [K 1 15.16](K%201%2015.16%20R%C3%A8glement%20relatif%20au%20d%C3%A9compte%20des%20frais%20pour%20les%20vaccinations%20publiques%20et%20gratuites%20%28RDFVG%29.md) | Règlement relatif au décompte des frais pour les vaccinations publiques et gratuites | RDFVG | 1986-02-13 | 1986-02-13 |
 | [K 1 15.18](K%201%2015.18%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%E2%80%A6%20%28RTRMD%29.md) | Règlement fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein | RTRMD | 2009-01-01 | 2023-08-29 |
-| [K 1 15.24](K%201%2015.24%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20sanitaire%20des%20bains%20publics%20%28RCSBP%29.md) | Règlement relatif au contrôle sanitaire des bains publics | RCSBP | 1994-01-01 | 2020-02-26 |
 | [K 1 18](K%201%2018%20Loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28LIF%29.md) | Loi sur l'interdiction de fumer dans les lieux publics | LIF | 2009-10-31 | 2022-04-09 |
 | [K 1 18.01](K%201%2018.01%20R%C3%A8glement%20d%27application%20relatif%20%C3%A0%20la%20loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28RIF%29.md) | Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics | RIF | 2008-07-01 | 2026-11-17 |
 | [K 1 19.02](K%201%2019.02%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20produits%20du%20tabac%20et%20les%20cigarettes%E2%80%A6%20%28RaLPTab%29.md) | Règlement d’application de la loi fédérale sur les produits du tabac et les cigarettes électroniques | RaLPTab | 2025-07-09 | 2026-10-14 |
@@ -44,7 +43,7 @@
 | [K 1 70](K%201%2070%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%E2%80%99environnement%20%28LaLPE%29.md) | Loi d’application de la loi fédérale sur la protection de l’environnement | LaLPE | 2002-03-01 | 2020-08-27 |
 | [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 2010-05-18 |
 | [K 1 70.04](K%201%2070.04%20R%C3%A8glement%20du%20conseil%20du%20d%C3%A9veloppement%20durable%20%28RCDD%29.md) | Règlement du conseil du développement durable | RCDD | 2002-07-04 | 2024-05-15 |
-| [K 1 70.05](K%201%2070.05%20R%C3%A8glement%20sur%20les%20%C3%A9valuations%20environnementales%20%28REE%29.md) | Règlement sur les évaluations environnementales | REE | 2004-12-21 | 2023-08-29 |
+| [K 1 70.05](K%201%2070.05%20R%C3%A8glement%20sur%20les%20%C3%A9valuations%20environnementales%20%28REE%29.md) | Règlement sur les évaluations environnementales | REE | 2004-12-21 | 2026-11-25 |
 | [K 1 70.06](K%201%2070.06%20R%C3%A8glement%20d%E2%80%99application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20la%20protection%20contre%E2%80%A6%20%28RaPAM%29.md) | Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l’environnement | RaPAM | 2005-03-03 | 2025-02-26 |
 | [K 1 70.07](K%201%2070.07%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20des%20installations%20stationnaires%20%28RPRNI%29.md) | Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires | RPRNI | 2000-04-13 | 2023-10-12 |
 | [K 1 70.08](K%201%2070.08%20R%C3%A8glement%20sur%20la%20protection%20de%20l%27air%20%28RPAir%29.md) | Règlement sur la protection de l'air | RPAir | 2002-08-01 | 2025-11-12 |
