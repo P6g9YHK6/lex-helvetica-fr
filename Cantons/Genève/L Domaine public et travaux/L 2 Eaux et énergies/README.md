@@ -2,19 +2,17 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 2 05](L%202%2005%20Loi%20sur%20les%20eaux%20%28LEaux-GE%29.md) | Loi sur les eaux | LEaux-GE | 2004-01-31 | 2026-11-17 |
-| [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2025-02-01 |
-| [L 2 05.04](L%202%2005.04%20R%C3%A8glement%20sur%20l%27utilisation%20des%20eaux%20superficielles%20et%20souterraines%20%28RUESS%29.md) | Règlement sur l'utilisation des eaux superficielles et souterraines | RUESS | 2003-03-13 | 2026-11-17 |
-| [L 2 05.21](L%202%2005.21%20R%C3%A8glement%20relatif%20aux%20taxes%20d%27assainissement%20des%20eaux%20%28RTAss%29.md) | Règlement relatif aux taxes d'assainissement des eaux | RTAss | 2005-01-01 | 2025-01-01 |
-| [L 2 05.27](L%202%2005.27%20R%C3%A8glement%20relatif%20%C3%A0%20la%20renaturation%20des%20cours%20d%E2%80%99eau%20et%20des%20rives%20%28RRCER%29.md) | Règlement relatif à la renaturation des cours d’eau et des rives | RRCER | 2005-04-14 | 2024-02-27 |
+| [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2026-11-25 |
+| [L 2 05.21](L%202%2005.21%20R%C3%A8glement%20relatif%20aux%20taxes%20d%27assainissement%20des%20eaux%20%28RTAss%29.md) | Règlement relatif aux taxes d'assainissement des eaux | RTAss | 2005-01-01 | 2026-11-25 |
 | [L 2 10](L%202%2010%20Loi%20sur%20l%27occupation%20des%20eaux%20publiques%20%28LOEP%29.md) | Loi sur l'occupation des eaux publiques | LOEP | 2008-11-25 | 2026-07-04 |
-| [L 2 10.01](L%202%2010.01%20R%C3%A8glement%20sur%20l%E2%80%99occupation%20des%20eaux%20publiques%20%28ROEP%29.md) | Règlement sur l’occupation des eaux publiques | ROEP | 2008-11-11 | 2025-02-01 |
+| [L 2 10.01](L%202%2010.01%20R%C3%A8glement%20sur%20l%E2%80%99occupation%20des%20eaux%20publiques%20%28ROEP%29.md) | Règlement sur l’occupation des eaux publiques | ROEP | 2008-11-11 | 2026-11-25 |
 | [L 2 15](L%202%2015%20Acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%20de%20l%E2%80%99%C3%A9coulement%20des%20eaux%E2%80%A6%20%28AICRL%29.md) | Acte intercantonal concernant la correction et la régularisation de l’écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | AICRL | 1985-12-16 | 1985-12-16 |
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
 | [L 2 15.03](L%202%2015.03%20R%C3%A8glement%20sur%20la%20man%C5%93uvre%20de%20l%E2%80%99ouvrage%20de%20r%C3%A9gularisation%20du%20niveau%20du%20lac%20L%C3%A9man%20%C3%A0%20Gen%C3%A8ve%20%28RMORN%29.md) | Règlement sur la manœuvre de l’ouvrage de régularisation du niveau du lac Léman à Genève | RMORN | 1997-07-01 | 2018-09-04 |
