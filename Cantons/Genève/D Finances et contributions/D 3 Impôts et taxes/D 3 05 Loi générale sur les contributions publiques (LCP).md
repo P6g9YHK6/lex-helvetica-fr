@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2026-11-17"
+version_date: "2026-11-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -2033,7 +2033,9 @@ L'impôt sur les ambulances est de 128 francs.
 
 <sup>3</sup> Pour l'année civile 2026, l'impôt peut être payé en une fois ou réparti sur plusieurs mois. La totalité de l'impôt est payable avant le 1<sup>er</sup> juillet 2026.<sup>(264)</sup>
 
-<sup>4</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.<sup>(264)</sup>
+<sup>4</sup> Pour l’année civile 2027, l’impôt peut être payé en une fois ou en plusieurs fois. La totalité de l’impôt est payable avant le 1<sup>er</sup> juillet 2027.<sup>(268)</sup>
+
+<sup>5</sup> Si les plaques de contrôle ou le permis de circulation sont délivrés en cours d’année, l’impôt est dû dès le jour de la délivrance et calculé jusqu’au 31 décembre.<sup>(268)</sup>
 
 ##### Art. 424 Dégrèvement <a id="art-424"></a>
 
@@ -2090,7 +2092,9 @@ La perception et le remboursement d’impôt se prescrivent dans un délai de 5 
 
 <sup>2</sup> Il fixe notamment l’impôt perçu en cas de délivrance d’un permis de circulation collectif.
 
-##### Titre VII<sup>(115)</sup> Impôt sur les bateaux Chapitre I<sup>(115)</sup> Principe 
+##### Titre VII<sup>(115)</sup> Impôt sur les bateaux
+
+##### Chapitre I<sup>(115)</sup> Principe
 
 ###### Art. 432<sup>(228)</sup> Assiette <a id="art-432"></a>
 
@@ -2270,6 +2274,10 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 <sup>8</sup> La surtaxe prévue à l’article 415, alinéa 5, n’est prélevée qu’à partir de la 3<sup>e</sup> année qui suit l’entrée en vigueur de la loi 12888.<sup>(262)</sup>
 
+#### Modification du 27 novembre 2026
+
+<sup>9</sup> Pendant les périodes annuelles débutant le 1<sup>er</sup> janvier 2028 et le 1<sup>er</sup> janvier 2029, l’impôt annuel sur les voitures de tourisme (art. 415) immatriculées pour la dernière fois avant le 1<sup>er</sup> janvier 2025 demeure soumis au plafonnement prévu à l’alinéa 7.<sup>(268)</sup>
+
 #### Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
 ##### Art. 4 Dispositions transitoires <a id="art-4-4"></a>
@@ -2291,9 +2299,16 @@ Modifications et commentaires :
 |---|---|
 | 2. n.t. : titre I de la quatrième partie | 29.05.1912 01.01.1913 |
 | 3. n.t. : titre X de la quatrième partie 455- 457 (articles de l’annexe 1958 correspondant à ceux du ROLG 1922) | 07.10.1922 01.01.1923 |
-| 4. n. : 14/2, 337bis; n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, 39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357; a. : 30, 38; d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe 1958) | 24.12.1924 01.01.1925 |
-| 5. n.t. : 415-421, 427, 431 | 29.05.1926 11.07.1926 |
-| à ceux du ROLG 1926) |  |
+| 4. n. : 14/2, 337bis; n.t. : 2, 4, 16, 21, 27-29, 31-32, 33, 37, | 24.12.1924 01.01.1925 |
+
+39, 44, 50-51, 65-66, 68, 73, 212, 256, 331-332, 335, 344, 349-350, 351-352, 357;
+
+- a. : 30, 38;
+- d. : 351 >> 353; (les articles 331-357 ne correspondent pas aux mêmes articles de l’annexe
+- 1958)
+
+| 5. n.t. : 415-421, 427, 431 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926) | 29.05.1926 11.07.1926 |
+|---|---|
 | 6. Collationnement et coordination de la loi générale sur les contributions publiques avec les autres lois d’impôts et de taxes | 20.10.1928 28.11.1928 |
 | 7. n.t. : 266-268 | 17.11.1928 01.01.1929 |
 | 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928) | 01.12.1928 12.01.1929 |
@@ -2337,8 +2352,7 @@ Modifications et commentaires :
 | 46. n.t. : 276/p (article de l’annexe 1958 correspondant à celui du ROLG 1958) | 28.06.1958 08.08.1958 |
 | 47. n.t. : 386 in fine (article de l’annexe 1958 correspondant à celui du ROLG 1958) | 15.11.1958 28.12.1958 |
 | 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; n.t. : 111/1d Création du rs/GE | 15.11.1958 01.04.1959 |
-| 49. n. : 424; n.t. : 423/1 | 23.12.1958 01.01.1959 |
-| à ceux du ROLG 1958) |  |
+| 49. n. : 424; n.t. : 423/1 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958) | 23.12.1958 01.01.1959 |
 | 50. n. : 21/16° | 18.02.1959 01.01.1959 |
 | 51. n. : titre IV de la première partie, chap. II du titre VI de la quatrième partie, chap. III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g, 111/1h, 129, 130, 131, 133, 134, 143/4, 289, 302bis, 309/1, 355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430 | 18.02.1959 01.04.1959 |
 | 52. n. : 74/2, 75/1f; a. : 75/1c in fine, 75/1e in fine | 06.03.1959 01.01.1959 |
@@ -2387,11 +2401,17 @@ Modifications et commentaires :
 |---|---|
 | 93. n. : 21/t; n.t. : 21/h, 21/n, 21/o, 21/p, 30, 31/1, 32/2 | 18.12.1970 01.01.1971 |
 | 94. d.t. : 310/1 devenu sans objet (cf. modification n° 90) | — 01.01.1972 |
-| 95. n. : 347/3, 347/4, 416/3; n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p, 21/t, 30, 31/1, 32/2, 347/2, 415/1, 415/2, 416/2, 417, 418/2, 418/3, 418/5, 419, 420/2, 421, 422; a. : 414 | 04.02.1972 01.01.1972 |
-| 96. n. : 83/3, 86A; n.t. : 56/2, 81/1a, 85/1e, 87/1; a. : 85/2 (d. : 85/3 >> 85/2) | 04.02.1972 15.03.1972 |
-| 97. n. : (d. : 30 >> 30A) 30; n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1, | 04.02.1972 01.01.1973 |
+| 95. n. : 347/3, 347/4, 416/3; n.t. : 10A, 21/h, 21/k, 21/n, 21/o, 21/p, 21/t, 30, 31/1, 32/2, 347/2, 415/1, 415/2, 416/2, 417, 418/2, 418/3, 418/5, 419, | 04.02.1972 01.01.1972 |
 
-32/2;
+420/2, 421, 422;
+
+- a. : 414
+
+96\. n. : 83/3, 86A; 04.02.1972 15.03.1972 n.t. : 56/2, 81/1a, 85/1e, 87/1;
+
+- a. : 85/2 (d. : 85/3 >> 85/2)
+
+97\. n. : (d. : 30 >> 30A) 30; 04.02.1972 01.01.1973 n.t. : 21/n, 21/o, 21/p, 21/t, 30A, 31/1, 32/2;
 
 - a. : 426
 
@@ -2415,7 +2435,7 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 116.  d.t. : 434/b 2° devenu sans objet | — | 01.01.1981 |
 |---|---|---|
 
-(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 18.09.1980 01.01.1981 119.  n. : (d. : 89/5 >> 89/6) 89/5 18.09.1980 01.01.1981 120.  n. : 12/4 18.09.1980 01.01.1981 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
+(cf. modification n° 115) 117.  n. : 66/i; n.t. : 68/c; a. : 66/a 2° 18.09.1980 01.01.1981 118.  n.t. : 23/a 18.09.1980 01.01.1981 119.  n. : (d. : 89/5 >> 89/6) 89/5 120.  n. : 12/4 121.  n.t. : 21/e 18.09.1980 01.01.1981 122.  n.t. : 111/1d 19.09.1980 01.01.1981 123.  n. : 348/3 13.11.1980 01.01.1981 124.  n.t. : 352/2, 362/2, 362/3, 364; 18.12.1980 01.01.1981 a. : 86/2, 91/3, 352/3 125.  n. : 14A, 65A 12.02.1981 01.04.1981 126.  n.t. : 371/1 07.05.1981 01.01.1982 127.  n. : 10/4, 32C, 32D, 33A, 51A; 09.04.1981 01.01.1982 n.t. : 1/a, 21/h 2° phr. 1, 21/k 1°, 21/k 2°, 21/t, 31/1, 32/1, 32A/1, 32B, 65;
 
 - a. : 30
 
@@ -2439,12 +2459,13 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 
 - a. : 16/2 in fine, 21/s; d.t. : 21A/e
 
-155\.  n. : 86B; 13.11.1986 01.01.1987 n.t. : titre II de la première partie, 53/1, 80, 81, 82, 83, 84, 85, 86, 86A, 87 156.  n.t. : 18/b, 76/2, 399/4 10.04.1987 13.06.1987 157.  n.t. : 198/r, 220/1, 359/3 10.04.1987 01.08.1987 158.  n. : 32/2; n.t. : 31/2, 31/3a, 31/3b, 05.06.1987 01.01.1988 31/3d, 33A 159.  n. : 409; 12.11.1987 01.01.1988 n.t. : 293C, 377/d, 401/1, 404, 405/1, 405/4, 408, 444/3, 446/4, 447, 448, 449, 450/1, 452;
-
-- a. : titre II de la quatrième partie, 379, 380, 381, 382, 383, 384, 385, titre III de la quatrième partie, chap. I du titre III de la quatrième partie, 386, 387, 388, chap. II du titre III de la quatrième partie, 389, 390, titre VIII de la quatrième partie, chap. I du titre VIII de la quatrième partie, 438, 439, 440, 441, chap. II du titre VIII de la quatrième partie, 442, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L), 453
-
-| 160.  n.t. : 307A/2 | 17.03.1988 01.01.1989 |
+| 155.  n. : 86B; n.t. : titre II de la première partie, 53/1, 80, 81, 82, 83, 84, 85, 86, 86A, 87 | 13.11.1986 01.01.1987 |
 |---|---|
+| 156.  n.t. : 18/b, 76/2, 399/4 | 10.04.1987 13.06.1987 |
+| 157.  n.t. : 198/r, 220/1, 359/3 | 10.04.1987 01.08.1987 |
+| 158.  n. : 32/2; n.t. : 31/2, 31/3a, 31/3b, 31/3d, 33A | 05.06.1987 01.01.1988 |
+| 159.  n. : 409; n.t. : 293C, 377/d, 401/1, 404, 405/1, 405/4, 408, 444/3, 446/4, 447, 448, 449, 450/1, 452; a. : titre II de la quatrième partie, 379, 380, 381, 382, 383, 384, 385, titre III de la quatrième partie, chap. I du titre III de la quatrième partie, 386, 387, 388, chap. II du titre III de la quatrième partie, 389, 390, titre VIII de la quatrième partie, chap. I du titre VIII de la quatrième partie, 438, 439, 440, 441, chap. II du titre VIII de la quatrième partie, 442, 442A, 442B, 442C, chap. III du titre VIII de la quatrième partie, 442D, 442E, 442F, 442G, 442H, chap. IV du titre VIII de la quatrième partie, 442I, 442J, chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L), 453 | 12.11.1987 01.01.1988 |
+| 160.  n.t. : 307A/2 | 17.03.1988 01.01.1989 |
 | 161.  n. : 374/2; n.t. : 10, 11/3, 21/h 5° phr. 1, 21/k 2° phr. 1, 31/1, 32A/1, 47/2, 50/1a premier et deuxième paragraphes, 80/3, 377/c; a. : 348/3, 377/b | 06.05.1988 01.01.1989 |
 | 162.  n.t. : 32/1, 32A/1, 32B/1, 33, 375; a. : 32C, 32D, 33A | 17.06.1988 01.01.1989 |
 | 163.  n.t. : 21A/a, 347/2 phr. 1 | 04.10.1989 01.09.1991 |
@@ -2494,16 +2515,14 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 204.  a. : 2, 3, 3A, 4, 4A, 4B, 5, 6, 7, 8, 9, 11, 13, 14, 14A, 15 | 22.09.2000 01.01.2001 |
 | 205.  a. : 34, 35, 36, 37, 38, 39, 40, 41, 42, 43/1, 43/2, 44, 45, 46, 47, 48, 49, 50, 51, 51A, 53, 54, 55, 56, 58 | 22.09.2000 01.01.2001 |
 | 206.  a. : 16, 18, 19, 20, 21A, 24, 25, 26, 27, 28, 29 | 22.09.2000 01.01.2001 |
-| 207.  a. : 21, 22, 23, 30, 30B, 31, 31A, 31B, 31C, 32, 32A, 32B, 32C, 33, 33A, 33B, 33C, 43/3, 52, 57, 59, 88, 89, 90, 91, 91A | 22.09.2000 01.01.2001 |
+| 207.  a. : 21, 22, 23, 30, 30B, 31, 31A, 31B, 31C, 32, 32A, 32B, 32C, 33, 33A, 33B, | 22.09.2000 01.01.2001 |
+
+33C, 43/3, 52, 57, 59, 88, 89, 90, 91, 91A
+
 | 208.  n. : 444/4, 444/5; n.t. : 444/1, 445, 448/1; a. : 446, 447, 454 | 26.11.2000 15.12.2000 |
-| 209.  n. : 414, 426, 430A, 433B, 437B, 437C; n.t. : 415, 416 (note), 416/1, 418 (note), 418/1, 418/2, 418/3, 419/1, 419/2, 420 (note), 420/1, 422/1, 422/2, 422/3, 422/5, 422/6, 423, 429, 430, 434, 436, | 29.06.2001 01.01.2002 |
-
-437A;
-
-- a. : 418/4, 418/5, 418/6, 424/2
-
-| 210.  n. : 350/4, 367/5; n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409; a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7, titre I de la troisième partie, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 331A, titre II de la troisième partie, 332, 333, 334, 335, 336, 337, 338, 339, titre III de la troisième partie, 340, 341, 342, 343, 344, 345, 345A, 346, 347, 348, 349, titre V de la troisième partie, 351, 352, 353, 354, 355, 356, 357, 358, 359, 368, 369 | 04.10.2001 01.01.2002 |
 |---|---|
+| 209.  n. : 414, 426, 430A, 433B, 437B, 437C; n.t. : 415, 416 (note), 416/1, 418 (note), 418/1, 418/2, 418/3, 419/1, 419/2, 420 (note), 420/1, 422/1, 422/2, 422/3, 422/5, 422/6, 423, 429, 430, 434, 436, 437A; a. : 418/4, 418/5, 418/6, 424/2 | 29.06.2001 01.01.2002 |
+| 210.  n. : 350/4, 367/5; n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409; a. : 10/2, 10/3, 10/4, 10/5, 10/6, 10/7, titre I de la troisième partie, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 331A, titre II de la troisième partie, 332, 333, 334, 335, 336, 337, 338, 339, titre III de la troisième partie, 340, 341, 342, 343, 344, 345, 345A, 346, 347, 348, 349, titre V de la troisième partie, 351, 352, 353, 354, 355, 356, 357, 358, 359, 368, 369 | 04.10.2001 01.01.2002 |
 | 211.  a. : 10/8 | 27.06.2003 01.01.2006 |
 | 212.  n.t. : 394, 395/1 | 01.10.2003 29.11.2003 |
 | 213.  n.t. : 378 | 24.10.2003 10.06.2004 |
@@ -2551,12 +2570,8 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 255.  n.t. : rectification selon 7C/1, B 2 05 (266) | 31.08.2021 31.08.2021 |
 | 256.  n. : 426/2d | 28.01.2022 01.11.2022 |
 | 257.  n. : (d. : 76/5-7 >> 76/6-8) 76/5; n.t. : 84/1g | 04.11.2022 01.01.2025 |
-| 258.  n. : 459/3, 459/4, 459/5; n.t. : 291, 292/4, titre III de la 2e partie, 301, 302, 303, 304; a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, | 11.05.2023 01.01.2024 |
-
-310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C
-
+| 258.  n. : 459/3, 459/4, 459/5; n.t. : 291, 292/4, titre III de la 2e partie, 301, 302, 303, 304; a. : 303A, 305, 306, 307, 307A, 307B, 308, 308A, 308B, 308C, 309, 310, 310A, 310B, 310C, 310D, 311, 313, 314, 315, 316, 317, 318, 318A, 318B, 318C | 11.05.2023 01.01.2024 |
 | 259.  n.t. : 377/d | 23.06.2023 01.01.2025 |
-|---|---|
 | 260.  n.t. : rectification selon 7C/1, B 2 05 (82/4, 266, 404) | 29.08.2023 29.08.2023 |
 | 261.  n.t. : 377/c | 01.09.2023 01.01.2024 |
 | 262.  n. : 416/4, 418/4, 459/8; n.t. : 415; a. : 426/2c | 03.03.2024 01.01.2025 |
@@ -2565,3 +2580,4 @@ chap. I du titre VII de la quatrième partie, 432, 433, 433A, chap. II du titre 
 | 265.  n. : 415A, 459/6, 459/7 | 13.12.2024 13.12.2024 |
 | 266.  n. : (d. : 422/3-6 >> 422/4-7) 422/3; n.t. : 422/2 | 25.09.2025 01.01.2026 |
 | 267.  n.t. : rectification selon 7C/1, B 2 05 (394/3, 395/1) | 17.11.2026 17.11.2026 |
+| 268.  n. : (d. : 423/4 >> 423/5) 423/4, 459/9 | 27.11.2026 27.11.2026 |
