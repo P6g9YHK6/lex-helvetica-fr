@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Domaines
 
@@ -15,3 +15,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [531.211.11](531.211.11%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20de%20r%C3%A9serves%20obligatoires%20de%20fourrages%20prot%C3%A9agineux.md) | Ordonnance du DEFR du 28 septembre 2026 sur la libération de réserves obligatoires de fourrages protéagineux |  | 2026-10-15 | 2026-10-15 ([RO 2026 499](https://fedlex.data.admin.ch/eli/oc/2026/499)) |
+| [531.211.35](531.211.35%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20des%20r%C3%A9serves%20obligatoires%20de%20k%C3%A9ros%C3%A8ne.md) | Ordonnance du DEFR du 16 novembre 2026 sur la libération des réserves obligatoires de kérosène |  | 2026-11-30 | 2026-11-30 ([RO 2026 657](https://fedlex.data.admin.ch/eli/oc/2026/657)) |
