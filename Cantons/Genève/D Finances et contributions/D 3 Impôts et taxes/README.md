@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
 
 ## Actes
 
@@ -19,9 +19,7 @@
 | [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2026-01-01 |
 | [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2026-11-04 |
 | [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2026-01-01 |
-| [D 3 08.07](D%203%2008.07%20R%C3%A8glement%20concernant%20la%20d%C3%A9duction%20en%20cas%20d%27activit%C3%A9%20%C3%A0%202009%20%28RDAC%20%E2%80%93%202001-2009%29.md) | Règlement concernant la déduction en cas d'activité des 2 conjoints pour les périodes fiscales 2001 à 2009 | RDAC – 2001-2009 | 2010-12-09 | 2010-12-09 |
 | [D 3 08.08](D%203%2008.08%20R%C3%A8glement%20relatif%20%C3%A0%20la%20valeur%20locative%20%28RVL%29.md) | Règlement relatif à la valeur locative | RVL | 2018-11-07 | 2026-10-14 |
-| [D 3 08.10](D%203%2008.10%20R%C3%A8glement%20provisoire%20relatif%20%C3%A0%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20selon%20le%20droit%20f%C3%A9d%C3%A9ral%20harmonis%C3%A9%20%28RPLDD%29.md) | Règlement provisoire relatif à l'imposition d'après la dépense selon le droit fédéral harmonisé | RPLDD | 2016-01-01 | 2016-01-01 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2025-02-28 |
 | [D 3 10.03](D%203%2010.03%20R%C3%A8glement%20fixant%20l%27indexation%20de%20la%20valeur%20fiscale%20de%20certains%20immeubles%20%28RIVFI%29.md) | Règlement fixant l'indexation de la valeur fiscale de certains immeubles | RIVFI | 2026-01-01 | 2026-01-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2025-01-01 |
