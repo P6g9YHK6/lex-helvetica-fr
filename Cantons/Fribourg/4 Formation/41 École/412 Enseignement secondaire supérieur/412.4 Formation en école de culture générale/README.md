@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.4.21](412.4.21%20R%C3%A8glement%20sur%20la%20formation%20en%20%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20%28RECG%29.md) | Règlement sur la formation en école de culture générale | RECG | 2008-03-01 | 2025-08-01 ([FR 2025_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11027/pdf_file)) |
+| [412.4.21](412.4.21%20R%C3%A8glement%20sur%20la%20formation%20en%20%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20%28RECG%29.md) | Règlement sur la formation en école de culture générale | RECG | 2008-03-01 | 2026-12-11 ([FR 2026_105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/12201/pdf_file)) |
