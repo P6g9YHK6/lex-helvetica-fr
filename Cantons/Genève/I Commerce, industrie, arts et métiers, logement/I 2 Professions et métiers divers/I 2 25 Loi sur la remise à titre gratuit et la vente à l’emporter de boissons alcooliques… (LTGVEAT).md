@@ -4,7 +4,7 @@ nr: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 short: "LTGVEAT"
 link: "https://www.lexfind.ch/fe/de/tol/32713"
-version_date: "2026-11-17"
+version_date: "2026-12-16"
 type: "Loi"
 in_force_since: "2020-07-04"
 source_format: "pdf"
@@ -92,7 +92,7 @@ Sont expressément réservées :
 
 <sup>3</sup> Les productrices et producteurs de boissons fermentées domiciliés dans le canton sont soumis aux obligations visées aux articles 6, alinéa 3, 12, alinéas 1 et 2, 13, alinéa 1, et 14 de la présente loi.
 
-<sup>4</sup> L’exploitation d’un tel appareil est soumise à une annonce préalable auprès du service de la consommation et des affaires vétérinaires, conformément à l’article 20 de l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre 2016.
+<sup>4</sup> L’exploitation d’un tel appareil est soumise à une annonce préalable auprès de la direction de la sécurité sanitaire et de la santé environnementale<sup>(7)</sup>, conformément à l’article 20 de l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 16 décembre 2016.
 
 ### Produits du tabac et produits assimilés au tabac
 
@@ -291,3 +291,4 @@ Modifications et commentaire :
 - 5. n. : 8°cons., (d. : 5/3 >> 5/4) 5/3, 6A; 19.06.2026 14.10.2026 n.t. : 1/1; 11
 - a. Ordonnances du TF du 16 juillet 2026 16.07.2026 16.07.2026 admettant les requêtes d’effet suspensif (ad 6/5) 2C_328/2026, 2C_329/2026, 2C_330/2026, 2C_331/2026
 - 6. n.t. : rectification selon 7C/1, B 2 05 17.11.2026 17.11.2026 (8/2c)
+- 7. n.t. : rectification selon 7C/1, B 2 05 16.12.2026 16.12.2026 (6A/4)
