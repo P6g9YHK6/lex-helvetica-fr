@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.11](410.11%20Loi%20sur%20les%20Eglises%20nationales%20bernoises%20%28Loi%20sur%20les%20Eglises%20nationales%2C%20LEgN%29.md) | Loi sur les Eglises nationales bernoises | Loi sur les Eglises nationales, LEgN | 2006-01-01 | 2026-09-01 ([BE 26-046](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5081/pdf_file)) |
+| [410.11](410.11%20Loi%20sur%20les%20Eglises%20nationales%20bernoises%20%28Loi%20sur%20les%20Eglises%20nationales%2C%20LEgN%29.md) | Loi sur les Eglises nationales bernoises | Loi sur les Eglises nationales, LEgN | 2006-01-01 | 2027-01-01 ([BE 26-061](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5107/pdf_file)) |
 | [410.111](410.111%20Ordonnance%20sur%20les%20Eglises%20nationales%20bernoises%20%28OEgN%29.md) | Ordonnance sur les Eglises nationales bernoises | OEgN | 2020-01-01 | 2026-01-01 ([BE 25-077](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4867/pdf_file)) |
