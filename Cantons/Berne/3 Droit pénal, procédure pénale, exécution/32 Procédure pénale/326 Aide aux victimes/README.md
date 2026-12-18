@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [326.1](326.1%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28LiLAVI%29.md) | Loi portant introduction de la loi fédérale sur l'aide aux victimes d'infractions | LiLAVI | 2010-07-01 | 2027-01-01 ([BE 26-061](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5107/pdf_file)) |
-| [326.111](326.111%20Ordonnance%20cantonale%20sur%20l%E2%80%99aide%20aux%20victimes%20d%E2%80%99infractions%20%28OCAVI%29.md) | Ordonnance cantonale sur l’aide aux victimes d’infractions | OCAVI | 2004-01-01 | 2021-03-01 ([BE 21-001](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3801/pdf_file)) |
+| [326.111](326.111%20Ordonnance%20cantonale%20sur%20l%E2%80%99aide%20aux%20victimes%20d%E2%80%99infractions%20%28OCAVI%29.md) | Ordonnance cantonale sur l’aide aux victimes d’infractions | OCAVI | 2004-01-01 | 2027-01-01 ([BE 26-062](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/5109/pdf_file)) |
