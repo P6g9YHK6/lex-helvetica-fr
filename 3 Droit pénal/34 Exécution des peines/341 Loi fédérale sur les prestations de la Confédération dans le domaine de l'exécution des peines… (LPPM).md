@@ -3,8 +3,8 @@ sr: "341"
 title: "Loi fédérale du 5 octobre 1984 sur les prestations de la Confédération dans le domaine de l'exécution des peines et des mesures"
 short: "LPPM"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/20180101/fr"
-version_date: "2018-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1986/1934_1934_1934/20270101/fr"
+version_date: "2027-01-01"
 type: "Loi fédérale"
 adopted: "1984-10-05"
 in_force_since: "1987-01-01"
@@ -13,7 +13,7 @@ source_format: "xml"
 
 # Loi fédérale sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures
 
-du 5 octobre 1984 (État le 1<sup>er</sup> janvier 2018)
+du 5 octobre 1984 (État le 1<sup>er</sup> janvier 2027)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -21,7 +21,7 @@ vu l’art. 64<sup>bis</sup> de la constitution[^preamble-1]; vu le message du C
 
 arrête:
 
-[^preamble-1]: [RS **1** 3]. A la disp. mentionnée correspond actuellement l’art. 123 al. 2 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-1]: [[RS **1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4713)3]. A la disp. mentionnée correspond actuellement l’art. 123 al. 2 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)).
 [^preamble-2]: [FF **1981** III 705](https://fedlex.data.admin.ch/eli/fga/1981/3_737_705_677)
 
 ## Section 1 But
@@ -54,7 +54,7 @@ Les prestations prévues dans la présente loi visent:
 <sup>3</sup> L’Assemblée fédérale approuve par voie d’arrêté fédéral simple un crédit d’engagement pluriannuel pour les subventions allouées en vertu des al. 1 et 2.[^art_2-4]
 
 [^art_2-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la L du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avr. 1991 ([RO **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 369](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297_1)).
-[^art_2-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_2-2]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_2-3]: Nouvelle teneur selon le ch. II 3 de la LF du 7 oct. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
 [^art_2-4]: Introduit par le ch. 3 de l’annexe à la L du 5 oct. 1990 sur les subventions ([RO **1991** 857](https://fedlex.data.admin.ch/eli/oc/1991/857_857_857); [FF **1987** I 369](https://fedlex.data.admin.ch/eli/fga/1987/1_369_369_297_1)). Nouvelle teneur selon le ch. I 3 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2017** 5205](https://fedlex.data.admin.ch/eli/oc/2017/573); [FF **2016** 4519](https://fedlex.data.admin.ch/eli/fga/2016/1047)).
 
@@ -109,10 +109,10 @@ Les prestations prévues dans la présente loi visent:
 
 <sup>2</sup> …[^art_5-5]
 
-[^art_5-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_5-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 [^art_5-2]: Nouvelle teneur selon le ch. II 3 de la LF du 7 oct. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1996 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126)1132; [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)).
 [^art_5-3]: Nouvelle teneur selon le ch. I 5 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 5091](https://fedlex.data.admin.ch/eli/fga/2003/887)).
-[^art_5-4]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
+[^art_5-4]: [RS **210**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/5703)
 [^art_5-5]: Abrogé par le ch. I 5 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, avec effet au 1<sup>er</sup> janv. 2004 ([RO **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 5091](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
 ### Art. 6 Conditions <a id="art-6"></a>
@@ -145,7 +145,7 @@ Les prestations prévues dans la présente loi visent:
 
 <sup>3</sup> Des subventions peuvent aussi être allouées pour l’évaluation des résultats de ces essais.
 
-[^art_8-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_8-1]: [RS **311.0**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6196)
 
 ### Art. 9 Conditions <a id="art-9"></a>
 
@@ -156,9 +156,11 @@ Les prestations prévues dans la présente loi visent:
 
 <sup>2</sup> Le Conseil fédéral peut subordonner l’octroi de la subvention à des conditions supplémentaires.
 
-### Art. 10 Montant des subventions <a id="art-10"></a>
+### Art. 10[^art_10-1] Montant des subventions <a id="art-10"></a>
 
-La subvention est égale à 80 % au plus des frais reconnus occasionnés par la réalisation du projet et, pour les institutions qui existent déjà, à 80 % au plus des frais supplémentaires entraînés par cette réalisation.
+La subvention est égale à 50 % au plus des frais reconnus occasionnés par la réalisation du projet et, pour les institutions qui existent déjà, à 50 % au plus des frais supplémentaires entraînés par cette réalisation.
+
+[^art_10-1]: Nouvelle teneur selon le ch. I 5 de la LF du 20 mars 2026 sur le programme d’allégement budgétaire 2027, en vigueur depuis le 1<sup>er</sup> janv. 2027 ([RO **2026** 393](https://fedlex.data.admin.ch/eli/oc/2026/393); [FF **2025** 3067](https://fedlex.data.admin.ch/eli/fga/2025/3067)).
 
 ## Section 4*a*[^section_4a_participation_aux_frais_engen-1] Participation aux frais engendrés par le Centre suisse de formation pour le personnel pénitentiaire[^section_4a_participation_aux_frais_engen-2]
 
@@ -249,7 +251,7 @@ Le Conseil fédéral est chargé d’exécuter la présente loi; il édicte les 
 Aucune nouvelle demande d’octroi de subventions d’exploitation au sens de l’art. 5 ne peut être déposée durant la période allant du 1<sup>er</sup> janvier 2004 au 31 décembre 2007, à l’exception des demandes relatives à de nouveaux types d’établissements devant être construits en vertu de la loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs[^art_19a-2].
 
 [^art_19a-1]: Introduit par le ch. I 5 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 5091](https://fedlex.data.admin.ch/eli/fga/2003/887)).
-[^art_19a-2]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551); [FF **2003** 3990](https://fedlex.data.admin.ch/eli/fga/2003/680)
+[^art_19a-2]: [RS **311.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6207); [FF **2003** 3990](https://fedlex.data.admin.ch/eli/fga/2003/680)
 
 ### Art. 20 Abrogation du droit en vigueur <a id="art-20"></a>
 
