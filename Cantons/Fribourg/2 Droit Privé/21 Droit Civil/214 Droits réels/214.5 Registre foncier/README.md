@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [214.5.1](214.5.1%20Loi%20sur%20le%20registre%20foncier%20%28LRF%29.md) | Loi sur le registre foncier | LRF | 1987-01-01 | 2025-12-01 ([FR 2025_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11257/pdf_file)) |
+| [214.5.1](214.5.1%20Loi%20sur%20le%20registre%20foncier%20%28LRF%29.md) | Loi sur le registre foncier | LRF | 1987-01-01 | 2027-01-01 ([FR 2026_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/12147/pdf_file)) |
 | [214.5.11](214.5.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20registre%20foncier%20%28RELRF%29.md) | Règlement d'exécution de la loi sur le registre foncier | RELRF | 1987-01-01 | 2025-02-01 ([FR 2025_003](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10885/pdf_file)) |
 | [214.5.16](214.5.16%20Tarif%20des%20%C3%A9moluments%20fixes%20du%20registre%20foncier.md) | Tarif des émoluments fixes du registre foncier |  | 2003-01-01 | 2018-12-01 ([FR 2018_088](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5267/pdf_file)) |
