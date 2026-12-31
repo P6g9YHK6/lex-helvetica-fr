@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.220.1](172.220.1%20Loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28LPers%29.md) | Loi du 24 mars 2000 sur le personnel de la Confédération (LPers) | LPers | 2001-01-01 | 2024-01-01 ([RO 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
+| [172.220.1](172.220.1%20Loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28LPers%29.md) | Loi du 24 mars 2000 sur le personnel de la Confédération (LPers) | LPers | 2001-01-01 | 2027-01-01 ([RO 2026 96](https://fedlex.data.admin.ch/eli/oc/2026/96)) |
 | [172.220.11](172.220.11%20Ordonnance-cadre%20relative%20%C3%A0%20la%20loi%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28Ordonnance-cadre%20LPers%29.md) | Ordonnance-cadre du 20 décembre 2000 relative à la loi sur le personnel de la Confédération (Ordonnance-cadre LPers) |  | 2001-01-01 | 2026-07-01 ([RO 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
 | [172.220.111.3](172.220.111.3%20Ordonnance%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OPers%29.md) | Ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers) | OPers | 2002-01-01 | 2026-07-01 ([RO 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
 | [172.220.111.31](172.220.111.31%20Ordonnance%20du%20DFF%20concernant%20l%27ordonnance%20sur%20le%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28O-OPers%29.md) | Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers) | O-OPers | 2002-01-01 | 2026-11-01 ([RO 2026 463](https://fedlex.data.admin.ch/eli/oc/2026/463)) |
