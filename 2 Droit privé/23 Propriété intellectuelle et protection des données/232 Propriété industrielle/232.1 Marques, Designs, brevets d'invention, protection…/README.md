@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [232.121](232.121%20Ordonnance%20sur%20la%20protection%20des%20designs%20%28Ordonnance%20sur%20les%20designs%2C%20ODes%29.md) | Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes) | ODes | 2002-07-01 | 2027-01-01 ([RO 2026 290](https://fedlex.data.admin.ch/eli/oc/2026/290)) |
 | [232.14](232.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20brevets%20d%27invention%20%28Loi%20sur%20les%20brevets%2C%20LBI%29.md) | Loi fédérale du 25 juin 1954 sur les brevets d'invention (Loi sur les brevets, LBI) | LBI | 1956-01-01 | 2027-01-01 ([RO 2026 232](https://fedlex.data.admin.ch/eli/oc/2026/232)) |
 | [232.141](232.141%20Ordonnance%20relative%20aux%20brevets%20d%27invention%20%28Ordonnance%20sur%20les%20brevets%2C%20OBI%29.md) | Ordonnance du 19 octobre 1977 relative aux brevets d'invention (Ordonnance sur les brevets, OBI) | OBI | 1978-01-01 | 2025-07-01 ([RO 2025 376](https://fedlex.data.admin.ch/eli/oc/2025/376)) |
+| [232.141](232.141%20Ordonnance%20sur%20les%20brevets%20et%20les%20certificats%20compl%C3%A9mentaires%E2%80%A6%20%28Ordonnance%20sur%20les%20brevets%2C%20OBI%29%20%282026%29.md) | Ordonnance du 20 mai 2026 sur les brevets et les certificats complémentaires de protection (Ordonnance sur les brevets, OBI) | OBI | 2027-01-01 | 2027-01-01 ([RO 2026 291](https://fedlex.data.admin.ch/eli/oc/2026/291)) |
 | [232.148](232.148%20Ordonnance%20de%20l%27IPI%20sur%20les%20taxes%20%28OTa-IPI%29.md) | Ordonnance de l'IPI du 14 juin 2016 sur les taxes (OTa-IPI) | OTa-IPI | 2017-01-01 | 2025-07-01 ([RO 2025 377](https://fedlex.data.admin.ch/eli/oc/2025/377)) |
 | [232.149.336](232.149.336%20Arr%C3%AAt%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral%20concernant%20l%27application%20de%20l%27article%2018%20de%20la%20loi%20sur%20les%20brevets%E2%80%A6.md) | Arrêté du Conseil fédéral du 28 janvier 1908 concernant l'application de l'article 18 de la loi sur les brevets d'invention (Réciprocité envers les États-Unis d'Amérique pour l'extinction des brevets) |  | 1908-02-17 | 1908-02-17 ([RO 24 33](https://fedlex.data.admin.ch/eli/oc/24/35_33_33)) |
 | [232.16](232.16%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20obtentions%20v%C3%A9g%C3%A9tales.md) | Loi fédérale du 20 mars 1975 sur la protection des obtentions végétales |  | 1977-06-01 | 2011-01-01 ([RO 2010 1739](https://fedlex.data.admin.ch/eli/oc/2010/262)) |
