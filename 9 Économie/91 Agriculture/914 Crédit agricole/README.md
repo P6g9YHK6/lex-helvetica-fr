@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [914.11](914.11%20Ordonnance%20sur%20les%20mesures%20d%27accompagnement%20social%20dans%20l%27agriculture%20%28OMAS%29.md) | Ordonnance du 26 novembre 2003 sur les mesures d'accompagnement social dans l'agriculture (OMAS) | OMAS | 2004-01-01 | 2025-01-01 ([RO 2024 682](https://fedlex.data.admin.ch/eli/oc/2024/682)) |
+| [914.11](914.11%20Ordonnance%20sur%20les%20mesures%20d%27accompagnement%20social%20dans%20l%27agriculture%20%28OMAS%29.md) | Ordonnance du 26 novembre 2003 sur les mesures d'accompagnement social dans l'agriculture (OMAS) | OMAS | 2004-01-01 | 2027-01-01 ([RO 2026 630](https://fedlex.data.admin.ch/eli/oc/2026/630)) |
