@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 267](https://img.shields.io/badge/Actes-267-A3261F)
+![Actes: 268](https://img.shields.io/badge/Actes-268-A3261F)
 
 ## Actes
 
@@ -113,6 +113,7 @@
 | [412.101.221.07](412.101.221.07%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20m%C3%A9dicale-assistant%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 15 mars 2018 sur la formation professionnelle initiale d'assistante médicale/assistant médical avec certificat fédéral de capacité (CFC) |  | 2019-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.08](412.101.221.08%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20dans%20le%20champ%20professionnel%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 9 juillet 2021 sur la formation professionnelle initiale dans le champ professionnel «création de bijoux et d’objets» avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.09](412.101.221.09%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20gardienne%20d%27animaux-gardien%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de gardienne d'animaux/gardien d'animaux avec certificat fédéral de capacité (CFC) |  | 2010-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.221.09](412.101.221.09%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20soigneuse%20animali%C3%A8re%20CFC-soigneur%E2%80%A6%20%282026%29.md) | Ordonnance du SEFRI du 18 septembre 2026 sur la formation professionnelle initiale de soigneuse animalière CFC / soigneur animalier CFC |  | 2027-01-01 | 2027-01-01 ([RO 2026 506](https://fedlex.data.admin.ch/eli/oc/2026/506)) |
 | [412.101.221.10](412.101.221.10%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20graphiste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 août 2022 sur la formation professionnelle initiale de graphiste avec certificat fédéral de capacité (CFC) |  | 2023-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.11](412.101.221.11%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20polydesigner%203D%20CFC.md) | Ordonnance du SEFRI du 30 mai 2024 sur la formation professionnelle initiale de polydesigner 3D CFC |  | 2025-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.12](412.101.221.12%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20dentaire-assistant%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 juillet 2019 sur la formation professionnelle initiale d'assistante dentaire/assistant dentaire avec certificat fédéral de capacité (CFC) |  | 2020-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
