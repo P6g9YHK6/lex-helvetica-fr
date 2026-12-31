@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
+![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [172.220.111.343.2](172.220.111.343.2%20Ordonnance%20du%20DFI%20sur%20l%27%C3%A9valuation%20des%20fonctions%20particuli%C3%A8res%20du%20DFI%20%28Ordonnance%20du%20DFI%E2%80%A6.md) | Ordonnance du DFI du 28 mars 2002 sur l'évaluation des fonctions particulières du DFI (Ordonnance du DFI sur l'évaluation des fonctions) |  | 2002-04-01 | 2003-07-01 ([RO 2003 2128](https://fedlex.data.admin.ch/eli/oc/2003/312)) |
 | [172.220.111.343.3](172.220.111.343.3%20Ordonnance%20du%20DFAE%20concernant%20l%27ordonnance%20sur%20le%20personnel%E2%80%A6%20%28O-OPers%20-%20DFAE%2C%20O-OPers-DFAE%29.md) | Ordonnance du DFAE du 20 septembre 2002 concernant l'ordonnance sur le personnel de la Confédération (O-OPers - DFAE) | O-OPers-DFAE | 2002-10-01 | 2027-01-01 ([RO 2026 593](https://fedlex.data.admin.ch/eli/oc/2026/593)) |
 | [172.220.111.35](172.220.111.35%20Ordonnance%20sur%20la%20retraite%20des%20membres%20des%20cat%C3%A9gories%20particuli%C3%A8res%20de%20personnel%20%28ORCPP%29.md) | Ordonnance du 20 février 2013 sur la retraite des membres des catégories particulières de personnel (ORCPP) | ORCPP | 2013-04-01 | 2027-01-01 ([RO 2026 309](https://fedlex.data.admin.ch/eli/oc/2026/309)) |
+| [172.220.111.4](172.220.111.4%20Ordonnance%20concernant%20la%20protection%20des%20donn%C3%A9es%20personnelles%20du%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OPDC%29%20%282026%29.md) | Ordonnance du 11 novembre 2026 concernant la protection des données personnelles du personnel de la Confédération (OPDC) | OPDC | 2027-01-01 | 2027-01-01 ([RO 2026 677](https://fedlex.data.admin.ch/eli/oc/2026/677)) |
 | [172.220.111.4](172.220.111.4%20Ordonnance%20concernant%20la%20protection%20des%20donn%C3%A9es%20personnelles%20du%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OPDC%29.md) | Ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération (OPDC) | OPDC | 2018-01-01 | 2025-02-01 ([RO 2025 6](https://fedlex.data.admin.ch/eli/oc/2025/6)) |
 | [172.220.111.42](172.220.111.42%20Ordonnance%20sur%20le%20traitement%20des%20donn%C3%A9es%20personnelles%20sur%20l%27Intranet%E2%80%A6%20%28Ordonnance%20Web-DFAE%29.md) | Ordonnance du 5 novembre 2014 sur le traitement des données personnelles sur l'Intranet et l'Extranet du DFAE (Ordonnance Web-DFAE) |  | 2014-12-01 | 2024-01-01 ([RO 2023 735](https://fedlex.data.admin.ch/eli/oc/2023/735)) |
 | [172.220.111.8](172.220.111.8%20Ordonnance%20concernant%20l%27allocation%20vers%C3%A9e%20au%20personnel%20de%20la%20Conf%C3%A9d%C3%A9ration%20en%202007%20%282004%29.md) | Ordonnance du 10 décembre 2004 concernant l'allocation versée au personnel de la Confédération en 2007 |  | 2005-01-01 | 2007-01-01 ([RO 2006 5625](https://fedlex.data.admin.ch/eli/oc/2006/830)) |
