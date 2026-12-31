@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 271](https://img.shields.io/badge/Actes-271-A3261F)
+![Actes: 272](https://img.shields.io/badge/Actes-272-A3261F)
 
 ## Actes
 
@@ -215,6 +215,7 @@
 | [412.101.222.04](412.101.222.04%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20laborantine%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 4 février 2014 sur la formation professionnelle initiale de laborantine en physique/laborantin en physique avec certificat fédéral de capacité (CFC) |  | 2015-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.05](412.101.222.05%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20conductrice%20de%20v%C3%A9hicules%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 4 février 2014 sur la formation professionnelle initiale de conductrice de véhicules légers/conducteur de véhicules légers avec attestation fédérale de formation professionnelle (AFP) |  | 2015-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.06](412.101.222.06%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agente%20en%20produits%20textiles-agent%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 8 juillet 2014 sur la formation professionnelle initiale d'agente en produits textiles/agent en produits textiles avec attestation fédérale de formation professionnelle (AFP) |  | 2015-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.07](412.101.222.07%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20peintre%20CFC%20%282026%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2026 sur la formation professionnelle initiale de peintre CFC |  | 2027-01-01 | 2027-01-01 ([RO 2026 564](https://fedlex.data.admin.ch/eli/oc/2026/564)) |
 | [412.101.222.07](412.101.222.07%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20peintre%20avec%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale de peintre avec certificat fédéral de capacité (CFC) |  | 2015-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.08](412.101.222.08%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-peintre%20avec%20attestation%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale d'aide-peintre avec attestation fédérale de formation professionnelle (AFP) |  | 2015-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.08](412.101.222.08%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99aide-peintre%20AFP%20%282026%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2026 sur la formation professionnelle initiale d’aide-peintre AFP |  | 2027-01-01 | 2027-01-01 ([RO 2026 563](https://fedlex.data.admin.ch/eli/oc/2026/563)) |
