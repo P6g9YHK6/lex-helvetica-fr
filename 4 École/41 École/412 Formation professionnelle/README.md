@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 265](https://img.shields.io/badge/Actes-265-A3261F)
+![Actes: 266](https://img.shields.io/badge/Actes-266-A3261F)
 
 ## Actes
 
@@ -99,6 +99,7 @@
 | [412.101.220.95](412.101.220.95%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agropraticienne-agropraticien%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale d'agropraticienne/agropraticien avec attestation fédérale de formation professionnelle (AFP) |  | 2009-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.95](412.101.220.95%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agropraticienne%20AFP-agropraticien%E2%80%A6%20%282026%29.md) | Ordonnance du SEFRI du 22 mai 2026 sur la formation professionnelle initiale d’agropraticienne AFP / agropraticien AFP |  | 2027-01-01 | 2027-01-01 ([RO 2026 293](https://fedlex.data.admin.ch/eli/oc/2026/293)) |
 | [412.101.220.96](412.101.220.96%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20soins%20et%20sant%C3%A9%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 août 2016 sur la formation professionnelle initiale d'assistante en soins et santé communautaire/assistant en soins et santé communautaire avec certificat de capacité (CFC) |  | 2017-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.96](412.101.220.96%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99assistante%20en%20soins%20et%20sant%C3%A9%E2%80%A6%20%282026%29.md) | Ordonnance du SEFRI du 13 août 2026 sur la formation professionnelle initiale d’assistante en soins et santé communautaire CFC / assistant en soins et santé communautaire CFC |  | 2027-01-01 | 2027-01-01 ([RO 2026 446](https://fedlex.data.admin.ch/eli/oc/2026/446)) |
 | [412.101.220.97](412.101.220.97%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20en%20mati%C3%A8res%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 19 octobre 2021 sur la formation professionnelle initiale de praticienne en matières plastiques / praticien en matières plastiques avec attestation fédérale de formation professionnelle (AFP) |  | 2022-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.98](412.101.220.98%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20sculptrice%20sur%20bois-sculpteur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale de sculptrice sur bois/sculpteur sur bois avec certificat fédéral de capacité (CFC) |  | 2009-02-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.99](412.101.220.99%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27artisane%20du%20bois-artisan%20du%20bois%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale d'artisane du bois/artisan du bois avec certificat fédéral de capacité (CFC) |  | 2009-02-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
