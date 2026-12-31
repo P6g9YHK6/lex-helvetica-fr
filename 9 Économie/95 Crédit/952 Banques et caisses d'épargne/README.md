@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [952.034.1](952.034.1%20Ordonnance%20de%20la%20FINMA%20sur%20la%20r%C3%A9partition%20des%20risques%20des%20banques%20et%20des%20maisons%20de%20titres%20%28ORR-FINMA%29.md) | Ordonnance de la FINMA du 8 mai 2026 sur la répartition des risques des banques et des maisons de titres (ORR-FINMA) | ORR-FINMA | 2027-01-01 | 2027-01-01 ([RO 2026 247](https://fedlex.data.admin.ch/eli/oc/2026/247)) |
 | [952.05](952.05%20Ordonnance%20de%20la%20FINMA%20sur%20la%20proc%C3%A9dure%20d%E2%80%99insolvabilit%C3%A9%20des%20%C3%A9tablissements%20des%20march%C3%A9s%20financiers%E2%80%A6.md) | Ordonnance de la FINMA du 20 août 2025 sur la procédure d’insolvabilité des établissements des marchés financiers (Ordonnance de la FINMA sur l’insolvabilité, OIns FINMA) | OIns FINMA | 2025-10-01 | 2025-10-01 ([RO 2025 557](https://fedlex.data.admin.ch/eli/oc/2025/557)) |
 | [952.06](952.06%20Ordonnance%20sur%20les%20liquidit%C3%A9s%20des%20banques%20et%20des%20maisons%E2%80%A6%20%28Ordonnance%20sur%20les%20liquidit%C3%A9s%2C%20OLiq%29.md) | Ordonnance du 30 novembre 2012 sur les liquidités des banques et des maisons de titres (Ordonnance sur les liquidités, OLiq) | OLiq | 2013-01-01 | 2027-01-01 ([RO 2026 207](https://fedlex.data.admin.ch/eli/oc/2026/207)) |
+| [952.061](952.061%20Ordonnance%20de%20la%20FINMA%20sur%20les%20liquidit%C3%A9s%20des%20banques%20et%20des%20maisons%20de%20titres%20%28OLiq-FINMA%29.md) | Ordonnance de la FINMA du 24 juin 2026 sur les liquidités des banques et des maisons de titres (OLiq-FINMA) | OLiq-FINMA | 2027-01-01 | 2027-01-01 ([RO 2026 383](https://fedlex.data.admin.ch/eli/oc/2026/383)) |
 | [952.111](952.111%20Ordonnance%20de%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%20financiers%20sur%20les%20banques%20%C3%A9trang%C3%A8res%E2%80%A6.md) | Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 21 octobre 1996 sur les banques étrangères en Suisse (Ordonnance de la FINMA sur les banques étrangères, OBE-FINMA) | OBE-FINMA | 1997-01-01 | 2015-01-01 ([RO 2014 4561](https://fedlex.data.admin.ch/eli/oc/2014/762)) |
 | [952.2](952.2%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20sur%20la%20mise%20%C3%A0%20la%20charge%20d%27UBS%20SA%20des%20co%C3%BBts%20li%C3%A9s%20au%20traitement%20de%20deux%E2%80%A6.md) | Arrêté fédéral du 17 décembre 2010 portant sur la mise à la charge d'UBS SA des coûts liés au traitement de deux demandes d'assistance administrative déposées par l'Internal Revenue Service des États-Unis d'Amérique |  | 2011-05-15 | 2011-05-15 ([RO 2011 1707](https://fedlex.data.admin.ch/eli/oc/2011/255)) |
 | [952.3](952.3%20Ordonnance%20sur%20les%20pr%C3%AAts%20d%27aide%20suppl%C3%A9mentaires%20sous%20forme%20de%20liquidit%C3%A9s%20et%20l%27octroi%20par%E2%80%A6.md) | Ordonnance du 16 mars 2023 sur les prêts d'aide supplémentaires sous forme de liquidités et l'octroi par la Confédération de garanties du risque de défaillance pour les prêts d'aide sous forme de liquidités de la Banque nationale suisse à des banques d'importance systémique |  | 2023-03-16 | 2023-09-15 ([RO 2023 495](https://fedlex.data.admin.ch/eli/oc/2023/495)) |
