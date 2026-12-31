@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [744.10](744.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20entreprises%20de%20transport%20par%20route%20%28LEnTR%29.md) | Loi fédérale du 20 mars 2009 sur les entreprises de transport par route (LEnTR) | LEnTR | 2010-01-01 | 2025-05-01 ([RO 2025 174](https://fedlex.data.admin.ch/eli/oc/2025/174)) |
-| [744.103](744.103%20Ordonnance%20sur%20les%20entreprises%20de%20transport%20par%20route%20%28OEnTR%29.md) | Ordonnance du 2 septembre 2015 sur les entreprises de transport par route (OEnTR) | OEnTR | 2016-01-01 | 2025-05-01 ([RO 2025 204](https://fedlex.data.admin.ch/eli/oc/2025/204)) |
+| [744.103](744.103%20Ordonnance%20sur%20les%20entreprises%20de%20transport%20par%20route%20%28OEnTR%29.md) | Ordonnance du 2 septembre 2015 sur les entreprises de transport par route (OEnTR) | OEnTR | 2016-01-01 | 2027-01-01 |
