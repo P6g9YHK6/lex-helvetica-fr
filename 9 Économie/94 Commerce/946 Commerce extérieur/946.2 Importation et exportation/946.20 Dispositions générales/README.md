@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -16,5 +16,6 @@
 | [946.202.3](946.202.3%20Ordonnance%20sur%20l%27exportation%20et%20le%20courtage%20de%20biens%20destin%C3%A9s%20%C3%A0%20la%20surveillance%20d%27Internet%E2%80%A6%20%28OSIC%29.md) | Ordonnance du 25 novembre 2020 sur l'exportation et le courtage de biens destinés à la surveillance d'Internet et des communications mobiles (OSIC) | OSIC | 2021-01-01 | 2021-07-01 ([RO 2021 295](https://fedlex.data.admin.ch/eli/oc/2021/295)) |
 | [946.202.8](946.202.8%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20d%27inspections%20avant%20exp%C3%A9dition.md) | Ordonnance du 17 mai 1995 concernant l'exécution d'inspections avant expédition |  | 1995-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [946.203.1](946.203.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20des%20biens%20utilis%C3%A9s%20pour%20la%20torture%20%28Loi%20sur%20les%20biens%20utilis%C3%A9s%20pour%E2%80%A6.md) | Loi fédérale du 21 mars 2025 sur le commerce des biens utilisés pour la torture (Loi sur les biens utilisés pour la torture, LBT) | LBT | 2027-01-01 | 2027-01-01 ([RO 2026 605](https://fedlex.data.admin.ch/eli/oc/2026/605)) |
+| [946.203.11](946.203.11%20Ordonnance%20sur%20le%20commerce%20des%20biens%20utilis%C3%A9s%20pour%20la%20torture%20%28Ordonnance%20sur%20les%20biens%20utilis%C3%A9s%E2%80%A6.md) | Ordonnance du 4 novembre 2026 sur le commerce des biens utilisés pour la torture (Ordonnance sur les biens utilisés pour la torture, OBT) | OBT | 2027-01-01 | 2027-01-01 ([RO 2026 653](https://fedlex.data.admin.ch/eli/oc/2026/653)) |
 | [946.206](946.206%20Ordonnance%20instituant%20des%20mesures%20%C3%A9conomiques%20envers%20la%20R%C3%A9publique%20d%27Irak.md) | Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak |  | 1990-08-07 | 2023-06-01 ([RO 2023 236](https://fedlex.data.admin.ch/eli/oc/2023/236)) |
 | [946.209.2](946.209.2%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Zimbabwe.md) | Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe |  | 2002-03-20 | 2025-09-15 ([RO 2025 528](https://fedlex.data.admin.ch/eli/oc/2025/528)) |
