@@ -29,4 +29,4 @@
 | [643.1](643.1%20Loi%20sur%20les%20droits%20de%20mutations%20%28LDM%29.md) | Loi sur les droits de mutations | LDM | 1999-01-01 | 2013-01-01 |
 | [645.100](645.100%20R%C3%A8glement%20concernant%20les%20taxes%20cadastrales.md) | Règlement concernant les taxes cadastrales |  | 2006-01-01 | 2017-01-01 |
 | [645.102](645.102%20R%C3%A8glement%20concernant%20les%20teneurs%20des%20registres%20d%27imp%C3%B4ts%20dans%20les%20communes.md) | Règlement concernant les teneurs des registres d'impôts dans les communes |  | 1996-05-01 | 2012-01-01 |
-| [645.104](645.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20registres%20d%27imp%C3%B4ts.md) | Arrêté fixant le tarif des émoluments en matière de registres d'impôts |  | 2002-01-01 | 2009-01-01 |
+| [645.104](645.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20registres%20d%27imp%C3%B4ts.md) | Arrêté fixant le tarif des émoluments en matière de registres d'impôts |  | 2002-01-01 | 2027-01-01 ([VS RO/AGS 2026-140](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/3278/pdf_file)) |
