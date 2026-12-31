@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 264](https://img.shields.io/badge/Actes-264-A3261F)
+![Actes: 265](https://img.shields.io/badge/Actes-265-A3261F)
 
 ## Actes
 
@@ -85,6 +85,7 @@
 | [412.101.220.82](412.101.220.82%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 23 avril 2008 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage d'employé de transports aériens et du programme d'enseignement professionnel correspondant |  | 2009-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.83](412.101.220.83%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20des%20professions%20avec%20CFC%20dans%20le%20champ%E2%80%A6.md) | Ordonnance du SEFRI du 23 mai 2025 sur la formation professionnelle initiale des professions avec CFC dans le champ professionnel «agriculture» |  | 2026-01-01 | 2026-01-01 ([RO 2025 367](https://fedlex.data.admin.ch/eli/oc/2025/367)) |
 | [412.101.220.84](412.101.220.84%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27orthop%C3%A9diste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 12 juin 2008 sur la formation professionnelle initiale d'orthopédiste avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.84](412.101.220.84%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99orthop%C3%A9diste%20CFC%20%282026%29.md) | Ordonnance du SEFRI du 13 août 2026 sur la formation professionnelle initiale d’orthopédiste CFC |  | 2027-01-01 | 2027-01-01 ([RO 2026 445](https://fedlex.data.admin.ch/eli/oc/2026/445)) |
 | [412.101.220.85](412.101.220.85%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agente-agent%20en%20information%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 juillet 2021 sur la formation professionnelle initiale d’agente/agent en information documentaire avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.220.86](412.101.220.86%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20dessinatrice-constructrice%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de dessinatrice-constructrice industrielle CFC / dessinateur-constructeur industriel CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 570](https://fedlex.data.admin.ch/eli/oc/2025/570)) |
 | [412.101.220.87](412.101.220.87%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20en%20m%C3%A9canique%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de praticienne en mécanique AFP / praticien en mécanique AFP |  | 2026-01-01 | 2026-01-01 ([RO 2025 571](https://fedlex.data.admin.ch/eli/oc/2025/571)) |
