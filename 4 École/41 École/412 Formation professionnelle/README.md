@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 263](https://img.shields.io/badge/Actes-263-A3261F)
+![Actes: 264](https://img.shields.io/badge/Actes-264-A3261F)
 
 ## Actes
 
@@ -245,6 +245,7 @@
 | [412.101.222.41](412.101.222.41%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20gestionnaire%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 juillet 2023 sur la formation professionnelle initiale de gestionnaire en hôtellerie-intendance avec certificat fédéral de capacité (CFC) |  | 2023-10-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.42](412.101.222.42%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99assistante%20en%20maintenance%E2%80%A6.md) | Ordonnance du SEFRI du 13 août 2024 sur la formation professionnelle initiale d’assistante en maintenance des deux-roues AFP / assistant en maintenance des deux-roues AFP |  | 2024-10-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.43](412.101.222.43%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e%20en%20restauration%20de%20syst%C3%A8me%E2%80%A6.md) | Ordonnance du SEFRI  du 4 octobre 2024 sur la formation professionnelle initiale d’employée en restauration de système AFP / employé en restauration de système AFP |  | 2025-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.44](412.101.222.44%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99aide-vitri%C3%A8re%20AFP-aide-vitrier%20AFP.md) | Ordonnance du SEFRI du 20 juin 2026 sur la formation professionnelle initiale d’aide-vitrière AFP / aide-vitrier AFP |  | 2027-01-01 | 2027-01-01 ([RO 2026 366](https://fedlex.data.admin.ch/eli/oc/2026/366)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2026-01-01 | 2026-01-01 ([RO 2025 263](https://fedlex.data.admin.ch/eli/oc/2025/263)) |
 | [412.101.243](412.101.243%20Ordonnance%20du%20SEFRI%20relative%20aux%20proc%C3%A9dures%20de%20qualification%20de%20la%20formation%20professionnelle%E2%80%A6.md) | Ordonnance du SEFRI du 18 mars 2022 relative aux procédures de qualification de la formation professionnelle initiale en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 procédures de qualification formation professionnelle initiale 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 191](https://fedlex.data.admin.ch/eli/oc/2022/191)) |
 | [412.101.243](412.101.243%20Ordonnance%20relative%20aux%20proc%C3%A9dures%20de%20qualification%20de%20la%20formation%20professionnelle%20initiale%20en%202021%E2%80%A6.md) | Ordonnance du 12 mars 2021relative aux procédures de qualification de la formation professionnelle initiale en 2021 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 procédures de qualification formation professionnelle initiale 2021) |  | 2021-04-01 | 2021-04-19 ([RO 2021 221](https://fedlex.data.admin.ch/eli/oc/2021/221)) |
