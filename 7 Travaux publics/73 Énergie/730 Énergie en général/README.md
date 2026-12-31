@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [730.022.2](730.022.2%20Ordonnance%20du%20DETEC%20relative%20aux%20sp%C3%A9cifications%20concernant%20l%E2%80%99indication%20sur%20la%20consommation%E2%80%A6%20%28OEE-VVT%29.md) | Ordonnance du DETEC du 30 juin 2026 relative aux spécifications concernant l’indication sur la consommation d’énergie et sur d’autres caractéristiques des voitures de tourisme, des voitures de livraison et des tracteurs à sellette légers (OEE-VVT) | OEE-VVT | 2027-01-01 | 2027-01-01 ([RO 2026 379](https://fedlex.data.admin.ch/eli/oc/2026/379)) |
 | [730.03](730.03%20Ordonnance%20sur%20l%27encouragement%20de%20la%20production%20d%27%C3%A9lectricit%C3%A9%20issue%20d%27%C3%A9nergies%20renouvelables%20%28OEneR%29.md) | Ordonnance du 1<sup>er</sup> novembre 2017 sur l'encouragement de la production d'électricité issue d'énergies renouvelables (OEneR) | OEneR | 2018-01-01 | 2026-07-01 ([RO 2026 281](https://fedlex.data.admin.ch/eli/oc/2026/281)) |
 | [730.05](730.05%20Ordonnance%20sur%20les%20%C3%A9moluments%20et%20les%20taxes%20de%20surveillance%20dans%20le%20domaine%20de%20l%27%C3%A9nergie%20%28O%C3%A9mol-En%29.md) | Ordonnance du 22 novembre 2006 sur les émoluments et les taxes de surveillance dans le domaine de l'énergie (Oémol-En) | Oémol-En | 2007-01-01 | 2025-01-01 ([RO 2024 702](https://fedlex.data.admin.ch/eli/oc/2024/702)) |
+| [730.2](730.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20surveillance%20et%20la%20transparence%20des%20march%C3%A9s%20de%20gros%20de%20l%E2%80%99%C3%A9nergie%20%28LSTE%29.md) | Loi fédérale du 21 mars 2025 sur la surveillance et la transparence des marchés de gros de l’énergie (LSTE) | LSTE | 2027-01-01 | 2027-01-01 ([RO 2026 509](https://fedlex.data.admin.ch/eli/oc/2026/509)) |
