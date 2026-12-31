@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 269](https://img.shields.io/badge/Actes-269-A3261F)
+![Actes: 270](https://img.shields.io/badge/Actes-270-A3261F)
 
 ## Actes
 
@@ -149,6 +149,7 @@
 | [412.101.221.40](412.101.221.40%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99op%C3%A9ratrice%20en%20informatique%E2%80%A6.md) | Ordonnance du SEFRI du 3 juillet 2025 sur la formation professionnelle initiale d’opératrice en informatique CFC / opérateur en informatique CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 469](https://fedlex.data.admin.ch/eli/oc/2025/469)) |
 | [412.101.221.41](412.101.221.41%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agente%20de%20propret%C3%A9%20AFP-agent%E2%80%A6.md) | Ordonnance du SEFRI du 3 novembre 2023 sur la formation professionnelle initiale d’agente de propreté AFP / agent de propreté AFP |  | 2024-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.42](412.101.221.42%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agente%20de%20propret%C3%A9%20CFC-agent%E2%80%A6.md) | Ordonnance du SEFRI du 3 novembre 2023 sur la formation professionnelle initiale d’agente de propreté CFC / agent de propreté CFC |  | 2024-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.221.43](412.101.221.43%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20carreleuse%20CFC-carreleur%20CFC%20%282026%29.md) | Ordonnance du SEFRI du 4 juin 2026 sur la formation professionnelle initiale de carreleuse CFC / carreleur CFC |  | 2027-01-01 | 2027-01-01 ([RO 2026 316](https://fedlex.data.admin.ch/eli/oc/2026/316)) |
 | [412.101.221.43](412.101.221.43%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20carreleuse-carreleur%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 28 septembre 2010 sur la formation professionnelle initiale de carreleuse/carreleur avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.44](412.101.221.44%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de bottière-orthopédiste/bottier-orthopédiste avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.221.45](412.101.221.45%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20cordonni%C3%A8re-cordonnier%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de cordonnière/cordonnier avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
