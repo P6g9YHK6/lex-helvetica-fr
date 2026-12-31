@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 118](https://img.shields.io/badge/Actes-118-A3261F)
+![Actes: 119](https://img.shields.io/badge/Actes-119-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [0.831.109.136.2](0.831.109.136.2%20Convention%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%20entre%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%E2%80%A6%20%281977%29.md) | Convention du 9 décembre 1977 concernant la sécurité sociale entre la République fédérale d'Allemagne, la Principauté de Liechtenstein, la République d'Autriche et la Confédération suisse (avec annexes et protocole final) |  | 1980-11-01 | 1983-12-12 ([RO 1980 1606](https://fedlex.data.admin.ch/eli/oc/1980/1606_1606_1606)) |
 | [0.831.109.136.21](0.831.109.136.21%20Convention%20compl%C3%A9mentaire%20de%20la%20Convention%20concernant%20la%20s%C3%A9curit%C3%A9%20sociale%20entre%20la%20R%C3%A9publique%E2%80%A6%20%281982%29.md) | Convention complémentaire du 8 octobre 1982 de la Convention concernant la sécurité sociale du 9 décembre 1977 entre la République fédérale d'Allemagne, la Principauté de Liechtenstein, la République d'Autriche et la Confédération suisse |  | 1983-12-12 | 1983-12-12 ([RO 1984 20](https://fedlex.data.admin.ch/eli/oc/1984/20_20_20)) |
 | [0.831.109.136.22](0.831.109.136.22%20Arrangement%20administratif%20relatif%20%C3%A0%20l%27application%20de%20la%20Convention%20de%209%20d%C3%A9cembre%201977%20concernant%E2%80%A6%20%281979%29.md) | Arrangement administratif du 28 mars 1979 relatif à l'application de la Convention de 9 décembre 1977  concernant la sécurité sociale entre la République fédérale d'Allemagne, la Principauté de Liechtenstein, la République d'Autriche et la Confédération suisse |  | 1980-11-01 | 1980-11-01 ([RO 1980 1625](https://fedlex.data.admin.ch/eli/oc/1980/1625_1625_1625)) |
+| [0.831.109.154.1](0.831.109.154.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20argentine%20%282024%29.md) | Convention de sécurité sociale du 27 mai 2024 entre la Confédération suisse et la République argentine |  | 2027-01-01 | 2027-01-01 ([RO 2026 554](https://fedlex.data.admin.ch/eli/oc/2026/554)) |
 | [0.831.109.158.1](0.831.109.158.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20l%27Australie%20%282006%29.md) | Convention de sécurité sociale du 9 octobre 2006 entre la Confédération suisse et l'Australie |  | 2008-01-01 | 2008-01-01 ([RO 2007 7181](https://fedlex.data.admin.ch/eli/oc/2007/940)) |
 | [0.831.109.158.11](0.831.109.158.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%282007%29.md) | Arrangement administratif du 7 décembre 2007 concernant les modalités d'application de la Convention de sécurité sociale entre la Confédération suisse et l'Australie |  | 2008-01-01 | 2008-01-01 ([RO 2009 329](https://fedlex.data.admin.ch/eli/oc/2009/55)) |
 | [0.831.109.163.1](0.831.109.163.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20d%27Autriche%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 15 novembre 1967 entre la Confédération suisse et la République d'Autriche (avec protocole final) |  | 1969-01-01 | 1998-07-01 ([RO 1969 11](https://fedlex.data.admin.ch/eli/oc/1969/10_11_11)) |
