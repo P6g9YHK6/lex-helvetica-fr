@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [514.51](514.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20mat%C3%A9riel%20de%20guerre%20%28LFMG%29.md) | Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG) | LFMG | 1998-04-01 | 2023-09-01 ([RO 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
+| [514.51](514.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20mat%C3%A9riel%20de%20guerre%20%28LFMG%29.md) | Loi fédérale du 13 décembre 1996 sur le matériel de guerre (LFMG) | LFMG | 1998-04-01 | 2027-01-01 ([RO 2026 605](https://fedlex.data.admin.ch/eli/oc/2026/605)) |
 | [514.511](514.511%20Ordonnance%20sur%20le%20mat%C3%A9riel%20de%20guerre%20%28OMG%29.md) | Ordonnance du 25 février 1998 sur le matériel de guerre (OMG) | OMG | 1998-04-01 | 2026-07-01 ([RO 2026 310](https://fedlex.data.admin.ch/eli/oc/2026/310)) |
 | [514.52](514.52%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20relatif%20%C3%A0%20l%E2%80%99acquisition%20de%20nouveaux%20avions%20de%20combat.md) | Arrêté fédéral du 20 décembre 2019 relatif à l’acquisition de nouveaux avions de combat |  | 2020-09-27 | 2020-09-27 ([RO 2022 332](https://fedlex.data.admin.ch/eli/oc/2022/332)) |
 | [514.54](514.54%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20armes%2C%20les%20accessoires%20d%27armes%20et%20les%20munitions%20%28Loi%20sur%20les%20armes%2C%20LArm%29.md) | Loi fédérale du 20 juin 1997 sur les armes, les accessoires d'armes et les munitions (Loi sur les armes, LArm) | LArm | 1999-01-01 | 2023-09-01 ([RO 2022 491](https://fedlex.data.admin.ch/eli/oc/2022/491)) |
