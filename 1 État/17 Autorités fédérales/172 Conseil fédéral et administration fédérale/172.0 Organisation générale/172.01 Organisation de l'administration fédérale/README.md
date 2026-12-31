@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [172.010.31](172.010.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20statut%20et%20les%20t%C3%A2ches%20de%20l%27Institut%20F%C3%A9d%C3%A9ral%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%28LIPI%29.md) | Loi fédérale du 24 mars 1995 sur le statut et les tâches de l'Institut  Fédéral de la Propriété Intellectuelle (LIPI) | LIPI | 1996-01-01 | 2027-01-01 ([RO 2026 232](https://fedlex.data.admin.ch/eli/oc/2026/232)) |
 | [172.010.311](172.010.311%20Ordonnance%20sur%20l%27organisation%20de%20l%27Institut%20F%C3%A9d%C3%A9ral%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%28OIPI%29.md) | Ordonnance du 25 octobre 1995 sur l'organisation de l'Institut Fédéral de la Propriété Intellectuelle (OIPI) | OIPI | 1996-01-01 | 2010-10-01 ([RO 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.321](172.010.321%20Ordonnance%20sur%20le%20statut%20du%20personnel%20de%20l%27Institut%20F%C3%A9d%C3%A9ral%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%28OPer-IPI%29.md) | Ordonnance du 30 septembre 1996 sur le statut du personnel de l'Institut Fédéral de la Propriété Intellectuelle (OPer-IPI) | Oper-IPI | 1997-01-01 | 2010-10-01 ([RO 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
+| [172.010.321.1](172.010.321.1%20Ordonnance%20de%20l%E2%80%99IPI%20sur%20son%20personnel%20%28OPer-IPI%29.md) | Ordonnance de l’IPI du 25 mars 2026 sur son personnel (OPer-IPI) | OPer-IPI | 2027-01-01 | 2027-01-01 ([RO 2026 741](https://fedlex.data.admin.ch/eli/oc/2026/741)) |
 | [172.010.331](172.010.331%20Ordonnance%20concernant%20le%20service%20de%20transport%20a%C3%A9rien%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28O-STAC%29.md) | Ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération (O-STAC) | O-STAC | 2010-01-01 | 2023-08-01 ([RO 2023 324](https://fedlex.data.admin.ch/eli/oc/2023/324)) |
 | [172.010.422](172.010.422%20Ordonnance%20sur%20le%20Comit%C3%A9%20national%20contre%20le%20terrorisme%20%28OCNAT%29.md) | Ordonnance du 23 novembre 2022 sur le Comité national contre le terrorisme (OCNAT) | OCNAT | 2023-01-01 | 2023-01-01 ([RO 2022 765](https://fedlex.data.admin.ch/eli/oc/2022/765)) |
 | [172.010.441](172.010.441%20Ordonnance%20sur%20la%20gestion%20%C3%A9lectronique%20des%20affaires%20dans%20l%27administration%20f%C3%A9d%C3%A9rale%20%28Ordonnance%20GEVER%29.md) | Ordonnance du 3 avril 2019 sur la gestion électronique des affaires dans l'administration fédérale (Ordonnance GEVER) |  | 2020-04-01 | 2025-05-01 ([RO 2025 235](https://fedlex.data.admin.ch/eli/oc/2025/235)) |
