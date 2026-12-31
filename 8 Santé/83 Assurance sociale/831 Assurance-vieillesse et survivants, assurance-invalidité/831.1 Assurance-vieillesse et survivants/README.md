@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -10,7 +10,8 @@
 |---|---|---|---|---|
 | [831.10](831.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28LAVS%29.md) | Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS) | LAVS | 1948-01-01 | 2027-01-01 ([RO 2026 434](https://fedlex.data.admin.ch/eli/oc/2026/434)) |
 | [831.101](831.101%20R%C3%A8glement%20sur%20l%27assurance-vieillesse%20et%20survivants%20%28RAVS%29.md) | Règlement du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS) | RAVS | 1947-11-01 | 2027-01-01 ([RO 2026 541](https://fedlex.data.admin.ch/eli/oc/2026/541)) |
-| [831.108](831.108%20Ordonnance%20sur%20les%20adaptations%20%C3%A0%20l%E2%80%99%C3%A9volution%20des%20salaires%20et%20des%20prix%20dans%20le%20r%C3%A9gime%20de%20l%E2%80%99AVS%E2%80%A6.md) | Ordonnance du 28 août 2024 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG à partir de 2025 |  | 2025-01-01 | 2025-01-01 ([RO 2024 463](https://fedlex.data.admin.ch/eli/oc/2024/463)) |
+| [831.108](831.108%20Ordonnance%20sur%20les%20adaptations%20%C3%A0%20l%E2%80%99%C3%A9volution%20des%20salaires%20et%20des%20prix%20dans%20le%20r%C3%A9gime%20de%20l%E2%80%99AVS%E2%80%A6%20%282024%29.md) | Ordonnance du 28 août 2024 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG à partir de 2025 |  | 2025-01-01 | - |
+| [831.108](831.108%20Ordonnance%20sur%20les%20adaptations%20%C3%A0%20l%E2%80%99%C3%A9volution%20des%20salaires%20et%20des%20prix%20dans%20le%20r%C3%A9gime%20de%20l%E2%80%99AVS%E2%80%A6.md) | Ordonnance du 2 octobre 2026 sur les adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG à partir de 2027 |  | 2027-01-01 | 2027-01-01 ([RO 2026 542](https://fedlex.data.admin.ch/eli/oc/2026/542)) |
 | [831.111](831.111%20Ordonnance%20concernant%20l%27assurance-vieillesse%2C%20survivants%20et%20invalidit%C3%A9%20facultative%20%28OAF%29.md) | Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF) | OAF | 1961-06-01 | 2025-01-01 ([RO 2024 464](https://fedlex.data.admin.ch/eli/oc/2024/464)) |
 | [831.131.11](831.131.11%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20le%20statut%20des%20r%C3%A9fugi%C3%A9s%20et%20des%20apatrides%20dans%20l%27assurance-vieillesse%E2%80%A6.md) | Arrêté fédéral du 4 octobre 1962 concernant le statut des réfugiés et des apatrides dans l'assurance-vieillesse et survivants et dans l'assurance-invalidité |  | 1963-01-01 | 1997-01-01 ([RO 1996 2466](https://fedlex.data.admin.ch/eli/oc/1996/2466_2466_2466)) |
 | [831.131.12](831.131.12%20Ordonnance%20sur%20le%20remboursement%20aux%20%C3%A9trangers%20des%20cotisations%20vers%C3%A9es%20%C3%A0%20l%27assurance-vieillesse%E2%80%A6%20%28OR-AVS%29.md) | Ordonnance du 29 novembre 1995 sur le remboursement aux étrangers des cotisations versées à l'assurance-vieillesse et survivants (OR-AVS) | OR-AVS | 1997-01-01 | 2025-01-01 ([RO 2024 465](https://fedlex.data.admin.ch/eli/oc/2024/465)) |
