@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 237](https://img.shields.io/badge/Actes-237-A3261F)
+![Actes: 238](https://img.shields.io/badge/Actes-238-A3261F)
 
 ## Actes
 
@@ -234,6 +234,7 @@
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20pour%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 septembre 2017 concernant les conditions minimales pour les écoles supérieures  (OCM ES) | OCM ES | 2017-11-01 | 2026-10-01 ([RO 2026 360](https://fedlex.data.admin.ch/eli/oc/2026/360)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 13 juin 2025 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2026-03-01 | 2026-03-01 ([RO 2025 408](https://fedlex.data.admin.ch/eli/oc/2025/408)) |
 | [412.103.11](412.103.11%20Ordonnance%20du%20SEFRI%20sur%20l%E2%80%99examen%20f%C3%A9d%C3%A9ral%20de%20maturit%C3%A9%20professionnelle%20%28OEFMP%29.md) | Ordonnance du SEFRI du 5 mai 2022 sur l’examen fédéral de maturité professionnelle (OEFMP) | OEFMP | 2022-10-01 | 2026-10-01 ([RO 2026 367](https://fedlex.data.admin.ch/eli/oc/2026/367)) |
+| [412.103.17](412.103.17%20Ordonnance%20du%20SEFRI%20sur%20la%20proc%C3%A9dure%20d%E2%80%99autorisation%20d%E2%80%99exp%C3%A9riences%20pilotes%20et%20de%20d%C3%A9rogations%E2%80%A6.md) | Ordonnance du SEFRI du 7 septembre 2026 sur la procédure d’autorisation d’expériences pilotes et de dérogations cantonales dans le cadre de la reconnaissance de filières de formation de la maturité professionnelle fédérale |  | 2027-01-01 | 2027-01-01 ([RO 2026 487](https://fedlex.data.admin.ch/eli/oc/2026/487)) |
 | [412.105.1](412.105.1%20Ordonnance%20sur%20le%20cadre%20national%20des%20certifications%20pour%20les%20dipl%C3%B4mes%20de%20la%20formation%E2%80%A6%20%28O-CNC-FPr%29.md) | Ordonnance du 27 août 2014 sur le cadre national des certifications pour les diplômes de la formation professionnelle (O-CNC-FPr) | O-CNC-FPr | 2014-10-01 | 2014-10-01 ([RO 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Ordonnance%20du%20SEFRI%20sur%20le%20registre%20des%20dipl%C3%B4mes%20de%20la%20formation%20professionnelle%20class%C3%A9s%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 11 mai 2015 sur le registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes de la formation professionnelle |  | 2015-06-01 | 2026-08-01 ([RO 2026 346](https://fedlex.data.admin.ch/eli/oc/2026/346)) |
 | [412.106](412.106%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20Haute%20%C3%A9cole%20f%C3%A9d%C3%A9rale%20en%20formation%20professionnelle%20%28Loi%20sur%20la%20HEFP%29.md) | Loi fédérale du 25 septembre 2020 sur la Haute école fédérale en formation professionnelle (Loi sur la HEFP) |  | 2021-08-01 | 2023-09-01 ([RO 2021 414](https://fedlex.data.admin.ch/eli/oc/2021/414)) |
