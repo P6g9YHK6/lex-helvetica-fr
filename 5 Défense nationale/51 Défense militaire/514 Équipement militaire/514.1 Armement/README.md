@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [514.10](514.10%20Ordonnance%20concernant%20l%27%C3%A9quipement%20personnel%20des%20militaires%20%28OEPM%29.md) | Ordonnance du 21 novembre 2018 concernant l'équipement personnel des militaires (OEPM) |  | 2019-01-01 | 2026-06-01 ([RO 2026 174](https://fedlex.data.admin.ch/eli/oc/2026/174)) |
+| [514.10](514.10%20Ordonnance%20concernant%20l%27%C3%A9quipement%20personnel%20des%20militaires%20%28OEPM%29.md) | Ordonnance du 21 novembre 2018 concernant l'équipement personnel des militaires (OEPM) |  | 2019-01-01 | 2027-01-01 ([RO 2026 614](https://fedlex.data.admin.ch/eli/oc/2026/614)) |
