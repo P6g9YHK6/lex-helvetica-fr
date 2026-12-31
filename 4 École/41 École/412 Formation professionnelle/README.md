@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 273](https://img.shields.io/badge/Actes-273-A3261F)
+![Actes: 274](https://img.shields.io/badge/Actes-274-A3261F)
 
 ## Actes
 
@@ -222,6 +222,7 @@
 | [412.101.222.09](412.101.222.09%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20pl%C3%A2tri%C3%A8re%20CFC-pl%C3%A2trier%20CFC%20%282026%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2026 sur la formation professionnelle initiale de plâtrière CFC / plâtrier CFC |  | 2027-01-01 | 2027-01-01 ([RO 2026 565](https://fedlex.data.admin.ch/eli/oc/2026/565)) |
 | [412.101.222.09](412.101.222.09%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20pl%C3%A2tri%C3%A8re%20constructrice%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale de plâtrière constructrice à sec/plâtrier constructeur à sec avec certificat fédéral de capacité (CFC) |  | 2015-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.10](412.101.222.10%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-pl%C3%A2tri%C3%A8re-aide-pl%C3%A2trier%20avec%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale d'aide-plâtrière/aide-plâtrier avec attestation fédérale de formation professionnelle (AFP) |  | 2015-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.222.10](412.101.222.10%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99aide-pl%C3%A2tri%C3%A8re%20AFP-aide-pl%C3%A2trier%20AFP%20%282026%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2026 sur la formation professionnelle initiale d’aide-plâtrière AFP / aide-plâtrier AFP |  | 2027-01-01 | 2027-01-01 ([RO 2026 566](https://fedlex.data.admin.ch/eli/oc/2026/566)) |
 | [412.101.222.11](412.101.222.11%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%E2%80%A6.md) | Ordonnance du SEFRI du 22 juillet 2014 d'abrogation du règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de plâtrier-peintre |  | 2015-01-01 | 2015-01-01 ([RO 2014 2627](https://fedlex.data.admin.ch/eli/oc/2014/466)) |
 | [412.101.222.12](412.101.222.12%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e%20d%E2%80%99exploitation-employ%C3%A9%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 15 mars 2022 sur la formation professionnelle initiale d’employée d’exploitation / employé d’exploitation avec attestation fédérale de formation professionnelle (AFP) |  | 2023-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
 | [412.101.222.13](412.101.222.13%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agente-agent%20de%20transports%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 janvier 2021 sur la formation professionnelle initiale d’agente/agent de transports publics avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
