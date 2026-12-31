@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 239](https://img.shields.io/badge/Actes-239-A3261F)
+![Actes: 240](https://img.shields.io/badge/Actes-240-A3261F)
 
 ## Actes
 
@@ -86,7 +86,8 @@
 | [412.101.220.91](412.101.220.91%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99automaticienne%20CFC-automaticien%20CFC.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale d’automaticienne CFC / automaticien CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 575](https://fedlex.data.admin.ch/eli/oc/2025/575)) |
 | [412.101.220.92](412.101.220.92%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20monteuse%20automaticienne%20CFC-monteur%E2%80%A6.md) | Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de monteuse automaticienne CFC / monteur automaticien CFC |  | 2026-01-01 | 2026-01-01 ([RO 2025 576](https://fedlex.data.admin.ch/eli/oc/2025/576)) |
 | [412.101.220.93](412.101.220.93%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 11 novembre 2008 sur la formation professionnelle initiale de maréchale-ferrante/maréchal-ferrant avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
-| [412.101.220.94](412.101.220.94%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20libraire%20avec%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale de libraire avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | 2026-01-01 ([RO 2025 593](https://fedlex.data.admin.ch/eli/oc/2025/593)) |
+| [412.101.220.94](412.101.220.94%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20libraire%20CFC.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2026 sur la formation professionnelle initiale de libraire CFC |  | 2027-01-01 | 2027-01-01 ([RO 2026 523](https://fedlex.data.admin.ch/eli/oc/2026/523)) |
+| [412.101.220.94](412.101.220.94%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20libraire%20avec%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28CFC%29%20%282008%29.md) | Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale de libraire avec certificat fédéral de capacité (CFC) |  | 2009-01-01 | - |
 | [412.101.220.95](412.101.220.95%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agropraticienne-agropraticien%E2%80%A6%20%28AFP%29%20%282008%29.md) | Ordonnance du SEFRI du 14 novembre 2008 sur la formation professionnelle initiale d'agropraticienne/agropraticien avec attestation fédérale de formation professionnelle (AFP) |  | 2009-01-01 | - |
 | [412.101.220.95](412.101.220.95%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99agropraticienne%20AFP-agropraticien%E2%80%A6.md) | Ordonnance du SEFRI du 22 mai 2026 sur la formation professionnelle initiale d’agropraticienne AFP / agropraticien AFP |  | 2027-01-01 | 2027-01-01 ([RO 2026 293](https://fedlex.data.admin.ch/eli/oc/2026/293)) |
 | [412.101.220.96](412.101.220.96%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20soins%20et%20sant%C3%A9%E2%80%A6%20%28CFC%29%20%282016%29.md) | Ordonnance du SEFRI du 5 août 2016 sur la formation professionnelle initiale d'assistante en soins et santé communautaire/assistant en soins et santé communautaire avec certificat de capacité (CFC) |  | 2017-01-01 | - |
